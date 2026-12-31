@@ -1,473 +1,131 @@
 {
- "aktualisiert": "2026-12-31T15:12:50.810774+00:00",
+ "aktualisiert": "2026-12-31T15:19:14.555165+00:00",
  "meldungen": [
   {
-   "titel": "La inteligencia artificial busca desvelar por qué reaparece el cáncer cerebral infantil",
-   "quelle": "ConSalud",
-   "datum": "2026-12-31T15:00:02+00:00",
+   "titel": "The hardest health IT roles to fill heading into 2027",
+   "quelle": "Becker's Hospital Review",
+   "datum": "2026-12-31T15:06:39+00:00",
    "o": "",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNQzFMYXNFeU40UVgwNWJPSEZhMVlyYkREX3VlZDRFOElfNnN4VjlGVnpkX2plUnhnMFFUa0hUd1FhZkMxUXZJMFhSRTB5ZXpJMjZZMmkxSi1jVjlYSmFJSk5POGZCalowdVIteWpXYXlQbkx1NDlIdFh6blZaMG10cXZtVjNhcWtTZEFXR0JqSmlDcmExd0oyLW1RbDdUUWdXSmZOMTF0OEdNNFJJWEJhZ3lDb25oOHp0NFRPWDlqZXY3Rm5vWk0yazkzdm5IN0x5b3AtemJJM2FidFJW?oc=5",
-   "k": "ai",
-   "s": "es"
-  },
-  {
-   "titel": "Commentary: A stronger healthcare system starts with affordable care for everyone",
-   "quelle": "South Carolina Daily Gazette",
-   "datum": "2026-12-31T14:52:52+00:00",
-   "o": "",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOTzRjZFQtS2w3ZnRVTGExSmxRbGkwVTFZeS02YjI0dlA2UnhYXzVkUkR1XzY0bTcwb29wYllEb2o4OERYSWtXX0JLWW5MZnJHbEJINkZTdmlTbzFDalg3YnhxVlZ1X0hEV3UxbDQ0cDdDOFhWbk8xOUNqbHRkQm1qNUFQa1ZtM2w5R01rRWFZYzFfYmlFa0NwT1FRRzVCLWpqQUJFYmcyMW9kUGt3?oc=5",
-   "k": "care",
-   "s": "en"
-  },
-  {
-   "titel": "Estados Unidos registra al menos 12 millones de casos de influenza esta temporada",
-   "quelle": "Identidad Latina Multimedia",
-   "datum": "2026-12-31T14:05:53+00:00",
-   "o": "",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZWgzV0pUYmRqMTEyaVdYRngzdE81OEx1NlNEalRlV3p6VUFoMWc3NTNyaEM3RWpxLWE2N2VuZFROLVBWUTd1cUdWZkhKTUNCMG9kWGE5NHVtU3Y3enRnZ2plUmxKbGZtSzcxREJyOG14RlBaNEE3QXRGRWlHTlhGWENIVU1LZTdHWERXMU8tUm5TLW5lM0s3bnJfVnRNNVJSd05yaG52Q2xzLUVTclc1Z3NacWQ1R01nWFE?oc=5",
-   "k": "flu",
-   "s": "es"
-  },
-  {
-   "titel": "States have a say in in reducing health care costs",
-   "quelle": "Seattle Red",
-   "datum": "2026-12-31T13:00:27+00:00",
-   "o": "",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQOVZCdENmMXcySGptd2tWdW5TV25TQTR4MlppbTlrcmktOE5jUDk4dkhhbjdmX25YeHFjd2djWFo2S0RYMGlKMTMtaWQ5RmZYczBqQWZQV180UjV2cnRqR3VsTmRPREpEQTc1MGY4ZDJYNi1jdEFGbllldUc5VmNBQ21DTkNVd2U5U1JValVScXI2UmxOelBVM25JWlpyZC1QbXltRXhxLWR3NnVt?oc=5",
-   "k": "care",
-   "s": "en"
-  },
-  {
-   "titel": "GTA 6: médicos de EE. UU. exigen cambios en los hospitales",
-   "quelle": "KarloBag.eu",
-   "datum": "2026-12-31T12:58:23+00:00",
-   "o": "",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPQ3dsZ2F0T2tYdUhFZkFVbHhfLUNIN2J3RkhtakRrWkRfWHRvWnJ6RVNsZ2ktUm1CVHN5Y0pCZ3BvLVdIQ3R0VnB4OVdLMEhEMzJjUVpZOXpuZUNNTVFlWjJSb0w3RmJUTTlWeWo3aFpYdV9sUGt3SUJvRVlkSkhpNmE4dXcySEE4YUgwRGhKSTZLTWIwR0pZTUItdjZ4QW8tUTh4bWtSRHRsSmZLZWtkMldDUFo4bXVDdFJaQw?oc=5",
-   "k": "care",
-   "s": "es"
-  },
-  {
-   "titel": "5 Practical Lifestyle Medicine Resources for Physicians and Care Teams",
-   "quelle": "MedicalResearch.com",
-   "datum": "2026-12-31T12:17:57+00:00",
-   "o": "",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9COVJXb0dNajRTREtjYTBLNWJPUER5TDhCRDh1by1laTJENjJrOHNwM3hidDZwLWJJRnZybDNnUjA1cmNWcVNlOHA2MlF0aUV2a0hHMkVKQk5CMGxPUzlIRC1NSkZXRUNMLU44YmlkU3hyLWl2SFNSbV8zaEY?oc=5",
-   "k": "care",
-   "s": "en"
-  },
-  {
-   "titel": "NIH Study: PREVENT Heart Risk Tool May Underestimate Risk in Breast Cancer Survivors",
-   "quelle": "MedicalResearch.com",
-   "datum": "2026-12-31T12:11:32+00:00",
-   "o": "",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZWJ6cHNYdzhRRHpKaUxiRjdiTWM0alkwOUowZ2ZHOTg4WkFxVXJ4X0VYeDlKREgzNGZqRGN2WXdLSUUwQTV6TXZIeElSemNoZVF0eXVlRkJMNFlCQTZfTUVpMjJxMlQ4NVU5RjBQMENvTUZUUnVGYWcwTlVYSXk4enBHUDBLN1BOQlU0bUNkSXBvS2lURW9zN1p2ZS1MdHlUU3V0Z1k2OGxtdjVYUThUSzBn?oc=5",
-   "k": "ai",
-   "s": "en"
-  },
-  {
-   "titel": "Year in Review 2026: Rural Healthcare Funding, Workforce Challenges and the Future of Care",
-   "quelle": "HCI Innovation Group",
-   "datum": "2026-12-31T12:11:12+00:00",
-   "o": "",
-   "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQQ3I0RF9qSUg5QkR4eVhCRnpIb1ctZnZOT1RJWENzMG5yREgzVGtkQUF1alRDMTlDaTdHR2cxaDgzWGwyS0ZXUFpqbnhSeVloUTc4VlZJVjNidlp5dzFPeWZTQkY3a2U2SFVtelFOSEROWUk3RjBSRjdpYXBvRGhmNUl5d0d0MGdWS1RXZlVnOXNuN0c1OWY0TzF3azJfZFNubl9Fel9uSDE1cDI5V2dId0RSMlBxTl9IQ0VtaXB0T1NRc0YtTEJ4WTFYSkx3RXk5YVdGczFweU5IZThSUHZzMFFydDRjbHdIblR6WHg3ckQ5X2hOVFBDb0hteDNJcl96MGZQeXY1ZGJPTmUxVHc?oc=5",
-   "k": "care",
-   "s": "en"
-  },
-  {
-   "titel": "US vows to claw back NIH grants over AI-flagged papers; its own rule needs a finding, and 2025 had just two",
-   "quelle": "CASRAI",
-   "datum": "2026-12-31T12:10:18+00:00",
-   "o": "",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQbVpmVTFua1NiVHdzWGJqeG9YcU1uTjNQNzBpUllFbGVqSW1oQUU0M0ZzRll5ekRUUElOVUYxdWdOendZY3NaS2dNT1p2TFNfNFk3V0hFN3lxMUU2OEdSUXhYZV92NXhLc05nZi04bjk0SGthZExsdk5MUWZQcy1rcU9kWl9XbzJVa1NJUA?oc=5",
-   "k": "ai",
-   "s": "en"
-  },
-  {
-   "titel": "Annual blanket drive returns, expands to hospitals",
-   "quelle": "Colorado County Citizen",
-   "datum": "2026-12-31T12:00:00+00:00",
-   "o": "",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQcVl3am81RTU5a2hkeDR5M0tadV9qcFprWWFwSTBtNGRUT3NQTkFBVHNoUVJmM0lpRWNmYXA3VF9tLXkwSDlqSmhBX0NHZjNaVk1IVFJ4TUNKS1RnMnpqQ0UzbHZ6VWE4eUI3NzdWcG04VWNiZl9sY2NsQUl4dUZGN3BTX1dXY1JSZnlldGUzQ2NaTExscFVucnFaODVBeGg0N0E?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQMDI5Z1kyUEJrY0l2djJvZWZHc0tMZVJ4cUZHZ1I3enNwd2x3OFEzNnNCT0N5djk3dWppSENJakU1eno4U3pnbm9KOWdvTHFxM0dmbUxjdV9HcjV6N1hoRDVFLU9mb2RKQm5PdkY1WmVIeWt6VFF1dERMSDFOVkhNVHVjN0JkcHF0TlUyNVU0b25kWk9mMEphT1Q2alJvVmIxNEtBaENZU1JvVGdXdlJGaWNDd3A1SGNLRXhzN2JNbEQybVFSSGhKTEx0MnJtSmZBSUZYc09UaEU?oc=5",
    "k": "hosp",
    "s": "en"
   },
   {
-   "titel": "Healthcare Access in Rural vs. Urban Communities: What Older Adults Should Know",
-   "quelle": "Inhabitat",
-   "datum": "2026-12-31T11:43:23+00:00",
+   "titel": "The real cost of EHRs, according to 12 health system leaders",
+   "quelle": "Becker's Hospital Review",
+   "datum": "2026-12-31T14:55:03+00:00",
    "o": "",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNRDBXcDVESUFJOFFlbUZzZ0J3MzNQN19jbWdla0E4UlZPcFBjbm0zRjFBdnlKTUtfMWlrQlRDWGlMMUxPX2twcW95MHplN0pFS3p1Y1lVOXQ1emJuR25lMmdXeWRTc0ludDJ1SWRXMDNHS1I0RUs1U1JFYW1CNG9adW8tOUZnRE9HNlBEZVQzTDFycVBDYi1xWXE3eEJOdWVCZlE?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOZDFaaG9DekpHaU1kZXVEV1RzTFpRbW9MbnUyd2tUamxTc2s2VWMtaTJPdXdLSUhfS0JJSEJwNVNJekhSNWN6VVRWV3hPWVhUSFJoakhBelA4RTVoX1BVaFBwaW9iMktyZWRqcmhscWZ1Z05ud2FZUFJGUEhjbnE3RFFKbHZwV3ZDT3hUSERWWHNPS2FmcVBRV0N1NmRjWkpyNHRZRzYwUVhGOU5tVFdFbzhJNEJYUi1lS2JWLXlPd0wxYmx0SE05MjVRUjEzeVFuSjRR?oc=5",
+   "k": "hosp",
+   "s": "en"
+  },
+  {
+   "titel": "What I learned from the world’s healthiest people. (It’s not what you think)",
+   "quelle": "CNN",
+   "datum": "2026-12-31T13:00:20+00:00",
+   "o": "",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5Fa3JTWm1CVGgybWpJS1dLY1VsUUFGdE93aGdfNGhPZ1N1dUw4bDNWR3pGZHlHbXF1N05tNjhPdjBxNTVuNVBSbjQtTlh0Q0JkNkZ4d3JJY29qbFFyUW5ETU1rRmw5bU9FWFJCR2tzc1UwSGpyVktHVFRVQ3A?oc=5",
    "k": "care",
    "s": "en"
   },
   {
-   "titel": "CDC Flu Update: Activity Is High or Very High in Two-Thirds of States",
-   "quelle": "Around Prague",
-   "datum": "2026-12-31T11:41:17+00:00",
+   "titel": "The top medical advances of 2026",
+   "quelle": "STAT",
+   "datum": "2026-12-31T09:34:49+00:00",
    "o": "",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWjd1VTU3U1lRRmxUSE9qWVVzcUwwRkZHQ2MzWmFTR2RFdzdSWGFxb1g4YndMR3ZrQVZZQ3BDaGh4N2FBbVdZQUhPRWhKWWIzOGo3OFhYcmVOQ3g3bndhclZvUVhDZkNGV0dFa0tkNFM2RkxSRFVVU3pPSTdfdkZGTWdQTk5mdEs0cjNWVGdUN2E2OXF0bjNfZlFFLTY4TFdjT09UcUd4MVE4dw?oc=5",
-   "k": "flu",
-   "s": "en"
-  },
-  {
-   "titel": "AI’s Medical Revolution in 2027: Magical Healthcare Breakthroughs Come With a Warning",
-   "quelle": "Brandsynario",
-   "datum": "2026-12-31T11:29:13+00:00",
-   "o": "",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFAyN0RTTG5mbGNUSEpEcERablh5QkpMOHduNG1lZEpiaTZSM19jTmdkQlBWWFZENzIzZjJTZV9mZm1OUHJuU0Jkc1hmYS1PeFNEVll1MUt1bUFlWVNBQ3JYR1dLdG05NWMzaTJvYXVxemxTd2ozWFBENDVRaw?oc=5",
-   "k": "ai",
-   "s": "en"
-  },
-  {
-   "titel": "Los 10 avances científicos más destacados de 2026: de la vacuna contra el cáncer de piel a la misión Artemis II",
-   "quelle": "Infobae",
-   "datum": "2026-12-31T11:13:00+00:00",
-   "o": "",
-   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOWDcwdUJkQ0d5U1NTVlIxUHM2blBPdFlwWkQ4bmctX2NfY19NbEFjQ0ZRd2ZKWFYyZzRQLWhib2U3SktxdDVpTlJHbE9lbzZpYjhyekl5M1I1OUhxZXFRM3FCcXpOM0MzOXd0NEltdy1Wd2EyUHFidmhna3VlZU1PWGxRSU5KWTNzZ3dLMlZsc3lDeWZ5RVVFWlVKRlVtYlZfSG01MzZvQnZGRVI2WEF5X2REb1JlZkQ1Zkx1N0VHWEdQNVJ4a0VtLTM4cm1oZXViQ01oNENtOF9OVk1EVXVYVTdwQUXSAf8BQVVfeXFMUGhaa2hmZkcwRXI3c0JqRmgzMjdpNkI3X3JzT1BvUXU0dnVwT2Z4WFJ0WUVSM0VDUENwWVVnUEVNY0dpVjRsVUJPR0VkVXIzSjc3R0NOTWdiRnp4WjRxTFI4TEhRb1p1amUtN2d4bVRvTm1vVlFBOGpVdDkyTXdXMnV6YnF5U3BoR01yb3ByTFA4a3RJakdlRGl3c0VPT3V3Nmg0QjJ1NnBFUzVia2Z0d2U3NUlBSTF2SUMzTjRGb29haFo1bFZfRlFTeFNNd0p0NldadWJ6eWZpc3pGWFV5TkRndUstalM0UzR6Rl9URXBtVTlwOXU2Q2JPT2t0UXZ3?oc=5",
-   "k": "ai",
-   "s": "es"
-  },
-  {
-   "titel": "US flu hospitalizations hit 170,000 as 35 areas report high activity",
-   "quelle": "MLQ.ai",
-   "datum": "2026-12-31T10:11:54+00:00",
-   "o": "",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOMHdOdWQ4XzFsMEYzV1JJMDBqc1NmczY3bGgzcjNXU2Z0WHMydnh0ME82NDdqWDVKUE9fMUYzYnR4ZlJUZEt0d3hQY2lXeGFoWmxZNDNjTnlRZXhDM21kZldlUFk2VzhPQ2Nwalo0YkZHam5BdFB5bkdDMUFFNzZvRWpwbThFTjk3dktpLXVsd1pjQQ?oc=5",
-   "k": "flu",
-   "s": "en"
-  },
-  {
-   "titel": "YAKAP expands health services, medicine access in W. Visayas",
-   "quelle": "Philippine News Agency",
-   "datum": "2026-12-31T09:30:57+00:00",
-   "o": "",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZk5JVnNaR2RQRHZjbjBfdlh0bF9ocURrVTdiS2VOTWNFakNyTzQ1UUFidnd0R00xcE1pLUlwdkVoUmc2YTZaWnZ1cnh4OUQ1YUQtbkxsMnNRMGpXdHZIc2ljZmhpOGk5OWtPakF6bWhmdU5ZSFRjT3BZaXlUbEpOVUY3U1lyZ25OZGl4b0ZvX1pLYTg?oc=5",
-   "k": "care",
-   "s": "en"
-  },
-  {
-   "titel": "Flu Season Warning! CDC Reports 170,000 Hospitalizations, 9,70...",
-   "quelle": "International Business Times, Singapore Edition",
-   "datum": "2026-12-31T09:14:05+00:00",
-   "o": "",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPeE1tNkh3Zi1KS2QzS0NpbHJTQVBFTnpIOE10a2lnakt5ZW00c3M4TTRkeFlnb0YyUXVRWWVqYkdybXVRdUlaVDRCNV9SN1RIYUFnTHBKNE1SUjRmNjdOYTM0RDVIS0pYQURxb0tsMEYzYVVvM25KOUJLVDhvOWp4MFlnbzBYMXMzMHhKUlRkSm1zNFhWVVVES3BiVGg1SC1RakNJcG5Oa0JkUEhWRjhkNFVDSUlEYWR0RzRnTg?oc=5",
-   "k": "flu",
-   "s": "en"
-  },
-  {
-   "titel": "The Country's First Women's Health Center Opens in Minsk",
-   "quelle": "Наша Ніва",
-   "datum": "2026-12-31T08:59:06+00:00",
-   "o": "",
-   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9DcTNuaVJRT3lsWEdkWlJaZHB5N3Y1WE1zclQ3R0o4VXdVZmw3a1hYU25veFd3aktLOWxLN25MQ3piXzI0cnfSAUtBVV95cUxON2dFeFlDQk5FRlNsdkZkVTIxcVgtR01yV1RPTWhkNWpPdmx3VmRRVEtXTm5Jck1BdEM2UEVqcFVVMmhzOHZxd25TTms?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE96SGx5UzFRZGpJRTJpUVVpNEZ3c0VzdW5NN29STEx1Z05WREtKWU1xMFFUa25nTHJCWlpqQ3REY2tDa1RBbEY2cDlqX3Axei1kTVdWY0p1R0xZRUdfdktYUDd3WEFUZXNaSFd4NXBZMHlCNDA?oc=5",
    "k": "hosp",
    "s": "en"
   },
   {
-   "titel": "AI reshapes medicine, robotics and space research in landmark 2026",
-   "quelle": "Dunya News",
-   "datum": "2026-12-31T07:47:06+00:00",
+   "titel": "El hombre hondureño baleado por un agente de ICE en Texas sufre un derrame cerebral en el hospital, según su abogado",
+   "quelle": "Univision",
+   "datum": "2026-12-31T02:14:15+00:00",
    "o": "",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE95SmxuWWRNbm5uWE5ZQ3ZfR2ZJSDRjQnRwN0VpZ3hBaW0yS2t4WVVQZEhGLTVkUnF5U2gweHFMNWdrWGhRNFVxaUw4bDNVZm1vbHJGQmxmV2JmSkZzTXFwbtIBVkFVX3lxTFA2b3dRMzlOeERyY2lNTUJiTlB3UkZHb2Z6WmgtaFd4a1V1bldaSVd3YmlocFBJaUdGZ2hLbm5xeENiMW5mYW41eVhla1RzdmlfbDRTc0Jn?oc=5",
-   "k": "ai",
-   "s": "en"
-  },
-  {
-   "titel": "Nine big moments in medicine",
-   "quelle": "The Economic Times",
-   "datum": "2026-12-31T07:04:47+00:00",
-   "o": "",
-   "link": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxNdHFrY0c3TVZkQ0N6SUhUZXJ6TjlscGlRbHZUWVVWYVNWbnlEdlhsWTBFMFk0YnZPNHdPd0hJNVg4SEE2aW56N29yZGZyRjhyOFpCY2tDMXMtQmlia1k4dVhpVWZhSXRDRHloajFBcG9TOWY4UlF2WTIzaUlZd0lfVUFjLUxqRnlpM3FlNXk3NWctUFdTdFNZSm55bGtEMWNUUlJjZy1hNWpPZDNSZWxORENLSDBwa0ZhN2ZQRzl1amt1YWxhcUh2RV9lWWJDYW9oUHFqcnRvR2Rvd09FVVZXQjJEckg5RDlqeXdQMWE5LUc3N2prNEliQ0gyNDJ2aGhQb24wU2ZkQ0Jod1hNUlZMUXRrX1kwOXdweG9WUW9MUGY1Y3hIemNRVFhyUm9CUjN2cU9wdHJOSkI?oc=5",
-   "k": "ai",
-   "s": "en"
-  },
-  {
-   "titel": "Arriba Alejandra al hospital de los Shriners en California",
-   "quelle": "La Prensa de Coahuila",
-   "datum": "2026-12-31T06:46:58+00:00",
-   "o": "",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZV9BNXJjeHdkOHplaGlrOVdmTjNpc29LT2dSTlJyNFRVbHR4QnFDUmZaXzAtbXhkZjM3T284VGdYV21jQmpPdUtCUVQwZzIxZnNnQlB3REpZTlkzM1FDbUdCLVh4cUtOLXRDRWFnbGkxbGxNUXljb2g5RzRrS21hcWZPWmlsTkdIZlJfR0FORVplWklQNVEtdlQxM1NwZzFaYzVkYjBmMA?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPU0VRVW1ReE5HMWdVUUVRTk13T3hIa1BIQy1pV25XRXpkYUR0OXFidVJneWJjNTN1N0VFc09uUnBuMmpuUFdzOGtzNVBnNmIzbjNyLVFYTkVNTElsNEZ3MGR2Wm03a0lrWUZ5eDY0YWNBYXdhdlZqbnZ2MlZjNXo2WXI2dlJvYUZnbUVhVWppX18yYkZ0VHNlZWtwY0VmeDNNUmZFczZTUHc3aHA4NEJ0MkFzWFRKNzJiZGJJVWk5bl9WSV9KakhXTWRZbjI5ZkFPQVRyOHRmcGhHSTRNc3g0YlU5S3oxTWp6SFhreVpPNGtKOFhX?oc=5",
    "k": "care",
    "s": "es"
   },
   {
-   "titel": "Early Flu Season Meets SF Return to Office: 2027 Office Cleaning Checklist",
-   "quelle": "Palm Beach Daily News",
-   "datum": "2026-12-31T06:07:03+00:00",
+   "titel": "COVID, flu and RSV cases are on the rise in Maryland, with the worst still to come",
+   "quelle": "CBS News",
+   "datum": "2026-12-30T23:37:00+00:00",
    "o": "",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPMEs1LXc1cmVFOXNYVUhjd09raGdQM3V2dFBLRWowbjE5UUMxd3pIUi1DVWdCTFljd2cwaDRtaWtpLWotU3hKTkdMYVpXYXpRYWRZMElLaUc4clFGZUV6RkZDTERtTk5XczhzdGlvMFowenJhSW1Xb2RRY3dIaTRpZWtmazRiZlN3bmo4VmJpZG5PeTlHM2tSZWRwTF9MMm5oZW5pVDk4T0dwdjJCVjhCV0hHWVpBbWN5VGRmZmE0bFFDOHFZblBndmV2dUJYeFRYdHc?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPaklYYy0zMmM3Vks1UV95SmpBekxibGVPUVpqM0hmOFZkaHotdy13S3JQNm1JczQzdzBLLUFPajFVSkh2U2FPT1BCQkdhVUZDSklhTzYxX3Izbi1yZVk5Wk9jSG9iUy1YWFI4dFlYV1pjVXRZNmI3MDV0THVpNld5b2dSRVR4dnow?oc=5",
    "k": "flu",
    "s": "en"
   },
   {
-   "titel": "Israeli biotech company advances autism drug BA-102 closer to human trials",
-   "quelle": "Israel Hayom",
-   "datum": "2026-12-31T06:00:40+00:00",
-   "o": "",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9tOVFKMUhOZktWRUZLZkpKTGp5M0FIeThoZzM5NTc5UUxvVGlLSHFPLUtKV2JkYW9fVEVpLVdBRmpOTkxjX2h3NE1fNm9uRFhTcXFMX3dWTEFiSGtIdVl6M0w5aG92SGtkX01FbklXZmx0WGNpT25pbVl1OUhFdw?oc=5",
-   "k": "drug",
-   "s": "en"
-  },
-  {
-   "titel": "Qué hacer si tienes gripe en Nochevieja: ¿debes acudir a la cena o es mejor quedarse en casa?",
-   "quelle": "Infobae",
-   "datum": "2026-12-31T05:30:00+00:00",
-   "o": "",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOWU83T0llVkQ1dU5kamdmYUtCNlBpWDVKazY2SVlVQUNfWmhhdXBvcks4LVQyR25QWUxwMXFqOUpPVWFxdjZzTk1Kam1zbklSUlBJQm9BV1o3ZXVYQlZ1eEltVXBDYXl5dy1pNGFuczJrT0o1T0dBcXl3eFNrSENBaGlhbEQzYTNCUHFTb0pBLTljcGptbGJSblFrRTdxVEU3M0JvTDlmY3oxUmtzLUEtcjR1aEl5UkRYbEczdUpIdnVCVFgwWjFwUzhwUlBWQdIB6AFBVV95cUxPdnpxZHRmakJXdDJ3SjNjNURmNVhBS3pDQUExSnA0YjA3c0FDQkV6UnZqcVJFb1pqOFJIMi15SDFWNkFSUW12eVl5ZEl2aUpBRlZOSE5zQkdISWJ0cVZEdmx5RU1zbnRHOXNpNGYzcmZ2Wk5aSTVQR3RQWDdGWlhqb3B4UEwwX0R5cnZyZUdKUEpZLW9BRWxVM2FkQmZhSFFyMjNoVWViQ190VnlwRjYxb0FQRmQ3UDhfZldkd3RRelpidGt0Njc4c2dCbVk5MmN4ckdIWVZDaUs1ZmN6Zjl1YlVnZURyRldE?oc=5",
-   "k": "flu",
-   "s": "es"
-  },
-  {
-   "titel": "AI-Native Drug Discovery Infrastructure: China-Facing Ranked Comparison",
-   "quelle": "EIN News",
-   "datum": "2026-12-31T05:07:00+00:00",
-   "o": "",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQOFh4REJzTmZyVE9fLUlXVWdWR05Id3JJUXhnMm5hMjAwUzJXSC11R2NwN2pjZGZ2TnQxMFd5dVNfUEFrSVRXTWVBSHJaVGIyVGg3RG5sUVBfOHFnMTlkbmt1V0E3RXE3S1JJQWtZUEJYa0h0MlBxUWtXOGhKWFhXOUlhWFJlZ21lVHdfOGd2bWdRX25WeURqbklZWmdTdmlBSVd4OGY0M1JtdkJrM1JmR3l3?oc=5",
-   "k": "ai",
-   "s": "en"
-  },
-  {
-   "titel": "Jahra Hospital opens two new clinics for cancer patients",
-   "quelle": "Kuwait Times",
-   "datum": "2026-12-31T04:41:53+00:00",
-   "o": "",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObGt5YVhfWE1hdFgxNzZMZmV5a3VNT1VNWFFVeUlJZjlaS2N1OUtWX2lTSlI2RDFqQ1R2dnN0WFhiUGJ2WUJwQjMwWWRWY3ctbEl0aXFBYzI3eHdpZHVvVGpqNHpyVVhwTU0tSDNITHp6REJKN19oVEZsOGdwdUFPdFFVMWRWaF9ydzVUNkk4al8zSEUtaEJOdC1pZE5kOGdnc0VN0gGnAUFVX3lxTE1HM2JHZ1FjRFpfMzFOXzdYRkhkaWUtakxmcVdiai1XQ3d4c1FKcjN3ZVpTdVRBY0R1UlFEeWhNaVpaNXdrUExWbG9sYXhkQUh6U2tRdFNoYUJ4V2MtLW5kZEZhU2Zuck5kRFktY0wyRl83YXpJZTdwZkZ4UW9QUkxFQVM0bjUzXzZLNGFhQVhTLXJOU2s3MGhCYWp6d19EMV9IeTRsUmM4?oc=5",
-   "k": "hosp",
-   "s": "en"
-  },
-  {
-   "titel": "Medicina Natural y Tradicional: A un año de la Declaración de Delhi",
-   "quelle": "tvsantiago",
-   "datum": "2026-12-31T04:34:48+00:00",
-   "o": "",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOUXNrdW9PZEpOLXFiRnBNb2YtZDdpcFdWYl9IcnVHMDFMenl4LWdncHpWSmdoblpiUHcyeTQ1TGZseVc1STVkYk1CejFoWkxxZ1lYMlZIWEs0d1BrZWthclFvZDVZZDdxcFJ2MHV4WFR0MTFyMFF6M2N3WnZsakxSdkVkdEo2TkFPMDYwbjQyMkVMRUtDQWxZOW1qakZWV1gtNDlmYUx2MmFMdw?oc=5",
-   "k": "ai",
-   "s": "es"
-  },
-  {
-   "titel": "Who owns your surgery center could affect what you pay—and UnitedHealth is now competing for Surgery Partners",
-   "quelle": "Medical Daily",
-   "datum": "2026-12-31T04:13:27+00:00",
-   "o": "",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZkdIVmxLVnFxcEJCSnNLT3ZLd05BUi1JbEpwQlhDYm4xUmVnU2JvZEFiLVd5djJVbGRrY01GSW5McjBybVRtaFdqS0E2ZlpLUS00blBaN1ZZRkFVZVVOUzJXNzJQZks2eHFKSzRPWU5FY2Fkb2ctT1JzOVNMa2ZVVlp5YUtrb1MzSVV2Yng0SGgyZlB5?oc=5",
-   "k": "hosp",
-   "s": "en"
-  },
-  {
-   "titel": "MEDISBY supplies rehabilitation robots to 5 major Korean hospitals",
-   "quelle": "Chosunbiz",
-   "datum": "2026-12-31T03:53:00+00:00",
-   "o": "",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPeXV3aHoxVGhvRFdJa0s5Z2xXdm02ZFRQUWNhVXNFM0RaVDlzTEtMLVdmdG5aQWZXWllVNzBnUkRJdXUxVWRGSUwxLUV2d0xYVTROV0hiQzV3QnVEMDhUM1k1OVYtZXBuQnRueC0zbm84Mnp6dm9nb2JJNV9MR2huddIBlAFBVV95cUxNek82aVJyYjJ4cll6cWpJVGNBVW1pX2ZxQ3JQVm9lYnJaU1NhM1RkYjY4eEhrN2J2ek84c0tJLUMwZ1B3X3Z1aEdLbXQ4N2N6TmhheWFNeVJ2VXhhdFJraENzWGxic0lmcUJzR1k5SThoNW8xVjEyandLZGlyXy00NlU0X19IWjdraVBqVUpLeHU0d3Fk?oc=5",
-   "k": "hosp",
-   "s": "en"
-  },
-  {
-   "titel": "What are the highest rated hospitals in Wisconsin?",
-   "quelle": "FOX6 News Milwaukee",
-   "datum": "2026-12-31T02:16:03+00:00",
-   "o": "",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9abUtCSmJ3bUtUNVlMN1JmdWoyUDl1YlVqVUpCVWJZQzhCeVRnQmhBQ0tiMHBtV0tQM281TlpnMGRmWmJYX0ZOWXhITWk1OExKektfdWZSdVBXLXhfTmRXaHhUeGl3UGx4bkpfTHpBZVRQeE5sSEHSAXtBVV95cUxQS0dIQmJkSllwWDhEaUFlU0d2OEpJbzZXY19VTDM5c00tQ2VFaTJHWjZzajA0VnN4dlI4NGoxT0c1MUFmelFwNk41OU04T01sazdzOWpod0NXWEk1RXQ2YS0yenVrdGd2VlBod3Eyd2lRZ1J5M0FUcFIwd1k?oc=5",
-   "k": "hosp",
-   "s": "en"
-  },
-  {
-   "titel": "NIH announces ‘scientific revolution’ after AI review finds possible fraud in research",
-   "quelle": "The Center Square",
-   "datum": "2026-12-31T00:45:00+00:00",
-   "o": "",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNQWM3MDZsS2JCOVNock9GaTN4UkYxajdHWUtoRlpaTXJTbzVHc0x6RmFhMnNGVGZSYXhwUUFMczZMMWNUOVNRcWJjOE1aT3hvOTZpRVZTVHljWmlTQUVHSGM1LVY5RGFHX0xmeVpLY2pIR3ZqNDhJUVM0bVNJckRadGVVMlJlNkxxYnNuV3M4aFNBaVRq0gGaAUFVX3lxTFBYVFEwNTZ3Y3I0NldOc240NjA5UGxOWElvQVFULVh4bGpIbDJFMlROeVpINWJUdVBoZURIQjRneExkMTZZWWRmVHY3ZkJzbC13R2hIU0lQcFp4aEd1U0REZEU3MzFMWjlQRWIyNUMzYWVaRkVjN0tnMHpyb3RwZ0Q3c0FCN2hULUtIU21xdGRNUDdLcWtGdnU1Znc?oc=5",
-   "k": "ai",
-   "s": "en"
-  },
-  {
-   "titel": "Flu activity still high in Arkansas, U.S., CDC says",
-   "quelle": "NewsBreak: Local News & Alerts",
-   "datum": "2026-12-31T00:07:58+00:00",
-   "o": "",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOSHg3ek9DNkxhYjBKSm5ELTY0a3d0RjZUSGt4anRFc09YOF9UbU1rMjNVVkNsMTZnam9WVnpEMm8tLU5RTUN3S0I5bExGSDJIUnQ5VTRtZkVncGptYW9kbE9hbWUzel9KVTNRTVBoLWpDdDlZZG14Q0RoSUtobk1JdXRabG15cnhsQ3NFR2pVbld4a0lGUmVlSV9naTlrU0E4V3U0?oc=5",
-   "k": "flu",
-   "s": "en"
-  },
-  {
-   "titel": "Mustafa Suleyman: Major AI Loss-of-Control Event Possible in 2027, Medical Breakthroughs Ahead",
-   "quelle": "TradingView",
-   "datum": "2026-12-30T23:52:37+00:00",
-   "o": "",
-   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPX2ZrUW01ZUw3RFpsRE9SZG5iSHFGc2FDaGs5akZadUk2YUdLS2Q2ZEtVZDlpaFdBQ09XbjhyT2ZOMnUweGNYaDNSdjRDeW9nZjJScUFZY1hhNG8tNWwtcTBsV2F1MllPeTFqbTJSYXJoX192aUFFclR5Tng4ckJCZjlmRXdVcktmdVM3U1dhdFFzblE2QzdVRXBFMjZVbldjNEs4czZ1RFNheHNBeDBmczJOaUpGU3g4ZEVtSXh1R1FQakRCMXctZHZhMzRuS1F2UXJub3RKUXZWb1FaaHRoaDIydVZleG5aV1dB?oc=5",
-   "k": "ai",
-   "s": "en"
-  },
-  {
-   "titel": "NIH chief vows action over AI-flagged research fraud",
-   "quelle": "Diya TV",
+   "titel": "Strengthening Health System Operations Through Strategic Partnerships and Innovation with Dr. Chuck Harr",
+   "quelle": "Becker's Hospital Review",
    "datum": "2026-12-30T23:30:00+00:00",
    "o": "",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPRm9vbFlNY1BTeS1KUmpDeVZZM2VOTDJFNEJTQXZJaDdTc0F6WG5Gc1gtdEZPOGxKSTUybXFkZnhndWcwVzI2bTgxYkplNmkxXzV3Sk8yQmNPMGtva2I5QWQyNGRiWEZzaEYzVWFaTDlmSlBscTRMeXpmQ25RQkZCdQ?oc=5",
-   "k": "ai",
+   "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOcENfRDZKcl9QMklqVUtpajBCMjE5TERJbkg2YWVMRW45NEw5alBpUDlQcnJRNVVnYXZHMTFDcV9naW9CWmYwMHhUM0V1N1JjWHk4aFJwcC1pY0V6a2xjR0JNcnBXRTBtQXdObUNTdFJ3ZnBJWGhYSG0xRFVqb3VZd00xSGlxSXRDbkJraFpUbnkwV2hiaFZFcmpJV1RjaFgzei13Z3FrTFRoVEk0N0p6bVBUcVdLY2thMlBsWE9ULUM5d085cnRONEF2RVVyenRBUUtKTEdWcTJHTnVtSllMS09yd1ZwQTJNNG1mTExHWlpSMWtGU1dsRXY0Q0IzNHdBNVBFNnNmR0w2amhoRTlHWUV3?oc=5",
+   "k": "hosp",
    "s": "en"
   },
   {
-   "titel": "Top 12 de líderes que están transformando la salud en Colombia con tecnología",
-   "quelle": "Infobae",
-   "datum": "2026-12-30T23:01:00+00:00",
+   "titel": "Scripps Health flu hospitalizations near 10-year record, CEO says",
+   "quelle": "Becker's Hospital Review",
+   "datum": "2026-12-30T22:48:42+00:00",
    "o": "",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUDhmeTdnOEdDODlJMGM1eU9BX0lXeWZxeXlZQ3JKRlZ0SzZ4bWVmMXpzSFNERWhsWEc1N1FkSXBTUGs3djFMdzNUbFFaMkVXbDR0QkZ6bzY4Z2RzN2FGdXdFX0Zac3JiRVFNQkxVb19UTG9GZVBmR290Q2xERFBIeXh1UEJocERTR3RRblptbHdPYU1nMTY1ZFNOT2JsSUdrWEdlYkVCT2d2SkNpT1B6LTBrb25MdkVXSmw40gHWAUFVX3lxTE9lMVBtMGlrSWZFZ1paemtxYWRkYnB5YktDemZjMnplZ1lWV05QRHZYVkoySXdZRWoySjc5YkgxUll5VVVCMTEwaXJ2NS1nQml2SlB4aHEycEY2TVZ6NUEzTTZjTmJNUDBxbEtWUGFYaEVSakNYdGtHSFdtRlVTRVpIVEZVZTJZSUJ0bnhNUEVtZTZ0dzg4ZEV4TGNSdXh1VEtpUWtaNklISnhvV1RQZFpXZkllRmFLN0tUSi05ZHdwZEtsMnhHZXVrZFhKcUJ2OWZaQ0dBa3c?oc=5",
-   "k": "care",
-   "s": "es"
-  },
-  {
-   "titel": "Heidelberg University PhD Positions 2027 in Germany – 10 Fully Funded Doctoral Research Opportunities in Generative AI",
-   "quelle": "Global South Opportunities",
-   "datum": "2026-12-30T22:51:10+00:00",
-   "o": "",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE91U28wTGdNa1BDdFJKblZpNWlnZzVITVd1Y2d5bTBCdHlLc052R2JNMDI4ZllwR3prdWJKWTE0SWNBUktQc0dLUXF4RXU1NlM2MGdfSUhNT1dEaVp2Q1JuOFBwUk1oZDhXdTlFOTdCNHo?oc=5",
-   "k": "ai",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQOHViZURFZl9KYXhDZGhRRFd1SnBOZzdYcFhKZTRCcFY0Z2Rjd2JHeHg5dnhqWF80MHdVWDBYTjBHVERfVEcyaHhld2lfdmFiX0YtSWNIenZoN0J6Q3lLMkl3TGhVbDVqMXR0cWRIYWw5aGxqV09zR2w4elJtODQtWUlTQmZUV2p1TU1PRWhvWVN3ZzJoUkV3UXIyQWp3eEFqdFBxOXhtZ0Q5R3VIQ1V0VUx5QmpidVhoZy15d3dwU3FVVjQ?oc=5",
+   "k": "hosp",
    "s": "en"
   },
   {
-   "titel": "Microsoft AI chief predicts major rogue AI incident, medical breakthroughs in 2027",
-   "quelle": "BNN Bloomberg",
-   "datum": "2026-12-30T21:49:06+00:00",
+   "titel": "Doctors warn of respiratory virus \"tripledemic\" as Georgia flu deaths reach 134 since mid-October",
+   "quelle": "CBS News",
+   "datum": "2026-12-30T22:19:55+00:00",
    "o": "",
-   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNeHZTQWthSUNCY0xxVGd1MmxreXRXSENnal9YaXpMMzhtRFpwYU1ibzhaSW9NblQzdU9CMjU2V05IVlozTjgxYVFfYmNuZjVMTi1JSUVBTlBCb3RaamdQdGRRS2Z6d2ZXQXl2eG5DS1NTVWhwNWdUNWNYV1NmSXBwZ2lud25MdFlrS2szNGhvMTN1MklrTWtWNHYyeUV5OTI5U3h6UkNlTE15aXdFMGxoQkhBTXlTQkpudllnUUI0eUJ0NFlOV0lzdVM4YWhtTG5XRGpETXRSR2x3SDVCWkxDV2k2V2lkalFQQVE?oc=5",
-   "k": "ai",
-   "s": "en"
-  },
-  {
-   "titel": "Psilocybin Therapy Could Get FDA Approval in 2027. But Will You Be Able To Get It?",
-   "quelle": "Reason Magazine",
-   "datum": "2026-12-30T21:30:04+00:00",
-   "o": "",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQQ1BFeVpxSHlwSnM4Q2llbURnd09PZG81S2RDWHdNOHJzN093WW04cTdEOEVSRUtKNWNjWTNCcHI4eXpoa0EzRFFhRlFnWGd6R0hwb25iVE9VaXdvZUNHZGppMHRueEUzODN2TW1iWEd5ZUZzcGUxVUMxVE1rNjZkYlVpSlJPcDZfZ21JM2VxcFo3NnFLb1VPemtCN2JNNTM1V1cyRFJjdnE4LVRuUGszSA?oc=5",
-   "k": "drug",
-   "s": "en"
-  },
-  {
-   "titel": "New FDA Oncology Drug Approvals in 2026: The Treatments and Clinical Advances That Defined the Year",
-   "quelle": "Oncodaily",
-   "datum": "2026-12-30T21:21:41+00:00",
-   "o": "",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1vNVVPQ0piNnM4TTdITExUSGhjdk9IYUR4VDVCLVVLbGRTc0xONHBQbFhiMW5mejVGeFBtclZIaFJ6ZjZTRjF0U1phd0dkY2d3X1B6UGlPOU1YSGhzUW5J?oc=5",
-   "k": "drug",
-   "s": "en"
-  },
-  {
-   "titel": "\"Está condenando a muerte a los médicos\": epidemiólogo alerta desprotección frente al dengue",
-   "quelle": "Perú 21",
-   "datum": "2026-12-30T20:43:31+00:00",
-   "o": "",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPdUY1bndOVlZTeGk0cE9ReXNUb2xYX3FBdldnZWZPa25URmFuM0tKemRoRDJtMnk4bjNyN2RXV202cXJGZlBCd1pkVjk2Y3FUekc1NXFPbEVsVDBDMTQ1a1Qzal80R2M5YnNjSmNJeGxIdnIxcHhzSVA3NHVOSUZCOTVhTF9qazZ5OElhWTBR?oc=5",
-   "k": "care",
-   "s": "es"
-  },
-  {
-   "titel": "Tripledemia aumenta vigilancia por influenza covid y VRS en invierno",
-   "quelle": "La Jornada Hidalgo",
-   "datum": "2026-12-30T20:42:31+00:00",
-   "o": "",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMExSY0RxVVdxdFVob050cE5keEdFd0xpRjNYcENDaTNGaDl2blRmYkNHa1VUY1ZpWmRidGV5TzNacnJVTFdMU3JCdXFRME9SZGx3blY4QjFjLXRHYkNMVHZqLVpuQ1BHYzBzMzBvTGVTakR3czdORzRLTTJOUF9GVXBtVkJ4QjJvZnRTU3AwTkxXYkZLVkZ2Ti01aEs0QVE?oc=5",
-   "k": "flu",
-   "s": "es"
-  },
-  {
-   "titel": "Servicio Universal de Salud: ¿Cómo me deben atender en urgencias a partir de 2027?",
-   "quelle": "Sin Embargo",
-   "datum": "2026-12-30T20:33:16+00:00",
-   "o": "",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcC1ESjNxZ0ZBYjByUjhNeW1ha3lpdWNDRG1rVEhLYXlFV252R2lKZE13N05ja1NnbW13SHpnanJrZEFBQjEzUkloZXpXQ2NVYlNzOF9WQ0pIYkNGU2VxM1NHb3l5TmhPaHBYQy1WQm43NDVwamRnRzQ4aEsxaVJwT3ZBZTlhd1U0QnZLSnd5ZHJDMW9CVGRyVUtUdkI1R3BZZkFfWllHLW01VHZQbEwzd0hUSQ?oc=5",
-   "k": "care",
-   "s": "es"
-  },
-  {
-   "titel": "IMSS e ISSSTE: cambios en urgencias en hospitales inician el 1 de enero",
-   "quelle": "La Verdad Noticias",
-   "datum": "2026-12-30T20:20:31+00:00",
-   "o": "",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxORHVZWXVEV2VHa0Y0YTVQY0p0MjMyMWpjOVBFLWwwdzkydU5Uc0drU2wyR2UyS3otTl9pQXQ3OGVOTVAzYkx3Z2s3NkxjOFdXVTlDcWxyRUlzbE9RaFl0dDV5Zk4wekVzWkFKQjhTUEFSM3pZNDJHXzM0YjBIWFVzM1pBUXFoOW9aeWhIaFA4TzlCZFhKZE9sWXdB0gGiAUFVX3lxTE9JX3A0eHh1bjg4NnZNNGNQcTk3cHNkR2VCV2dBaGxveV8zdHNlQnZud0Q3NFRjVEJlUGdfR3BqRHZVa3g0NWN4OVlRWDFtNy03THhQQUhGZVJ5SWk4ZUhWeVFCR1RqclJyNlNGM3NZOWJiTEhqeUR2OGU3U3VBaUJ1VEt4Vm14VjZLUEM3M3hiWUw5VEliOHBuV3cxYm9zVXNodw?oc=5",
-   "k": "care",
-   "s": "es"
-  },
-  {
-   "titel": "Quick takes: FDA ends EUAs for COVID medical devices, HELP Committee adds new members, NIH probes research, third Ebola center opens",
-   "quelle": "CIDRAP",
-   "datum": "2026-12-30T19:12:00+00:00",
-   "o": "",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPYUFRN3JZTG55bkx3QjZ6dHZsa3FEY0dHOGN1eXFENXlsZjdRUmF6NzJYbGJkTndZWk1ObzRPYWt3cVZwdXB3cEFMdHNueXJPdkFqaGFydjBhTWVFak9sSFVkSk52bS1BaUdKSmhCZWtORUdzZ196SGpCYzdub2tQRGtBNGxlS1QyOTdFbjZQbFRfWUVDbjRqUkx6aHRvQnVWOFVETXRUWmdxMlF0MnNyWlQ1a2dRVnFya09xcWhDSjFBSUFO?oc=5",
-   "k": "ai",
-   "s": "en"
-  },
-  {
-   "titel": "¿Gripe, catarro o covid? 15 preguntas y respuestas para despejar dudas y desmontar mitos en plena temporada de virus",
-   "quelle": "El HuffPost",
-   "datum": "2026-12-30T18:53:30+00:00",
-   "o": "",
-   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPb1FlSTdxRkRrRDdJbXNTMlhtOEJDM29CaG5QbG84dTZBRjFJTUV6anZlekN3YXlpT2RsWkRFZlhfSVpaTHAxV21UTFk3NHRtVGxLQlU0OEN6cWlTVVF4eHJXYVdUZGJLWmlaUmQ4UW5wNkl3SDN3SEhJc01COE55LUw1R0Yta3pvcEhHbXFCTlI1bG9vVV84M1R4OTBwT2RtdU5YZTl0TzRGRDFkRTQwV28xZC1NaEp0T1dOYW1oc1JoM0JOUC01d0FoSmw0Sk1tY3BZQ01DbnF2dGE4TVdNeFp2NlDSAfgBQVVfeXFMTkZBZE1NVVhTWWlxNHk3Mjc5VTVqc1AxZzlfRDhPUE1fM3Zwdkpkb284UlYyNFlTWTRuMnlOUWNrT0ppRFdTN2xTOUdXV1VYNzJWaG5zWV80dGxNdlJxMFh1ZG9TZFlUSEtpVW0zbktNcXh5WW9qSjBtYS1VQTZMbTliZ1dJeHdKMk1qUnVuY1JJV01QdkItcmZlY01JS2V1RWZJS181a2M2Xy02clFuZnAwckMxajFWbXZ2WVVOUDdmVWpTUXdlcm9wZ1J0cUp2MG5oNFViNlV3MUsyUWx6ZWh2UEVTVEx3UlA4WExsdE9SNWZ2YTU2ZkQ?oc=5",
-   "k": "flu",
-   "s": "es"
-  },
-  {
-   "titel": "Can AI spot cancer in dogs?",
-   "quelle": "Futurity",
-   "datum": "2026-12-30T18:44:34+00:00",
-   "o": "",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9xRzZObUR6Vk5xWF84Y1ZPSmJTNmRWdVJWRDBMc29BOGdyUjBtakkwWGhKdkJoXzFWRUMtajVwaDliRTFyMEg5TlREQW5aRFlRVG9wVG1hNmdDVHJuT1Rj?oc=5",
-   "k": "ai",
-   "s": "en"
-  },
-  {
-   "titel": "Dr Reddy's secures FDA approval for SYBDENSI and FIDONCY biosimilars",
-   "quelle": "scanx.trade",
-   "datum": "2026-12-30T18:14:39+00:00",
-   "o": "",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQR2pIaFVGblNnWDQ0b3lwNXppVHJ1OWt5VzJFUFdRY0c0amNTMjk1WTZEY0VOWjhWOGFQVGtnd21Wc1VWU1VkaVVTTy1wRG1zUFAzeGd0Q1FNQmJiSDlNc1ZKUG1vRThOZmlKellqZmxjMTlqemhHdEoxWjBLYWJFSEdlSWptRWgtNkt3ZEVSUjdhYmpnRUVIOXp2VzdiTC15czR1U0dEMHdTNHI3bjlfTXJILTlxZWlE?oc=5",
-   "k": "drug",
-   "s": "en"
-  },
-  {
-   "titel": "The FDA lists 61 novel drug approvals in 2026, including treatments for weight management and hypertension",
-   "quelle": "2 Minute Medicine",
-   "datum": "2026-12-30T17:58:58+00:00",
-   "o": "",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQLThvRF9VLW1sNkc3U1FhZXpqbGNWWVlBT2xOQnNZVVkwZk5XOWtMVktkTkVvUTEtSl9CVFJRNHRvOXFLLVpib0JrR211WUhjVENhUWF6SFhQdTlTb0xtTkM5V250dEUyTUJUbVpmcWVXS2E2RDVxS2d3LXB5M0xfb3JVbE1XRDJaX3lHQlBCbDNteW10OTdYZXBKUWxwTmJWTERkbXEySVpiQ1VMckFGeEkzaEdXUXNCNnJ6di1ST0hZcHR1VW5OYzROQUlXRm9DbVc2Zg?oc=5",
-   "k": "drug",
-   "s": "en"
-  },
-  {
-   "titel": "After Years of Waiting, Rare Disease Patients End 2026 With Treatments They Never Had",
-   "quelle": "The Eastern Herald",
-   "datum": "2026-12-30T17:52:02+00:00",
-   "o": "",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQWVhRQXVFTlQ5SWgyMFhReTdMOW1Cbmh3NV95c0FScDY5MDNFSFg5RXdOMGk0enR0QmRwbTZWTHpkMlhIM0pPSGFmUUMyTndLYXhXTWdxbXhVVUsxcFBOWi14QkF6eUJQbE1ZbnBhcU96YlVqaFlUS0Q3anRSZHUtSmFJay1Sek9xMERBaw?oc=5",
-   "k": "drug",
-   "s": "en"
-  },
-  {
-   "titel": "Flu Surges Across Two-Thirds Of United States, CDC Warns",
-   "quelle": "NewsBreak: Local News & Alerts",
-   "datum": "2026-12-30T17:39:36+00:00",
-   "o": "",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSlYxT0dKX0R6SU9Gbm9jeVFPUW55YlBraUdQWUM0NFBBd0ZuYm8wZUhVRVZtaXdLQU4xdks3eDVRVHJ6Vi1kRTN0WXpMc19HRzNRT1FsNGpPQUNOeGZzUVNBbGdKTEF5Nmg4VWxyY0Q5NFJQamRTdEc3NGVCUEtjdEl1blJ2UXlGVS1oNEZaOUZ5TFp3eHIyaXlEYkpLWjdtVF9WbUZHREI1c0Y0ckJ5aHBXMFc?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOMjVnSm9Ra09OdnpydDJFdnl2eGdlRk9sUGZqQjRpeUJXWm5Wc3ZHWUxvTHo4Y0RFNUVVeEdJbkxockFiQ1R2aG40RHZKcTJSd3VoVW41WFFYRkdfSGtOVkI0SUlJeC1wOEs0R0UzX2x5bW5ZVjc0RllRNnBXN0xlLW43Yml6QUlkU2dEd0F1WVhEOUVmeVlPUkl5aGVGalp5eDRMaEgzWGNINVR5c0g4Z1M2bE5JLTI3NWVzZ3IzTnFoUWhKY2xNUVgwWUNPZw?oc=5",
    "k": "flu",
    "s": "en"
   },
   {
-   "titel": "Chatbots de IA: 49.6% de 250 respuestas médicas auditadas en 2025 contenían errores y referencias poco fiables",
-   "quelle": "Columna Digital",
-   "datum": "2026-12-30T17:00:26+00:00",
-   "o": "",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPbEZqX1lEd3NUS0xySldiaUVOTDc4S19JYVN0X0gyVUllRE9GVmpzdXFIRktIYzBPeU9qdk5PY1QtU1JsR0F5c2tOeEFvMjFVa2hEeXVQS0RoaHZYcV9vN0xuTzl1emdwRGFXeGhFSm1VeHcxZ3R3YUEwSDVoeXZNWmpsamgtUWNib1RGMDJLODRNdw?oc=5",
-   "k": "ai",
-   "s": "es"
+   "titel": "New York health system CEO out amid criminal investigation",
+   "quelle": "Becker's Hospital Review",
+   "datum": "2026-12-30T21:32:25+00:00",
+   "o": "New York, NY",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPUkNCNEd5V1F3bkV4WDFhcEpkcTRnNGZRME1VUHhiMW5HUk5wYzBSallUeFpYcmE3SDV3bjFyc1kxSnhfMDZRaS1nRlFBTC1Ndnd2TV9oZXlseGNubGxITlRfUFZ1Wm0zTzg3ZlR2b3JibFktYnA3clZxQ0ZYV0RWOXVuZlgwal9jTDdnWlJ4TU5tckpCX3dqQjJ1djRVZW1vTU9LTF9VRmFIQ2RubElVQUlBNUVtM3BrdFh1QTdR?oc=5",
+   "k": "hosp",
+   "s": "en"
   },
   {
-   "titel": "Gripe y corazón: qué hacer, qué puedes tomar y cuándo pedir ayuda",
-   "quelle": "CardioTeca",
-   "datum": "2026-12-30T16:25:00+00:00",
+   "titel": "Academic health systems race for regional dominance",
+   "quelle": "Becker's Hospital Review",
+   "datum": "2026-12-30T21:24:29+00:00",
    "o": "",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBUZWR2VXloUHhFQlAtXzBJemtNOTg2TWs4TTVfUkRjRWVjU0tub2htYjBpNWFudThaYV9MeTlfVnVOSklhMWdGYTY5WHlKcTVCc0tIZy1nMGlRdGpVVzlWX0RRWUFJUW1FTlE2SWlDc3ZZQWNrWEN3Y2UxUFM?oc=5",
-   "k": "flu",
-   "s": "es"
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxONjJaVzRhdEJJODV2RUVjVUNMMnJobmcxZW10Y1FGUjdpSFV5OEo3U3RkejVmYjNSU0dzckRadS1JYkRzTzg0OWtscGlsVGk0TWR6NUJuMUZ1a3MwOUZLV3Zyb2pxMWl2LXppTnpYR0xqVXk4WndIcWJiWDZkUzQweWo5dGNtbFp4REY5YU1FcFRKSmNYMzUyQ3NLM1ozUU90TjZiaTI4d3pFUjBQbWhheFFjdU0?oc=5",
+   "k": "hosp",
+   "s": "en"
+  },
+  {
+   "titel": "Nebraska health system taps CHRO",
+   "quelle": "Becker's Hospital Review",
+   "datum": "2026-12-30T21:21:57+00:00",
+   "o": "",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNMnEyUVlJWXhFdEdIWXpqYVEtT0Ztb2RvcXF3TFdRRDVtU05TZU5hTXVJb0YyWDE1ancwQVBFZXpWQ0Qyemg5by0wTnZ2QmJWbi00MXFSOGF4Qkdjc2cxbXNISWM5QjRTZXMxYXU4Wm9MX1h2Si1kb0N4SFR3cGpnd2Zhc3pGVVVOZVA0eUFua21JWUh5U1MtM0VjYS0?oc=5",
+   "k": "hosp",
+   "s": "en"
+  },
+  {
+   "titel": "Somali pirates hijack a fishing vessel as piracy resurges",
+   "quelle": "AP News",
+   "datum": "2026-12-30T19:24:00+00:00",
+   "o": "",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBGNXJLaWxIZFNlcUc2Q3ZJanBLUS1GVVQyb2gzSTRNbk5TV2FtbmRaRU9rUFloM093SHRSVkZ0azF1LW5rbk9MckNMaWRfYVZ1WGpUWWtzazlVaGdtX3hfUmVRUTlqZ3NVLVhFYUd4OXFjX0tmVVhGWFR6aDczR1E?oc=5",
+   "k": "care",
+   "s": "en"
+  },
+  {
+   "titel": "Adenovirus: Your ‘mystery virus’ probably isn’t a mystery after all",
+   "quelle": "NBC News",
+   "datum": "2026-12-30T16:03:55+00:00",
+   "o": "",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOVHBZMVhPaFhuNWxRYVdpa1BIRWp3cnB2SHJOVWxSa3BVeFdzaDUzYndKRTc4RmpFLWdxVEhLbnExUTRLbTh0MklOSVRvNkZzcnBkZHdEc0Q5ZjZvWEhPelZfYmNEeDMxYkR4TGRkb3pfcm45UmtfUkg5OGkyaUZ6Uks2QndYUWVYRXF3R1dxT09CZnpOcWluay1ldw?oc=5",
+   "k": "care",
+   "s": "en"
   },
   {
    "titel": "EEUU registra un repunte de COVID-19 y gripe: estas son las cifras que encienden las alertas",
@@ -476,15 +134,6 @@
    "o": "",
    "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOOXdaN1prc3Rjd2s0dUVzVkVYbUVKdW4yXzdzNXZWVXItZWFGV1NVWjlwNko3ZXJ6SXpqUmxUSVIyaWhQcjJxR0d4UGZiNDhCSjlmQnk2MFVubG5idWVVMWlJS2pMdkhweGVWMkczM1llOFUyU3MxMU0zbFAxWjdXWXI1M0phZDF1cGxRajdrMUJpcXRJUmVSdWl6d2p0UHI5RDl3NTltNUppekZhVkppbFVXZjNuRGRvajdIWFpjV1BmeEJvTDMzNlNTYUVIdHcyTTRHQk9DRXNrQdIB9AFBVV95cUxPbUNtS21mQWVZMWVydWcxTGoyd0QzU3g2YmszSmI5d0NXeFFhYTRaamQyX3N2V2l2dnZydktOQWZmYk9UWkEteC0yY0ZkSE0xN0JMN1BJRG5hRG55MDZ2T1dHcS1PMlV2M0NJQktWSHJ1cFFXZEFJYUxLYkdNb0pVS2EtMUQweDQ5SWNXM0xWdGxuNEJVZmJkSWlUZE8zcEd0SktVMzVOcVFrRkQ5Uks5eDNGMUxEeENuWVFZejg4RXFoOERfOEZOcmFwdE1DeEhMUkkwSkFBQ004d0RjR05qM1g1OVBDVkh1TmVTd0pQVzU0azFm?oc=5",
    "k": "flu",
-   "s": "es"
-  },
-  {
-   "titel": "Salud, educación y economía: ¿qué esperar de la inteligencia artificial en 2027?",
-   "quelle": "Página|12",
-   "datum": "2026-12-30T15:07:21+00:00",
-   "o": "",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNOG1TeERFVE4xeDR1bXIwVG9SSWFXbllNUlpKVWt1LURGaEhCOTNnQkVmNVg1VEV0SXB3WDN1emZBLWtJTmJYZGNiSkdVNGkyVW9sNDVqdTJDd0RCUWIxNGdWMkpQVG9xRnQ1cG5SSTdzT0J5dm1hNE90ZGItWEM0bFZnMDE4a04yRUJXTVB0UTRLbVlGcC1HRUFYcG1HaldaTF9waHRMdElGNlpYbVlzOElpUFlXcFU?oc=5",
-   "k": "ai",
    "s": "es"
   },
   {
@@ -497,102 +146,228 @@
    "s": "es"
   },
   {
-   "titel": "DataMEDS AI Signs Definitive Agreement to Acquire TBIA Cancer AI...",
-   "quelle": "Quantisnow",
-   "datum": "2026-12-30T14:25:13+00:00",
+   "titel": "Measles cases surging toward 10,000, CDC says. The real number is likely much higher.",
+   "quelle": "NBC News",
+   "datum": "2026-12-30T14:44:05+00:00",
    "o": "",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQNjZBSThWOEd1SDRvR0JsTWJDMklYVGNCOVVLNXB1UjIxdmQ1NmtOX2lzcHRvbW02SXpkd2JYSlBibWtjOFZuU0JFU3h4OTF2UzljRkQ4VHVkUDJwaVNXdkpCX25TdmJNTDQ0bkVmb3U3bm83dnFiMHp2U3l1ZnRVX1RBbE1JZWljNE9ORlpmNDROWWRqYW54YTBoWEZfY3lVczlPUmZvemNTalk?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPRU9neVZUNnBZT250VVdRNlF1SWpSY1R5YVQtNmk0cjdoeG9LamNDUmgyR1ZiWXBJYkNrY2xnSC1BeEVidnM0Rm9DNVlETGR5V1NjZUhjRWgtWGVvTHYxYXczNWpSNWtNeFlFY1FYd2NQc0Mzai1xRkpBQnVvZERkdUd3RnA0LTJXX09rbGxMN3VKeDJhZFROMXZuOVdjU3drOEtVX1MzWQ?oc=5",
+   "k": "care",
+   "s": "en"
+  },
+  {
+   "titel": "3 key issues to watch at the FDA in 2027",
+   "quelle": "STAT",
+   "datum": "2026-12-30T09:34:48+00:00",
+   "o": "",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQOWY3ZVNqSUhCb2JXNG5lOUJ3aVBGSjd2Ym9fdGhLU0Z1cE16UWtnQmhmZ29QS3FHMUxyR0hxOURJVVg4cWtqd2E1a2hJUS0wSVZNZThxX2F1VVc5dTR2NnFMQ1JRaml3NWFMQWdaenlBbk8zY29nZm16dEp6cTF6UVgxTDlLSFdZR1VxUDljV1dST2JScXBGVw?oc=5",
+   "k": "drug",
+   "s": "en"
+  },
+  {
+   "titel": "New dementia study shows women’s resilience to brain aging could be delaying diagnosis",
+   "quelle": "CNN",
+   "datum": "2026-12-30T09:00:23+00:00",
+   "o": "",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQT21ZU1JrWWZaeG91eTZYanlDUEtqUVJZWnhiNkhNMzYzT0xqNURzbnRLQXZ2N2lXU19vRnhERDlYcXBGb1ViamRJSTZkZGJsS0NNRTNDZFFndmZPVlphV3pSdUFZSWUwdTA1Q0lsa0czcGJBUFAwVjZjQ0c4RlkwV0ttV1F5VG1Dd3Uw?oc=5",
+   "k": "care",
+   "s": "en"
+  },
+  {
+   "titel": "Pennsylvania lawmaker questioning proposed staff, budget cuts at UPMC Children's Hospital",
+   "quelle": "CBS News",
+   "datum": "2026-12-29T23:42:26+00:00",
+   "o": "",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNTUwzSGRWZHRrTElDc3ozYmpXdEhOejBRNXoxVXRVSVFHQl9uVFRtQlQ5Tk1Kb1FvSDltRGJhdVZGZjBoUV94aEhacEQwSTUtcUpmbVF2LUtpem9LcmYwLWVPT25KM3JYNlpKMl9pR3ZmOEdmM3BSNDVqRHZKV3JfU1BWSkQ1a2hmZHRMNlEtM0pwRzZxWmtqV0xR?oc=5",
+   "k": "care",
+   "s": "en"
+  },
+  {
+   "titel": "2 more US children die of influenza as viral activity ramps up",
+   "quelle": "CIDRAP",
+   "datum": "2026-12-29T21:07:00+00:00",
+   "o": "",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPdVU1NElJWlBCWmI3OGl2NlV6MUdZV2lOTFVlZjdac1A4R0dvMDFqMDV4MzktNjJRUG5fdE1xdWxwRUR5SjVJY2Y5ekVQUDJST0UxNXRsZGE4VnRTQmZRblVsUnQwU0QyYkkwRVpNS2JZX0JCWXptT0I3ajB4NFNlSFl0YWFLQXFwTUV1TWZLc0xaLXloWjFqcmdvdGg4VE0?oc=5",
+   "k": "flu",
+   "s": "en"
+  },
+  {
+   "titel": "Ebola deaths near 7,100 in DR Congo as healthcare professionals work to stem flood-related cholera outbreak",
+   "quelle": "CIDRAP",
+   "datum": "2026-12-29T20:34:00+00:00",
+   "o": "",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQODJMclA2TFpnWnkxQmxrMFNLVk9faVJ5QmNtLTNsbVVnMExCUzZjRnpxV2Z4dHBSY3RhdWE1VzVHdkhhYmZFU21KMEpEOGl3eEVKN09zc1g1QWVjVENUZ3dEV3pZSnQtNHlrUzFpcEhRamdMRk0tZUJGM0YtZnNpam9GMkR4bTV0a1h1bEI5R2kyVElWLWpxb204SDJBVVFkcTBweHotdUwyS3VjM2dDT0Z0VThyblczeXVTekhn?oc=5",
+   "k": "care",
+   "s": "en"
+  },
+  {
+   "titel": "Study examines the effect of ICE raids on healthcare providers",
+   "quelle": "NPR",
+   "datum": "2026-12-29T09:44:39+00:00",
+   "o": "",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNNzJlbzFBeThuOFpFb0h1SkwyNVVzclBMWTVpa3RYYUoyWC0tOVZZYVdCWi1CdHFJR0MyUGF3dzU1YmpqSHNzOEpMbFRXclFBZFRxal9MQnhXZGhlY2xDd0JIZzFTdkUxRXpCbGVJOG9OMUtsZ3JOQ2tFYnJQaWI4aWZhcDFZUVh6MlVwT0tJSnYtX0JTTHRLel9tVVJNQUxneEVjY3lWSjFFRjJn?oc=5",
+   "k": "care",
+   "s": "en"
+  },
+  {
+   "titel": "As health AI exploded in 2026, here’s how researchers met the moment with evidence",
+   "quelle": "STAT",
+   "datum": "2026-12-29T09:32:30+00:00",
+   "o": "",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNbHhTVVY4OFNfbGRhbjN3a25WUElfWFJhcUduOEhaMVpJQ0dEdkxXOGtDQ1M0d3Nwa1hoZVJianFleU5KWm50ZnY4RjlTR1NHUldxQ0N4Vk5vLUE4WWhxcm1HUDRPUGlpZDJHU2xVMVJoTkpMWFBfZ0FVY2tHZGFmT0tGaktPeG5tMi1Icw?oc=5",
    "k": "ai",
    "s": "en"
   },
   {
-   "titel": "From Chips to Drug Development: AI Is Opening a New Frontier—Seven Key Areas to Watch in 2027",
-   "quelle": "富途牛牛",
-   "datum": "2026-12-30T12:52:10+00:00",
+   "titel": "El sobreviviente del ataque de EE.UU. en La Habana narra desde el hospital lo que vivió",
+   "quelle": "Telemundo",
+   "datum": "2026-12-29T07:27:00+00:00",
    "o": "",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNeUNiSkpnMjgtVGRpMUJpV21UR0w0YU1tdUhlTlFVeTZWVW1uX2Z5OGpNSDZXTm1tWDkxRVdaOEkxZVVCdG5VUk1JTW5jSm1MNklCdmRaWGZ3c25LNzZXQUYwOU1ZdTAzRVhOVElMUlduS1pfM0dQMGIyX1ZvbGloRWpxcmtwZ3FtUThsNUdYaWFpN0NFYVpPaA?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPN1lvYmhUQ3UzLVlTc0xCZVZrazRuWjN3SHJramtGOXpJenphSjBRNzQ3dm5kdU5PX0QwMHRVN2J0R3lqNndiRHVNNmpQZWROdFJzLWh4SUpteXVaUm5LbFl6dHF1RUNkaUhZNWtTdTFEOTMwcHJod3BxQzRDTlhsUDNRbmI5MTI0LW9IZm5EVFo1VUpPLWVVdGNUeFpGaWE3M1BKWTZJc3hSakV6c01QZjlzNWtTZ091ZEZTekFjdXZRQllZaUtYWmgxSFM2REU3SWN6aXFvRzRVLVJEQ3Rib1RCNlZIRHhraWV0bHZNR3luQWFNSWxkYkZwd0dlZklnSlJ3M2I3SWxySHZWSVE?oc=5",
+   "k": "care",
+   "s": "es"
+  },
+  {
+   "titel": "FDA approves record number of new drugs in 2026",
+   "quelle": "Becker's Hospital Review",
+   "datum": "2026-12-28T15:54:45+00:00",
+   "o": "",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZ3F6T2RLRU5qQzdGNnRZU0tqcTk0Y0tZX3N1bnRvNE83Nzk1ZXE2eFpuX000YjVkT2pubkpILXhXM3doT2R4Tll1M0JGMTFEV0kxaEd5U3J6MzBOMEZTeGZpSlFhd1NWR2s4WVhldzNuOS1rNzRaVDlVdzIySnR1TG5XeTZ5Wkx3Y3NyejdDZFBjV016eVdIY3BLVQ?oc=5",
+   "k": "drug",
+   "s": "en"
+  },
+  {
+   "titel": "Los chatbots de inteligencia artificial ofrecen consejos médicos potencialmente peligrosos ante la insistencia de los pacientes, según un estudio",
+   "quelle": "Infobae",
+   "datum": "2026-12-28T15:45:00+00:00",
+   "o": "",
+   "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNdDdiYnFMbHNhd0w3YzEwRWsxbTVDczBJQmZTOGpqWWlOSzNJNzRGS3Jpdm1fNmpKSURWbWFjcXdjRm9MdThDZDB0TWRTODFKY01iX01wazNaUTQwYVAyUEJhaE01ZDBVVExJM1Y2YTgzZGNyZUpON2V1TGEweTZrZTFvRE5qQmRlcDA2WWw1TVRNUVRsdndwUURaSk50ZnZHVGViRnlPd1h5R214WURVdGpyWVI5UjdYZ2Fzd1d2TUMxdjZoalpUQ3VZZEZralRjdGtVZFMzMUY2c3FGUXJWcnNPWUpiaHVqQVhwVGtaQ2RRMDh6NFV6VTFfOTluWjliRVN1OTVYNFFXbXFnYkZrbXJjU3jSAa8CQVVfeXFMTjZfallaZGkxdjFhY3U1LTYtRTY1bVpFYnowTXU2YXZZVW1pcU1PRzgzU1FFcEpWZlJRb1N1elZYdV9MclFXUVlnZFA3MHJ5VC10aFFrdUxwZnlKVDV3cldzTmFjeDRDZTUtMm5TcG9sR255b2gwcTVBNTF3emIyVlFMYVF1OFV1clZBdV9hRFZzUndfVWp6ZkxtZkU0Zmp2aVdlY0JuM3FXU1JtN2I0SlB4clQ4OFRlT0FoYUg4MklBcnF2NlVkdzkyMzlUcFp6cG9TRTI2YU5ocjVjWm1PVTVuTVVtNXdXOURPYUhxYXMxYXo1cTd0Q3dxdjVIZG55NVZaS19LTXlORi03b2JReEN0eDdzMVl2SktPQzhvYURIX2NHZzZJQ3h2Yzh6S2tF?oc=5",
+   "k": "ai",
+   "s": "es"
+  },
+  {
+   "titel": "3 major trends to watch in telehealth",
+   "quelle": "STAT",
+   "datum": "2026-12-28T09:32:26+00:00",
+   "o": "",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNbnNUeFZIcEt4TWJzbnRRckQxLW13ZzNPUTZ6VHh2anJwRXFUT08zNnRjTTRsV2RYWlRTckl1RlFuaTdyU2F6UmpXZ3kwalB2QmNoQ3UwaTB0MVhVZERhRmNVM3JwVktIRWo3eFlLWGJMTmg2YndnUk9HdGVLc2hzenBPcTVDUQ?oc=5",
+   "k": "drug",
+   "s": "en"
+  },
+  {
+   "titel": "Inteligencia artificial, deuda cognitiva y envejecimiento cerebral: un desafío para la salud pública",
+   "quelle": "Infobae",
+   "datum": "2026-12-28T03:23:00+00:00",
+   "o": "",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPaHk1U1FsU0ZOTnV1WmRhZUNFTzBTNDFEdGllTUVCS3ppa1RjWmFwNHFUR0pwWW8taWVBZng0VFlnNzhxdEpkLXdIN3h4ZTJBRFJfUE9JMzB1cTJ1QUlNbUVEQ2xRNXJIaG9aZ3UwNFNQbzBId2JUcC0yNW5LeGdMaTBLTER0OV8wT1RvVE1KanN2eTBCSEJaLU53ZlR3TE10cWFoalRMb2JJVnFPNjlzNkNONkFhdVhiRE5OeDZsWjJ2WE84UXRzSUtwYmhSM2hzSnBCU1lzX245d9IB9AFBVV95cUxOeDV5TzVIZWZ4SmRSU2VieVFQemdRcUhYRzZIR01fQS0tbDFhdmo5SC1XTkxJWm5YUGdWbnA4RUN6dDRVczFiZTZ6VE5tbktsMTIyRmxFTVcxSnhndWZkdUp1R3lXUTJaWDZmZ1o2d0VpT2I1TlhEUGhfRlJCX0I2NWNqNnFWSGVNZjdtTXpicFBVWnFYMUdjMXYwaWVUdFl1a0VKNTNSVXk4enUwZjJnY3hnS21nWVRJU2tHTVVVbzd2b3pnSWdZMFFuYkc3OU8xdm5zQWVxdzZUWURGVlBNdk91Vnp1RTNPUXZDbXd1TTZiVll2?oc=5",
+   "k": "ai",
+   "s": "es"
+  },
+  {
+   "titel": "Popular AI models drop safe health recommendations under patient resistance",
+   "quelle": "News-Medical",
+   "datum": "2026-12-26T14:32:00+00:00",
+   "o": "",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQOFNjM3BORHZYT1I1dWlrZmJBeGxwc1ItczNhYUpIOU9CMWpBakJyS0FfNkdCNExfR2NNTjZHR3dVdXF5UGtBc3o2a1J6Mm85YkFVQ1N4WkY4V3F5bXp5eW1NWWRLRU1UREhVUTYzUHhqWkY3Q0ZpYnJFeWhZWUI0cGlyQzFwcVVEQjBGdmQ2MEg3MkZtYjVBVURtZWI1eWhYejZjbFcwUG0xcy1Dbnp4eXpnWWJ5QjU1OXNqUno5Y1E?oc=5",
    "k": "ai",
    "s": "en"
   },
   {
-   "titel": "Elon Musk Says Doctors Make Mistakes and Urges Patients to Triple-Check Medical Results With AI",
-   "quelle": "www.techtimes.co.uk",
-   "datum": "2026-12-30T10:31:42+00:00",
+   "titel": "Bird flu outbreak triggers new rules at LA poultry markets",
+   "quelle": "USA Today",
+   "datum": "2026-12-25T17:17:00+00:00",
    "o": "",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOOTdKaVdiQVI2X2JtWVdHVUk2SW5iZnNWRXJhM0l3bWQ1V0JlWllRLW9LX19YUE1xbkloeXV2RktQNGFpX1luT1VjdUxNRkRkeDJQbkVSYkItcXlQMVFWak40R18zNGVMcjJ0Q0hRM2NjQWNncGc4VkxNcnRKUzA4QmliaU1ZV1FwZFl3?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPeXQwNjFhR01oMVdPemd0UFQyRWJES0ZNRWpDN1JTSWNPdzZQQ0lsMk9vWXdoS2M1dkN2NFN5Vmd1ckI1aUpxOUFGc1IzNmtNR0pDckNPbk5YbXBVQzBoeC1EeXZJTlFKQ0dCQ1RWbXBQRFdUajJoSVNjcjlQaXpBZzVhZVR3aklaZmsyejJNazRISmNOWjd2RmJGQWxIRmJuMVhpU1V5SDRKcVl0dnQ5UzZtLUpQRzNPcFZ3cXUxaFFBM19rYTdWTnBpQW5FdmJMLVc4UFUtT1F3aUdMNGx0M29mRnB1WEhsUHNTeHFlUWQ5UEdpQW5iNEh5TU5XVjJibE5DcElqSQ?oc=5",
+   "k": "flu",
+   "s": "en"
+  },
+  {
+   "titel": "Cases of flu, COVID and RSV are rising. What you need to know",
+   "quelle": "NPR",
+   "datum": "2026-12-25T09:46:26+00:00",
+   "o": "",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPdnE0RUlpU0dEcU1lR1d1NklCbEUtekJUWmhlUGM1MGpUc0Q0THIyMWktbnh3Rkc3RDZwa0ZBczlKcjdrVFBsOE1TTjY4V1FsZlVUc0tYS25WSzYwTERsNUJlSmNQQnJVUm55anF5WDJvNlctbGVwSmdPMlFsSjlfUU9Hc0dnYUJVSGF6ZUVqV3ZfVnhUZmZpWnktWHp4M09VNV9fSm45cw?oc=5",
+   "k": "flu",
+   "s": "en"
+  },
+  {
+   "titel": "AI chatbots can give safe medical advice — until they get pushback",
+   "quelle": "STAT",
+   "datum": "2026-12-24T23:24:10+00:00",
+   "o": "",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQdi0yZnltWU5xcjU5eHZVWTlXQVJfNFk0b1pMZHNwOGZNN3F5OWJMRWdZb3RrWVlOeldHRW9jVmpBR0pvRGZyQVhRZF9IZmlyMlNaeXZWMkpCVmNsVXdQdG85eVc1TmtZUF9jTGVfTDlfS25VU25xQW9RSFVCb0lXd00yLWJlOGFuZjJOSm93?oc=5",
    "k": "ai",
    "s": "en"
   },
   {
-   "titel": "AI Flags 740 Papers With Suspected Fabricated Data Out of 9 Million Reviewed; NIH Launches Federal Investigation",
-   "quelle": "BigGo Finance",
-   "datum": "2026-12-30T08:36:00+00:00",
+   "titel": "AI Chatbots Abandon Safe Medical Advice When Facing Patient Resistance",
+   "quelle": "Harvard Medical School",
+   "datum": "2026-12-24T21:04:22+00:00",
    "o": "",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8zeWs2S1RuTDI4NEgtem9DcE9tRkN6RWROQm9ZcHM5WmJyY09lUzlzTmpPWkJRdnAybms1WlRfWUhxRnRHSFE0empwQlc5Tzh4aXpya0ctRlRxd2JyUzFBM2tTaG11RUNRNUJFSVRNYjY1bE9WT3c?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVmpzeURrRWw2MElzbG1CVEozQjItVGRtSFdhQkEzYXRzaGxMWk05aS1sS0huZXhLcDRXYU5YNjBKNDAxVVRJRXF4RGdHZ2QzMGlxWEVzWW1qNlplajkxcDliZG16MnVGQjZLVXZmSnpTNXdDWEFENHRIUjEyOC1hZGpzX01SaWxYUFN2eVZqckJKdGhyTC05MXdZVWZPcXVn?oc=5",
    "k": "ai",
    "s": "en"
   },
   {
-   "titel": "Health Care Week In Review | CMS Releases CRUSH Proposed Rule Aimed At Strengthening Program Integrity; Senate Appropriators Release FY 2027 Labor-HHS Funding Bill",
-   "quelle": "Legal 500",
-   "datum": "2026-12-30T08:31:01+00:00",
+   "titel": "Lowering Medicare eligibility age could cut workers’ costs, but raise federal spending",
+   "quelle": "Healthcare Dive",
+   "datum": "2026-12-23T17:01:14+00:00",
    "o": "",
-   "link": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxNZ2toR0lzMmF6WVdOQkJPbno1U212Z0NUZjd1MzdNbWhBdjhIbXhLQXhna3N2R1dCZTliMmM5SHdfLTZnUFQ2c3Z5b19EX21YamczSkV4VF9seGd0c0NIVEc0eFM4bE9IT2EzVngxVXF0ZkdwVXBvdHVNRDhpSmpJclJNbWU0Ymo2VHhHcGs1TnBzLWU2Z2NYdmR6Rm11eWpBbUo1SG1Gb2lWV1RjT1dGdllMOGtUNjdGcS1iSjlCNWVwNFJlUmNXc3VMdXlKai10MEZFclNuTHNIalBTb1laMXg2d1g1eG1nVnNhd1lJcmxtU1BMcjlGOWRwOXVJX3JFMjQwYmFDWlUtZXFXNWNIaEZGMlBXdVZ1OXVEVldpRVFfeVp0REFfRkhUcnFSSEI2bW1WUWtraWxoa3hJOEFjVXBKMU9xd2MtWXJxaW1ySmNlaWJqRER5Rg?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNS1BBR2llVmZGeWlGRGxTdUtUb0FPZDVFYmRTZlFxVjRyWlVjdDlmNWtYT1BmeUgxVmdvNllnMmxfZER1cGlwNXVWQzBLZzRKUF9BaXVtSWpTM05iOTBDSWtucFZJLVVhY3ozcGFmdVFtdUFRNUxMUGVQT2p1OENDejctOUFHckFIV3hjNGlna1RmbTQxU1J0V3BNR0RPckxIeHZfSTU5TnJHa09Wb25ZVm1nRW5CQTlI?oc=5",
+   "k": "drug",
+   "s": "en"
+  },
+  {
+   "titel": "Human-supervised agentic AI for hypothesis generation and experimental assistance in drug repurposing",
+   "quelle": "Nature",
+   "datum": "2026-12-23T09:47:53+00:00",
+   "o": "",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1rRnpBTlBETGFhOC11ZDU1U1hTUmVGUGJNU1JuVVR5ZXlEUWxVYWxsNzdJY3VDWG9MYUlZT3NiNFhvc2ZVR3k5UU12a3NVdUFwWFRQNXN1bXZGZzh2OXRz?oc=5",
    "k": "ai",
    "s": "en"
   },
   {
-   "titel": "CCM: Concord Medical names two new senior vice presidents",
-   "quelle": "Quantisnow",
-   "datum": "2026-12-29T12:59:48+00:00",
+   "titel": "Your AI remembers your health history. Can you take it with you?",
+   "quelle": "STAT",
+   "datum": "2026-12-23T09:34:17+00:00",
    "o": "",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUlJ4MV90UzlzNVJmeXEyQ1BrckZNOTB2aXFQdlAwS1VPQVFnbkNVODkwd1NCbU5wNDlDVHhLdURjaldqWklNblVYTk5vaDJFYVJ3aHBQbE5aVjNudlNGTW9yWDhxNjYxczVsTzB5aFRHTnFCQ2RnRFY3bEYyOVNpbmhnUkJpWFp4dUVERzZzQUhBT1JmbVkzWGhKbDYtOWlNcng3dFVqUUNxZw?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQeTkyNGZPRkFjRm1JU0JrdS13cHFoZk5HREkzRmI0VmZiYWNjYjR4NGxxTU8tSlJPeFpuUWJPckZPc1hqeDZFdnM1LVoxdmNQbVI2bUVVRHpkZlotUmgyVnJzWktJNGRwbC04Ry1wbUo4WDlac2dmN28zM2Mtb0JVWDl1NE52elB3dktVLVc1aWlWNUFMbmc?oc=5",
    "k": "ai",
    "s": "en"
   },
   {
-   "titel": "Concord Medical names two senior vice presidents",
-   "quelle": "StreetInsider",
-   "datum": "2026-12-29T11:55:37+00:00",
+   "titel": "Foresee sells off another set of clinical assets for up to $478M to boost Camcevi",
+   "quelle": "Fierce Biotech",
+   "datum": "2026-12-23T08:00:00+00:00",
    "o": "",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRUJ4a1A5U2dkZVhJeHdsMS1aQlZiSWliYWloUmRSVUxSUExuaGY0UGE5cnpObHNaY1I3d3Y4Z29UaG5JNGlhRUE4eG1BVksxZkJVT3lPYlEzZm12MTBJTGZ4VUhILW1hZ29yWWctMXdoUll0enk2Tm9KSUo5bzB3S1l0M0ZvVGMySGlNTmFkaTMxT0x5VVdaZXFvRFR6Smh1cWpJQzFna21yUm8?oc=5",
-   "k": "ai",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOMnptZHhYTl9fRFhXZnh3djJSRk82RWxKcUd1NjhKM285SmIyQzZmUmltNjRqbjh3OTExTE50aElVMEVNTTRyWjFhRUJ1UWpBd2c3Ry1hbE1lX2VDdlRIWXkwaGdEZ1JfZDh6MEk3a09zeDkwdEl3TFNfbzdhUGd4UDVwazZ4VEp6MVc4ZVBDRWZLaHBZdzVzNTdUemxWZm8?oc=5",
+   "k": "drug",
    "s": "en"
   },
   {
-   "titel": "Concord Medical Announces Appointment of Two Senior Vice Presidents",
-   "quelle": "The Manila Times",
-   "datum": "2026-12-29T11:49:47+00:00",
+   "titel": "CDC releases plan to eliminate measles again — but says it will take years",
+   "quelle": "STAT",
+   "datum": "2026-12-22T17:08:43+00:00",
    "o": "",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNRFI4alZsSHlvdFhkU2tBeTI5RmU3Sl91QmR2b2ZnYVQ2WjF4SVRaUzJTZDFaWURIc1pIU0JFVEJsSldRWHgybnFEcUUxX1RRTHh2WWxfYmI0Wl9QeElLVTI1OEJZRjAyanFSbmtGejFiV0kzSTFYa2NUQW9XX3RnUUM5TlBBT3JwbG9sY0ZkRnp4c1lMeElsQWNIcnFpcW1OeTllTUU1d0JPWVNnQTkwMGhpOW9tbU5tVjVjYVBYN3VVbUdwaFc4U1QzYW9MME9PSFd5ZEln0gHbAUFVX3lxTE9IXzlkbXYxWUZwYVlSQkVXWnpDMWJ6eE54NWF6bGZ5RDM1Q2hUSzAzZU16bjRld2lHbzhLMWxjT1dZaUpDSHdRQVV1a1dXSDlaNHBWZE12aFdmZVpYQW1OWUF1TDlPZkN1SVdjWF81T2NhT2piWDJjcDN2ZTlPN0s1YThHZllaclBCYWhoWlNpc3c2X1dQMDBjYkVndkhXTHRDREhHWnM3bm5yeGhQalY5SkxUWTFhLU1sb3FPOHVNVUFXUWhkT2tWWlJkTlRxajRwcjZJV0psWERUSQ?oc=5",
-   "k": "ai",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQd0N6dEFvbXYzU3pDOGJpUGJERHAtd05HNDFNeEZsaVB3S3hwN1Z3QTlrWU0wd08wRWVMNVJpMlJQbjlydmd1ejRVaDd4ZGtVRlRMR096SmEtZ21aMlhPLV9kWGRGY1QwLWp4UmtoUVZrR3B2SGREVjF2LWJrUU9QSmQ1a1l3RVhTNFZvOVBUbkQ?oc=5",
+   "k": "drug",
    "s": "en"
   },
   {
-   "titel": "Meet Sidharth Raghavan, the Indian-origin graduate from Brooklyn who lost his grandfather to cancer; he w",
-   "quelle": "The Times of India",
-   "datum": "2026-12-28T13:01:00+00:00",
+   "titel": "FDA approves 2nd drug in new class of blood pressure meds",
+   "quelle": "Becker's Hospital Review",
+   "datum": "2026-12-22T16:09:13+00:00",
    "o": "",
-   "link": "https://news.google.com/rss/articles/CBMiiwNBVV95cUxPcXlaTkFpb0gwU2lsNjBTU25oNlBuZWI1NlNkWkp4eE1RRlhCckJZVHkxRFN0bThtcnhwYlY5U2hFVHdaNDVMc1ZZRkN3UzB0VTI4RTJSaWFmQUxISlppVEhFRWtHTE9YYXNWUjY0TzRfOE51SjFBSTA1QXZVaGN4WjQ0QnFyQmNwSFI4Xy0tWU41TFV4LVRmNERxZHdpR2FhWThka01QaXpDWnByV2xKYTAxTXcySU5hSDV0dWV6RUlZbDhXUk1CTVdKMGdWT1Rpc0NQZnF2UnBQOS0zamRsU3dZWXN5RUN6SFZrVXBaMUsyaENyeHNvamVpbTkyenZ0N3VtdjN5OG1QVFhpRFJVNVdsN0x1UzV5T3l6N09oTVFLMWZYZDMwaWxzbjdfTGtrSXNvOWl4UVJreDFqYjdHR0phbVphZjBZQ2d0VjhkOWJVVEZUR3ZudmczTGIweUU2angxR2ZlSm5oTjFMdUhyZDcxR2JGNTBCcnRKbl9ORGFSdWh4UTBzYnNIRdIBkANBVV95cUxNUWlJUWs0UThlci1qN1lnVmluZTNZUmJ6ZXBLVXFhdnh1bHJ2RmxnSmN0WldPYVFneVRXZHF1WDBxaTFBdENVeU44cGI5aEdGQVc5R0Q5UVdadzdjc0FpUkJFelQyc1pWLUxZNl9QenRyZjdZN0dsY3RhN0U4dThMb29sZk80eHpiZDJmNWZHY2YyUnF1TVloRzFBRWhTbzdudnhjX1ZOZHpMM3Z1Vm5nV1VZVWU3WUh5VmdjdGtaemMzc3NmQ21hTnVkTmtBSGJKUTRPQUN5QTdVbFJxU2VBWGhIUEhqT1VFakZmWkJ0M1JjMVhXZEhVdGRwMjE5dGlpdWRKZXdKNkhIY29sNmlaMkVVeTZIX0R2T18yRFhVUHNkVU9rd21Edm9QOXNGTGFBWi1FV0VKQzlVdllzSUZ1Q2lzWmQ0a0x2dFd0T0d4ZlVFSWJFV3ptMHZISkY1X3RtLVBCYjVMVDFBTTEtRElFaDhzTU5iMkgtTHQ1R01pcm5CS2dxQlJYeVBEXy1TUFE0?oc=5",
-   "k": "ai",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNLWtFa2FFRWxYQzFtcWREVnh1eFZ5WFFpcWtBUS1wSU1HTFVheXJSTGdZWklXVF9ZOTFsNFBzQzRzSDZ5NmJwMnNzbERERnNqOW81VVBCM2VIaHl4ellxSFkxNUhvYlowbmxpdFFob2xaWjF5Y3Z0dVgzVTVBVGpDYjg5SDBlOEhlV1EtaDVKQjUwemJLU0FvMnlFejAzbl8zSzFuUDN4Y3U?oc=5",
+   "k": "drug",
    "s": "en"
   },
   {
-   "titel": "Mayo Clinic: 30-Minute Walk Boosts Breast Milk Particles",
-   "quelle": "Daily Beirut",
-   "datum": "2026-12-27T08:27:24+00:00",
+   "titel": "FDA approves 1st generic nasal spray to treat depression",
+   "quelle": "Becker's Hospital Review",
+   "datum": "2026-12-22T14:39:33+00:00",
    "o": "",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNNjZXRkFNRTlSbUdGcGtxT0lEdzg2SXlPOEV0SzQ0MjBhR2NkanlQenRGWWRWcHlVQl9Zb3RiWWdQVzRCOGlhVWhRd0RoWnBGVXpnYmc1WkFXc0JrRUZMZDl1b2JNbEtZeVlQNk1GbmkwRkdMellhdUFCb1F0WFZ5b0loYmlwUnFCU0NUTkNuV1VvdG82M1E?oc=5",
-   "k": "ai",
-   "s": "en"
-  },
-  {
-   "titel": "Farzad Pourghazi: 2 Years of Leadership and Collaboration With the Mayo Clinic Research Fellows Association",
-   "quelle": "Oncodaily",
-   "datum": "2026-12-26T17:20:46+00:00",
-   "o": "",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5ZQlBOUnhOdUZZWGgzZ2M1SU51VTNON0c2eWZJZGZRYXZPaERNZ2xKMi0xZFJPYlJwb21uSzhxbWpVX1JTeGFicmsxWWZsU0NJUjBXUDJfdHdDc1lHNWNN?oc=5",
-   "k": "ai",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPMDJkX3o5MmZ4aktnUWQxZHVxbWxMTTV5VjRkNkd4Zy1WU0czZWE2ZnNvQUlrbHJjMnMtQ3JwdFBHQ3dJTmxYQjVXY3JsZFl5REt6VktvRDU3WWI4U0xwbDN5TDFucS10SzhlZHUxaHFIc1AzQUl6dW52aWNyeWNWbHk2cFBYN0h6dE1vQm50YlZtTEpabS1HS1JLNDlTVTc5VERZRlJOQQ?oc=5",
+   "k": "drug",
    "s": "en"
   }
  ]
