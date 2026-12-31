@@ -1,0 +1,10 @@
+{"p":[
+{"lat":41.00911,"lon":-95.22699,"t":{"name":"Dental Care of Red Oak","amenity":"dentist","addr:street":"East Coolbaugh Street","addr:housenumber":"415","addr:postcode":"51566","addr:city":"Red Oak","phone":"+1-712-623-3383","website":"http://redoakdentistry.com/"}},
+{"lat":41.00958,"lon":-95.22648,"t":{"name":"Southwest Foot and Ankle Center","amenity":"doctors","healthcare:speciality":"podiatry","addr:street":"East Reed Street","addr:housenumber":"502","addr:postcode":"51566","addr:city":"Red Oak","contact:phone":"+1 712 623 5178","contact:website":"http://southwestfootanklecenter.com/"}},
+{"lat":41.00989,"lon":-95.22773,"t":{"name":"Southwest Orthodontic Associates Center","amenity":"dentist","addr:street":"East Reed Street","addr:housenumber":"401","addr:postcode":"51566","addr:city":"Red Oak","phone":"+1-712-323-7589","website":"https://www.swortho.net/"}},
+{"lat":41.0272,"lon":-95.21636,"t":{"name":"Methodist Physicians Clinic - Red Oak","amenity":"doctors","addr:street":"Senate Avenue","addr:housenumber":"1400","addr:postcode":"51566","addr:city":"Red Oak","phone":"+1-712-623-7250","website":"http://www.methodistphysiciansclinic.com/clinic/red-oak/"}},
+{"lat":41.0273,"lon":-95.21619,"t":{"name":"Red Oak Internal Medicine Clinic","amenity":"doctors"}},
+{"lat":41.29969,"lon":-95.40367,"t":{"name":"CHI Health Clinic","amenity":"doctors","addr:street":"South Highway Street","addr:housenumber":"700","addr:postcode":"51560","addr:city":"Oakland","phone":"+1 712 482 6484","website":"https://www.chihealth.com/body.cfm?id=264&action=detail&clinic_ref=130","opening_hours":"Mo,Tu,We,Fr 08:00-17:00; Th,Sa 08:00-12:00"}},
+{"lat":41.40693,"lon":-95.01416,"t":{"name":"Family Dental Center","amenity":"dentist"}},
+{"lat":41.48092,"lon":-95.33971,"t":{"name":"Avoca Physicians Clinic","amenity":"doctors","addr:street":"North Elm Street","addr:housenumber":"519","addr:postcode":"51521","addr:city":"Avoca","phone":"+1-712-343-6455","website":"https://myrtuemedical.org/medical-clinics/clinic-locations/avoca-clinic/","opening_hours":"Mo,Tu,Th,Fr 07:30-16:30; We 08:00-15:00"}}
+]}

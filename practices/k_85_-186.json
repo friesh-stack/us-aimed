@@ -1,0 +1,10 @@
+{"p":[
+{"lat":42.5708,"lon":-92.78323,"t":{"name":"Cedar Valley Dental Associates","amenity":"dentist"}},
+{"lat":42.57522,"lon":-92.78692,"t":{"name":"UnityPoint Clinic Family Medicine – Parkersburg","amenity":"clinic","addr:street":"3rd Street","addr:housenumber":"502","addr:postcode":"50665","addr:city":"Parkersburg","phone":"+1-319-346-2331","website":"https://www.unitypoint.org/waterloo/clinic.aspx?id=41","opening_hours":"Mo,Tu,Th 08:00-17:00; Tu,Fr 08:00-16:00"}},
+{"lat":42.57653,"lon":-92.82367,"t":{"name":"Highview Animal Hospital","amenity":"veterinary"}},
+{"lat":42.71449,"lon":-92.56851,"t":{"name":"Shell Rock Clinic","amenity":"doctors","addr:street":"Mason Way","addr:housenumber":"1001","addr:postcode":"50670","addr:city":"Shell Rock","phone":"+1-319-885-6530","website":"https://www.waverlyhealthcenter.org/clinics/family-practice/shell-rock-clinic/","opening_hours":"Mo-Fr 08:00-16:30"}},
+{"lat":42.75054,"lon":-92.97222,"t":{"name":"Franklin Medical Clinic - Dumont","amenity":"doctors","addr:street":"2nd Street","addr:housenumber":"606","addr:postcode":"50625","addr:city":"Dumont","phone":"+1-641-857-6696","website":"http://www.franklingeneral.com/dumont","opening_hours":"Mo,Fr 09:00-16:30; We 09:00-12:00"}},
+{"lat":42.89715,"lon":-92.81475,"t":{"name":"Greene Veterinary Clinic","amenity":"veterinary","phone":"+1 641 823-5852","website":"https://greeneveterinary.top"}},
+{"lat":42.95248,"lon":-92.5363,"t":{"name":"Nashua Area Medical Center","amenity":"doctors","addr:street":"Woodbridge Street","addr:housenumber":"109","addr:postcode":"50658","addr:city":"Nashua","phone":"+1-641-435-4181","website":"https://www.fcmc.us.com/medicalstaff"}},
+{"lat":42.95484,"lon":-92.54769,"t":{"name":"Nashua Clinic","amenity":"doctors","addr:street":"Amherst Boulevard","addr:housenumber":"80","addr:postcode":"50658","addr:city":"Nashua","phone":"+1-641-435-4133","website":"https://www.waverlyhealthcenter.org/clinics/family-practice/nashua-clinic/","opening_hours":"Mo-Fr 08:30-16:00"}}
+]}

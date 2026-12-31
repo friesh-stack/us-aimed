@@ -1,0 +1,15 @@
+{"p":[
+{"lat":34.50122,"lon":-84.9526,"t":{"name":"Georgia Family Dental and Facial Aesthetics","amenity":"dentist"}},
+{"lat":34.50896,"lon":-84.92558,"t":{"name":"Gordon Ear, Nose, and Throat","amenity":"doctors","addr:street":"Hospital Drive","addr:housenumber":"110","addr:postcode":"30701","addr:city":"Calhoun"}},
+{"lat":34.70649,"lon":-84.96006,"t":{"name":"Shaw Family Health Center","amenity":"clinic"}},
+{"lat":34.75429,"lon":-84.99556,"t":{"name":"The Sleep Center at Pulmonary & Sleep Medicine, PC","amenity":"doctors","healthcare:speciality":"sleep_apnea_doctor;sleep_doctor;sleep_center","addr:street":"Mineral Springs Rd","addr:housenumber":"1420","addr:postcode":"30720","addr:city":"Dalton","phone":"+1-706-226-2330","website":"https://daltonsleep.com","opening_hours":"Mo-Th 08:00-17:00, Fr 08:00-12:00, Sa-Su off"}},
+{"lat":34.75813,"lon":-84.98807,"t":{"name":"Smile Doctors Braces by Soni Orthodontics","amenity":"dentist","healthcare:speciality":"orthodontics"}},
+{"lat":34.7686,"lon":-84.77169,"t":{"name":"Chatsworth Family Dentistry","amenity":"dentist"}},
+{"lat":34.77947,"lon":-84.77024,"t":{"name":"White's Pediatrics","amenity":"doctors","healthcare:speciality":"paediatrics"}},
+{"lat":34.78856,"lon":-84.99724,"t":{"name":"Aspen Dental","amenity":"dentist"}},
+{"lat":34.79178,"lon":-84.98525,"t":{"name":"North Georgia Urology Center","amenity":"doctors","healthcare:speciality":"urology","addr:street":"Broadrick Drive","addr:housenumber":"1434","addr:postcode":"30720","addr:city":"Dalton","phone":"+1-706-278-5961","website":"https://www.northgeorgiaurologycenter.com","opening_hours":"Mo-Th 08:00-17:00; Fr 08:00-15:00; Sa-Su closed"}},
+{"lat":34.79539,"lon":-84.9741,"t":{"name":"Dalton Hearing Center","amenity":"clinic"}},
+{"lat":34.79755,"lon":-84.97429,"t":{"name":"White's Pediatrics","amenity":"clinic"}},
+{"lat":34.82552,"lon":-84.76409,"t":{"name":"Hamilton Primary Care","amenity":"doctors"}},
+{"lat":34.90041,"lon":-84.94748,"t":{"name":"Hamilton Convenient Care Varnell","amenity":"clinic"}}
+]}

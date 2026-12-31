@@ -1,0 +1,12 @@
+{"p":[
+{"lat":38.65967,"lon":-80.74366,"t":{"name":"Gassaway Glenville Physicians Therapy","amenity":"doctors","addr:street":"Reston Place","addr:postcode":"26624","addr:city":"gassaway"}},
+{"lat":38.66061,"lon":-80.76788,"t":{"name":"Central West Virginia Animal Hospital","amenity":"veterinary","addr:street":"State Street","addr:postcode":"26624","addr:city":"Gassaway"}},
+{"lat":38.67419,"lon":-80.77437,"t":{"name":"Elk Memorial Clinic","amenity":"doctors","addr:street":"Elk Street","addr:postcode":"26624","addr:city":"Gassaway"}},
+{"lat":38.67449,"lon":-80.77466,"t":{"name":"Community Care of WV","amenity":"doctors","addr:street":"East River Street","addr:postcode":"26624","addr:city":"Gassaway"}},
+{"lat":38.67468,"lon":-80.77299,"t":{"name":"Chad Lancaster DDS","amenity":"dentist","addr:street":"Elk Street","addr:postcode":"26624","addr:city":"Gassaway"}},
+{"lat":38.70193,"lon":-80.66622,"t":{"name":"Care Xpress","amenity":"clinic"}},
+{"lat":38.70318,"lon":-80.66776,"t":{"name":"VA Clinic","amenity":"clinic","addr:street":"Skidmore Lane","addr:postcode":"26601","addr:city":"Sutton"}},
+{"lat":38.93603,"lon":-80.83468,"t":{"name":"Campus Nurse","amenity":"clinic","healthcare:speciality":"general"}},
+{"lat":38.9426,"lon":-80.82668,"t":{"name":"Minigh Family Dentistry","amenity":"dentist","healthcare:speciality":"general"}},
+{"lat":38.94317,"lon":-80.84969,"t":{"name":"Little Kanawha Family Medicine","amenity":"doctors","healthcare:speciality":"general"}}
+]}

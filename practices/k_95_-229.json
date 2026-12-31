@@ -1,0 +1,10 @@
+{"p":[
+{"lat":47.52534,"lon":-114.09814,"t":{"name":"Ronan Dental Clinic","amenity":"dentist"}},
+{"lat":47.52804,"lon":-114.10556,"t":{"name":"Ronan Medical Clinic","amenity":"clinic","addr:street":"6th Avenue Southwest","addr:housenumber":"126","addr:postcode":"59864","addr:city":"Ronan","phone":"+1 406 676 3600","website":"https://www.stlukehealthcare.org/getpage.php?name=ronan&sub=Clinics"}},
+{"lat":47.6827,"lon":-114.12473,"t":{"name":"Logan Health Primary Care","amenity":"clinic","addr:street":"Ridgewater Drive","addr:housenumber":"106","addr:postcode":"59860-8977","addr:city":"Polson","website":"https://www.logan.org/health/locations/polson"}},
+{"lat":47.68417,"lon":-114.12361,"t":{"name":"Northwest Plastic Surgery Associates","amenity":"doctors","healthcare:speciality":"plastic_surgery","addr:street":"Ridgewater Drive","addr:housenumber":"103b","addr:postcode":"59860-8904","addr:city":"Polson"}},
+{"lat":47.6842,"lon":-114.12371,"t":{"name":"Bird Family Dentistry","amenity":"dentist","addr:street":"Ridgewater Drive","addr:housenumber":"103b","addr:postcode":"59860-8904","addr:city":"Polson"}},
+{"lat":47.6843,"lon":-114.12379,"t":{"name":"Polson Family Eyecare","amenity":"doctors","healthcare:speciality":"ophthalmology","addr:street":"Ridgewater Drive","addr:housenumber":"103a","addr:postcode":"59860-8904","addr:city":"Polson","website":"https://www.polsonfamilyeyecare.com/"}},
+{"lat":47.68512,"lon":-114.12711,"t":{"name":"Fresenius Kidney Care Polson","amenity":"clinic","healthcare:speciality":"nephrology"}},
+{"lat":47.83139,"lon":-114.34813,"t":{"name":"Elmo Community Health & Wellness Center","amenity":"clinic","addr:street":"US Highway 93 North","addr:housenumber":"33116","addr:postcode":"59915","addr:city":"Elmo","phone":"+1 406 849 5798","website":"https://www.cskthealth.org/index.php/locations/elmo-health-center","opening_hours":"Mo-Fr 08:00-17:00"}}
+]}

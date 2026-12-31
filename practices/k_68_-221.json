@@ -1,0 +1,5 @@
+{"p":[
+{"lat":34.25249,"lon":-110.03903,"t":{"name":"Summit Healthcare Urgent Care","amenity":"doctors","healthcare:speciality":"general","addr:street":"East Deuce Of Clubs","addr:housenumber":"320","addr:postcode":"85901","addr:city":"Show Low"}},
+{"lat":34.253,"lon":-110.02886,"t":{"name":"Hall's Advanced Dentistry & Implant Center","amenity":"dentist"}},
+{"lat":34.25335,"lon":-110.03518,"t":{"name":"Urgent Care","amenity":"doctors","addr:street":"East Deuce Of Clubs","addr:housenumber":"680","addr:postcode":"85901","addr:city":"Show Low"}}
+]}

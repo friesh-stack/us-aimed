@@ -1,0 +1,4 @@
+{"p":[
+{"lat":44.06548,"lon":-99.43944,"t":{"name":"Fort Thompson Indian Health Center","amenity":"clinic","addr:street":"BIA Route 4","addr:housenumber":"1323","addr:city":"Fort Thompson","website":"https://www.ihs.gov/greatplains/healthcarefacilities/fortthompson/"}},
+{"lat":44.06878,"lon":-99.43664,"t":{"name":"Horizon Health","amenity":"clinic","addr:street":"SD Highway 249","addr:housenumber":"125","addr:postcode":"57339","addr:city":"Fort Thompson","phone":"+1-605-245-2700","website":"https://www.horizonhealthcare.org/location/fort-thompson-community-health-center/","opening_hours":"Mo 09:00-17:30; Tu,Th,Fr 08:30-17:00; We 10:00-15:00"}}
+]}

@@ -1,0 +1,17 @@
+{"p":[
+{"lat":40.95752,"lon":-117.74219,"t":{"name":"Kevin J. Andrews DDS, MS","amenity":"clinic","healthcare:speciality":"orthodontics","addr:street":"Traders Way","addr:housenumber":"3300","addr:postcode":"89445","addr:city":"Winnemucca"}},
+{"lat":40.96276,"lon":-117.7258,"t":{"name":"Northern Nevada Cardiology","amenity":"clinic"}},
+{"lat":40.9657,"lon":-117.73218,"t":{"name":"Golden Valley Medical Center","amenity":"clinic","addr:street":"West Haskell Street","addr:housenumber":"515","addr:postcode":"89445","addr:city":"Winnemucca"}},
+{"lat":40.9661,"lon":-117.732,"t":{"name":"Marvel Dental","amenity":"dentist","addr:street":"West Haskell Street","addr:housenumber":"465","addr:postcode":"89445","addr:city":"Winnemucca"}},
+{"lat":40.97062,"lon":-117.73326,"t":{"name":"Nate Swensen D.D.S.","amenity":"dentist"}},
+{"lat":40.97076,"lon":-117.72658,"t":{"name":"HGH - Cardiac Rehab","amenity":"clinic"}},
+{"lat":40.97088,"lon":-117.72877,"t":{"name":"Winnemucca Dental Care","amenity":"dentist"}},
+{"lat":40.97088,"lon":-117.72638,"t":{"name":"HGH - Medical Office Building","amenity":"clinic"}},
+{"lat":40.97104,"lon":-117.72718,"t":{"name":"Rehab Services","amenity":"clinic"}},
+{"lat":40.97109,"lon":-117.72838,"t":{"name":"Humboldt County Community Health Nurse","amenity":"clinic"}},
+{"lat":40.97114,"lon":-117.72851,"t":{"name":"Gentle Dental","amenity":"dentist"}},
+{"lat":40.97132,"lon":-117.72965,"t":{"name":"West Campus Clinics","amenity":"clinic"}},
+{"lat":40.97167,"lon":-117.72905,"t":{"name":"Humboldt General Hospital - West Campus","amenity":"clinic"}},
+{"lat":40.97673,"lon":-117.72112,"t":{"name":"DaVita Dialysis","amenity":"clinic","healthcare:speciality":"dialysis"}},
+{"lat":40.98024,"lon":-117.74111,"t":{"name":"Jeremy Keener D.D.S.","amenity":"dentist"}}
+]}

@@ -1,0 +1,5 @@
+{"p":[
+{"lat":32.83881,"lon":-106.07327,"t":{"name":"49th Medical Group/Holloman Medical Clinic","amenity":"clinic","healthcare:speciality":"general","addr:street":"1st Street","addr:housenumber":"280","addr:city":"Holloman"}},
+{"lat":32.83903,"lon":-106.07536,"t":{"name":"USAF Dental Clinic","amenity":"dentist","healthcare:speciality":"dentistry;dental_oral_maxillo_facial_surgery","addr:street":"David L. Goldfein Street"}},
+{"lat":32.83985,"lon":-106.07401,"t":{"name":"Veterinary Treatment Facility","amenity":"veterinary","addr:street":"Yucca Street","addr:housenumber":"22"}}
+]}

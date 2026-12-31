@@ -1,0 +1,8 @@
+{"p":[
+{"lat":30.50549,"lon":-86.49431,"t":{"name":"Jeffrey Dental","amenity":"dentist"}},
+{"lat":30.51492,"lon":-86.45813,"t":{"name":"Okaloosa Family Dentistry","amenity":"dentist"}},
+{"lat":30.5153,"lon":-86.4653,"t":{"name":"Parkway Veterinary Hospital","amenity":"veterinary","addr:street":"John Sims Parkway","addr:housenumber":"1101","addr:postcode":"32578","addr:city":"Niceville","website":"https://www.mypvh.com/"}},
+{"lat":30.51693,"lon":-86.47422,"t":{"name":"Niceville Family Dental Center","amenity":"dentist","addr:street":"Palm Boulevard South","addr:housenumber":"908","addr:postcode":"32578","addr:city":"Niceville"}},
+{"lat":30.52168,"lon":-86.47836,"t":{"name":"Sharon Chen DDS","amenity":"dentist","addr:street":"North Partin Drive","addr:housenumber":"136"}},
+{"lat":30.96798,"lon":-86.3021,"t":{"name":"Florida Department of Health in Walton County -  Paxton Branch","amenity":"clinic","addr:street":"US Highway 331 North","addr:housenumber":"21505","addr:postcode":"32567","addr:city":"Laurel Hill","website":"https://walton.floridahealth.gov/location/fdoh-paxton-branch/"}}
+]}

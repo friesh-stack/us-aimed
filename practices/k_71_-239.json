@@ -1,0 +1,18 @@
+{"p":[
+{"lat":35.50018,"lon":-119.25997,"t":{"name":"Adept Dental","amenity":"dentist","addr:street":"East Lerdo Highway","addr:housenumber":"1110","addr:postcode":"93263","addr:city":"Shafter","phone":"+1 661-746-6989","website":"https://www.adeptdentalshafter.com/"}},
+{"lat":35.50031,"lon":-119.25928,"t":{"name":"Komin Medical Group","amenity":"doctors","addr:street":"East Lerdo Highway","addr:housenumber":"1150","addr:postcode":"93263","addr:city":"Shafter","website":"https://kominmedical.com/"}},
+{"lat":35.5006,"lon":-119.27651,"t":{"name":"Shafter Pediatrics","amenity":"clinic","healthcare:speciality":"paediatrics","addr:street":"Munzer Street","addr:housenumber":"501","addr:postcode":"93263","addr:city":"Shafter","website":"https://www.shafterpediatrics.com/"}},
+{"lat":35.5007,"lon":-119.2766,"t":{"name":"Stockdale Radiology","amenity":"clinic","healthcare:speciality":"radiology","addr:street":"Munzer Street","addr:housenumber":"501","addr:postcode":"93263","addr:city":"Shafter","phone":"+1-661-631-8000","website":"https://stockdalerad.com/"}},
+{"lat":35.50079,"lon":-119.27671,"t":{"name":"APEX Shafter Urgent Care","amenity":"clinic","addr:street":"Munzer Street","addr:housenumber":"501","addr:postcode":"93263","addr:city":"Shafter","phone":"+1-661-429-2739","website":"https://www.shafterurgentcare.com/"}},
+{"lat":35.50082,"lon":-119.27462,"t":{"name":"Shafter Family Dental Care","amenity":"dentist","addr:street":"James Street","addr:housenumber":"615","addr:postcode":"93263","addr:city":"Shafter"}},
+{"lat":35.50272,"lon":-119.2763,"t":{"name":"Adventist Health Medical Office","amenity":"clinic","addr:street":"James Street","addr:housenumber":"406","addr:postcode":"93263","addr:city":"Shafter","phone":"+1 661-746-5788","website":"https://www.adventisthealth.org/locations/adventist-health-medical-office-shafter/"}},
+{"lat":35.50342,"lon":-119.27712,"t":{"name":"Omni Family Health Obstetrics & Gynecology","amenity":"doctors","healthcare:speciality":"gynaecology","addr:street":"James Street","addr:housenumber":"620","addr:postcode":"93263","addr:city":"Shafter","phone":"+1-866-707-6664","website":"https://omnifamilyhealth.org/locations/shafter-womens/"}},
+{"lat":35.50392,"lon":-119.27177,"t":{"name":"Vanguard Medical Clinic","amenity":"clinic","addr:street":"Kern Street","addr:housenumber":"565","addr:postcode":"93263","addr:city":"Shafter","phone":"+1-661-746-4937","website":"https://vanguardmedcorp.com/"}},
+{"lat":35.59391,"lon":-119.34986,"t":{"name":"Omni Family Health","amenity":"clinic","addr:street":"7th Street","addr:housenumber":"2107","addr:postcode":"93280","addr:city":"Wasco","website":"https://omnifamilyhealth.org/locations/wasco-ca-clinic/"}},
+{"lat":35.594,"lon":-119.33988,"t":{"name":"Rosetown Family Dentistry","amenity":"dentist"}},
+{"lat":35.59406,"lon":-119.34008,"t":{"name":"Smile Dental Wasco","amenity":"dentist"}},
+{"lat":35.60313,"lon":-119.34885,"t":{"name":"DaVita Rose Point Dialysis","amenity":"clinic","healthcare:speciality":"nephrology"}},
+{"lat":35.74646,"lon":-119.24526,"t":{"name":"Western Dental","amenity":"dentist"}},
+{"lat":35.7744,"lon":-119.2451,"t":{"name":"Delano District Medical Center","amenity":"doctors","addr:street":"14th Avenue","addr:housenumber":"1004","addr:postcode":"93215","addr:city":"Delano","website":"https://www.nksthd.org/delano-district-medical-center/"}},
+{"lat":35.77468,"lon":-119.22796,"t":{"name":"Innovative Renal Care Delano Kidney Center","amenity":"clinic","healthcare:speciality":"nephrology"}}
+]}

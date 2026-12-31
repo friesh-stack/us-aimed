@@ -1,0 +1,4 @@
+{"p":[
+{"lat":41.29122,"lon":-99.92353,"t":{"name":"Callaway Medical Clinic","amenity":"doctors","addr:street":"East Kimball Street","addr:housenumber":"213","addr:postcode":"68825","addr:city":"Callaway","phone":"+1 308 836 2294","website":"http://www.callawayhospital.org/getpage.php?name=Callaway_Medical_Clinic&sub=Static"}},
+{"lat":41.40247,"lon":-99.63906,"t":{"name":"Prairie Eyecare Center","amenity":"doctors","healthcare:speciality":"ophthalmology","addr:street":"South 8th Avenue","addr:housenumber":"408","addr:city":"Broken Bow","phone":"+1 308-872-2291","website":"https://prairieeyecare.com/"}}
+]}

@@ -1,0 +1,6 @@
+{"p":[
+{"lat":38.20775,"lon":-91.18046,"t":{"name":"Meramec Dental Center","amenity":"dentist","addr:street":"Dunsford Drive","addr:housenumber":"675","addr:postcode":"63080","addr:city":"Sullivan"}},
+{"lat":38.22895,"lon":-91.15224,"t":{"name":"Sullivan Veterinary Hospital","amenity":"veterinary","addr:street":"N Service Road West"}},
+{"lat":38.43902,"lon":-91.01591,"t":{"name":"Animal Clinic of Union","amenity":"veterinary","addr:street":"US 50 West","addr:housenumber":"540","addr:postcode":"63084","addr:city":"Union","website":"https://animalclinicofunion.com/"}},
+{"lat":38.44637,"lon":-91.03002,"t":{"name":"Pet Station, P.C.","amenity":"veterinary","addr:street":"West Main Street","addr:housenumber":"1220","addr:postcode":"63084","addr:city":"Union","phone":"+1-636-583-2858","website":"https://www.petstationvets.com/"}}
+]}

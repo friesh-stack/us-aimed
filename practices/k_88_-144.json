@@ -1,0 +1,20 @@
+{"p":[
+{"lat":44.0385,"lon":-71.67862,"t":{"name":"Lincoln Urgent Care","amenity":"clinic","healthcare:speciality":"urgent_care","addr:street":"Railroad Street","addr:housenumber":"33","addr:postcode":"03251","addr:city":"Lincoln","website":"https://littletonhealthcare.org/departments/urgent-care/"}},
+{"lat":44.04227,"lon":-71.67034,"t":{"name":"Lincoln Family Health Care","amenity":"doctors"}},
+{"lat":44.04303,"lon":-71.67065,"t":{"name":"Linwood Medical Center","amenity":"doctors"}},
+{"lat":44.04955,"lon":-71.65939,"t":{"name":"Family Dental Care","amenity":"dentist"}},
+{"lat":44.29888,"lon":-71.7694,"t":{"name":"Veteran Affairs Outpatent Clinic","amenity":"clinic"}},
+{"lat":44.30015,"lon":-71.76933,"t":{"name":"Ammonoosuc Family Health Services","amenity":"doctors","addr:street":"Mount Eustis Road","addr:housenumber":"25","addr:postcode":"03561","addr:city":"Littleton"}},
+{"lat":44.30037,"lon":-71.76814,"t":{"name":"Dr. Hugh's Dental","amenity":"dentist","addr:street":"Cottage Street","addr:housenumber":"209","addr:postcode":"03561","addr:city":"Littleton","phone":"+1-603-444-4141","website":"https://drhughsdental.com/"}},
+{"lat":44.30089,"lon":-71.76905,"t":{"name":"Dr. John P. Sauter, MD","amenity":"doctors","addr:street":"Cottage Street","addr:housenumber":"188","addr:postcode":"03561","addr:city":"Littleton"}},
+{"lat":44.30141,"lon":-71.76824,"t":{"name":"Cottage Street Dental","amenity":"dentist","addr:street":"Cottage Street","addr:housenumber":"175"}},
+{"lat":44.3066,"lon":-71.76905,"t":{"name":"Dr. John Grisham DDS","amenity":"dentist","addr:street":"Union Street","addr:housenumber":"35","addr:postcode":"03561","addr:city":"Littleton"}},
+{"lat":44.30709,"lon":-71.80136,"t":{"name":"ConvenientMD Urgent Care","amenity":"clinic"}},
+{"lat":44.30778,"lon":-71.77706,"t":{"name":"Main Street Dental","amenity":"dentist"}},
+{"lat":44.30789,"lon":-71.77474,"t":{"name":"Companion Pet Care of Littleton","amenity":"veterinary","addr:street":"Maple Street","addr:housenumber":"22","addr:postcode":"03561","addr:city":"Littleton","phone":"+1-603-444-0600","website":"https://cpclittleton.com","opening_hours":"Mo-Fr 08:00-17:30; Sa 08:00-12:00"}},
+{"lat":44.30993,"lon":-71.78503,"t":{"name":"Dr. David Taylor DDS","amenity":"dentist","addr:street":"West Main Street","addr:housenumber":"110","addr:postcode":"03561","addr:city":"Littleton"}},
+{"lat":44.36919,"lon":-71.6167,"t":{"name":"Mountain View Dental","amenity":"dentist"}},
+{"lat":44.36955,"lon":-71.6164,"t":{"name":"Weeks Medical Center - Whitefield Physicians' Office","amenity":"clinic"}},
+{"lat":44.37374,"lon":-71.61183,"t":{"name":"Ammonoosuc Community Health Services - Whitefield","amenity":"doctors","addr:street":"King's Square","addr:housenumber":"14","addr:postcode":"03598","addr:city":"Whitefield","phone":"+1 603 837 2333","website":"https://www.ammonoosuc.org/index.php/locations/whitefield","opening_hours":"Mo-Fr 08:00-17:00"}},
+{"lat":44.37536,"lon":-71.615,"t":{"name":"The Morrison Skilled Nursing Facility","amenity":"clinic","website":"https://themorrisoncommunities.org/our-communities/the-morrison/"}}
+]}

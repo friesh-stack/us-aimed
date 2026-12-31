@@ -1,0 +1,5 @@
+{"p":[
+{"lat":32.26351,"lon":-109.83258,"t":{"name":"SEABHS Willcox Outpatient","amenity":"doctors","addr:street":"West Rex Allen Drive","addr:housenumber":"404","addr:postcode":"85643","addr:city":"Willcox","phone":"+1 520 384 2521","website":"https://lafrontera-seabhs.org/","opening_hours":"Mo-Fr 08:00-12:00,13:00-17:00"}},
+{"lat":32.26447,"lon":-109.83736,"t":{"name":"Willcox Family Dental","amenity":"dentist","addr:street":"West Rex Allen Drive","addr:housenumber":"805","addr:postcode":"85643","addr:city":"Willcox","phone":"+1 520 384 4203","website":"http://www.bensonfamilydental.com/"}},
+{"lat":32.26462,"lon":-109.83695,"t":{"name":"Walker Family Medicine","amenity":"doctors","addr:street":"West Rex Allen Drive","addr:housenumber":"801","addr:postcode":"85643","addr:city":"Willcox","phone":"+1 520 766 5000","website":"https://www.walkerfamilymedicine.com/willcox-clinic","opening_hours":"Mo-Th 08:00-17:00; Fr 08:00-16:00"}}
+]}

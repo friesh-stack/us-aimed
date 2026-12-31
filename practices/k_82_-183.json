@@ -1,0 +1,6 @@
+{"p":[
+{"lat":41.01052,"lon":-91.16434,"t":{"name":"Great River Clinic, Mediapolis","amenity":"doctors","addr:street":"North Orchard Street","addr:housenumber":"401","addr:postcode":"52637","addr:city":"Mediapolis","phone":"+1-319-394-3177","website":"http://greatrivermedical.org/mediapolis-clinic","opening_hours":"Mo,Tu,We,Fr 08:00-12:00,13:00-17:00; Th 08:00-12:00"}},
+{"lat":41.17072,"lon":-91.18812,"t":{"name":"Great River Clinic, Wapello","amenity":"doctors","addr:street":"Mulberry Street","addr:housenumber":"220","addr:postcode":"52653","addr:city":"Wapello","phone":"+1-319-768-4090","website":"http://greatrivermedical.org/wapello-clinic","opening_hours":"Mo-Fr 08:00-17:00"}},
+{"lat":41.27976,"lon":-91.35924,"t":{"name":"Columbus Junction Medical Clinic","amenity":"doctors","addr:street":"East Walnut Street","addr:housenumber":"109","addr:postcode":"52738","addr:city":"Columbus Junction","phone":"+1-319-728-2429","website":"https://mercyfmcolumbusjunction.portalforpatients.com/"}},
+{"lat":41.45003,"lon":-91.03071,"t":{"name":"Muscatine Foot and Ankle Clinic","amenity":"doctors","healthcare:speciality":"podiatry"}}
+]}

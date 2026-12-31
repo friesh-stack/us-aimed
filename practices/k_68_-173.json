@@ -1,0 +1,5 @@
+{"p":[
+{"lat":34.30159,"lon":-86.27542,"t":{"name":"Aspen Dental","amenity":"dentist","addr:street":"US 431","addr:housenumber":"11460","addr:postcode":"35976","addr:city":"Guntersville","phone":"+1 256-273-3036","website":"https://www.aspendental.com/dentist/al/guntersville/11460-us-highway-431/","opening_hours":"Mo 07:30-15:30; Tu-Th 07:30-16:30; Fr 07:30-12:00"}},
+{"lat":34.31286,"lon":-86.4923,"t":{"name":"Diversicare of Arab","amenity":"clinic"}},
+{"lat":34.34208,"lon":-86.49972,"t":{"name":"MainStreet Family Care","amenity":"clinic","addr:street":"North Brindlee Mountain Parkway","addr:housenumber":"1420","addr:postcode":"35016","addr:city":"Arab","phone":"+1-256-677-4553","website":"https://www.mainstreetfamilycare.com/locations/arab/","opening_hours":"Mo-Fr 08:00-20:00, Sa 09:00-16:00, Su 09:00-16:00"}}
+]}

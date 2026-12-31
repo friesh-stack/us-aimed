@@ -1,0 +1,5 @@
+{"p":[
+{"lat":41.02029,"lon":-100.36837,"t":{"name":"Midlands Family Medicine Brady Clinic","amenity":"doctors","addr:street":"South Main Street","addr:housenumber":"114","addr:postcode":"69123","addr:city":"Brady","phone":"+1 308 584 3770","website":"https://www.midlandsfamilymed.com/"}},
+{"lat":41.0219,"lon":-100.36637,"t":{"name":"Gothenburg Health Clinic","amenity":"clinic"}},
+{"lat":41.42291,"lon":-100.19615,"t":{"name":"Arnold Medical Clinic","amenity":"doctors","addr:street":"North Broadway Street","addr:housenumber":"104","addr:postcode":"69120","addr:city":"Arnold","phone":"+1 308 848 3259","website":"http://www.callawayhospital.org/getpage.php?name=Arnold_Medical_Clinic&sub=Static"}}
+]}

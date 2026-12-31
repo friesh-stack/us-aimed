@@ -1,0 +1,14 @@
+{"p":[
+{"lat":38.54997,"lon":-106.91699,"t":{"name":"Tomichi Hall - Health Center","amenity":"doctors"}},
+{"lat":38.86642,"lon":-106.98209,"t":{"name":"Dentistry","amenity":"dentist"}},
+{"lat":38.86723,"lon":-106.98287,"t":{"name":"Elk Mountain","amenity":"clinic","addr:street":"Belleview Avenue"}},
+{"lat":38.86745,"lon":-106.98437,"t":{"name":"Sunny Smiles","amenity":"dentist","addr:street":"Fourth Street"}},
+{"lat":38.8691,"lon":-106.98136,"t":{"name":"Griggs Orthopedics","amenity":"clinic","addr:street":"Sixth Street"}},
+{"lat":38.86917,"lon":-106.98141,"t":{"name":"Crested Butte Pediatrics","amenity":"clinic","addr:street":"Sixth Street"}},
+{"lat":38.86918,"lon":-106.98144,"t":{"name":"Sopris Women Clinic","amenity":"clinic","addr:street":"Sixth Street"}},
+{"lat":38.86949,"lon":-106.98184,"t":{"name":"Pinnacle Orthopedics","amenity":"clinic","addr:street":"Sixth Street"}},
+{"lat":38.8696,"lon":-106.98195,"t":{"name":"Mountain Tails","amenity":"veterinary","addr:street":"Sixth Street"}},
+{"lat":38.86962,"lon":-106.98363,"t":{"name":"Crested Butte Family Dental","amenity":"dentist","healthcare:speciality":"dentist","addr:street":"Elk Avenue","addr:housenumber":"412","addr:postcode":"81224","addr:city":"Crested Butte","phone":"+1-970-349-5880","opening_hours":"Mo-Th 08:00-17:00"}},
+{"lat":38.86991,"lon":-106.98379,"t":{"name":"Alpine Orthopedics","amenity":"clinic","addr:street":"Elk Avenue"}},
+{"lat":38.87005,"lon":-106.98634,"t":{"name":"Select","amenity":"clinic","addr:street":"Elk Avenue"}}
+]}

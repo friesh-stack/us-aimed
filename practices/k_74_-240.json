@@ -1,0 +1,11 @@
+{"p":[
+{"lat":37.03744,"lon":-119.51785,"t":{"name":"The Look Nook","amenity":"doctors"}},
+{"lat":37.32605,"lon":-119.66209,"t":{"name":"Community Medical Center-Oakhurst","amenity":"clinic"}},
+{"lat":37.32802,"lon":-119.6597,"t":{"name":"Community Medical Center-Oakhurst","amenity":"clinic","addr:street":"Victoria Lane","addr:housenumber":"48677","addr:postcode":"93644","addr:city":"Oakhurst"}},
+{"lat":37.32803,"lon":-119.65977,"t":{"name":"Adventist Health Medical Office - Oakhurst","amenity":"clinic","addr:street":"Victoria Lane","addr:housenumber":"48677","addr:postcode":"93644","addr:city":"Oakhurst","phone":"+1 559 683 2711","website":"https://www.adventisthealth.org/central-valley/pages/oham/orgunitdetails.aspx?OrganizationalUnitId=2957","opening_hours":"08:00-18:30"}},
+{"lat":37.32986,"lon":-119.64957,"t":{"name":"Camarena Oakhurst Dental","amenity":"dentist","addr:street":"Road 426","addr:housenumber":"49127 Suite 1&2","addr:postcode":"93644","phone":"+1-559-664-4000"}},
+{"lat":37.33012,"lon":-119.64983,"t":{"name":"Camarena Health Oakhurst Medical","amenity":"clinic","addr:street":"Road 426","addr:housenumber":"49169","addr:postcode":"93644","phone":"+1-559-664-4000"}},
+{"lat":37.33041,"lon":-119.64984,"t":{"name":"Camarena Urgent Care","amenity":"clinic","addr:street":"Road 426","addr:housenumber":"49165","addr:postcode":"93644","phone":"+1-559-664-4000","opening_hours":"Mo-Fr 11:00-21:00; Sa-Su 10:00-20:00"}},
+{"lat":37.33827,"lon":-119.66827,"t":{"name":"VA Health Care System","amenity":"clinic","addr:street":"Westlake Drive","addr:housenumber":"40597","addr:postcode":"93644","addr:city":"Oakhurst","opening_hours":"Mo-Fr 08:00-16:30"}},
+{"lat":37.33859,"lon":-119.66881,"t":{"name":"Kaiser Permanente","amenity":"clinic","addr:street":"Westlake Drive","addr:housenumber":"40595","addr:postcode":"93644","addr:city":"Oakhurst"}}
+]}

@@ -1,0 +1,6 @@
+{"p":[
+{"lat":46.52047,"lon":-94.28916,"t":{"name":"Nisswa Smiles","amenity":"dentist","addr:postcode":"56468","phone":"+1-218-963-6330"}},
+{"lat":46.71571,"lon":-94.40702,"t":{"name":"Essentia Health St. Josephs - Pine River Clinic","amenity":"clinic","healthcare:speciality":"general","addr:street":"Barclay Avenue West","addr:housenumber":"280","addr:postcode":"56474","addr:city":"Pine River","phone":"+1-218-587-4416","website":"https://www.essentiahealth.org/find-facility/essentia-health-st-josephs-pine-river-clinic","opening_hours":"Mo-Fr 08:00-16:30"}},
+{"lat":46.71943,"lon":-94.40493,"t":{"name":"Pine River Dental Arts","amenity":"dentist","healthcare:speciality":"orthodontics","addr:street":"Parker Avenue","addr:housenumber":"203","addr:postcode":"56474","addr:city":"Pine River"}},
+{"lat":46.72064,"lon":-94.4017,"t":{"name":"Central Minnesota Dermatology","amenity":"doctors","healthcare:speciality":"dermatology"}}
+]}

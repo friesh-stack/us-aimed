@@ -1,0 +1,15 @@
+{"p":[
+{"lat":43.51548,"lon":-88.22414,"t":{"name":"Kewaskum","amenity":"veterinary","addr:street":"Fond du Lac Avenue","addr:housenumber":"1040","addr:postcode":"53040","phone":"+1-262-626-2380"}},
+{"lat":43.58559,"lon":-88.43394,"t":{"name":"Aurora Family Medicine Vaccine Center","amenity":"clinic"}},
+{"lat":43.70095,"lon":-88.36253,"t":{"name":"Country Hills Pet Hospital","amenity":"veterinary","addr:street":"US 45","addr:housenumber":"N4415","addr:postcode":"53019","addr:city":"Eden"}},
+{"lat":43.739,"lon":-88.43748,"t":{"name":"Agnesian Health Plaza Building A","amenity":"clinic","addr:street":"Camelot Drive","addr:housenumber":"421","addr:postcode":"53935","addr:city":"Fond du Lac","website":"https://www.agnesian.com/locations/agnesian-health-plaza-building"}},
+{"lat":43.74212,"lon":-88.4381,"t":{"name":"Agnesian Health Plaza Building B","amenity":"clinic","addr:street":"Camelot Drive","addr:housenumber":"305","addr:postcode":"53935","addr:city":"Fond du Lac","website":"https://www.agnesian.com/locations/agnesian-health-plaza-building-b"}},
+{"lat":43.75414,"lon":-88.46324,"t":{"name":"Agnesian Clinic","amenity":"clinic","addr:street":"South Hickory Street","addr:housenumber":"912","addr:postcode":"54935","addr:city":"Fond du Lac"}},
+{"lat":43.779,"lon":-88.43279,"t":{"name":"New Beginnings Pregnancy Center","amenity":"clinic","healthcare:speciality":"abortion","addr:street":"East Division Street","addr:housenumber":"365","addr:postcode":"54935","addr:city":"Fond du Lac","website":"https://newbeginningspregcare.org/"}},
+{"lat":43.78196,"lon":-88.39831,"t":{"name":"Aurora Health Center","amenity":"clinic","addr:street":"Wisconsin American Drive","addr:housenumber":"210","addr:postcode":"54937","addr:city":"Fond du Lac","phone":"+1-920-907-7000","website":"https://www.aurorahealthcare.org/locations/aurora-health-center-fond-du-lac","opening_hours":"Mo-Fr 07:00-19:00; Sa,Su 07:00-15:00"}},
+{"lat":43.78287,"lon":-88.4465,"t":{"name":"Agnesian Convenient Care","amenity":"clinic","addr:street":"North Main Street","addr:housenumber":"145","addr:postcode":"54935","addr:city":"Fond du Lac"}},
+{"lat":43.79266,"lon":-88.44815,"t":{"name":"Dr. Tom Kraus Dentistry","amenity":"dentist"}},
+{"lat":43.80926,"lon":-88.49937,"t":{"name":"North Fond du Lac Regional Clinic","amenity":"clinic","addr:street":"Park Ridge Lane","addr:housenumber":"723","addr:postcode":"54937","addr:city":"North Fond du Lac"}},
+{"lat":43.82547,"lon":-88.25294,"t":{"name":"Agnesian Healthcare","amenity":"clinic","addr:street":"Evergreen Road","addr:housenumber":"100","addr:postcode":"53057","addr:city":"Mount Calvary","phone":"+1 920-753-2311"}},
+{"lat":43.83468,"lon":-88.01219,"t":{"name":"Compassionate Care Animal Clinic","amenity":"veterinary","addr:street":"Victory Lane","addr:housenumber":"150","addr:postcode":"53020","addr:city":"Elkhart Lake","website":"https://www.compassionatecareanimalclinic.com"}}
+]}

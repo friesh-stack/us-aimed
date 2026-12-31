@@ -1,0 +1,5 @@
+{"p":[
+{"lat":46.91699,"lon":-104.00747,"t":{"name":"Beach Clinic","amenity":"clinic"}},
+{"lat":46.96241,"lon":-104.19107,"t":{"name":"Wibaux Veterinary Clinic","amenity":"veterinary","addr:postcode":"59353","addr:city":"Wibaux"}},
+{"lat":46.98035,"lon":-104.18698,"t":{"name":"Wibaux Clinic","amenity":"doctors","addr:street":"Drake Street","addr:housenumber":"710","addr:postcode":"59353","addr:city":"Wibaux","phone":"+1 406 796 4325","website":"https://www.gmc.org/getpage.php?name=Wibaux"}}
+]}

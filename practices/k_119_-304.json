@@ -1,0 +1,22 @@
+{"p":[
+{"lat":59.64017,"lon":-151.54388,"t":{"name":"Women Infants Children (WIC)","amenity":"clinic","healthcare:speciality":"paediatrics","addr:street":"Main Street","addr:housenumber":"3446","addr:postcode":"99603","addr:city":"Homer"}},
+{"lat":59.64342,"lon":-151.55262,"t":{"name":"Homer Veterinary Clinic","amenity":"veterinary"}},
+{"lat":59.64409,"lon":-151.54637,"t":{"name":"Oral & Implant Surgery","amenity":"dentist","phone":"+1-800-478-1430","website":"https://www.oralsurgeryalaska.com/"}},
+{"lat":59.64411,"lon":-151.54741,"t":{"name":"Peninsula Surgical Clinic","amenity":"clinic","phone":"+1 907 235-3225"}},
+{"lat":59.64465,"lon":-151.54566,"t":{"name":"Clinic of Chiropractic Health","amenity":"clinic","healthcare:speciality":"chiropractic","addr:street":"West Pioneer Avenue","addr:housenumber":"141","addr:postcode":"99603","addr:city":"Homer"}},
+{"lat":59.64517,"lon":-151.52111,"t":{"name":"Eagle Dental","amenity":"dentist","addr:street":"Ben Walters Lane","addr:housenumber":"3732","addr:postcode":"99603","addr:city":"Homer","website":"https://www.eagledentalhomer.com/"}},
+{"lat":59.64535,"lon":-151.54529,"t":{"name":"South Peninsula Annex","amenity":"clinic"}},
+{"lat":59.64685,"lon":-151.54201,"t":{"name":"Homer Birth & Wellness Center","amenity":"clinic"}},
+{"lat":59.64791,"lon":-151.52936,"t":{"name":"Kachemak Bay Animal Hospital","amenity":"veterinary","addr:street":"East Pioneer Avenue","addr:housenumber":"601","phone":"+19072350143","website":"https://kbayvet.com/","opening_hours":"Mo-Th 08:00-17:00; Fr 08:00-15:00"}},
+{"lat":59.64797,"lon":-151.52914,"t":{"name":"Summit Physical Therapy","amenity":"clinic","healthcare:speciality":"physiatry","addr:street":"East Pioneer Avenue","addr:housenumber":"601","addr:postcode":"99603","addr:city":"Homer","phone":"+1-907-235-7473","website":"https://summitptalaska.com/","opening_hours":"Mo-Th 07:00-18:00; Fr 07:00-17:00"}},
+{"lat":59.64865,"lon":-151.52744,"t":{"name":"Tidal Dental Wellness","amenity":"dentist"}},
+{"lat":59.64972,"lon":-151.54358,"t":{"name":"Dr. Rene Alvarez, General Surgeon","amenity":"doctors"}},
+{"lat":59.64993,"lon":-151.54943,"t":{"name":"Homer Medical Center","amenity":"doctors","phone":"+1 907-235-8586","website":"https://www.homermedical.org/index.htm","opening_hours":"Mo-Fr 08:30-17:00, Sa 10:00-17:00"}},
+{"lat":59.64996,"lon":-151.51894,"t":{"name":"Homer Physical Therapy","amenity":"clinic","healthcare:speciality":"physiatry","addr:street":"Pennock Street","addr:housenumber":"4141","addr:city":"Homer","contact:phone":"+1 907-235-3410","contact:website":"homerphysicaltherapy.com","opening_hours":"Mo-Fr 09:00-18:00"}},
+{"lat":59.65036,"lon":-151.52221,"t":{"name":"Seldovia Village Tribe Health Center","amenity":"doctors","addr:street":"East End Road","addr:housenumber":"880","addr:postcode":"99603","addr:city":"Homer"}},
+{"lat":59.65102,"lon":-151.51776,"t":{"name":"Frontier Natural Health","amenity":"doctors","addr:street":"East Road","addr:housenumber":"1020","addr:postcode":"99603","addr:city":"Homer","phone":"+1 907 235-3665"}},
+{"lat":59.65103,"lon":-151.55077,"t":{"name":"Kachemak Professional Building","amenity":"doctors"}},
+{"lat":59.65182,"lon":-151.54736,"t":{"name":"Homer Dental Clinic","amenity":"dentist","website":"https://www.homerdentalclinic.com/index.asp?N=dental-implants-Homer-Alaska-Meet-Dr-Marley&C=400&P=3900"}},
+{"lat":59.65249,"lon":-151.51201,"t":{"name":"Dr. Bill Richardson","amenity":"dentist","healthcare:speciality":"dentist","addr:street":"East End Road","addr:housenumber":"1224","addr:postcode":"99603","addr:city":"Homer","phone":"+1-907-226-2218","website":"https://www.richardsondmd.com/"}},
+{"lat":59.6536,"lon":-151.50794,"t":{"name":"Lamendola Sitenga Clinic","amenity":"doctors"}}
+]}

@@ -1,0 +1,7 @@
+{"p":[
+{"lat":39.01479,"lon":-122.06136,"t":{"name":"Arbuckle Health Clinic","amenity":"clinic","addr:street":"King Street","addr:housenumber":"900","addr:postcode":"95912","addr:city":"Arbuckle"}},
+{"lat":39.01966,"lon":-122.05847,"t":{"name":"Gill Dental","amenity":"dentist","addr:street":"5th Street","addr:housenumber":"102","addr:postcode":"95912","addr:city":"Arbuckle","opening_hours":"Mo-Th 08:00-17:00, Fr 09:00-12:00"}},
+{"lat":39.02103,"lon":-122.0623,"t":{"name":"Ampla Health Arbuckle Medical Clinic","amenity":"clinic","addr:street":"Putnam Way","addr:housenumber":"89","addr:postcode":"95912","addr:city":"Arbuckle"}},
+{"lat":39.20427,"lon":-122.00466,"t":{"name":"Colusa Veterinary Hospital","amenity":"veterinary","addr:street":"Bridge Street","addr:housenumber":"1110","addr:postcode":"95932","addr:city":"Colusa"}},
+{"lat":39.20757,"lon":-122.01079,"t":{"name":"Ampla Health","amenity":"clinic","addr:street":"Fremont Street","addr:housenumber":"515","addr:postcode":"95932","addr:city":"Colusa"}}
+]}

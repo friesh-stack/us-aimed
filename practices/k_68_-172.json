@@ -1,0 +1,22 @@
+{"p":[
+{"lat":34.00304,"lon":-85.98566,"t":{"name":"Etowah County Health Department","amenity":"clinic","addr:street":"East Broad Street","addr:housenumber":"709","addr:postcode":"35903","addr:city":"Gadsden","phone":"+1 256 547 6311","website":"https://www.alabamapublichealth.gov/etowah/"}},
+{"lat":34.00362,"lon":-85.99761,"t":{"name":"Primary Care Associates","amenity":"doctors"}},
+{"lat":34.00905,"lon":-85.98473,"t":{"name":"Aspen Dental","amenity":"dentist","addr:street":"East Meighan Boulevard","addr:housenumber":"508","addr:postcode":"35903","addr:city":"Gadsden","phone":"+1 256-680-3497","website":"https://www.aspendental.com/dentist/al/gadsden/508-e-meighan-blvd-ste-b2/","opening_hours":"Mo-Th 07:00-17:00; Fr 07:00-13:00"}},
+{"lat":34.01022,"lon":-85.98692,"t":{"name":"American Family Care Gadsden","amenity":"clinic","addr:street":"East Meighan Boulevard","addr:housenumber":"366","addr:postcode":"35903","addr:city":"Gadsden","phone":"+1 256-485-0983","website":"https://www.afcurgentcare.com/gadsden/","opening_hours":"Mo-Fr 08:00-19:00; Sa-Su 08:00-18:00"}},
+{"lat":34.15022,"lon":-85.67377,"t":{"name":"ProHealth","amenity":"clinic","addr:city":"Centre"}},
+{"lat":34.16006,"lon":-85.71394,"t":{"name":"MainStreet Family Care","amenity":"clinic","addr:street":"West Main Street","addr:housenumber":"1925","addr:postcode":"35960","addr:city":"Centre","phone":"+1-256-677-4552","website":"https://www.mainstreetfamilycare.com/locations/centre/","opening_hours":"Mo-Fr 08:00-20:00, Sa-Su 09:00-16:00"}},
+{"lat":34.18057,"lon":-85.76165,"t":{"name":"Advantage Dental","amenity":"dentist","addr:street":"Industrial Boulevard","addr:housenumber":"215","addr:postcode":"35983","addr:city":"Leesburg","phone":"+1 256 526 7601","opening_hours":"Fr 08:00-17:00"}},
+{"lat":34.42395,"lon":-85.76137,"t":{"name":"DeKalb County Health Department","amenity":"doctors","addr:street":"Calvin Drive Southwest","addr:housenumber":"2401","addr:postcode":"35967","addr:city":"Fort Payne","phone":"+1 256 845 1931","website":"https://www.alabamapublichealth.gov/dekalb/"}},
+{"lat":34.42693,"lon":-85.73607,"t":{"name":"Wing Medical","amenity":"clinic","addr:street":"Gault Avenue South","addr:housenumber":"1600","addr:postcode":"35967","addr:city":"Fort Payne"}},
+{"lat":34.43616,"lon":-85.74472,"t":{"name":"Doctors Med Care","amenity":"clinic","addr:street":"Glenn Boulevard Southwest","addr:housenumber":"1040","addr:postcode":"35967","addr:city":"Fort Payne","phone":"+1 256 845 6900","website":"https://doctors-medcare.com/fort-payne/","opening_hours":"Mo-Sa 08:00-17:30; Su 08:00-15:30"}},
+{"lat":34.43635,"lon":-85.74646,"t":{"name":"Fort Payne Imaging","amenity":"doctors","healthcare:speciality":"radiology","addr:street":"Glenn Boulevard Southwest","addr:housenumber":"1110","addr:postcode":"35967","addr:city":"Fort Payne","phone":"+1 256 845 9402","website":"https://www.fortpayneimaging.com/"}},
+{"lat":34.43734,"lon":-85.75904,"t":{"name":"Northeast Orthopedics & Physical Therapy","amenity":"doctors","healthcare:speciality":"orthopaedics","addr:street":"Glenn Boulevard Southwest","addr:housenumber":"1906","addr:postcode":"35968","addr:city":"Fort Payne","phone":"+1 256 364 8303","opening_hours":"Mo-Th 08:00-17:00; Fr 08:00-14:00"}},
+{"lat":34.43749,"lon":-85.75457,"t":{"name":"Alabama CancerCare","amenity":"doctors","healthcare:speciality":"oncology","addr:street":"Glenn Boulevard Southwest","addr:housenumber":"1608","addr:postcode":"35968","addr:city":"Fort Payne","phone":"+1 256 845 3500"}},
+{"lat":34.43968,"lon":-85.72692,"t":{"name":"Vizzinia Dentistry","amenity":"dentist"}},
+{"lat":34.44214,"lon":-85.91197,"t":{"name":"Dental Associates","amenity":"dentist"}},
+{"lat":34.44226,"lon":-85.91178,"t":{"name":"Dekalb Clinic West","amenity":"doctors"}},
+{"lat":34.45532,"lon":-85.713,"t":{"name":"CED Mental Health Center","amenity":"doctors","healthcare:speciality":"psychiatry","addr:street":"14th Street Northwest","addr:housenumber":"301","addr:postcode":"35967","addr:city":"Fort Payne","phone":"+1 256 845 4571","website":"https://cedmentalhealth.org/"}},
+{"lat":34.46077,"lon":-85.70561,"t":{"name":"Appalachian Cardiovascular Associates","amenity":"doctors"}},
+{"lat":34.46392,"lon":-85.70365,"t":{"name":"Dekalb Animal Hospital","amenity":"veterinary"}},
+{"lat":34.49842,"lon":-85.85457,"t":{"name":"Decker Clinic","amenity":"clinic","addr:postcode":"35986","addr:city":"Rainsville"}}
+]}

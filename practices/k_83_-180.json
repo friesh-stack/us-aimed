@@ -1,0 +1,15 @@
+{"p":[
+{"lat":41.76563,"lon":-89.68865,"t":{"name":"On Call Imaging","amenity":"clinic","addr:street":"1st Avenue","addr:housenumber":"1609","addr:postcode":"61071","addr:city":"Rock Falls","website":"https://oncallimaging.net/"}},
+{"lat":41.77676,"lon":-89.66553,"t":{"name":"Rock Falls Medical Clinic","amenity":"clinic","addr:street":"Dixon Avenue","addr:housenumber":"1315","addr:postcode":"61071","addr:city":"Rock Falls"}},
+{"lat":41.77695,"lon":-89.6663,"t":{"name":"Rastede Dental Clinic","amenity":"dentist","addr:street":"Dixon Avenue","addr:housenumber":"1311","addr:postcode":"61071","addr:city":"Rock Falls","website":"https://www.rastede.com/"}},
+{"lat":41.779,"lon":-89.70669,"t":{"name":"Whiteside County Health Department","amenity":"clinic","addr:street":"West 2nd Street","addr:housenumber":"1300","addr:postcode":"61071","addr:city":"Rock Falls"}},
+{"lat":41.80113,"lon":-89.92132,"t":{"name":"Morrison Veterinary Clinic","amenity":"veterinary","addr:street":"Lyndon Road","addr:housenumber":"14993","addr:postcode":"61270","addr:city":"Morrison","website":"https://www.morrisonvetclinic.com/"}},
+{"lat":41.80493,"lon":-89.66087,"t":{"name":"Sterling Veterans Affairs Outpatient Clinic","amenity":"clinic","addr:street":"East Lincolnway","addr:housenumber":"2901","addr:postcode":"61081","addr:city":"Sterling","website":"https://www.va.gov/iowa-city-health-care/locations/sterling-va-clinic/"}},
+{"lat":41.8058,"lon":-89.95045,"t":{"name":"Rock Valley Physical Therapy","amenity":"clinic","addr:street":"East Lincoln Way","addr:housenumber":"635","addr:postcode":"61270","addr:city":"Morrison","website":"https://www.rockvalleypt.com/locations/morrison-illinois/"}},
+{"lat":41.80899,"lon":-89.96518,"t":{"name":"Dr John A Tomasino Jr","amenity":"dentist","addr:street":"East Main Street","addr:housenumber":"200","addr:postcode":"61270","addr:city":"Morrison","website":"https://www.tomasinodental.com/"}},
+{"lat":41.81023,"lon":-89.97485,"t":{"name":"Cornerstone Family Dentistry","amenity":"dentist","addr:street":"West Wall Street","addr:housenumber":"521","addr:postcode":"61270","addr:city":"Morrison","website":"http://www.wmsimpsondds.com/"}},
+{"lat":41.81068,"lon":-89.66062,"t":{"name":"CGH Lynn Blvd Medical Center","amenity":"clinic","addr:street":"East Lynn Boulevard","addr:housenumber":"3010","addr:postcode":"61081","addr:city":"Sterling"}},
+{"lat":41.81099,"lon":-89.97514,"t":{"name":"CGH Morrison Medical Center","amenity":"doctors","addr:street":"South Heaton Street","addr:housenumber":"105","addr:postcode":"61270","addr:city":"Morrison"}},
+{"lat":41.81903,"lon":-89.64548,"t":{"name":"Aspen Dental","amenity":"dentist","addr:street":"East Lincolnway","addr:housenumber":"4312","addr:postcode":"61081","addr:city":"Sterling"}},
+{"lat":41.82164,"lon":-89.57848,"t":{"name":"River Ridge Animal Hospital","amenity":"veterinary","addr:street":"IL Route 2","addr:housenumber":"273","website":"https://www.riverridgevets.com/"}}
+]}

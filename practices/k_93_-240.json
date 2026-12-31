@@ -1,0 +1,4 @@
+{"p":[
+{"lat":46.73829,"lon":-119.89886,"t":{"name":"Columbia Basin Health Association","amenity":"clinic","healthcare:speciality":"dentistry;maternity;general","addr:street":"Government Road","addr:housenumber":"611","addr:postcode":"99349","addr:city":"Mattawa"}},
+{"lat":46.89984,"lon":-119.62845,"t":{"name":"Confluence Health","amenity":"clinic","addr:street":"Camelia Street Northeast","addr:housenumber":"103","addr:postcode":"99357","addr:city":"Royal City","opening_hours":"09:00-16:00"}}
+]}

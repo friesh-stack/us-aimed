@@ -1,0 +1,18 @@
+{"p":[
+{"lat":38.66174,"lon":-78.4703,"t":{"name":"Page County Health Department","amenity":"clinic","healthcare:speciality":"vaccination;general;blood_check","addr:street":"Court Lane","addr:housenumber":"75","addr:city":"Luray","phone":"+1-540-743-6528","website":"https://www.vdh.virginia.gov/lord-fairfax/"}},
+{"lat":38.66181,"lon":-78.4692,"t":{"name":"Page County Health Clinic","amenity":"clinic"}},
+{"lat":38.66285,"lon":-78.46982,"t":{"name":"PMH Family and Internal Medicine","amenity":"doctors","addr:street":"Memorial Drive","addr:housenumber":"125","addr:city":"Luray"}},
+{"lat":38.66445,"lon":-78.49201,"t":{"name":"Ruffner Family Dentistry","amenity":"dentist"}},
+{"lat":38.66518,"lon":-78.45564,"t":{"name":"Luray Dental Clinic","amenity":"dentist","addr:street":"East Main Street","addr:housenumber":"156"}},
+{"lat":38.66578,"lon":-78.44635,"t":{"name":"Page Free Clinic","amenity":"clinic","addr:street":"East Main Street","addr:housenumber":"732"}},
+{"lat":38.67047,"lon":-78.44792,"t":{"name":"Blue Mountain Animal Clinic","amenity":"veterinary","addr:street":"Collins Avenue","addr:housenumber":"307","addr:postcode":"22835","addr:city":"Luray","phone":"+1-540-743-7387","opening_hours":"Mo-Fr 08:00-17:00"}},
+{"lat":38.71303,"lon":-78.15897,"t":{"name":"Rappahannock Medical Clinic","amenity":"doctors"}},
+{"lat":38.71455,"lon":-78.1597,"t":{"name":"Rappahannock County Health Clinic","amenity":"clinic"}},
+{"lat":38.88753,"lon":-78.49909,"t":{"name":"Shenandoah County Health Clinic","amenity":"clinic","addr:street":"North Main Street","addr:postcode":"22664","addr:city":"Woodstock"}},
+{"lat":38.90327,"lon":-78.21286,"t":{"name":"Warren County Veterinary Clinic","amenity":"veterinary","website":"https://www.wcvet.com/"}},
+{"lat":38.90821,"lon":-78.18335,"t":{"name":"Skyline Dental Care","amenity":"dentist"}},
+{"lat":38.91092,"lon":-78.18743,"t":{"name":"ValleyHealth Urgent Care","amenity":"clinic","addr:street":"South Street","addr:housenumber":"415","addr:postcode":"22630","addr:city":"Front Royal"}},
+{"lat":38.93645,"lon":-78.20447,"t":{"name":"Warren County Health Clinic","amenity":"clinic"}},
+{"lat":38.96361,"lon":-78.18999,"t":{"name":"Valley Health Urgent Care","amenity":"clinic"}},
+{"lat":38.96379,"lon":-78.18995,"t":{"name":"Valley Health Family Medicine","amenity":"doctors","healthcare:speciality":"general","addr:street":"Riverton Commons Drive","addr:housenumber":"67","addr:postcode":"22630","addr:city":"Front Royal"}}
+]}

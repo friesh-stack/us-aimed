@@ -1,0 +1,9 @@
+{"p":[
+{"lat":38.00798,"lon":-86.19912,"t":{"name":"Meade County Pediatrics","amenity":"doctors","healthcare:speciality":"paediatrics"}},
+{"lat":38.23035,"lon":-86.13596,"t":{"name":"First Capitol Medical Group","amenity":"doctors"}},
+{"lat":38.23304,"lon":-86.13581,"t":{"name":"Kids First Pediatric Specialists","amenity":"doctors","healthcare:speciality":"paediatrics"}},
+{"lat":38.23506,"lon":-86.13439,"t":{"name":"Harrison Family Medical","amenity":"doctors","addr:street":"Federal Drive Northwest","addr:housenumber":"313","addr:postcode":"47112","addr:city":"Corydon"}},
+{"lat":38.23786,"lon":-86.14875,"t":{"name":"Harrison County Hospital Medical Pavilion","amenity":"doctors"}},
+{"lat":38.40669,"lon":-86.10854,"t":{"name":"Dr. Sartini","amenity":"dentist"}},
+{"lat":38.40788,"lon":-86.11093,"t":{"name":"Baptist Health Medical Group Primary Care","amenity":"doctors","healthcare:speciality":"general"}}
+]}

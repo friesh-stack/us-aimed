@@ -1,0 +1,5 @@
+{"p":[
+{"lat":39.72049,"lon":-90.24058,"t":{"name":"Lincoln Land Animal Clinic","amenity":"veterinary"}},
+{"lat":39.72173,"lon":-90.24268,"t":{"name":"Memorial Health Systems","amenity":"clinic"}},
+{"lat":39.73349,"lon":-90.22846,"t":{"name":"Central Park Dentistry","amenity":"dentist","addr:street":"South Central Park Plaza","addr:housenumber":"53","addr:postcode":"62650-2036","addr:city":"Jacksonville","phone":"+1-217-271-1023","website":"https://www.centralparkdentistryjacksonville.com","opening_hours":"Mo 08:00-17:00; Tu-Th 09:00-18:00"}}
+]}

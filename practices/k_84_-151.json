@@ -1,0 +1,6 @@
+{"p":[
+{"lat":42.1692,"lon":-75.13303,"t":{"name":"Delaware Dental Office","amenity":"dentist","addr:street":"Delaware Street","addr:housenumber":"210","addr:postcode":"13856","addr:city":"Walton"}},
+{"lat":42.30491,"lon":-75.39574,"t":{"name":"Gelder Medical Clinic","amenity":"doctors"}},
+{"lat":42.45444,"lon":-75.06245,"t":{"name":"Hoffman Family Medicine","amenity":"doctors","healthcare:speciality":"family_medicine","addr:street":"Dietz Street","addr:housenumber":"50","addr:postcode":"13820","addr:city":"Oneonta","phone":"+1 607 643 4045","website":"http://www.hoffmanfamilymedicine.com/"}},
+{"lat":42.46093,"lon":-75.07138,"t":{"name":"Perrella Wellness Center","amenity":"doctors","addr:street":"Hartwick Drive","addr:housenumber":"8","addr:postcode":"13820","addr:city":"Oneonta","phone":"+1 607 431 4120","website":"https://www.hartwick.edu/campus-life/health-wellness/health-center/","opening_hours":"Mo-Fr 09:00-17:00"}}
+]}

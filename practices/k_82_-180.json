@@ -1,0 +1,5 @@
+{"p":[
+{"lat":41.06209,"lon":-89.77408,"t":{"name":"Wyoming Veterinary Services PLLC","amenity":"veterinary"}},
+{"lat":41.09336,"lon":-89.86491,"t":{"name":"First Choice Healthcare","amenity":"clinic","addr:street":"E Court","addr:housenumber":"120","addr:postcode":"61483","addr:city":"Toulon","phone":"+1 309-852-3115","website":"https://www.henrystarkhealth.com/157/Clinic","opening_hours":"Mo-Fr 08:00-16:30"}},
+{"lat":41.22269,"lon":-89.9522,"t":{"name":"Hammond-Henry Hospital Medical Group - Kewanee Walk-in and Family Practice","amenity":"clinic","healthcare:speciality":"general"}}
+]}

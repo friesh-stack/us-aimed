@@ -1,0 +1,12 @@
+{"p":[
+{"lat":42.50016,"lon":-90.66485,"t":{"name":"UnityPoint Health - Visiting Nurse Association","amenity":"clinic","addr:street":"Iowa Street","addr:housenumber":"660","addr:postcode":"52001","addr:city":"Dubuque"}},
+{"lat":42.50456,"lon":-90.72101,"t":{"name":"Dubuque Orthodontics","amenity":"dentist","healthcare:speciality":"orthodontics","addr:street":"John F Kennedy Road","addr:housenumber":"1920","addr:postcode":"52001","addr:city":"Dubuque"}},
+{"lat":42.50986,"lon":-90.6647,"t":{"name":"Crescent Community Health Center","amenity":"clinic","addr:street":"Elm Street","addr:housenumber":"1690","addr:postcode":"52001","addr:city":"Dubuque"}},
+{"lat":42.51309,"lon":-90.72181,"t":{"name":"Vanderloo & White Animal Hospital","amenity":"veterinary","addr:street":"Asbury Road","addr:housenumber":"3350","addr:postcode":"52002","addr:city":"Dubuque"}},
+{"lat":42.51375,"lon":-90.72293,"t":{"name":"Schultz Family Dentistry","amenity":"dentist","healthcare:speciality":"dentistry","addr:street":"Asbury Road","addr:housenumber":"3422","addr:postcode":"52002","addr:city":"Dubuque"}},
+{"lat":42.52607,"lon":-90.72488,"t":{"name":"Cedar Valley ASCENT","amenity":"clinic","addr:street":"John F Kennedy Road","addr:postcode":"52002","addr:city":"Dubuque"}},
+{"lat":42.62498,"lon":-90.59117,"t":{"name":"Dickeyville","amenity":"veterinary","addr:street":"South Main Street","addr:housenumber":"164","addr:postcode":"53808","phone":"+1-608-568-3566"}},
+{"lat":42.71527,"lon":-90.99292,"t":{"name":"Grant Regional Community Clinic Cassville","amenity":"clinic","healthcare:speciality":"family_practice","addr:street":"West Amelia Street","addr:housenumber":"222","addr:postcode":"53806","addr:city":"Cassville","phone":"+1-608-723-2131","website":"https://www.grantregional.com/locations/grant-regional-community-clinic-cassville/"}},
+{"lat":42.84101,"lon":-90.72078,"t":{"name":"Grant CountyVveterinary Services","amenity":"veterinary","addr:street":"Beetown Road","addr:housenumber":"1105","addr:postcode":"53813","phone":"+1-608-723-2504"}},
+{"lat":42.84593,"lon":-90.69149,"t":{"name":"Lancaster Veterinary Clinic","amenity":"veterinary","addr:street":"Roosevelt Street","addr:housenumber":"222","addr:postcode":"53813","addr:city":"Lancaster"}}
+]}

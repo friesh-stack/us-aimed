@@ -1,0 +1,17 @@
+{"p":[
+{"lat":30.51318,"lon":-98.29166,"t":{"name":"VitalPet - Hope Animal Clinic","amenity":"veterinary","addr:street":"South US Highway 281","addr:housenumber":"4015","addr:postcode":"78654","addr:city":"Marble Falls"}},
+{"lat":30.52927,"lon":-98.39777,"t":{"name":"Scott & White Clinic – Horseshoe Bay","amenity":"clinic","addr:street":"Pecan Crossing","addr:housenumber":"100","addr:postcode":"76657","addr:city":"Horseshoe Bay","phone":"+1 830 596 6900","website":"https://www.bswhealth.com/locations/horseshoe-bay-clinic","opening_hours":"Mo-Fr 08:00-17:00"}},
+{"lat":30.55816,"lon":-98.27429,"t":{"name":"Fresenius Kidney Care","amenity":"clinic","healthcare:speciality":"dialysis","addr:street":"Steve Hawkins Parkway","addr:housenumber":"802","addr:postcode":"78654","addr:city":"Marble Falls"}},
+{"lat":30.55866,"lon":-98.27443,"t":{"name":"Hill Country Pediatric Dentistry","amenity":"dentist","addr:street":"Gateway Central","addr:housenumber":"608","addr:postcode":"78654","addr:city":"Marble Falls"}},
+{"lat":30.5601,"lon":-98.27874,"t":{"name":"Stanley Dental","amenity":"dentist","addr:street":"Esperanza Avenue","addr:housenumber":"800","addr:postcode":"78654","addr:city":"Marble Falls"}},
+{"lat":30.56098,"lon":-98.27849,"t":{"name":"Treehouse Childrens Dentistry","amenity":"dentist","addr:street":"West Ranch Road 2147","addr:housenumber":"507","addr:postcode":"78654","addr:city":"Marble Falls"}},
+{"lat":30.56938,"lon":-98.27565,"t":{"name":"Lakeside Children's Dentistry","amenity":"dentist","addr:street":"Highway 281","addr:housenumber":"103","addr:postcode":"78654","addr:city":"Marble Falls"}},
+{"lat":30.5865,"lon":-98.27017,"t":{"name":"Ritchie Dental Group","amenity":"dentist","addr:street":"Marble Heights Drive","addr:housenumber":"1000","addr:postcode":"78654","addr:city":"Marble Falls"}},
+{"lat":30.5872,"lon":-98.27269,"t":{"name":"NextCare Urgent Care","amenity":"clinic","addr:street":"North US Highway 281","addr:housenumber":"1701","addr:postcode":"78654","addr:city":"Marble Falls"}},
+{"lat":30.5963,"lon":-98.27157,"t":{"name":"Bright Smiles Family Dentistry","amenity":"dentist","addr:street":"North US Highway 281","addr:housenumber":"2508","addr:postcode":"78654","addr:city":"Marble Falls"}},
+{"lat":30.73837,"lon":-98.23691,"t":{"name":"Burnet Veterimary Clinic","amenity":"veterinary","addr:street":"South Water Street","addr:housenumber":"2500","addr:postcode":"78611","addr:city":"Burnet"}},
+{"lat":30.74412,"lon":-98.05653,"t":{"name":"Ascension Seton Bertram Health Center","amenity":"clinic","addr:street":"North Lampasas Street","addr:housenumber":"160","addr:postcode":"78605","addr:city":"Bertram","phone":"+1-512-355-9233","website":"https://healthcare.ascension.org","opening_hours":"Mo-Fr 08:00-17:00"}},
+{"lat":30.74708,"lon":-98.0691,"t":{"name":"Bertram Dental","amenity":"dentist","healthcare:speciality":"dentistry","addr:street":"West State Highway 29","addr:housenumber":"1220","addr:postcode":"78605","addr:city":"Bertram","phone":"+1 512-355-2115","website":"https://www.bertramdentist.com/","opening_hours":"Mo-Th 08:00-17:00"}},
+{"lat":30.75738,"lon":-98.23524,"t":{"name":"Seven Lakes Dental","amenity":"dentist","addr:street":"Buchanan Drive","addr:housenumber":"603","addr:postcode":"78611","addr:city":"Burnet"}},
+{"lat":30.76683,"lon":-98.23064,"t":{"name":"Burnet Dentistry","amenity":"dentist","addr:street":"North Water Street","addr:housenumber":"811","addr:postcode":"78611","addr:city":"Burnet"}}
+]}

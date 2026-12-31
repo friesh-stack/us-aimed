@@ -1,0 +1,13 @@
+{"p":[
+{"lat":42.52492,"lon":-78.47288,"t":{"name":"C.H.O.I.C.E.S.","amenity":"clinic","healthcare:speciality":"abortion","website":"https://www.choicesinfo.com"}},
+{"lat":42.74147,"lon":-78.1322,"t":{"name":"Wyoming Urgent Care","amenity":"clinic","healthcare:speciality":"urgent","addr:street":"North Main Street","addr:housenumber":"76","addr:postcode":"14569","addr:city":"Warsaw","phone":"+1-585-786-0101","website":"https://wyomingwarsawurgentcare.com","opening_hours":"Mo-We,Fr 09:00-19:00; Sa,Su 09:00-14:00"}},
+{"lat":42.8656,"lon":-78.27438,"t":{"name":"St. Gianna Pregnancy Outreach Center","amenity":"clinic","healthcare:speciality":"abortion","addr:street":"East Avenue","addr:housenumber":"72","addr:postcode":"14011","addr:city":"Attica"}},
+{"lat":42.97691,"lon":-78.00503,"t":{"name":"UR Medicine","amenity":"doctors"}},
+{"lat":42.98976,"lon":-78.17501,"t":{"name":"All Babies Cherished","amenity":"clinic","healthcare:speciality":"abortion","addr:street":"Ellicott Street","addr:housenumber":"445","addr:postcode":"14020","addr:city":"Batavia","opening_hours":"Mo 10:00-17:00; Tu,We 10:00-13:00; Th 17:00-20:00"}},
+{"lat":42.99587,"lon":-78.16367,"t":{"name":"Orlense Community Health","amenity":"clinic","healthcare:speciality":"nephrology","addr:street":"East Main Street","addr:housenumber":"587","addr:postcode":"14020","addr:city":"Batavia"}},
+{"lat":42.99697,"lon":-78.18047,"t":{"name":"Ashley Mooney, DDS","amenity":"dentist","addr:street":"Main Street","addr:housenumber":"214","addr:postcode":"14020","phone":"+1-585-343-8675"}},
+{"lat":42.99799,"lon":-78.1843,"t":{"name":"Genesee Dental","amenity":"dentist","addr:street":"Batavia City Centre","addr:housenumber":"37","addr:postcode":"14020","addr:city":"Batavia","phone":"+1 585-343-1113","website":"https://geneseedental.com/","opening_hours":"Mo-Tu 07:30-19:00, We-Fr 07:30-17:00"}},
+{"lat":42.99984,"lon":-78.18276,"t":{"name":"WNY Pediatric Gastroenterology","amenity":"clinic","addr:street":"Washington Avenue","addr:housenumber":"164","addr:postcode":"14020"}},
+{"lat":42.99987,"lon":-78.18184,"t":{"name":"Dr. Adam Gregor","amenity":"dentist","addr:street":"Washington Avenue","addr:housenumber":"180","addr:postcode":"14020","phone":"+1-585-343-5865","website":"http://www.dradamgregor.com","opening_hours":"Mo-Th 08:00-12:00;13:00-17:00"}},
+{"lat":42.99989,"lon":-78.18204,"t":{"name":"DENT Neurologic Batavia Office","amenity":"clinic","addr:street":"Washington Avenue","addr:housenumber":"176","addr:postcode":"14020","addr:city":"Batavia"}}
+]}

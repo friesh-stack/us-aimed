@@ -1,0 +1,8 @@
+{"p":[
+{"lat":34.16942,"lon":-103.36128,"t":{"name":"RGH Women's Health Clinic","amenity":"clinic","healthcare:speciality":"women","phone":"+1-575-356-3427"}},
+{"lat":34.18567,"lon":-103.35163,"t":{"name":"La Casa Family Health Center","amenity":"clinic","addr:street":"West Fir Street","addr:housenumber":"1515","addr:postcode":"88130","addr:city":"Portales","phone":"+1 575 356 6695","website":"https://lacasahealth.com/"}},
+{"lat":34.40193,"lon":-103.32867,"t":{"name":"27th Special Operations Medical Group","amenity":"clinic","healthcare:speciality":"general","addr:street":"D L Ingram Avenue","addr:housenumber":"104","addr:postcode":"88103","addr:city":"Cannon AFB"}},
+{"lat":34.4328,"lon":-103.20519,"t":{"name":"Rush Eye Associates Clovis","amenity":"doctors","healthcare:speciality":"ophthalmology","addr:street":"East Llano Estacado Boulevard","addr:housenumber":"205","addr:postcode":"88101","addr:city":"Clovis","phone":"+15759353937","website":"https://www.rushlasik.com/clovis-office"}},
+{"lat":34.43771,"lon":-103.19756,"t":{"name":"Kids Kare Family Dental","amenity":"dentist"}},
+{"lat":34.43785,"lon":-103.19681,"t":{"name":"All Pets","amenity":"veterinary"}}
+]}

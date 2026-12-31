@@ -1,0 +1,6 @@
+{"p":[
+{"lat":34.52151,"lon":-117.98339,"t":{"name":"Littlerock Community Clinic","amenity":"clinic","addr:street":"Pearblossom Highway","addr:housenumber":"8201","addr:postcode":"93543","addr:city":"Littlerock"}},
+{"lat":34.61702,"lon":-117.82764,"t":{"name":"Lake Los Angeles Community Clinic","amenity":"clinic","addr:city":"Lake Los Angeles"}},
+{"lat":34.913,"lon":-117.94838,"t":{"name":"Edwards Air Force Base Clinic","amenity":"clinic","addr:street":"Nightingale Road","addr:housenumber":"30","addr:postcode":"93524","addr:city":"Edwards Air Force Base","phone":"+1 661 277 7118","website":"https://www.airforcemedicine.af.mil/MTF/Edwards/","opening_hours":"Mo-Fr 07:00-16:00"}},
+{"lat":34.92415,"lon":-117.89814,"t":{"name":"412th Medical Group","amenity":"clinic","addr:street":"Nightingale Road","addr:housenumber":"30","addr:postcode":"93524-1730","addr:city":"Edwards AFB","phone":"+1 661 277 7118","website":"https://edwards.tricare.mil"}}
+]}

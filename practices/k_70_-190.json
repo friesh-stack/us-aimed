@@ -1,0 +1,13 @@
+{"p":[
+{"lat":35.02156,"lon":-94.65907,"t":{"name":"Ruben White Health Center","amenity":"clinic"}},
+{"lat":35.40334,"lon":-94.58865,"t":{"name":"Family Medical Clinic","amenity":"clinic","healthcare:speciality":"general","addr:street":"East Shawntel Smith Boulevard","addr:housenumber":"710","addr:postcode":"74948","addr:city":"Muldrow","phone":"+1-918-427-3294"}},
+{"lat":35.4056,"lon":-94.50032,"t":{"name":"Roland Medical Weight Loss","amenity":"clinic","addr:street":"Woodland Hills Boulevard","addr:housenumber":"100","addr:postcode":"74954","addr:city":"Roland","phone":"+1 918 503 6464","website":"https://rolandmedicalweightloss.com"}},
+{"lat":35.40569,"lon":-94.54958,"t":{"name":"Sparkman Animal Clinic","amenity":"veterinary","addr:street":"East Shawntel Smith Boulevard","addr:housenumber":"2905","phone":"+1-918-427-7606","website":"https://sparkmananimalclinic.com"}},
+{"lat":35.40642,"lon":-94.51156,"t":{"name":"Bodywise Weight Loss Clinic","amenity":"clinic"}},
+{"lat":35.46015,"lon":-94.77712,"t":{"name":"Mercy Clinic","amenity":"clinic","addr:street":"East Choctaw Avenue","addr:housenumber":"1015","addr:postcode":"74955","opening_hours":"Mo-Fr 08:00-17:00"}},
+{"lat":35.46034,"lon":-94.79698,"t":{"name":"Dobb’s Eye Clinic","amenity":"clinic","addr:street":"West Cherokee Avenue","addr:city":"Sallisaw"}},
+{"lat":35.46057,"lon":-94.78432,"t":{"name":"Sallisaw Dental Clinic","amenity":"clinic"}},
+{"lat":35.46058,"lon":-94.78462,"t":{"name":"Sallisaw Chiropractic Clinic","amenity":"clinic"}},
+{"lat":35.46471,"lon":-94.7835,"t":{"name":"Professional Home Health","amenity":"clinic","addr:street":"East Redwood Avenue","addr:housenumber":"507","addr:postcode":"74955","phone":"+1 800-362-4992","website":"https://www.mayshomecare.com/"}},
+{"lat":35.47022,"lon":-94.78277,"t":{"name":"CREOKS Behavioral Health Services - Sallisaw Clinic","amenity":"clinic","healthcare:speciality":"psychiatry","addr:street":"North Wheeler Street","addr:housenumber":"1108","addr:postcode":"74955","addr:city":"Sallisaw","phone":"+1 918-775-5513","website":"https://creoks.org/locations/"}}
+]}

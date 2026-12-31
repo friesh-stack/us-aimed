@@ -1,0 +1,12 @@
+{"p":[
+{"lat":38.67444,"lon":-86.91367,"t":{"name":"Family Dental Care","amenity":"dentist","addr:street":"West Broadway Street","addr:housenumber":"101","addr:postcode":"47553","addr:city":"Loogootee"}},
+{"lat":38.67621,"lon":-86.91193,"t":{"name":"Kizior Orthodontics","amenity":"dentist","healthcare:speciality":"orthodontics","addr:street":"East Broadway Street","addr:housenumber":"201","addr:postcode":"47553","addr:city":"Loogootee"}},
+{"lat":38.8083,"lon":-86.51681,"t":{"name":"Southern Indiana Radiology","amenity":"doctors"}},
+{"lat":38.83314,"lon":-86.50008,"t":{"name":"Animal Care Clinic","amenity":"veterinary","addr:street":"Mitchell Road","addr:housenumber":"4213","addr:postcode":"47421","addr:city":"Bedford","phone":"+1-812-279-1516","website":"https://animalcareclinic.vet/","opening_hours":"Mo-Fr 08:00-17:00; Sa-Su off"}},
+{"lat":38.84245,"lon":-86.51019,"t":{"name":"Heart & Vascular Clinic","amenity":"doctors","healthcare:speciality":"cardiology","addr:street":"Shawnee Drive","addr:housenumber":"3251","addr:postcode":"47421","addr:city":"Bedford","phone":"+1-812-277-9692"}},
+{"lat":38.84452,"lon":-86.51007,"t":{"name":"Bedford Dental Care","amenity":"dentist","addr:street":"Evergreen Drive","addr:housenumber":"2906","addr:postcode":"47421","addr:city":"Bedford","phone":"+1-812-612-3136","website":"https://bedforddentalcare.net/","opening_hours":"Mo 08:15-17:00; Tu 09:00-17:00; We-Th 08:15-17:00"}},
+{"lat":38.85999,"lon":-86.5079,"t":{"name":"South Central Oral Surgery","amenity":"dentist","addr:street":"Smile Lane","addr:housenumber":"2614","addr:postcode":"47421","addr:city":"Bedford","phone":"+1-812-278-8511","website":"https://southcentraloralsurgery.com/"}},
+{"lat":38.86001,"lon":-86.50755,"t":{"name":"Curtis Orthodontics","amenity":"dentist","healthcare:speciality":"orthodontics","addr:street":"Smile Lane","addr:housenumber":"2610","addr:postcode":"47421","addr:city":"Bedford","phone":"+1-812-279-9473","website":"https://www.bedfordbraces.com/","opening_hours":"Mo-Th 09:00-17:00; Fr-Su off"}},
+{"lat":38.86076,"lon":-86.50506,"t":{"name":"Fast Pace Health Urgent Care","amenity":"clinic","addr:street":"16th Street","addr:housenumber":"2418","addr:postcode":"47421","addr:city":"Bedford","website":"https://fastpacehealth.com/location/bedford-urgent-care/"}},
+{"lat":38.86208,"lon":-86.51178,"t":{"name":"Bloom Dental","amenity":"dentist","addr:street":"Dental Drive","addr:housenumber":"1504","addr:postcode":"47421","addr:city":"Bedford","opening_hours":"Mo-Th 08:00-17:00; Fr-Su off"}}
+]}

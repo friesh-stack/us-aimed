@@ -1,0 +1,15 @@
+{"p":[
+{"lat":41.11384,"lon":-78.77521,"t":{"name":"Dr. Tomas Petraitis, DMD","amenity":"dentist"}},
+{"lat":41.11588,"lon":-78.73143,"t":{"name":"Animal Hospital of DuBois","amenity":"veterinary","phone":"+1 814-375-9206","website":"https://animalhospitalofdubois.com/"}},
+{"lat":41.11924,"lon":-78.76314,"t":{"name":"Free Medical Clinic of DuBois","amenity":"clinic"}},
+{"lat":41.11982,"lon":-78.76009,"t":{"name":"Growing Joy Imaging | 3D/4D Ultrasound Facility","amenity":"doctors","healthcare:speciality":"radiology"}},
+{"lat":41.12374,"lon":-78.75208,"t":{"name":"Dr. Brandon Roscoe","amenity":"doctors"}},
+{"lat":41.12438,"lon":-78.73677,"t":{"name":"Aspen Dental","amenity":"dentist"}},
+{"lat":41.12521,"lon":-78.74315,"t":{"name":"WellNow Urgent Care","amenity":"clinic","addr:street":"East DuBois Avenue","addr:housenumber":"655","addr:postcode":"15801","addr:city":"Du Bois","phone":"+18149133097","website":"https://www.wellnow.com/urgent-care-centers/pennsylvania/dubois/655-e-dubois-ave-15801/"}},
+{"lat":41.12807,"lon":-78.74099,"t":{"name":"Allegheny Orthotics & Prosthetics","amenity":"doctors","addr:street":"McCracken Run Road","addr:housenumber":"130","addr:postcode":"15801","addr:city":"Du Bois","phone":"+18143718225","website":"https://www.alleghenyoandp.com/"}},
+{"lat":41.12939,"lon":-78.74077,"t":{"name":"Central Pennsylvania Endodontics, LLC","amenity":"dentist","phone":"+18143754401","website":"https://www.centralpaendo.com/"}},
+{"lat":41.24711,"lon":-78.78981,"t":{"name":"J. E. Devlin, MD","amenity":"doctors","healthcare:speciality":"general"}},
+{"lat":41.24713,"lon":-78.78979,"t":{"name":"J. E. Devlin MD","amenity":"doctors","healthcare:speciality":"general"}},
+{"lat":41.43461,"lon":-78.74417,"t":{"name":"Keystone Rural Health Consortia - Ridgway Medical Center","amenity":"doctors","healthcare:speciality":"general;chiropractic;paediatrics","addr:street":"Ridgmont Dr","addr:housenumber":"49","addr:postcode":"15853","addr:city":"Ridgway"}},
+{"lat":41.49801,"lon":-78.6853,"t":{"name":"Johnsonburg Health Center","amenity":"clinic","addr:street":"Clarion Road","addr:housenumber":"81","addr:postcode":"15845","addr:city":"Johnsonburg","phone":"+1 814-389-4411","website":"https://www.kanecommunityhospital.com/"}}
+]}

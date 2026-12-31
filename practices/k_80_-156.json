@@ -1,0 +1,6 @@
+{"p":[
+{"lat":40.04592,"lon":-77.52963,"t":{"name":"Central Valley Veterinary Hospital","amenity":"veterinary","phone":"+1 717 530 1060","opening_hours":"Mo-Sa 08:00-18:00"}},
+{"lat":40.049,"lon":-77.50363,"t":{"name":"Allegany Optical","amenity":"doctors","healthcare:speciality":"ophthalmology"}},
+{"lat":40.38154,"lon":-77.88003,"t":{"name":"Mount Union Area Medical Center","amenity":"doctors"}},
+{"lat":40.40079,"lon":-77.93398,"t":{"name":"VA Outpatient Clinic","amenity":"clinic","addr:street":"William Penn Highway","addr:housenumber":"13903","addr:postcode":"17052","addr:city":"Mapleton","phone":"+1 814-542-2800"}}
+]}

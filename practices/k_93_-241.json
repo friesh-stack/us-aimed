@@ -1,0 +1,10 @@
+{"p":[
+{"lat":46.56699,"lon":-120.48454,"t":{"name":"Aspen Dental","amenity":"dentist"}},
+{"lat":46.57722,"lon":-120.48901,"t":{"name":"Behavioral Health Services","amenity":"clinic","addr:street":"East Mead Avenue","addr:housenumber":"918","addr:postcode":"98903","addr:city":"Yakima","contact:website":"https://www.yvfwc.com/locations/behavioral-health-services-mead-avenue/"}},
+{"lat":46.58386,"lon":-120.48616,"t":{"name":"Yakima Valley Farm Workers Clinic","amenity":"clinic"}},
+{"lat":46.58427,"lon":-120.49394,"t":{"name":"Yakima Medical-Dental Clinic","amenity":"clinic","addr:street":"East Nob Hill Boulevard","addr:housenumber":"602","addr:postcode":"98901","addr:city":"Yakima","contact:website":"https://www.yvfwc.com/locations/yakima-medical-dental-clinic/"}},
+{"lat":46.58692,"lon":-120.49865,"t":{"name":"Oasis Healogy Clinic","amenity":"clinic","addr:street":"South 1st Street","addr:housenumber":"1220","addr:postcode":"98901","addr:city":"Yakima","phone":"+1-509-870-3673","website":"https://oasishealogyclinic.com","opening_hours":"We-Sa 08:00-17:00"}},
+{"lat":46.58951,"lon":-120.47855,"t":{"name":"YV-Tech Dental","amenity":"dentist","addr:street":"South 18th Avenue","addr:housenumber":"1120","addr:postcode":"98901","addr:city":"Yakima","contact:website":"https://www.yvfwc.com/locations/yv-tech-dental/"}},
+{"lat":46.60561,"lon":-120.44885,"t":{"name":"Terrace Heights Dental Center","amenity":"dentist","contact:phone":"+1-509-248-4957","contact:website":"http://lylebonny.com/"}},
+{"lat":46.60742,"lon":-120.48933,"t":{"name":"Affordable Dentures and Implants","amenity":"dentist"}}
+]}

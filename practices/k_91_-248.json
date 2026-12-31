@@ -1,0 +1,11 @@
+{"p":[
+{"lat":45.68617,"lon":-123.88484,"t":{"name":"The Rinehart Clinic","amenity":"doctors","addr:street":"Rowe Street","addr:housenumber":"230","addr:postcode":"97147","addr:city":"Wheeler","phone":"+1 503 368 5182","website":"https://www.rinehartclinic.org/"}},
+{"lat":45.71838,"lon":-123.93909,"t":{"name":"Oregon Coast Chiropractic","amenity":"doctors"}},
+{"lat":45.71929,"lon":-123.92156,"t":{"name":"Adventist Health","amenity":"clinic"}},
+{"lat":45.89776,"lon":-123.96148,"t":{"name":"Providence Cannon Beach Clinic","amenity":"clinic","addr:street":"North Larch Street","addr:housenumber":"171","addr:postcode":"97138","addr:city":"Cannon Beach","phone":"+1 503 7177400"}},
+{"lat":45.89777,"lon":-123.9616,"t":{"name":"Providence Medical Group - Cannon Beach","amenity":"clinic","addr:street":"North Larch Street","addr:housenumber":"171","addr:postcode":"97138","addr:city":"Cannon Beach"}},
+{"lat":45.89813,"lon":-123.96169,"t":{"name":"Patrick Chapman","amenity":"doctors"}},
+{"lat":45.89818,"lon":-123.96164,"t":{"name":"Dr. Shade","amenity":"doctors"}},
+{"lat":45.97829,"lon":-123.92652,"t":{"name":"Coda","amenity":"clinic","addr:street":"South Roosevelt Drive","addr:housenumber":"2367","addr:city":"Seaside"}},
+{"lat":45.99289,"lon":-123.92004,"t":{"name":"Clatsop Behavioral Healthcare","amenity":"doctors"}}
+]}

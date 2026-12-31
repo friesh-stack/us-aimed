@@ -1,0 +1,23 @@
+{"p":[
+{"lat":36.11476,"lon":-80.65266,"t":{"name":"Harmony Heights Animal Hospital","amenity":"veterinary","addr:street":"Pollywood Lane","addr:housenumber":"220","addr:postcode":"27055","addr:city":"Yadkinville","phone":"+13366798818"}},
+{"lat":36.12601,"lon":-80.65502,"t":{"name":"Teresa C. Diggs, FNP","amenity":"clinic","addr:street":"East Lee Avenue","addr:housenumber":"305","addr:postcode":"27055","addr:city":"Yadkinville","phone":"+13366792661"}},
+{"lat":36.12612,"lon":-80.65391,"t":{"name":"Willowbrook Rehabilitation and Care Center","amenity":"doctors","addr:street":"East Lee Avenue","addr:housenumber":"333","addr:postcode":"27055","addr:city":"Yadkinville","phone":"+13366798028"}},
+{"lat":36.22552,"lon":-80.8439,"t":{"name":"Jonesville Family Medical Center","amenity":"doctors"}},
+{"lat":36.26486,"lon":-80.83828,"t":{"name":"Hugh Chatham OB/GYN","amenity":"doctors","healthcare:speciality":"gynaecology"}},
+{"lat":36.26618,"lon":-80.84113,"t":{"name":"Hugh Chatham General Surgery","amenity":"doctors","healthcare:speciality":"surgery"}},
+{"lat":36.26621,"lon":-80.8404,"t":{"name":"Hugh Chatham Dermatology","amenity":"doctors","healthcare:speciality":"dermatology"}},
+{"lat":36.26784,"lon":-80.8432,"t":{"name":"Animal Ark of Elkin","amenity":"veterinary"}},
+{"lat":36.26798,"lon":-80.84336,"t":{"name":"Animal Ark of Elkin","amenity":"veterinary"}},
+{"lat":36.26905,"lon":-80.84134,"t":{"name":"ManiDental Family Practice","amenity":"dentist","healthcare:speciality":"dental_oral_maxillo_facial_surgery","addr:street":"Claremont Center Drive","addr:housenumber":"835","addr:postcode":"28621","addr:city":"Elkin","phone":"+1-336-835-3337","website":"https://www.manidental.com/","opening_hours":"Mo-Fr 07:30-15:30"}},
+{"lat":36.27233,"lon":-80.85257,"t":{"name":"Radford Family Dentistry","amenity":"dentist","healthcare:speciality":"general","addr:street":"North Bridge Street","addr:housenumber":"1550","addr:postcode":"28621","addr:city":"Elkin","contact:phone":"+1 336 258-2745","opening_hours":"Mo-Fr 08:30-17:00; Sa-Su off"}},
+{"lat":36.2726,"lon":-80.84203,"t":{"name":"Stephen Eric Erlandson","amenity":"doctors","healthcare:speciality":"general","addr:street":"Johnson Ridge Road","addr:housenumber":"948","addr:postcode":"28621","addr:city":"Elkin"}},
+{"lat":36.27574,"lon":-80.84394,"t":{"name":"Northern Management Pain Clinic","amenity":"clinic","addr:street":"Dutch Court","addr:housenumber":"110","addr:postcode":"28621","addr:city":"Elkin","phone":"+13368355330"}},
+{"lat":36.34797,"lon":-80.59363,"t":{"name":"Surry Spay/Neuter Clinic","amenity":"veterinary","addr:street":"Paw Print Trail","addr:housenumber":"134","addr:postcode":"27007","addr:city":"Ararat","phone":"+1-336-374-2262"}},
+{"lat":36.39549,"lon":-80.72558,"t":{"name":"Marjorie J. True, FNP","amenity":"clinic","addr:street":"North Comer Street","addr:housenumber":"111","addr:postcode":"27017","addr:city":"Dobson","phone":"+13363868270"}},
+{"lat":36.3981,"lon":-80.72243,"t":{"name":"Dobson Veterinary Hospital","amenity":"veterinary","addr:street":"North White Street","addr:housenumber":"304","addr:postcode":"27017","addr:city":"Dobson","phone":"+13363568282"}},
+{"lat":36.44166,"lon":-80.55251,"t":{"name":"Holly Springs Family Practice","amenity":"clinic","addr:street":"Ararat Longhill Road","addr:housenumber":"104","addr:postcode":"27041","addr:city":"Pilot Mountain","phone":"+13367867966"}},
+{"lat":36.4779,"lon":-80.84715,"t":{"name":"Raven Knob Health Lodge","amenity":"doctors","addr:street":"Health Lodge Trail","addr:housenumber":"134","addr:postcode":"27030","addr:city":"Mount Airy","opening_hours":"Jun-Aug: Mo-Fr 12:00+"}},
+{"lat":36.48179,"lon":-80.61334,"t":{"name":"Surry Animal Hospital","amenity":"veterinary","addr:street":"Reeves Drive","addr:housenumber":"926","addr:postcode":"27030","addr:city":"Mount Airy","phone":"+13367899054","website":"https://www.surryanimalhospital.com/"}},
+{"lat":36.48655,"lon":-80.74239,"t":{"name":"Surry Rural Urgent Care","amenity":"clinic","addr:street":"Scenic Outlet Lane","addr:housenumber":"113","addr:postcode":"27030","addr:city":"Mount Airy","phone":"+1-336-352-9110","website":"https://surryruralhealthcenter.com/"}},
+{"lat":36.49872,"lon":-80.62143,"t":{"name":"The Legacy Center","amenity":"clinic"}}
+]}

@@ -1,0 +1,4 @@
+{"p":[
+{"lat":46.30153,"lon":-98.95341,"t":{"name":"Four County Veterinary Clinic","amenity":"veterinary","addr:street":"State Highway 56","addr:housenumber":"102","addr:postcode":"58456","addr:city":"Kulm","phone":"+1 701-647-2646","opening_hours":"\"on call\""}},
+{"lat":46.3021,"lon":-98.94707,"t":{"name":"Kulm Community Clinic","amenity":"clinic","addr:street":"1st Avenue Southeast","addr:housenumber":"4","addr:postcode":"58456","addr:city":"Kulm","phone":"+1 701-647-2345","opening_hours":"Mo, Tu, Th 09:00-16:00, Fr 09:00-15:00"}}
+]}

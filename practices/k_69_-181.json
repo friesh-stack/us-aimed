@@ -1,0 +1,5 @@
+{"p":[
+{"lat":34.69651,"lon":-90.37697,"t":{"name":"Tunica Medical Clinic","amenity":"clinic","phone":"+1 662 357 0012","website":"https://www.tunicahealth.com/"}},
+{"lat":34.81641,"lon":-90.30336,"t":{"name":"Tunica Resorts Medical Clinic","amenity":"clinic","addr:street":"US 61","addr:housenumber":"11273","addr:postcode":"38664","addr:city":"Tunica Resorts"}},
+{"lat":34.93417,"lon":-90.01034,"t":{"name":"Oxford Outpatient Treatment Center Southaven","amenity":"clinic","healthcare:speciality":"outpatient_addiction_treatment","addr:street":"Church Road West","addr:housenumber":"1150","addr:postcode":"38671","addr:city":"Southaven","phone":"+1-662-638-0015","website":"https://oxfordtreatment.com/mississippi-outpatient-rehab/southaven/","opening_hours":"Mo-Fr 08:00-17:00"}}
+]}

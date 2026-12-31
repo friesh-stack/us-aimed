@@ -1,0 +1,8 @@
+{"p":[
+{"lat":41.32055,"lon":-88.83607,"t":{"name":"OSF Medical Group - Ottawa South","amenity":"clinic","addr:street":"1st Avenue","addr:housenumber":"1640","addr:postcode":"61350","addr:city":"Ottawa","phone":"+1 815 431 9208","website":"https://www.osfhealthcare.org/practices/37/1227/osf-medical-group-ottawa-south","opening_hours":"Mo-Fr 08:00-17:00"}},
+{"lat":41.32058,"lon":-88.83609,"t":{"name":"OSF Urgent Care","amenity":"clinic"}},
+{"lat":41.34622,"lon":-88.84185,"t":{"name":"Planned Parenthood","amenity":"clinic"}},
+{"lat":41.34841,"lon":-88.8446,"t":{"name":"Ottawa Veterinary Hospital","amenity":"veterinary","addr:street":"Clinton Street","addr:housenumber":"817","addr:postcode":"61350","addr:city":"Ottawa"}},
+{"lat":41.35781,"lon":-88.82436,"t":{"name":"OSF Saint Elizabeth Medical Center","amenity":"clinic"}},
+{"lat":41.37247,"lon":-88.83669,"t":{"name":"OSF Urgo Care","amenity":"clinic"}}
+]}

@@ -1,0 +1,12 @@
+{"p":[
+{"lat":45.5481,"lon":-90.28778,"t":{"name":"Aspirus Prentice Clinic","amenity":"clinic","addr:street":"Railroad Avenue","addr:housenumber":"1511","addr:postcode":"54556","addr:city":"Prentice"}},
+{"lat":45.54827,"lon":-90.28821,"t":{"name":"Aspirus Therapy - Prentice","amenity":"clinic","addr:street":"Bridge Street","addr:housenumber":"619","addr:postcode":"54556","addr:city":"Prentice"}},
+{"lat":45.67396,"lon":-90.39047,"t":{"name":"North Country Veterinary Clinic","amenity":"veterinary"}},
+{"lat":45.68136,"lon":-90.38812,"t":{"name":"Aspirus Phillips Clinic","amenity":"clinic","addr:street":"Peterson Drive","addr:housenumber":"625","addr:postcode":"54555","addr:city":"Phillips"}},
+{"lat":45.7046,"lon":-90.41699,"t":{"name":"Marshfield Clinic Phillps Center","amenity":"clinic","addr:street":"Trinity Drive","addr:housenumber":"104","addr:postcode":"54555","addr:city":"Phillips"}},
+{"lat":45.90378,"lon":-90.43554,"t":{"name":"North Country Veternary Clinic","amenity":"veterinary"}},
+{"lat":45.93011,"lon":-90.44188,"t":{"name":"Marshfield Clinic Park Falls Center","amenity":"clinic","addr:street":"Sherry Avenue","addr:housenumber":"50","addr:postcode":"54552","addr:city":"Park Falls","phone":"+1 715 762 7311","website":"https://www.marshfieldclinic.org/locations/park-falls-marshfield-medical-center-medical-offices","opening_hours":"Mo-Fr 08:00-17:00"}},
+{"lat":45.93083,"lon":-90.44288,"t":{"name":"Marshfield Clinic Park Falls Dental Center","amenity":"dentist","addr:street":"Sherry Avenue","addr:housenumber":"75","addr:postcode":"54552","addr:city":"Park Falls"}},
+{"lat":45.93533,"lon":-90.44861,"t":{"name":"NorthLakes Community Clinic","amenity":"clinic","addr:street":"2nd Avenue North","addr:housenumber":"110","addr:postcode":"54552","addr:city":"Park Falls"}},
+{"lat":45.93704,"lon":-90.45211,"t":{"name":"Liesen Pinzl Kessinger Dental","amenity":"dentist"}}
+]}

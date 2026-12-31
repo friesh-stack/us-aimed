@@ -1,0 +1,5 @@
+{"p":[
+{"lat":32.60567,"lon":-88.18408,"t":{"name":"Rush Medical Group, Livingston","amenity":"doctors","addr:street":"North Washington Street","addr:housenumber":"1221","addr:postcode":"35470","addr:city":"Livingston","phone":"+1 205 652 9575","website":"http://www.rushhealthsystems.org/rfh/index.cfm/clinics/clinic-details/?pass=3&id=39","opening_hours":"Mo-Th 08:00-17:00; Fr 08:00-12:00"}},
+{"lat":32.60816,"lon":-88.18277,"t":{"name":"Aveanna Home Health","amenity":"doctors"}},
+{"lat":32.61213,"lon":-88.18151,"t":{"name":"Livingston Animal Care","amenity":"veterinary"}}
+]}

@@ -1,0 +1,9 @@
+{"p":[
+{"lat":33.45413,"lon":-88.81489,"t":{"name":"Animal Medical Center","amenity":"veterinary","addr:street":"MS 12","addr:housenumber":"113","addr:postcode":"39759","addr:city":"Starkville","phone":"+16623232547"}},
+{"lat":33.45417,"lon":-88.8062,"t":{"name":"Express Care","amenity":"clinic"}},
+{"lat":33.45806,"lon":-88.80469,"t":{"name":"Baptist Urgent Care","amenity":"clinic","addr:street":"Russell Street","addr:housenumber":"500","addr:postcode":"39759","addr:city":"Starkville","phone":"+1 662 324 2244","website":"https://www.urgentteam.com/locations/baptist-urgent-care-starkville-ms/","opening_hours":"Mo-Fr 08:00-20:00, Sa 08:00-17:00, Su 13:00-17:00"}},
+{"lat":33.46128,"lon":-88.84724,"t":{"name":"North Mississippi Medical Center","amenity":"clinic"}},
+{"lat":33.46415,"lon":-88.80907,"t":{"name":"Health Centered Dentistry","amenity":"dentist","addr:street":"University Drive","addr:housenumber":"407","addr:postcode":"39759","addr:city":"Starkville"}},
+{"lat":33.47767,"lon":-88.74654,"t":{"name":"Village Animal Hospital","amenity":"veterinary","addr:street":"Old Highway 82 East","addr:housenumber":"13473","addr:postcode":"39759","phone":"+16623240404","website":"https://www.v-a-h.com/","opening_hours":"Mo-Fr 07:45-17:00"}},
+{"lat":33.48067,"lon":-88.79423,"t":{"name":"Otolaryngology Associates, Ltd.","amenity":"clinic","healthcare:speciality":"otolaryngology","addr:street":"MS 12","addr:housenumber":"976","addr:postcode":"39759","addr:city":"Starkville"}}
+]}

@@ -1,0 +1,4 @@
+{"p":[
+{"lat":36.71187,"lon":-106.56225,"t":{"name":"La Clinica Del Pueblo De Rio Arriba","amenity":"clinic","healthcare:speciality":"general","addr:street":"County Road 0324","addr:housenumber":"14","addr:postcode":"87575","addr:city":"Tierra Amarilla","phone":"+1-575-588-7252","website":"https://www.laclinicanm.com/","opening_hours":"Mo-Th 08:00-18:00; Fr 08:00-17:00"}},
+{"lat":36.90895,"lon":-106.57996,"t":{"name":"Chama Dunham Memorial Clinic","amenity":"clinic","healthcare:speciality":"general","addr:street":"Pine Avenue","addr:housenumber":"211","addr:postcode":"87520","addr:city":"Chama","phone":"+1-575-756-2143","website":"https://www.laclinicanm.com/"}}
+]}

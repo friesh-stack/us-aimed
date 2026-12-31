@@ -1,0 +1,22 @@
+{"p":[
+{"lat":35.56344,"lon":-90.7179,"t":{"name":"Poinsette County Health Department","amenity":"clinic"}},
+{"lat":35.80727,"lon":-90.71764,"t":{"name":"St. Bernards First Care","amenity":"clinic","healthcare:speciality":"urgent","addr:street":"West Parker Road","addr:housenumber":"1001","addr:postcode":"72401","addr:city":"Jonesboro","website":"https://www.stbernards.info/locations/profile/first-care-parker-road/"}},
+{"lat":35.80921,"lon":-90.66426,"t":{"name":"Apache Drive Children's Clinic","amenity":"clinic","addr:street":"Methodist Drive","addr:housenumber":"3203","addr:postcode":"72401","addr:city":"Jonesboro"}},
+{"lat":35.80997,"lon":-90.69171,"t":{"name":"NEA Baptist - Enterprise Drive","amenity":"clinic","addr:street":"Enterprise Drive","addr:housenumber":"909","addr:postcode":"72401","addr:city":"Jonesboro"}},
+{"lat":35.81014,"lon":-90.68756,"t":{"name":"Shane Smith DDS","amenity":"dentist","healthcare:speciality":"general","addr:street":"Browns Lane","addr:housenumber":"2919","addr:postcode":"72401","addr:city":"Jonesboro","phone":"+1 870-932-2644","website":"https://www.shanesmithdds.com/","opening_hours":"Mo-Th 08:00-17:00"}},
+{"lat":35.81368,"lon":-90.68638,"t":{"name":"Southard Family Dentistry","amenity":"dentist","healthcare:speciality":"preventive_dentistry;cosmetic_dentistry","addr:street":"Browns Lane","addr:housenumber":"2600","addr:postcode":"72401","addr:city":"Jonesboro","phone":"+1 870-932-7000","website":"https://southardsmiles.com/","opening_hours":"Mo-Th 08:00-17:00"}},
+{"lat":35.8163,"lon":-90.72951,"t":{"name":"Woodsprings Animal Clinic","amenity":"veterinary","addr:street":"Alexander Drive","addr:housenumber":"2408","addr:postcode":"72401","addr:city":"Jonesboro"}},
+{"lat":35.82294,"lon":-90.74133,"t":{"name":"NEA Baptist Urgent Care","amenity":"clinic","addr:street":"West Parker Road","addr:postcode":"72404","addr:city":"Jonesboro"}},
+{"lat":35.82881,"lon":-90.67289,"t":{"name":"Allied Animal ER","amenity":"veterinary","website":"https://www.alliedanimaler.com/"}},
+{"lat":35.83625,"lon":-90.6924,"t":{"name":"Outpatient Surgery Center of Jonesboro","amenity":"clinic","addr:street":"East Matthews Avenue","addr:housenumber":"1100","addr:postcode":"72401","addr:city":"Jonesboro","phone":"+1 870 935 8500","website":"https://oscj.us/"}},
+{"lat":35.83773,"lon":-90.68961,"t":{"name":"St. Bernards Sports Medicine at Health & Wellness","amenity":"clinic"}},
+{"lat":35.83866,"lon":-90.70976,"t":{"name":"Daniel Gilchrist, PHD","amenity":"doctors","healthcare:speciality":"psychiatry","addr:street":"West Washington Avenue","addr:housenumber":"522","addr:postcode":"72401","addr:city":"Jonesboro"}},
+{"lat":35.83895,"lon":-90.70244,"t":{"name":"Family Allergy & Asthma","amenity":"doctors","healthcare:speciality":"allergology"}},
+{"lat":35.84691,"lon":-90.6661,"t":{"name":"FastCare - Urgent Care","amenity":"clinic","addr:street":"Red Wolf Boulevard","addr:housenumber":"333","addr:postcode":"72401","addr:city":"Jonesboro","website":"https://www.stbernards.info/specialties-services/fast-care","opening_hours":"Mo-Fr 07:00-21:00; Sa 09:00-21:00; Su 12:00-21:00"}},
+{"lat":35.84706,"lon":-90.66617,"t":{"name":"NYITCOM at A-State Medical Clinic","amenity":"clinic","addr:street":"Red Wolf Boulevard","addr:housenumber":"333B","addr:postcode":"72401","addr:city":"Jonesboro","phone":"+1 870 972 2054","website":"https://www.astate.edu/a/student-health-center/","opening_hours":"Mo-Fr 08:00-17:00"}},
+{"lat":35.85588,"lon":-90.65846,"t":{"name":"Hilltop Family Denistry","amenity":"dentist"}},
+{"lat":35.85613,"lon":-90.65803,"t":{"name":"Hilltop Veterinary Hospital","amenity":"veterinary"}},
+{"lat":35.86642,"lon":-90.63789,"t":{"name":"NEA Baptist Clinic","amenity":"clinic","addr:street":"East Johnson Avenue","addr:housenumber":"4802","addr:postcode":"72401","addr:city":"Jonesboro","phone":"+1 870-936-8000","website":"https://neabaptistclinic.com/"}},
+{"lat":35.91116,"lon":-90.58735,"t":{"name":"NEA Baptist Clinic","amenity":"clinic","addr:street":"US 49;AR 1","addr:housenumber":"8170","addr:postcode":"72417","addr:city":"Brookland"}},
+{"lat":35.9155,"lon":-90.58924,"t":{"name":"Brookland Dental","amenity":"dentist","addr:street":"US 49;AR 1","addr:housenumber":"8377","addr:postcode":"72417","addr:city":"Brookland"}}
+]}

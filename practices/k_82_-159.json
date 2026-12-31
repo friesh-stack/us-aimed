@@ -1,0 +1,11 @@
+{"p":[
+{"lat":41.15419,"lon":-79.10021,"t":{"name":"Brookville Veterinary Hospital","amenity":"veterinary","addr:street":"Allegheny Boulevard","addr:housenumber":"103","addr:postcode":"15825","addr:city":"Brookville"}},
+{"lat":41.16007,"lon":-79.07814,"t":{"name":"Brookville Family Dentist","amenity":"dentist"}},
+{"lat":41.16043,"lon":-79.08075,"t":{"name":"Arcadia Home Care & Staffing","amenity":"doctors","healthcare:speciality":"general"}},
+{"lat":41.16331,"lon":-79.04847,"t":{"name":"Brookville Rural Health Center","amenity":"clinic"}},
+{"lat":41.17503,"lon":-79.09769,"t":{"name":"North Fork Veterinary","amenity":"veterinary","addr:street":"Allegheny Boulevard","addr:housenumber":"252","addr:postcode":"15825","addr:city":"Brookville","phone":"+1-814-715-7498","website":"https://northforkveterinary.com/","opening_hours":"Mo,We,Th,Fr 08:00-17:00; Tu 08:00-19:00"}},
+{"lat":41.17644,"lon":-79.09518,"t":{"name":"Johnson & Henninger Dental","amenity":"dentist"}},
+{"lat":41.21046,"lon":-79.37898,"t":{"name":"Center for Wellness","amenity":"doctors","phone":"+1 814 393 2121","website":"https://www.clarion.edu/student-life/health-fitness-and-wellness/health-care-services/","opening_hours":"Mo-Fr 08:30-11:45,12:45-16:45"}},
+{"lat":41.21584,"lon":-79.39139,"t":{"name":"Peace Dental Associates","amenity":"dentist","healthcare:speciality":"dentistry;general","addr:street":"South 2nd Avenue","addr:housenumber":"35","addr:postcode":"16214","addr:city":"Clarion","phone":"+1 814-226-8690","website":"https://peacedentalassoc.com/","opening_hours":"Mo-Th 08:00-17:00"}},
+{"lat":41.21625,"lon":-79.39084,"t":{"name":"Kendzior Orthodontics","amenity":"dentist"}}
+]}

@@ -1,0 +1,20 @@
+{"p":[
+{"lat":42.0123,"lon":-84.19022,"t":{"name":"Onsted Family Care","amenity":"doctors"}},
+{"lat":42.01241,"lon":-84.19023,"t":{"name":"Onsted Health Center","amenity":"clinic","addr:street":"North Main Street","addr:housenumber":"400","addr:postcode":"49265","addr:city":"Onsted"}},
+{"lat":42.09972,"lon":-84.24514,"t":{"name":"Family Dentistry","amenity":"dentist"}},
+{"lat":42.24714,"lon":-84.43889,"t":{"name":"Summit Heights Dental Care","amenity":"dentist","addr:street":"West Michigan Avenue","addr:housenumber":"2021","addr:postcode":"49202","addr:city":"Jackson","website":"https://www.smilejackson.com"}},
+{"lat":42.24791,"lon":-84.4338,"t":{"name":"IEP Urgent Care Jackson West","amenity":"clinic","addr:street":"West Michigan Avenue","addr:housenumber":"1602","addr:postcode":"49202","addr:city":"Jackson","phone":"+1 517 879-1166","website":"https://iepurgentcare.com"}},
+{"lat":42.24866,"lon":-84.39729,"t":{"name":"IEP Urgent Care","amenity":"clinic","addr:street":"East Michigan Avenue","addr:housenumber":"729","addr:postcode":"49201","phone":"+15175393018","website":"https://www.iepurgentcare.com/jackson","opening_hours":"Mo-Fr 08:00-20:00; Sa-Su 08:00-18:00"}},
+{"lat":42.25431,"lon":-84.41145,"t":{"name":"VCA Jackson Animal Hospital","amenity":"veterinary"}},
+{"lat":42.26501,"lon":-84.42304,"t":{"name":"WellNow Urgent Care | Jackson","amenity":"clinic","healthcare:speciality":"emergency","addr:street":"North West Avenue","addr:housenumber":"1325","addr:postcode":"49202","addr:city":"Jackson","phone":"+1 517-395-2246","website":"https://www.wellnow.com/urgent-care-centers/michigan/jackson/1325-north-west-avenue-49202","opening_hours":"08:00-20:00"}},
+{"lat":42.26989,"lon":-84.42756,"t":{"name":"Aspen Dental","amenity":"dentist"}},
+{"lat":42.27848,"lon":-84.42936,"t":{"name":"Clinton Trail Animal Hospital","amenity":"veterinary"}},
+{"lat":42.30839,"lon":-84.01681,"t":{"name":"Chelsea Family Practice and Specialty Services","amenity":"clinic","addr:street":"East Old US Highway 12","addr:housenumber":"14700","addr:city":"Chelsea","opening_hours":"Mo,Th 07:30-19:00; Tu,We,Fr 07:30-17:30; Sa 08:00-12:00"}},
+{"lat":42.30906,"lon":-84.01554,"t":{"name":"Chelsea Professional Office Building","amenity":"doctors","addr:street":"East Old US Hwy 12","addr:housenumber":"14650","addr:postcode":"48118","addr:city":"Chelsea"}},
+{"lat":42.3149,"lon":-84.0192,"t":{"name":"Chelsea Internal Medicine","amenity":"doctors"}},
+{"lat":42.32502,"lon":-84.0219,"t":{"name":"Lane Animal Hospital","amenity":"veterinary","website":"http://www.laneanimalhosp.com/"}},
+{"lat":42.43884,"lon":-84.17838,"t":{"name":"Family Medicine of Stockbridge","amenity":"doctors","addr:street":"S M-52","addr:housenumber":"4525","addr:postcode":"49285","addr:city":"Stockbridge"}},
+{"lat":42.44996,"lon":-84.43176,"t":{"name":"Leslie Dental Associates","amenity":"dentist"}},
+{"lat":42.45056,"lon":-84.43235,"t":{"name":"Leslie Veterinary Clinic","amenity":"veterinary","addr:street":"South Main Street","addr:housenumber":"130"}},
+{"lat":42.45175,"lon":-84.4423,"t":{"name":"Orthopedic Rehab Specialist","amenity":"clinic","healthcare:speciality":"orthopaedics"}}
+]}

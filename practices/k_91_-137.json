@@ -1,0 +1,4 @@
+{"p":[
+{"lat":45.99546,"lon":-68.44599,"t":{"name":"Katahdin Valley Health Center","amenity":"clinic","healthcare:speciality":"general;community;paediatrics","addr:street":"Houlton Street","addr:housenumber":"30","addr:postcode":"04765","addr:city":"Patten"}},
+{"lat":45.99646,"lon":-68.44567,"t":{"name":"Dr. Rose","amenity":"doctors","healthcare:speciality":"general","addr:street":"Founders Street","addr:housenumber":"17","addr:postcode":"04765","addr:city":"Patten"}}
+]}

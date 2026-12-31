@@ -1,0 +1,20 @@
+{"p":[
+{"lat":41.54487,"lon":-84.25793,"t":{"name":"Pondview Veterinary Clinic","amenity":"veterinary","addr:street":"SR 2","addr:housenumber":"20484","addr:postcode":"43502","addr:city":"Archbold","phone":"+1-419-445-0207","opening_hours":"Mo-Fr 08:00-17:00; Sa 08:00-12:00; Su closed"}},
+{"lat":41.54853,"lon":-84.14821,"t":{"name":"Urgent Care of Wauseon","amenity":"clinic","addr:street":"West Elm Street","addr:housenumber":"368","addr:postcode":"43567","addr:city":"Wauseon"}},
+{"lat":41.55413,"lon":-84.13396,"t":{"name":"Smiles of Ohio","amenity":"dentist","healthcare:speciality":"orthodontics","addr:street":"Parkview Street","addr:housenumber":"515","addr:postcode":"43567","addr:city":"Wauseon","phone":"+1-419-335-7047","website":"https://www.smilesofohio.com/"}},
+{"lat":41.56441,"lon":-84.13383,"t":{"name":"Maumee Valley Guidance Center","amenity":"clinic","addr:street":"North Shoop Avenue","addr:housenumber":"1190","addr:postcode":"43567","addr:city":"Wauseon"}},
+{"lat":41.71915,"lon":-84.216,"t":{"name":"Morenci Chiropractic Clinic","amenity":"doctors"}},
+{"lat":41.71935,"lon":-84.21791,"t":{"name":"Jeffrey A Robichaud DDS","amenity":"dentist"}},
+{"lat":41.71957,"lon":-84.21564,"t":{"name":"The Spot","amenity":"doctors"}},
+{"lat":41.71971,"lon":-84.2185,"t":{"name":"Morenci Medical Associates","amenity":"doctors"}},
+{"lat":41.72072,"lon":-84.21756,"t":{"name":"Thomas A Cable O D Inc.","amenity":"doctors"}},
+{"lat":41.72236,"lon":-84.19801,"t":{"name":"Morenci Vet","amenity":"veterinary"}},
+{"lat":41.72386,"lon":-84.22849,"t":{"name":"Charles Fay Health Center","amenity":"clinic","addr:street":"West Coomer Street","addr:housenumber":"811","addr:postcode":"49256","addr:city":"Morenci"}},
+{"lat":41.87443,"lon":-84.03305,"t":{"name":"Aspen Dental","amenity":"dentist","addr:street":"US 223","addr:housenumber":"1515","addr:postcode":"49221","addr:city":"Adrian","phone":"+1-517-264-2700","website":"https://www.aspendental.com/dentist/mi/adrian/1515-e-us-hwy-223-ste-g/","opening_hours":"Mo-We 08:00-17:00; Th 08:00-18:00; Fr 08:00-13:00; Sa 08:00-15:00"}},
+{"lat":41.88295,"lon":-84.04016,"t":{"name":"Lenawee County Health Department","amenity":"doctors","addr:street":"South Winter Street","addr:housenumber":"1040","addr:postcode":"49221","addr:city":"Adrian","phone":"+1 517 264 5226","website":"https://www.lenawee.mi.us/187/Health-Department"}},
+{"lat":41.88907,"lon":-84.04653,"t":{"name":"Lenawee county Humane society animal shelter","amenity":"veterinary","addr:street":"West Beecher Street","addr:housenumber":"705","addr:postcode":"49221","addr:city":"Adrian"}},
+{"lat":41.90507,"lon":-84.03296,"t":{"name":"Adrian Animal Clinic","amenity":"veterinary","addr:street":"North Main Street","addr:housenumber":"709","addr:postcode":"49221","addr:city":"Adrian"}},
+{"lat":41.90542,"lon":-84.03288,"t":{"name":"Adrian Urgent Care","amenity":"clinic","addr:street":"North Main Street","addr:housenumber":"715","addr:postcode":"49221","addr:city":"Adrian"}},
+{"lat":41.90544,"lon":-84.03288,"t":{"name":"Adrian Urgent Care","amenity":"clinic","addr:street":"North Main Street","addr:housenumber":"715","addr:postcode":"49221","addr:city":"Adrian"}},
+{"lat":41.99443,"lon":-84.18883,"t":{"name":"David J Craite","amenity":"dentist","addr:street":"Onsted Highway","addr:housenumber":"7555","addr:postcode":"49265","addr:city":"Onsted","phone":"+1-517-467-2111","opening_hours":"Mo,We 09:00-17:00; Tu,Th 09:00-21:00; Fr 09:00-12:00; Sa-Su off"}}
+]}

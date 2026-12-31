@@ -1,0 +1,7 @@
+{"p":[
+{"lat":34.88622,"lon":-79.70187,"t":{"name":"VA Hamlet Clinic","amenity":"clinic","addr:street":"Jefferson Street","addr:housenumber":"100","addr:postcode":"28345","addr:city":"Hamlet"}},
+{"lat":34.89942,"lon":-79.70674,"t":{"name":"Oral Surgeon","amenity":"doctors"}},
+{"lat":34.92117,"lon":-79.74974,"t":{"name":"FastMed","amenity":"clinic"}},
+{"lat":34.92132,"lon":-79.74801,"t":{"name":"Aspen Dental","amenity":"dentist"}},
+{"lat":34.93018,"lon":-79.74804,"t":{"name":"Carolian Family Medicine","amenity":"doctors","addr:street":"Physicians Park Circle","addr:housenumber":"104","addr:postcode":"28379","addr:city":"Rockingham"}}
+]}

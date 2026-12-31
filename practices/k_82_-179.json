@@ -1,0 +1,9 @@
+{"p":[
+{"lat":41.32781,"lon":-89.13118,"t":{"name":"Finkelstein Eye Associates","amenity":"clinic"}},
+{"lat":41.34597,"lon":-89.12588,"t":{"name":"OSF PromptCare","amenity":"clinic"}},
+{"lat":41.36199,"lon":-89.12097,"t":{"name":"LaSalle VA Clinic","amenity":"clinic","addr:street":"Progress Boulevard","addr:housenumber":"4461","addr:postcode":"61354","addr:city":"Peru"}},
+{"lat":41.36833,"lon":-89.45609,"t":{"name":"OSF HealthCare - Medical Group","amenity":"clinic"}},
+{"lat":41.36971,"lon":-89.4513,"t":{"name":"Bureau County Health Department","amenity":"clinic","addr:street":"Bureau Valley Parkway","addr:housenumber":"526","addr:postcode":"61356","addr:city":"Princeton","opening_hours":"Mo-Fr 08:00-16:00"}},
+{"lat":41.37203,"lon":-89.12498,"t":{"name":"Aspen Dental","amenity":"dentist"}},
+{"lat":41.39064,"lon":-89.46662,"t":{"name":"Animal Care Clinic","amenity":"veterinary","addr:street":"North Main Street","addr:housenumber":"1616","addr:postcode":"61356","addr:city":"Princeton"}}
+]}

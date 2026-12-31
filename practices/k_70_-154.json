@@ -1,0 +1,12 @@
+{"p":[
+{"lat":35.02558,"lon":-76.69701,"t":{"name":"Oriental Dental","amenity":"dentist","addr:street":"Hodges Street","addr:housenumber":"403","addr:postcode":"28571","addr:city":"Oriental","phone":"+12522491551"}},
+{"lat":35.02696,"lon":-76.69756,"t":{"name":"Oriental Village Veterinary Hospital","amenity":"veterinary","addr:street":"Broad Street","addr:housenumber":"407","addr:postcode":"28571","addr:city":"Oriental","phone":"+12522492149"}},
+{"lat":35.02825,"lon":-76.69564,"t":{"name":"Oriental Pet Clinic","amenity":"veterinary","addr:street":"Broad Street","addr:housenumber":"510","addr:postcode":"28571","addr:city":"Oriental","phone":"+12522492775"}},
+{"lat":35.14267,"lon":-76.77282,"t":{"name":"Pamlico Community Health Center","amenity":"clinic","addr:street":"Main Street","addr:housenumber":"313","addr:postcode":"28515","addr:city":"Bayboro","phone":"+1-252-745-2070"}},
+{"lat":35.14306,"lon":-76.78628,"t":{"name":"Rose & Rose","amenity":"dentist","addr:street":"Ireland Road","addr:housenumber":"55","addr:postcode":"28509","addr:city":"Alliance"}},
+{"lat":35.1434,"lon":-76.78682,"t":{"name":"Coastal Pet Clinic","amenity":"veterinary","addr:street":"Ireland Road","addr:housenumber":"56","addr:postcode":"28509","addr:city":"Alliance","phone":"+12527455161"}},
+{"lat":35.14359,"lon":-76.78613,"t":{"name":"Smith Orthodontics","amenity":"dentist","healthcare:speciality":"orthodontics","addr:street":"Ireland Road","addr:housenumber":"15","addr:postcode":"28509","addr:city":"Alliance"}},
+{"lat":35.14394,"lon":-76.77871,"t":{"name":"CCHC Pamlico Medical Center","amenity":"clinic","addr:street":"Main Street","addr:housenumber":"606","addr:postcode":"28515","addr:city":"Bayboro","phone":"+12527453191"}},
+{"lat":35.30149,"lon":-76.7865,"t":{"name":"Vidant Family Medicine - Aurora","amenity":"doctors","addr:street":"3rd Street","addr:housenumber":"151","addr:postcode":"27806","addr:city":"Aurora","phone":"+12523224021","opening_hours":"Mo,We 08:00-17:00; Fr 08:00-12:30"}},
+{"lat":35.43798,"lon":-76.94458,"t":{"name":"Health Lodge","amenity":"doctors"}}
+]}

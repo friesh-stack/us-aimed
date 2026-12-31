@@ -1,0 +1,19 @@
+{"p":[
+{"lat":38.15178,"lon":-107.75377,"t":{"name":"Cedar Point Health Ridgway","amenity":"clinic"}},
+{"lat":38.4462,"lon":-107.87101,"t":{"name":"Ambulatory Care Center","amenity":"clinic","phone":"+1-970-497-5975"}},
+{"lat":38.4468,"lon":-107.87008,"t":{"name":"DaVita Dialysis","amenity":"clinic","healthcare:speciality":"nephrology"}},
+{"lat":38.44681,"lon":-107.86417,"t":{"name":"Black Canyon Dental","amenity":"dentist"}},
+{"lat":38.44744,"lon":-107.86395,"t":{"name":"Smiles4Kids","amenity":"dentist"}},
+{"lat":38.4549,"lon":-107.86395,"t":{"name":"Compass Medical Center","amenity":"clinic"}},
+{"lat":38.46165,"lon":-107.86687,"t":{"name":"Montrose Veterinary Clinic","amenity":"veterinary"}},
+{"lat":38.4668,"lon":-107.86586,"t":{"name":"Comfort Dental","amenity":"dentist","addr:street":"South Townsend Avenue","addr:housenumber":"1807","addr:postcode":"81401","addr:city":"Montrose"}},
+{"lat":38.46681,"lon":-107.86524,"t":{"name":"Urology","amenity":"doctors"}},
+{"lat":38.47784,"lon":-107.86994,"t":{"name":"Pediatric Rehabilitation Center","amenity":"doctors","healthcare:speciality":"paediatrics","addr:street":"South 5th Street","addr:housenumber":"645","addr:postcode":"80401","addr:city":"Montrose","phone":"+1 970-252-2819"}},
+{"lat":38.47865,"lon":-107.86873,"t":{"name":"Montrose Family Dental","amenity":"dentist","addr:street":"South 5th Street","addr:housenumber":"747","addr:postcode":"81401","addr:city":"Montrose","phone":"+1 970 249 9811","website":"https://montrosefamilydental.com/","opening_hours":"Mo-We 08:00-17:00; Th-Fr 07:00-14:00"}},
+{"lat":38.47935,"lon":-107.86835,"t":{"name":"Montrose Regional Hospital","amenity":"doctors"}},
+{"lat":38.47964,"lon":-107.86998,"t":{"name":"Internal Medicine","amenity":"doctors"}},
+{"lat":38.47991,"lon":-107.85891,"t":{"name":"Montrose Dental Partners","amenity":"dentist","addr:street":"East Star Court","addr:housenumber":"629","addr:postcode":"81401","addr:city":"Montrose","phone":"+1-970-249-3330","website":"https://montrosedentalpartners.com/"}},
+{"lat":38.4804,"lon":-107.85991,"t":{"name":"Montrose Rheumatology","amenity":"doctors","healthcare:speciality":"rheumatology","addr:street":"East Star Court","addr:housenumber":"630","addr:postcode":"81401","addr:city":"Montrose","phone":"+1-970-497-7700","website":"https://montroserheumatology.com/"}},
+{"lat":38.48213,"lon":-107.85953,"t":{"name":"Axis Health System - Montrose","amenity":"doctors","healthcare:speciality":"behavior;psychiatry","addr:street":"Miami Road","addr:housenumber":"605","addr:postcode":"81401","addr:city":"Montrose","phone":"+1-970-252-3200"}},
+{"lat":38.48696,"lon":-107.86629,"t":{"name":"Black Canyon Veterinary Clinic","amenity":"veterinary","phone":"+1-970-787-2282","website":"https://blackcanyonveterinaryclinic.com/"}}
+]}

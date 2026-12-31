@@ -1,0 +1,11 @@
+{"p":[
+{"lat":39.55785,"lon":-94.32253,"t":{"name":"Lathrop Medical Clinic","amenity":"clinic","healthcare:speciality":"internal","addr:street":"North Street","addr:housenumber":"106","addr:postcode":"64465","addr:city":"Lathrop","website":"https://doctor.webmd.com/practice/lathrop-medical-clinic-0763129f-f7ec-e311-8fc0-001f29e3bb64-overview","opening_hours":"Mo-Fr 08:30-16:30"}},
+{"lat":39.56458,"lon":-94.4517,"t":{"name":"Primary Care Plattsburg Clinic","amenity":"clinic","website":"https://www.libertyhospital.org/locations/primary-care-plattsburg-clinic/"}},
+{"lat":39.73254,"lon":-94.23299,"t":{"name":"Cameron Veterinary Clinic","amenity":"veterinary"}},
+{"lat":39.73676,"lon":-94.00031,"t":{"name":"Allen Veterinary Services","amenity":"veterinary","phone":"+18335838387"}},
+{"lat":39.74169,"lon":-94.23558,"t":{"name":"Hall Dental","amenity":"dentist","addr:street":"North Walnut Street","addr:housenumber":"312","addr:postcode":"64429","addr:city":"Cameron"}},
+{"lat":39.74812,"lon":-94.23621,"t":{"name":"Walnut Medical Clinic","amenity":"clinic"}},
+{"lat":39.7484,"lon":-94.23623,"t":{"name":"Mosaic Life Care at Cameron - Family Care","amenity":"clinic"}},
+{"lat":39.75356,"lon":-94.23575,"t":{"name":"CosMedic Dentistry","amenity":"dentist","addr:street":"Little Brick Road","addr:housenumber":"315","addr:postcode":"64429","addr:city":"Cameron","phone":"+18166326700","website":"https://www.cosmedicdentistry.com/","opening_hours":"Mo-Th 08:00-17:00"}},
+{"lat":39.75734,"lon":-94.23488,"t":{"name":"Douglas Wyckoff DDS","amenity":"dentist","addr:street":"North Walnut Street","addr:housenumber":"1801","addr:postcode":"64429","addr:city":"Cameron","website":"https://www.dawdds.com/"}}
+]}

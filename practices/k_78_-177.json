@@ -1,0 +1,8 @@
+{"p":[
+{"lat":39.05877,"lon":-88.38043,"t":{"name":"HSHS Medical Group Family Medicine","amenity":"clinic"}},
+{"lat":39.3201,"lon":-88.45161,"t":{"name":"Sarah Bush Lincoln Neoga Clinic","amenity":"clinic","addr:street":"Oak Avenue","addr:housenumber":"650","addr:postcode":"62447","addr:city":"Neoga","phone":"+1-217-895-2222","website":"https://www.sarahbush.org/neogaclinic/","opening_hours":"Mo-Fr 08:30-16:30; Sa-Su closed"}},
+{"lat":39.4794,"lon":-88.16239,"t":{"name":"Albin Animal Hospital","amenity":"veterinary","addr:street":"18th Street","addr:housenumber":"1915","addr:postcode":"61920","addr:city":"Charleston"}},
+{"lat":39.48039,"lon":-88.33451,"t":{"name":"VitalSkin","amenity":"doctors","healthcare:speciality":"dermatology","addr:postcode":"61938","addr:city":"Mattoon"}},
+{"lat":39.48146,"lon":-88.33473,"t":{"name":"Sarah Bush Lincoln - Pine Eye Center","amenity":"doctors"}},
+{"lat":39.48379,"lon":-88.33375,"t":{"name":"Aspen Dental","amenity":"dentist"}}
+]}

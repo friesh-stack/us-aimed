@@ -1,0 +1,6 @@
+{"p":[
+{"lat":45.07632,"lon":-94.17687,"t":{"name":"Cokato Veterinary Services","amenity":"veterinary","addr:street":"53rd Street Southwest","addr:housenumber":"14094","addr:postcode":"55321","addr:city":"Cokato"}},
+{"lat":45.08056,"lon":-94.31564,"t":{"name":"Meeker Memorial Clinic","amenity":"clinic","addr:street":"Parker Avenue West","addr:housenumber":"740","addr:postcode":"55325"}},
+{"lat":45.08057,"lon":-94.3118,"t":{"name":"Hutchinson Health - Dassel Clinic","amenity":"clinic","addr:street":"5th Street North","addr:housenumber":"460","addr:postcode":"55325"}},
+{"lat":45.08083,"lon":-94.30781,"t":{"name":"Dassel Dental","amenity":"dentist","addr:street":"2nd Street North","addr:housenumber":"430","addr:postcode":"55325"}}
+]}

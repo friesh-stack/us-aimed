@@ -1,0 +1,10 @@
+{"p":[
+{"lat":41.59046,"lon":-94.87665,"t":{"name":"Exira Medical Clinic","amenity":"doctors","addr:street":"South Jefferson Street","addr:housenumber":"107","addr:postcode":"50115","addr:city":"Exira","phone":"+1-712-268-5348","website":"https://www.acmhhosp.org/exira-medical-clinic"}},
+{"lat":41.67713,"lon":-94.50497,"t":{"name":"Springbrook Family Dentistry","amenity":"dentist","addr:street":"State Street","addr:housenumber":"214","addr:postcode":"50115","addr:city":"Guthrie Center","phone":"+1-641-332-3100","website":"https://www.springbrookdentistry.com","opening_hours":"Mo-We 08:00-17:00; Fr 08:00-15:00; Th,Sa-Su off"}},
+{"lat":41.67743,"lon":-94.50328,"t":{"name":"Eye Care Associates","amenity":"doctors","healthcare:speciality":"optometry","addr:street":"State Street","addr:housenumber":"405","addr:postcode":"50115","addr:city":"Guthrie Center","phone":"+1-641-747-8207","website":"https://visionsource-eyecareguthrie.com/","opening_hours":"Mo,Tu,Th,Fr 09:00-17:00"}},
+{"lat":41.71559,"lon":-94.93776,"t":{"name":"Audubon Family Health Care","amenity":"doctors","healthcare:speciality":"family_medicine","addr:street":"Pacific Avenue","addr:housenumber":"515","addr:postcode":"50025","addr:city":"Audubon","phone":"+1-712-563-4611","website":"https://www.acmhhosp.org/audubon-family-health-care"}},
+{"lat":41.72056,"lon":-94.93119,"t":{"name":"Eye Associates of Audubon","amenity":"doctors","healthcare:speciality":"optometry","addr:street":"Tracy Street","addr:housenumber":"415","addr:postcode":"50025","addr:city":"Audubon","phone":"+1-712-563-3456","website":"https://www.casshealth.org/services/eye-associates/","opening_hours":"Mo-Th 13:00-17:00"}},
+{"lat":41.72079,"lon":-94.93083,"t":{"name":"Audubon Vision Clinic","amenity":"doctors"}},
+{"lat":41.72193,"lon":-94.93165,"t":{"name":"Audubon Dental Center","amenity":"dentist"}},
+{"lat":41.87118,"lon":-94.67442,"t":{"name":"Saint Anthony Clinic","amenity":"doctors","addr:street":"Main Street","addr:housenumber":"215","addr:postcode":"50059","addr:city":"Coon Rapids","phone":"+1-712-999-2237","website":"https://www.stanthonyhospital.org/clinic"}}
+]}

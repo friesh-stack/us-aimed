@@ -1,0 +1,19 @@
+{"p":[
+{"lat":32.23351,"lon":-97.76619,"t":{"name":"Lakeside Physicians Family Medicine","amenity":"clinic","addr:street":"Southwest Big Bend Trail","addr:housenumber":"507","addr:city":"Glen Rose","phone":"+1-254-897-3444","website":"https://www.lakesidephysicians.com/our-locations/lakeside-physicians-family-medicine-507-sw-big-ben-1669"}},
+{"lat":32.24373,"lon":-97.74649,"t":{"name":"Glen Rose Medical Center Outpatient Rehab","amenity":"clinic","healthcare:speciality":"psychiatry","addr:street":"1005 Northeast Big Bend Trail","addr:housenumber":"1005","addr:city":"Glen Rose"}},
+{"lat":32.24393,"lon":-97.74589,"t":{"name":"Lakeside Physicians","amenity":"clinic","addr:street":"Northeast Big Bend Trail","addr:housenumber":"1009","addr:city":"Glen Rose","phone":"+1-254- 898-8499","website":"https://www.lakesidephysicians.com/our-locations/lakeside-physicians-family-medicine-1009-ne-big-be-1496"}},
+{"lat":32.24578,"lon":-97.74019,"t":{"name":"Glen Rose Veterinary Clinic","amenity":"veterinary","addr:street":"Northeast Big Bend Trail","addr:housenumber":"1404","addr:postcode":"76043","addr:city":"Glen Rose"}},
+{"lat":32.26082,"lon":-97.70647,"t":{"name":"Squaw Valley Veterinary","amenity":"veterinary","addr:housenumber":"3434","addr:city":"Glen Rose","phone":"+1-254-897-7141","website":"https://www.squawvalleyvet.com/"}},
+{"lat":32.42502,"lon":-97.84571,"t":{"name":"Peak Performance Equine Hospital","amenity":"veterinary","addr:street":"West US Highway 377","addr:housenumber":"3658","addr:postcode":"76048","addr:city":"Granbury"}},
+{"lat":32.43174,"lon":-97.80521,"t":{"name":"Lakeside Physicians - Paluxy","amenity":"doctors"}},
+{"lat":32.43213,"lon":-97.80552,"t":{"name":"Lakeside Physicians Family Medicine","amenity":"doctors"}},
+{"lat":32.43311,"lon":-97.7686,"t":{"name":"Fresenius Kidney Care Granbury","amenity":"clinic"}},
+{"lat":32.43476,"lon":-97.78347,"t":{"name":"Lonestar Foot and Ankle Group, PLLC","amenity":"doctors","healthcare:speciality":"podiatry","addr:street":"East US Highway 377","addr:housenumber":"510","addr:postcode":"76048","addr:city":"Granbury"}},
+{"lat":32.44823,"lon":-97.52785,"t":{"name":"Godley Animal Clinic","amenity":"veterinary","addr:street":"West Graham Avenue","addr:housenumber":"101","addr:city":"Godley","phone":"+1-817-389-3728","opening_hours":"Mo-Fr 08:00-17:00"}},
+{"lat":32.44869,"lon":-97.53482,"t":{"name":"Godley Family Medicine","amenity":"clinic","addr:street":"North State Highway 171","addr:housenumber":"503","addr:city":"Godley","website":"https://godleyfamilymedicine.com","opening_hours":"Mo-Fr 08:00-16:30"}},
+{"lat":32.44873,"lon":-97.68968,"t":{"name":"Acton Animal Hospital","amenity":"veterinary"}},
+{"lat":32.45339,"lon":-97.54073,"t":{"name":"Godley Family Dentistry","amenity":"dentist","addr:street":"North State Highway 171","addr:housenumber":"8905","addr:city":"Godley","phone":"+1-682-282-0806","website":"https://www.godleyfamilydentistry.com/"}},
+{"lat":32.4544,"lon":-97.79621,"t":{"name":"Granbury Animal Clinic","amenity":"veterinary","addr:street":"Lipan Highway","addr:housenumber":"1319","addr:postcode":"76048","addr:city":"Granbury","website":"https://granburyanimalclinic.com","opening_hours":"Mo-Fr 07:30-18:30, Sa 08:00-12:00"}},
+{"lat":32.46861,"lon":-97.6951,"t":{"name":"Lakeside Physicians","amenity":"doctors"}},
+{"lat":32.47818,"lon":-97.69148,"t":{"name":"All Creatures Animal Hospital","amenity":"veterinary"}}
+]}

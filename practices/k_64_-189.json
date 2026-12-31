@@ -1,0 +1,6 @@
+{"p":[
+{"lat":32.14548,"lon":-94.37103,"t":{"name":"Animal Medical Center Of Panola County","amenity":"veterinary","addr:street":"TX-315","addr:housenumber":"1092","addr:postcode":"75633","addr:city":"Carthage"}},
+{"lat":32.18291,"lon":-94.3366,"t":{"name":"Carthage Veterinary Hospital","amenity":"veterinary","addr:street":"US Highway 59 North","addr:housenumber":"1024","addr:postcode":"75633","addr:city":"Carthage"}},
+{"lat":32.46963,"lon":-94.05491,"t":{"name":"Tiller Veterinary Clinic","amenity":"veterinary","addr:street":"Spur 156","addr:housenumber":"810","addr:postcode":"75692","addr:city":"Waskom"}},
+{"lat":32.47978,"lon":-94.06289,"t":{"name":"Absolute Concierge Health Care","amenity":"clinic","addr:street":"West Texas Avenue","addr:housenumber":"390","addr:postcode":"75692","addr:city":"Waskom"}}
+]}

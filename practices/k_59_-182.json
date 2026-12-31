@@ -1,0 +1,9 @@
+{"p":[
+{"lat":29.58433,"lon":-90.7454,"t":{"name":"Coastal Urgent Care of Houma","amenity":"clinic"}},
+{"lat":29.58526,"lon":-90.74635,"t":{"name":"Porche Dental Care","amenity":"dentist","addr:street":"Southdown West Boulevard","addr:housenumber":"103","addr:postcode":"70360","addr:city":"Houma","phone":"+1 985-876-5564","website":"https://www.porchedentalcare.com/","opening_hours":"Mo, We 08:00-17:00; Tu 08:00-14:30; Th 08:00-16:30; Fr 08:00-12:00"}},
+{"lat":29.59839,"lon":-90.74458,"t":{"name":"Townsend","amenity":"doctors","healthcare:speciality":"addiction","addr:street":"West Tunnel Boulevard","addr:housenumber":"1340","addr:postcode":"70360","addr:city":"Houma","phone":"+1 985 746 3946","website":"https://townsendla.com/"}},
+{"lat":29.60057,"lon":-90.74956,"t":{"name":"Physicians Medical Center","amenity":"clinic","healthcare:speciality":"surgery","addr:street":"Corporate Drive","addr:housenumber":"218","addr:postcode":"70360","addr:city":"Houma","phone":"+1 985 853 1390","website":"https://www.physicianshouma.com/"}},
+{"lat":29.60188,"lon":-90.75326,"t":{"name":"Macello's Veterinary Hospital","amenity":"veterinary"}},
+{"lat":29.77924,"lon":-90.80287,"t":{"name":"Thibodaux Regional Wellness Center","amenity":"clinic","addr:street":"North Acadia Road","addr:housenumber":"726","addr:postcode":"70301","addr:city":"Thibodaux","website":"https://www.thibodaux.com/centers-services/wellness-center/"}},
+{"lat":29.80559,"lon":-90.81796,"t":{"name":"De La Houssaye Animal Hospital","amenity":"veterinary"}}
+]}

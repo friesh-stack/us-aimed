@@ -1,0 +1,12 @@
+{"p":[
+{"lat":41.65066,"lon":-85.00025,"t":{"name":"Cameron Urgent Care","amenity":"clinic","addr:street":"North Wayne Street","addr:housenumber":"1381","addr:postcode":"46703","addr:city":"Angola","phone":"+1-260-665-8222","website":"https://cameronhealth.com/location/cameron-urgent-care/","opening_hours":"Mo-Fr 08:00-19:30; Sa-Su 09:00-17:30"}},
+{"lat":41.65389,"lon":-85.00008,"t":{"name":"Aspen Dental","amenity":"dentist"}},
+{"lat":41.79521,"lon":-85.40806,"t":{"name":"Sturgis Hospital Specialty Center","amenity":"clinic"}},
+{"lat":41.79528,"lon":-85.40806,"t":{"name":"Michiana Surgical Associates","amenity":"doctors"}},
+{"lat":41.79944,"lon":-85.43278,"t":{"name":"Orange Cross Radiology","amenity":"doctors"}},
+{"lat":41.80028,"lon":-85.40861,"t":{"name":"Sturgis Foot and Ankle Clinic","amenity":"clinic"}},
+{"lat":41.80083,"lon":-85.40306,"t":{"name":"Lake County Urology Clinic","amenity":"clinic"}},
+{"lat":41.80139,"lon":-85.4,"t":{"name":"Sturgis Health Care","amenity":"doctors"}},
+{"lat":41.87379,"lon":-85.18204,"t":{"name":"Care 1 of Bronson","amenity":"doctors","addr:street":"East Chicago Street","addr:housenumber":"735","addr:postcode":"49028","addr:city":"Bronson","phone":"+1-517-858-1400","website":"http://www.care1ofbronson.com/"}},
+{"lat":41.95768,"lon":-85.32612,"t":{"name":"Colon Medical Clinic","amenity":"doctors"}}
+]}

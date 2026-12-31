@@ -1,0 +1,12 @@
+{"p":[
+{"lat":34.12059,"lon":-86.85829,"t":{"name":"Good Hope Medical","amenity":"clinic","addr:street":"County Road 437","addr:housenumber":"1225","addr:postcode":"35055","addr:city":"Cullman"}},
+{"lat":34.1532,"lon":-86.84244,"t":{"name":"American Family Care Cullman","amenity":"clinic","addr:street":"Cherokee Avenue Southwest","addr:housenumber":"1841","addr:postcode":"35055","addr:city":"Cullman","phone":"+1 256-297-2548","website":"https://www.afcurgentcare.com/cullman/","opening_hours":"Mo-Fr 08:00-19:00; Sa-Su 08:00-18:00"}},
+{"lat":34.15452,"lon":-86.84078,"t":{"name":"Aspen Dental","amenity":"dentist","addr:street":"Cherokee Avenue Southwest","addr:housenumber":"1817","addr:postcode":"35055","addr:city":"Cullman","phone":"+1 256-531-9654","website":"https://www.aspendental.com/dentist/al/cullman/1817-cherokee-avenue-sw-ste-b/","opening_hours":"Mo-We 07:30-17:30; Th 08:00-18:00; Fr 08:00-13:30"}},
+{"lat":34.17804,"lon":-86.84011,"t":{"name":"Periodontal & Implant Associates","amenity":"dentist","healthcare:speciality":"periodontics","addr:street":"2nd Street Southeast","addr:housenumber":"315","addr:postcode":"35055","addr:city":"Cullman","phone":"+1-256-734-8588","website":"https://www.perioimplantinc.com/","opening_hours":"Mo-Th 08:00-17:00"}},
+{"lat":34.18073,"lon":-86.84128,"t":{"name":"Williams Prompt Care","amenity":"doctors","addr:street":"Arnold Street Northeast","addr:housenumber":"312","addr:postcode":"35055","addr:city":"Cullman","phone":"+1-256-734-0606","website":"https://promptcareal.com","opening_hours":"Mo-Tu,Th-Fr 09:00-17:00, We 08:00-12:00"}},
+{"lat":34.19932,"lon":-86.80875,"t":{"name":"Allervie Health","amenity":"doctors","addr:street":"AL-157","addr:housenumber":"2108","addr:postcode":"35058","website":"https://www.allervie.com/locations/cullman/"}},
+{"lat":34.19933,"lon":-86.80877,"t":{"name":"Allervie Health","amenity":"doctors","addr:street":"AL-157","addr:postcode":"35058","website":"https://www.allervie.com/locations/cullman/"}},
+{"lat":34.21253,"lon":-86.85852,"t":{"name":"Lee's Veterinary Hospital","amenity":"veterinary","addr:street":"2nd Avenue Northwest","addr:housenumber":"2126","addr:postcode":"35058","addr:city":"Cullman","phone":"+1-256-734-1177","website":"https://www.leesvethospital.com/","opening_hours":"Mo-Fr 08:00-17:00; Sa 08:00-12:00"}},
+{"lat":34.36859,"lon":-86.90619,"t":{"name":"Falkville Medical Clinic","amenity":"clinic"}},
+{"lat":34.44405,"lon":-86.93863,"t":{"name":"Cedar Street Primary Care","amenity":"clinic"}}
+]}

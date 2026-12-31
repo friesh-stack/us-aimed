@@ -1,0 +1,10 @@
+{"p":[
+{"lat":36.95451,"lon":-120.05861,"t":{"name":"Concentra Urgent Care","amenity":"clinic","addr:street":"South I Street","addr:housenumber":"509","addr:city":"Madera","website":"https://www.concentra.com/urgent-care-centers/california/fresno/fresno-madera-urgent-care"}},
+{"lat":36.96104,"lon":-120.05636,"t":{"name":"Madera Behavioral Health Services","amenity":"clinic","addr:street":"East 7th Street","addr:housenumber":"209","addr:city":"Madera","phone":"+1-559-673-3508","website":"https://www.maderacounty.com/government/behavioral-health-services"}},
+{"lat":36.96202,"lon":-120.06598,"t":{"name":"Berryhill Orthodontics","amenity":"dentist","healthcare:speciality":"orthodontics","addr:street":"North I Street","addr:housenumber":"232","addr:city":"Madera","phone":"+1-559-674-8895","website":"https://www.berryhillortho.com/madera-orthodontics.php"}},
+{"lat":36.9627,"lon":-120.05542,"t":{"name":"6th Street Health Center","amenity":"clinic","addr:street":"East 6th Street","addr:housenumber":"344","addr:city":"Madera","website":"https://www.camarenahealth.org/location/6th-street-health-center/"}},
+{"lat":36.96381,"lon":-120.0549,"t":{"name":"A Street Health Center","amenity":"clinic","addr:street":"South A Street","addr:housenumber":"124","addr:city":"Madera","phone":"+1-559-664-4000","website":"https://www.camarenahealth.org/location/a-street-health-center/"}},
+{"lat":36.96478,"lon":-120.0558,"t":{"name":"Camarena Kids","amenity":"clinic","healthcare:speciality":"paediatrics","addr:street":"East Yosemite Avenue","addr:housenumber":"441","addr:city":"Madera","phone":"+1-559-664-4000","website":"https://www.camarenahealth.org/location/camarena-kids/"}},
+{"lat":36.9648,"lon":-120.06953,"t":{"name":"DaVita North Madera Dialysis","amenity":"clinic","healthcare:speciality":"nephrology","addr:street":"North I Street","addr:housenumber":"720","addr:city":"Madera","phone":"+1-800-424-6589","website":"https://www.davita.com/locations/CA/Madera/720NISt--5184"}},
+{"lat":36.96537,"lon":-120.05496,"t":{"name":"East Yosemite Dental Group","amenity":"dentist"}}
+]}

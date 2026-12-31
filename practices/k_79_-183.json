@@ -1,0 +1,9 @@
+{"p":[
+{"lat":39.70555,"lon":-91.44767,"t":{"name":"Midwest Orthopedic Specialists","amenity":"doctors","healthcare:speciality":"orthopaedics","addr:street":"Medical Drive","addr:housenumber":"188","addr:postcode":"63401","addr:city":"Hannibal"}},
+{"lat":39.70995,"lon":-91.44756,"t":{"name":"James E. Cary Cancer Center","amenity":"clinic","healthcare:speciality":"oncology","addr:street":"Hospital Drive","addr:housenumber":"5985","addr:postcode":"63401","addr:city":"Hannibal"}},
+{"lat":39.72952,"lon":-91.40055,"t":{"name":"DaVita Dialysis","amenity":"clinic","healthcare:speciality":"nephrology","addr:street":"Progress Rd","addr:housenumber":"119","addr:postcode":"63401","addr:city":"Hannibal"}},
+{"lat":39.7298,"lon":-91.39955,"t":{"name":"Hannibal Free Clinic","amenity":"clinic","addr:street":"Progress Rd","addr:housenumber":"160","addr:postcode":"63401","addr:city":"Hannibal"}},
+{"lat":39.73055,"lon":-91.40025,"t":{"name":"International Eyecare Center","amenity":"clinic","addr:street":"Progress Rd","addr:housenumber":"215","addr:postcode":"63401","addr:city":"Hannibal"}},
+{"lat":39.93422,"lon":-91.32059,"t":{"name":"VA Clinic","amenity":"clinic"}},
+{"lat":39.93552,"lon":-91.36047,"t":{"name":"Blessing Express Clinic","amenity":"clinic","addr:street":"Broadway Street"}}
+]}

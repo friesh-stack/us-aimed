@@ -1,0 +1,13 @@
+{"p":[
+{"lat":35.07382,"lon":-79.76082,"t":{"name":"Ellerbe Eye Care Center","amenity":"doctors","addr:street":"East Main Street","addr:housenumber":"100","addr:postcode":"28338","addr:city":"Ellerbe","phone":"+1-910-652-6353"}},
+{"lat":35.21405,"lon":-79.50977,"t":{"name":"Vanguard Veterinary Hospital","amenity":"veterinary","addr:street":"Juniper Lake Road","addr:housenumber":"1995","addr:postcode":"27376","addr:city":"West End","phone":"+19104202902"}},
+{"lat":35.26465,"lon":-79.58506,"t":{"name":"John Mark Griffies, DDS, PLLC Orthodontics","amenity":"dentist","healthcare:speciality":"orthodontics"}},
+{"lat":35.26483,"lon":-79.5853,"t":{"name":"Pete McKay, DDS Family Dentistry","amenity":"dentist"}},
+{"lat":35.26598,"lon":-79.58238,"t":{"name":"Seven Lakes Family Dentistry","amenity":"dentist"}},
+{"lat":35.35011,"lon":-79.90779,"t":{"name":"Atrium Health Primary Care Troy Family Medicine","amenity":"clinic","addr:street":"Albemarle Road","addr:housenumber":"835","addr:postcode":"27371","addr:city":"Troy","phone":"+19105722309"}},
+{"lat":35.35862,"lon":-79.79544,"t":{"name":"Kellan Ryan Graham","amenity":"dentist","addr:street":"Montgomery Crossing","addr:housenumber":"131","addr:postcode":"27209","addr:city":"Biscoe","phone":"+19105722811"}},
+{"lat":35.3589,"lon":-79.78621,"t":{"name":"DaVita Dialysis Care Of Montgomery County","amenity":"clinic","healthcare:speciality":"nephrology","addr:street":"West Main Street","addr:housenumber":"323","addr:postcode":"27209","addr:city":"Biscoe","phone":"+18333182080"}},
+{"lat":35.35913,"lon":-79.77945,"t":{"name":"William Lee Bell","amenity":"doctors","addr:street":"Professional Drive","addr:housenumber":"104","addr:postcode":"27209","addr:city":"Biscoe","phone":"+19104281544"}},
+{"lat":35.36348,"lon":-79.89064,"t":{"name":"Lane & Associates Family Dentistry - Troy","amenity":"dentist","addr:street":"Wood Street","addr:housenumber":"373","addr:postcode":"27371","addr:city":"Troy","phone":"+19105722811"}},
+{"lat":35.36392,"lon":-79.89529,"t":{"name":"Family Care Associates","amenity":"doctors","addr:street":"North Main Street","addr:housenumber":"507","addr:postcode":"27371","addr:city":"Troy","phone":"+1-910-576-0042"}}
+]}

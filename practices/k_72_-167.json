@@ -1,0 +1,10 @@
+{"p":[
+{"lat":36.02502,"lon":-83.42865,"t":{"name":"Town & Country Animal Hospital","amenity":"veterinary"}},
+{"lat":36.12079,"lon":-83.49271,"t":{"name":"Kathleen Manley Building","amenity":"doctors","addr:street":"Russell Avenue","addr:housenumber":"1611","addr:postcode":"37760","addr:city":"Jefferson City"}},
+{"lat":36.21359,"lon":-83.28916,"t":{"name":"Fast Pace Urgent Care","amenity":"clinic","healthcare:speciality":"emergency","addr:street":"South Daisy Street","addr:housenumber":"291","addr:postcode":"37813","addr:city":"Morristown"}},
+{"lat":36.21374,"lon":-83.30447,"t":{"name":"East Tennessee OB/GYN Clinic","amenity":"clinic","healthcare:speciality":"gynaecology","addr:street":"McFarland Street","addr:housenumber":"609","addr:postcode":"37814","addr:city":"Morristown"}},
+{"lat":36.21436,"lon":-83.3046,"t":{"name":"Hamblen Urology Clinic","amenity":"clinic","addr:street":"McFarland Street","addr:housenumber":"701","addr:postcode":"37814","addr:city":"Morristown"}},
+{"lat":36.25201,"lon":-83.08115,"t":{"name":"Bulls Gap Medical Center","amenity":"clinic"}},
+{"lat":36.39408,"lon":-83.03678,"t":{"name":"Dog and Cat Depot","amenity":"veterinary","addr:street":"Farside Drive","addr:housenumber":"318","addr:city":"Rogersville","website":"https://www.dogandcatdepot.com/"}},
+{"lat":36.39634,"lon":-83.01627,"t":{"name":"Rural Health Services - Rogersville","amenity":"clinic","website":"https://rhsctn.com"}}
+]}

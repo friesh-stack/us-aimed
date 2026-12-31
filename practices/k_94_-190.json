@@ -1,0 +1,22 @@
+{"p":[
+{"lat":47.09783,"lon":-94.58715,"t":{"name":"Walker Animal Hospital","amenity":"veterinary","addr:street":"8th Street","addr:housenumber":"306","addr:postcode":"56484","addr:city":"Walker","phone":"+1-218-547-3222","opening_hours":"Mo 08:30-17:30; Tu-Th 08:00-17:30; Fr off; Sa off; Su off"}},
+{"lat":47.10095,"lon":-94.58463,"t":{"name":"Sanford Walker Clinic","amenity":"clinic","healthcare:speciality":"general","addr:street":"Michigan Avenue","addr:housenumber":"614","addr:postcode":"56484","addr:city":"Walker","phone":"+1-218-547-7700","website":"https://www.sanfordhealth.org/locations/sanford-health-walker-clinic","opening_hours":"Mo-Fr 08:00-17:00; Sa off; Su off"}},
+{"lat":47.10122,"lon":-94.57635,"t":{"name":"Pederson Family Dental","amenity":"dentist","healthcare:speciality":"dentistry"}},
+{"lat":47.10127,"lon":-94.57716,"t":{"name":"Essentia Health","amenity":"clinic"}},
+{"lat":47.37991,"lon":-94.61246,"t":{"name":"DaVita Dialysis","amenity":"clinic","healthcare:speciality":"nephrology"}},
+{"lat":47.38004,"lon":-94.60718,"t":{"name":"Sanford Clinic","amenity":"clinic"}},
+{"lat":47.45113,"lon":-94.86333,"t":{"name":"Beevor Psychiatry Services","amenity":"doctors","healthcare:speciality":"psychiatry"}},
+{"lat":47.46797,"lon":-94.90789,"t":{"name":"Bemidji Family Dentistry","amenity":"dentist","addr:street":"Division Street West","addr:housenumber":"1900","addr:postcode":"56601","addr:city":"Bemidji"}},
+{"lat":47.47037,"lon":-94.88053,"t":{"name":"Sanford Health, Behaviour Health Headwaters ACT","amenity":"clinic"}},
+{"lat":47.47801,"lon":-94.92797,"t":{"name":"Headwaters Veterinary","amenity":"veterinary","addr:street":"Adams Avenue Northwest","addr:housenumber":"967","addr:postcode":"56601","addr:city":"Bemidji","website":"https://headwatersvetcenter.com/"}},
+{"lat":47.48117,"lon":-94.88018,"t":{"name":"North Country Dental","amenity":"dentist"}},
+{"lat":47.49055,"lon":-94.87937,"t":{"name":"Northwoods Pregnancy Center","amenity":"clinic","addr:street":"Bemidji Avenue North","addr:housenumber":"2300","addr:postcode":"56601","addr:city":"Bemidji"}},
+{"lat":47.49081,"lon":-94.91257,"t":{"name":"Bemidji Orthodontics","amenity":"dentist","healthcare:speciality":"orthodontics"}},
+{"lat":47.49083,"lon":-94.91331,"t":{"name":"Headwaters Dental","amenity":"dentist"}},
+{"lat":47.49128,"lon":-94.91389,"t":{"name":"Dermatology Professionals","amenity":"clinic"}},
+{"lat":47.49314,"lon":-94.90619,"t":{"name":"Planned Parenthood","amenity":"clinic"}},
+{"lat":47.49404,"lon":-94.87937,"t":{"name":"Bemidji Dental Clinic","amenity":"dentist","addr:street":"Bemidji Avenue North","addr:housenumber":"2600","addr:postcode":"56601","addr:city":"Bemidji","phone":"+1-218-751-4460","website":"https://www.bemidjidentalclinic.com/"}},
+{"lat":47.4969,"lon":-94.91233,"t":{"name":"Aspen Dental","amenity":"dentist"}},
+{"lat":47.49709,"lon":-94.9033,"t":{"name":"Wildgen Wilimek & Associates","amenity":"doctors"}},
+{"lat":47.49726,"lon":-94.90374,"t":{"name":"Blackbear Family Dental","amenity":"dentist","website":"https://blackbearfamilydental.com"}}
+]}

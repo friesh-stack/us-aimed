@@ -1,0 +1,12 @@
+{"p":[
+{"lat":42.5873,"lon":-95.96696,"t":{"name":"Kingsley Mercy Medical Clinic","amenity":"doctors","addr:street":"Main Street","addr:housenumber":"111","addr:postcode":"51028","addr:city":"Kingsley","phone":"+1-712-378-2921","website":"http://www.mercysiouxcity.com/kingsley","opening_hours":"Mo-Fr 08:00-12:00,13:00-16:30"}},
+{"lat":42.75914,"lon":-95.54804,"t":{"name":"Northwest Iowa Urologists Center","amenity":"doctors","healthcare:speciality":"urology","website":"http://www.nwiu.com/"}},
+{"lat":42.80843,"lon":-95.79495,"t":{"name":"Marcus Dental Clinic","amenity":"dentist"}},
+{"lat":42.81421,"lon":-95.97362,"t":{"name":"Remsen Dental Center","amenity":"dentist"}},
+{"lat":42.81484,"lon":-95.97255,"t":{"name":"Floyd Valley Clinics-Remsen","amenity":"doctors","addr:street":"East 2nd Street","addr:housenumber":"15","addr:postcode":"51050","addr:city":"Remsen","phone":"+1-712-786-1114","website":"https://www.avera.org/locations/profile/?id=481"}},
+{"lat":42.82437,"lon":-95.80751,"t":{"name":"Floyd Valley Clinics-Marcus","amenity":"doctors","addr:street":"East Pine Street","addr:housenumber":"101","addr:postcode":"51035","addr:city":"Marcus","phone":"+1-712-376-4181","website":"https://www.avera.org/locations/profile/?id=200"}},
+{"lat":42.82468,"lon":-95.80489,"t":{"name":"Cherokee Regional Clinic - Marcus","amenity":"doctors","addr:street":"East Pine Street","addr:housenumber":"300","addr:postcode":"51035","addr:city":"Marcus","phone":"+1-712-376-4600","website":"https://www.cherokeermc.org/cliniclocations.php","opening_hours":"Mo,Tu,Th,Fr 08:00-16:30"}},
+{"lat":42.97804,"lon":-95.68723,"t":{"name":"Paullina Mercy Medical Clinic","amenity":"doctors","addr:street":"East Groesbeck Street","addr:housenumber":"108","addr:postcode":"51046","addr:city":"Paullina","phone":"+1-712-949-2126","website":"http://www.baumharmon.org/paullina","opening_hours":"Mo-Fr 08:00-17:00"}},
+{"lat":42.97904,"lon":-95.68696,"t":{"name":"Eyecare Center","amenity":"doctors","healthcare:speciality":"optometry","website":"https://visionsource-eye.com/"}},
+{"lat":42.98331,"lon":-95.6818,"t":{"name":"Mill Creek Family Practice","amenity":"doctors","addr:street":"460th Street","addr:housenumber":"5616","addr:postcode":"51046","addr:city":"Paullina","phone":"+1-712-448-2000","website":"https://www.sanfordhealth.org/locations/mill-creek-family-practice","opening_hours":"Mo-Fr 08:30-16:30"}}
+]}

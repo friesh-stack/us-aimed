@@ -1,0 +1,10 @@
+{"p":[
+{"lat":43.51005,"lon":-83.97247,"t":{"name":"University Health Center","amenity":"clinic","addr:street":"Pierce Road","addr:housenumber":"2970","addr:postcode":"48604","addr:city":"Saginaw"}},
+{"lat":43.58412,"lon":-83.9162,"t":{"name":"Robert M. Taylor III, DDS","amenity":"dentist","healthcare:speciality":"dentist","addr:street":"S Euclid Ave","addr:housenumber":"1610","addr:postcode":"48706","addr:city":"Bay City","phone":"+1-989-684-9110","website":"https://www.taylordds.org/","opening_hours":"Mo 08:00-19:00; Tu-Th 08:00-17:00; Fr 08:00-12:00"}},
+{"lat":43.58596,"lon":-83.91499,"t":{"name":"Daniel S Ruff DDS","amenity":"dentist","healthcare:speciality":"general","addr:street":"S Euclid Ave","addr:housenumber":"1407","addr:postcode":"48706","addr:city":"Bay City"}},
+{"lat":43.59844,"lon":-83.91496,"t":{"name":"West Bay Dental","amenity":"dentist","addr:street":"South Euclid Avenue","addr:housenumber":"401","addr:postcode":"48706","addr:city":"Bay City","website":"https://www.westbaydental.com"}},
+{"lat":43.62426,"lon":-83.91378,"t":{"name":"Aspen Dental","amenity":"dentist"}},
+{"lat":43.62494,"lon":-83.93508,"t":{"name":"Covenant HealthCare Wilder","amenity":"clinic","addr:street":"East Wilder Road","addr:housenumber":"2919","addr:postcode":"48706","addr:city":"Bay City","phone":"+1 989 671 5740"}},
+{"lat":43.62617,"lon":-83.93504,"t":{"name":"Andrew Z. Green DDS Family Dentistry","amenity":"dentist","addr:street":"Traxler Court","addr:housenumber":"3926","addr:postcode":"48706","addr:city":"Bay City","phone":"+1 989 686 9600","website":"https://www.azgdds.com/","opening_hours":"Mo-Th 08:00-13:00,14:00-17:00"}},
+{"lat":43.9077,"lon":-83.96568,"t":{"name":"Cruisin Critter Care","amenity":"veterinary","addr:street":"N Huron","addr:housenumber":"5890","addr:postcode":"48650"}}
+]}

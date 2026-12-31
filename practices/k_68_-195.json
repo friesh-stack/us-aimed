@@ -1,0 +1,11 @@
+{"p":[
+{"lat":34.17264,"lon":-97.26316,"t":{"name":"Dental Care Center","amenity":"dentist"}},
+{"lat":34.18654,"lon":-97.15288,"t":{"name":"Ortho Plus","amenity":"doctors","healthcare:speciality":"orthopaedics","addr:street":"12th Avenue Northwest","addr:housenumber":"2002","addr:postcode":"73401","addr:city":"Ardmore","phone":"+1 580 226 7587","website":"https://orthoplusclinic.com/","opening_hours":"Mo-Fr 08:00-17:00"}},
+{"lat":34.18691,"lon":-97.16337,"t":{"name":"Aspen Dental","amenity":"dentist","addr:street":"12th Avenue Northwest","addr:housenumber":"2730","addr:postcode":"73401","addr:city":"Ardmore"}},
+{"lat":34.18717,"lon":-97.14573,"t":{"name":"Family Health Center Convenient Care Clinic","amenity":"clinic","addr:street":"12th Avenue Northwest","addr:housenumber":"1306","addr:postcode":"73401","addr:city":"Ardmore"}},
+{"lat":34.18793,"lon":-97.15814,"t":{"name":"My Dentist","amenity":"dentist","addr:street":"12th Avenue Northwest","addr:housenumber":"2401","addr:postcode":"73401","addr:city":"Ardmore"}},
+{"lat":34.18937,"lon":-97.15215,"t":{"name":"Fresenius Kidney Care","amenity":"clinic","healthcare:speciality":"dialysis","addr:street":"Brookview Drive","addr:housenumber":"1402","addr:postcode":"73401","addr:city":"Ardmore"}},
+{"lat":34.19136,"lon":-97.1458,"t":{"name":"Storts Family Dentistry","amenity":"dentist"}},
+{"lat":34.19136,"lon":-97.14526,"t":{"name":"Mercy","amenity":"clinic"}},
+{"lat":34.19147,"lon":-97.14393,"t":{"name":"Oklahoma Heart Hospital - Ardmore","amenity":"clinic","addr:street":"North Commerce Street","addr:housenumber":"1505","addr:postcode":"73401","addr:city":"Ardmore","website":"https://www.okheart.com/locations/clinics/ardmore-north-commerce/"}}
+]}

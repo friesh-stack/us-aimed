@@ -1,0 +1,5 @@
+{"p":[
+{"lat":35.65295,"lon":-101.39523,"t":{"name":"High Plains Animal Hospital","amenity":"veterinary","addr:street":"South Main Street","addr:housenumber":"1335","addr:postcode":"79007","addr:city":"Borger","phone":"+1 806-274-6231","website":"https://highplainsah.com/","opening_hours":"Mo-Fr 08:00-17:30"}},
+{"lat":35.65657,"lon":-101.40874,"t":{"name":"Golden Plains Specialty Clinic","amenity":"clinic","healthcare:speciality":"gynaecology;surgery","addr:street":"Medical Drive","addr:housenumber":"50","addr:postcode":"79007","addr:city":"Borger","phone":"+1-806-467-5350"}},
+{"lat":35.65996,"lon":-101.40499,"t":{"name":"Borger Smiles","amenity":"dentist","addr:street":"West Wilson Street","addr:housenumber":"1331","addr:postcode":"79007","addr:city":"Borger"}}
+]}

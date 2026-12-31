@@ -1,0 +1,11 @@
+{"p":[
+{"lat":35.01373,"lon":-83.82444,"t":{"name":"Murphy Group Practice Hayesville","amenity":"doctors"}},
+{"lat":35.04792,"lon":-83.81899,"t":{"name":"Appalachian Community Services","amenity":"clinic","addr:street":"Church Street","addr:housenumber":"254","addr:postcode":"28904","addr:city":"Hayesville"}},
+{"lat":35.04807,"lon":-83.82,"t":{"name":"Chatuge Family Practice","amenity":"clinic","addr:street":"Church Street","addr:housenumber":"241","addr:postcode":"28904","addr:city":"Hayesville"}},
+{"lat":35.0659,"lon":-83.96403,"t":{"name":"Mountain Ear, Nose and Throat Associates, P.A.","amenity":"doctors","healthcare:speciality":"otolaryngology","addr:street":"Family Church Road","addr:housenumber":"93","addr:postcode":"28906","addr:city":"Murphy","phone":"+1-828-835-1014","website":"https://mountainent.com","opening_hours":"Mo-Fr 09:00-17:00"}},
+{"lat":35.07276,"lon":-83.96561,"t":{"name":"Murphy Medical Center: Dr. Michael Manning, MD","amenity":"clinic"}},
+{"lat":35.15304,"lon":-83.95878,"t":{"name":"Marble Veterinary Hospital","amenity":"veterinary","addr:street":"US-19","addr:housenumber":"6548","addr:postcode":"28905","addr:city":"Marble","phone":"+18285169100"}},
+{"lat":35.31572,"lon":-83.79952,"t":{"name":"Appalachian Mountain Health","amenity":"clinic","addr:street":"Tallulah Road","addr:housenumber":"409","addr:postcode":"28771","addr:city":"Robbinsville","website":"https://www.appalachianmountainhealth.org"}},
+{"lat":35.32149,"lon":-83.80618,"t":{"name":"Ralph S Kurti DDS MS PA","amenity":"dentist","healthcare:speciality":"orthodontics","addr:street":"Ghormley Street","addr:housenumber":"41","addr:postcode":"28771","addr:city":"Robbinsville","phone":"+18284793937"}},
+{"lat":35.32215,"lon":-83.80616,"t":{"name":"Smoky Mountain Urgent Care","amenity":"clinic","addr:street":"South Main Street","addr:housenumber":"21","addr:postcode":"28771","addr:city":"Robbinsville","phone":"+18284797682"}}
+]}

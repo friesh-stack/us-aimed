@@ -1,0 +1,9 @@
+{"p":[
+{"lat":44.06708,"lon":-89.27813,"t":{"name":"Noble Community Clinic","amenity":"clinic"}},
+{"lat":44.06967,"lon":-89.27311,"t":{"name":"Aurora Health Center","amenity":"clinic","addr:street":"East Division Street","addr:housenumber":"900","phone":"+1-920-787-6900","website":"https://www.aurorahealthcare.org/locations/aurora-health-center-wautoma","opening_hours":"Mo-Th 07:00-16:00; Fr 07:00-13:00"}},
+{"lat":44.34568,"lon":-89.07685,"t":{"name":"Riverside Clinic","amenity":"clinic"}},
+{"lat":44.34619,"lon":-89.10068,"t":{"name":"Waypaca Small Animal Hospital In Llc","amenity":"veterinary","addr:street":"Bowling Lane","addr:housenumber":"780","addr:postcode":"54981","addr:city":"Waupaca","phone":"+1 715-268-3343"}},
+{"lat":44.35099,"lon":-89.07319,"t":{"name":"Central Orthodontics Specialists","amenity":"dentist","healthcare:speciality":"orthodontics"}},
+{"lat":44.3736,"lon":-89.09342,"t":{"name":"Countryside Animal Hospital","amenity":"veterinary","addr:street":"Larson Road","addr:housenumber":"E2691","addr:postcode":"54981","addr:city":"Waupaca","phone":"+1 715-258-2200"}},
+{"lat":44.44926,"lon":-89.29416,"t":{"name":"Amherst Veterinary Clinic","amenity":"veterinary","addr:street":"County Road KK","addr:housenumber":"313","addr:postcode":"54406","addr:city":"Amherst","phone":"+1 715-824-2545"}}
+]}

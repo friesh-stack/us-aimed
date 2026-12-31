@@ -1,0 +1,8 @@
+{"p":[
+{"lat":31.54982,"lon":-84.21707,"t":{"name":"Dialysis Clinic","amenity":"clinic","healthcare:speciality":"nephrology","addr:street":"West Oakridge Drive","addr:housenumber":"1921","addr:city":"Albany"}},
+{"lat":31.58415,"lon":-84.21685,"t":{"name":"Dialysis Clinic","amenity":"clinic","healthcare:speciality":"nephrology"}},
+{"lat":31.61051,"lon":-84.21086,"t":{"name":"Bush Animal Clinic","amenity":"veterinary","addr:street":"Dawson Road","addr:housenumber":"2419","addr:postcode":"31707","addr:city":"Albany","phone":"+1-229-439-7073","website":"https://www.bushanimalclinic.com/","opening_hours":"Mo-Fr 07:30-18:00; Sa 08:00-12:00; Su 16:00-18:00"}},
+{"lat":31.61714,"lon":-84.22218,"t":{"name":"Aspen Dental","amenity":"dentist"}},
+{"lat":31.63738,"lon":-84.24572,"t":{"name":"Hughston Clinic","amenity":"clinic"}},
+{"lat":31.71557,"lon":-84.17304,"t":{"name":"Sumter Pediatrics","amenity":"doctors"}}
+]}

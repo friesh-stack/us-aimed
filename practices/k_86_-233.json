@@ -1,0 +1,10 @@
+{"p":[
+{"lat":43.48731,"lon":-116.40449,"t":{"name":"Saint Alphonsus","amenity":"doctors","addr:street":"East Wythe Creek Court","addr:housenumber":"757","addr:postcode":"83634","addr:city":"Kuna"}},
+{"lat":43.48812,"lon":-116.40609,"t":{"name":"Avalon Dental","amenity":"dentist"}},
+{"lat":43.48813,"lon":-116.40489,"t":{"name":"Family Medicine Health Center","amenity":"clinic"}},
+{"lat":43.48866,"lon":-116.41036,"t":{"name":"Pet Care Clinic-Kuna","amenity":"veterinary","addr:street":"East Avalon Street","addr:housenumber":"366","addr:postcode":"83634","addr:city":"Kuna"}},
+{"lat":43.4969,"lon":-116.41399,"t":{"name":"Kuna Orthodontics","amenity":"dentist","healthcare:speciality":"orthodontics","addr:street":"North Linder Road","addr:housenumber":"927","addr:postcode":"83634","addr:city":"Kuna"}},
+{"lat":43.49694,"lon":-116.41477,"t":{"name":"Kuna Dental","amenity":"dentist","addr:street":"North Linder Road","addr:housenumber":"935","addr:postcode":"83634","addr:city":"Kuna"}},
+{"lat":43.49747,"lon":-116.41409,"t":{"name":"Kuna Smiles","amenity":"dentist","addr:street":"North Linder Road","addr:housenumber":"943","addr:postcode":"83634","addr:city":"Kuna","website":"https://www.kunasmiles.com/"}},
+{"lat":43.49834,"lon":-116.39337,"t":{"name":"Falcon Point Dental Care","amenity":"dentist","addr:street":"North Jacksonmill Avenue","addr:housenumber":"1097","addr:postcode":"83634","addr:city":"Kuna"}}
+]}

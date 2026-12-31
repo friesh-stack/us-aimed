@@ -1,0 +1,13 @@
+{"p":[
+{"lat":32.05859,"lon":-95.50312,"t":{"name":"ETMC First Physicians","amenity":"clinic","addr:street":"North Frankston Hwy","addr:housenumber":"580","addr:postcode":"75763","addr:city":"Frankston"}},
+{"lat":32.16593,"lon":-95.84139,"t":{"name":"Athens DentalWorks","amenity":"dentist","addr:street":"State Highway 19 South","addr:housenumber":"6300","addr:postcode":"75751","addr:city":"Athens"}},
+{"lat":32.17006,"lon":-95.8423,"t":{"name":"Syler Veterinary Clinic","amenity":"veterinary","addr:street":"South Palestine Street","addr:housenumber":"2007","addr:postcode":"75751","addr:city":"Athens"}},
+{"lat":32.17066,"lon":-95.83057,"t":{"name":"Athens Animal Clinic","amenity":"veterinary","addr:street":"Southeast Loop 7","addr:housenumber":"1520","addr:postcode":"75752","addr:city":"Athens"}},
+{"lat":32.18083,"lon":-95.85028,"t":{"name":"Fresenius Kidney Care","amenity":"clinic","healthcare:speciality":"dialysis","addr:street":"South Palestine Street","addr:housenumber":"1220","addr:postcode":"75751","addr:city":"Athens"}},
+{"lat":32.18147,"lon":-95.84997,"t":{"name":"Texas WIC Clinic","amenity":"clinic","addr:street":"South Palestine Street","addr:housenumber":"1212","addr:postcode":"75751","addr:city":"Athens"}},
+{"lat":32.18567,"lon":-95.8504,"t":{"name":"Athens Orthodontics","amenity":"dentist","healthcare:speciality":"orthodontics","addr:street":"South Palestine Street","addr:housenumber":"1001","addr:postcode":"75751","addr:city":"Athens"}},
+{"lat":32.19004,"lon":-95.85238,"t":{"name":"Athens Advanced Dental","amenity":"dentist","addr:street":"South Palestine Street","addr:housenumber":"800","addr:postcode":"75751","addr:city":"Athens"}},
+{"lat":32.19026,"lon":-95.85104,"t":{"name":"Athens Oral & Facial Surgery","amenity":"doctors","healthcare:speciality":"plastic_surgery","addr:street":"East Clinton Avenue","addr:housenumber":"307","addr:postcode":"75751","addr:city":"Athens"}},
+{"lat":32.19082,"lon":-95.84902,"t":{"name":"Steve C. Woodruff, D.D.S.","amenity":"dentist","addr:street":"Richardson Street","addr:housenumber":"504","addr:postcode":"75751","addr:city":"Athens"}},
+{"lat":32.20635,"lon":-95.83526,"t":{"name":"Integrity Urgent Care","amenity":"clinic","addr:street":"East Tyler Street","addr:housenumber":"1115","addr:postcode":"75751","addr:city":"Athens"}}
+]}

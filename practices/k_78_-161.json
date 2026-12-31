@@ -1,0 +1,22 @@
+{"p":[
+{"lat":39.00349,"lon":-80.23413,"t":{"name":"Community Care","amenity":"doctors","healthcare:speciality":"paediatrics"}},
+{"lat":39.25504,"lon":-80.31924,"t":{"name":"ResCare","amenity":"clinic"}},
+{"lat":39.2629,"lon":-80.3271,"t":{"name":"All Pets Animal Clinic","amenity":"veterinary"}},
+{"lat":39.2758,"lon":-80.28268,"t":{"name":"Aspen Dental","amenity":"dentist"}},
+{"lat":39.27903,"lon":-80.32061,"t":{"name":"Hazey Dental Associates","amenity":"dentist"}},
+{"lat":39.28055,"lon":-80.2782,"t":{"name":"MedExpress","amenity":"clinic"}},
+{"lat":39.28124,"lon":-80.27961,"t":{"name":"Affordable Dentures","amenity":"dentist","healthcare:speciality":"orthodontics"}},
+{"lat":39.28171,"lon":-80.25731,"t":{"name":"Manchin Clinic","amenity":"clinic"}},
+{"lat":39.3004,"lon":-80.27768,"t":{"name":"MedExpress Urgent Care","amenity":"clinic"}},
+{"lat":39.30081,"lon":-80.27709,"t":{"name":"Stephen Broughton, DDS","amenity":"dentist"}},
+{"lat":39.33105,"lon":-80.23427,"t":{"name":"Regional Eye","amenity":"clinic"}},
+{"lat":39.33112,"lon":-80.23981,"t":{"name":"Orthopaedic and Spine Center","amenity":"clinic"}},
+{"lat":39.33234,"lon":-80.24171,"t":{"name":"Mountaineer Medical","amenity":"clinic"}},
+{"lat":39.33603,"lon":-80.23534,"t":{"name":"UHC Urology","amenity":"doctors","addr:street":"Professional Place","addr:housenumber":"135"}},
+{"lat":39.39111,"lon":-80.30759,"t":{"name":"Minigh Family Dentistry","amenity":"dentist"}},
+{"lat":39.46716,"lon":-80.12688,"t":{"name":"Fairmont Gateway Clinic","amenity":"clinic","website":"https://wvumedicine.org/outpatient-clinics/fairmont-gateway-clinic/"}},
+{"lat":39.47677,"lon":-80.15055,"t":{"name":"EZCare Walk-In Medical Center","amenity":"clinic","healthcare:speciality":"general","addr:street":"Fairmont Avenue","addr:housenumber":"630","addr:postcode":"26554","addr:city":"Fairmont","phone":"+1-304-534-8931","website":"https://ezcareclinics.com/","opening_hours":"Mo-Fr 08:00-19:45; Sa-Su 09:00-18:45"}},
+{"lat":39.48015,"lon":-80.12164,"t":{"name":"Stahr Oral Surgery","amenity":"dentist","healthcare:speciality":"orthodontics","addr:street":"Morgantown Avenue","addr:housenumber":"1030","addr:postcode":"26554","addr:city":"Fairmont"}},
+{"lat":39.48046,"lon":-80.16423,"t":{"name":"MVA Health Center - Fairmont","amenity":"clinic","addr:street":"Locust Avenue","addr:housenumber":"1322","addr:postcode":"26554","addr:city":"Fairmont","phone":"+1 304 366 0700","website":"https://mvahealth.org/","opening_hours":"Mo-Fr 08:00-17:00"}},
+{"lat":39.48155,"lon":-80.11691,"t":{"name":"Boyles Orthodontics","amenity":"dentist","healthcare:speciality":"orthodontics","addr:street":"Morgantown Avenue","addr:housenumber":"1315","addr:postcode":"26554","addr:city":"Fairmpnt"}}
+]}

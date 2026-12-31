@@ -1,0 +1,13 @@
+{"p":[
+{"lat":34.00781,"lon":-85.03002,"t":{"name":"Floyd Urgent Care","amenity":"clinic"}},
+{"lat":34.02508,"lon":-85.25054,"t":{"name":"Polk Veternary","amenity":"veterinary"}},
+{"lat":34.04472,"lon":-85.23952,"t":{"name":"amedysis","amenity":"clinic","healthcare:speciality":"dialysis"}},
+{"lat":34.2477,"lon":-85.16539,"t":{"name":"Northwest Georgia Medical Clinic","amenity":"clinic"}},
+{"lat":34.24822,"lon":-85.16414,"t":{"name":"Orthodontic Care of Georgia","amenity":"clinic"}},
+{"lat":34.263,"lon":-85.18687,"t":{"name":"Aspen Dental","amenity":"dentist"}},
+{"lat":34.2774,"lon":-85.18352,"t":{"name":"Harbin Clinic","amenity":"clinic","addr:street":"Martha Berry Boulevard","addr:housenumber":"1825","addr:postcode":"30165","addr:city":"Rome","phone":"+1 888 427 2461","website":"https://harbinclinic.com/"}},
+{"lat":34.27848,"lon":-85.18765,"t":{"name":"Children's Dentistry of Rome","amenity":"dentist","healthcare:speciality":"dentist","addr:street":"Redmond Road","addr:housenumber":"204","addr:postcode":"30165","addr:city":"Rome"}},
+{"lat":34.2863,"lon":-85.22831,"t":{"name":"Rome Dentistry","amenity":"dentist","addr:street":"Elliott Drive","addr:housenumber":"103","addr:postcode":"30165","addr:city":"Rome","phone":"+1-706-236-9853","website":"https://rome-dentistry.com/"}},
+{"lat":34.28971,"lon":-85.1486,"t":{"name":"Rome Orthopaedic Center","amenity":"clinic","healthcare:speciality":"orthopaedics","addr:street":"Three Rivers Drive","addr:housenumber":"100","addr:postcode":"30161","addr:city":"Rome","phone":"+1-706-292-0040","website":"https://romeortho.com/","contact:website":"https://romeortho.com/"}},
+{"lat":34.49748,"lon":-85.3322,"t":{"name":"Summerville Health Clinic","amenity":"clinic","healthcare:speciality":"primary_care","addr:street":"Highway 27","addr:housenumber":"11638","addr:postcode":"30747","addr:city":"Summerville","phone":"+1 706 907 0932","website":"http://www.primaryhealthcarecenter.org/locations/summerville-health-clinic","opening_hours":"Mo-Fr 08:30-17:00"}}
+]}

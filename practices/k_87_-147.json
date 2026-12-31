@@ -1,0 +1,7 @@
+{"p":[
+{"lat":43.61099,"lon":-73.20829,"t":{"name":"Rutland Veterinary Clinic","amenity":"veterinary","addr:street":"Vermont Route 30 North","addr:housenumber":"179","addr:postcode":"05735","addr:city":"Castleton"}},
+{"lat":43.61402,"lon":-73.20839,"t":{"name":"Castleton Family Health Center","amenity":"doctors","addr:street":"Vermont Route 30 North","addr:housenumber":"270","addr:postcode":"05732","addr:city":"Bomoseen","phone":"+1 802 468 5641","website":"https://www.chcrr.org/location/castleton-family-health-center/"}},
+{"lat":43.81321,"lon":-73.10445,"t":{"name":"Neshobe Family Medicine","amenity":"clinic"}},
+{"lat":43.85318,"lon":-73.44168,"t":{"name":"Ticonderoga Health Center","amenity":"clinic","addr:street":"Race Track Road","addr:housenumber":"102","addr:postcode":"12883","addr:city":"Ticonderoga","phone":"+1 518 585 6708","website":"https://www.hhhn.org/locations/ticonderoga-health-center/","opening_hours":"Mo-Th 08:00-20:00; Fr 08:00-17:00; Sa 08:00-16:00"}},
+{"lat":43.85718,"lon":-73.41656,"t":{"name":"Ticonderoga Animal Hospital","amenity":"veterinary","addr:street":"Shore Airport Road","addr:housenumber":"11","addr:postcode":"12883","addr:city":"Ticonderoga","phone":"+1 518-585-6232","website":"https://www.tah12883.com/"}}
+]}

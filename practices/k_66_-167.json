@@ -1,0 +1,23 @@
+{"p":[
+{"lat":33.0939,"lon":-83.2407,"t":{"name":"Baldwin Dialysis Center","amenity":"doctors","healthcare:speciality":"dialysis"}},
+{"lat":33.09596,"lon":-83.24184,"t":{"name":"Dialysis Center of Milledgeville","amenity":"doctors","healthcare:speciality":"dialysis"}},
+{"lat":33.10027,"lon":-83.24784,"t":{"name":"Peachtree Immediate Care","amenity":"clinic","addr:street":"North Columbia Street","addr:housenumber":"1720","addr:postcode":"31061","addr:city":"Milledgeville","phone":"+1-478-387-0049","website":"https://www.peachtreemed.com/location/milledgeville/","opening_hours":"Mo-Fr 07:30-19:30, Sa 08:30-17:00, Su 10:00-16:00"}},
+{"lat":33.10746,"lon":-83.25254,"t":{"name":"Urgent Care","amenity":"clinic"}},
+{"lat":33.1078,"lon":-83.25452,"t":{"name":"Aspen Dental","amenity":"dentist"}},
+{"lat":33.11205,"lon":-83.25376,"t":{"name":"Dr. Al-Hakim Muneer MD","amenity":"doctors","addr:street":"Fernwood Drive","addr:housenumber":"1015","addr:postcode":"31061","phone":"+1-478-452-3835"}},
+{"lat":33.1132,"lon":-83.24148,"t":{"name":"Old Capitol Pet Care","amenity":"veterinary"}},
+{"lat":33.1135,"lon":-83.25466,"t":{"name":"Sanchez & Craig","amenity":"dentist","addr:street":"Fernwood Drive","addr:housenumber":"1006","addr:postcode":"31061","addr:city":"Milledgeville"}},
+{"lat":33.11354,"lon":-83.25582,"t":{"name":"Woman's Care Center","amenity":"doctors","addr:street":"Fernwood Drive","addr:housenumber":"1001","addr:postcode":"31061","addr:city":"Milledgeville"}},
+{"lat":33.13104,"lon":-83.26778,"t":{"name":"Animal Hospital","amenity":"veterinary"}},
+{"lat":33.32636,"lon":-83.38966,"t":{"name":"Most Valuable Smiles","amenity":"dentist"}},
+{"lat":33.33216,"lon":-83.37363,"t":{"name":"Dr. Muneer Al-Hakim, MD","amenity":"doctors","addr:street":"Sparta Highway","addr:housenumber":"116","addr:postcode":"31024","phone":"+1-706-923-0904"}},
+{"lat":33.33342,"lon":-83.37195,"t":{"name":"Middle Georgia Chest and Medical Center","amenity":"doctors","healthcare:speciality":"pulmonology"}},
+{"lat":33.3336,"lon":-83.37146,"t":{"name":"Eatonton Medical & Surgical Center","amenity":"doctors"}},
+{"lat":33.33391,"lon":-83.37111,"t":{"name":"Young-Jones Dental Center","amenity":"dentist"}},
+{"lat":33.42235,"lon":-83.26979,"t":{"name":"MMG Medical Group","amenity":"clinic"}},
+{"lat":33.43639,"lon":-83.26588,"t":{"name":"Lakeside Oral Surgery","amenity":"dentist","healthcare:speciality":"orthodontics"}},
+{"lat":33.43811,"lon":-83.22768,"t":{"name":"Aesthetic Specialty Center","amenity":"clinic"}},
+{"lat":33.45422,"lon":-83.24499,"t":{"name":"Choice One Dental Care of Lake Oconee","amenity":"dentist"}},
+{"lat":33.45581,"lon":-83.24624,"t":{"name":"Lake Oconee Dentistry","amenity":"dentist"}},
+{"lat":33.46298,"lon":-83.24258,"t":{"name":"Walter Sams","amenity":"doctors","healthcare:speciality":"ophthalmology","addr:street":"Lake Oconee Parkway","addr:housenumber":"6061","addr:postcode":"30642","addr:city":"Greensboro","phone":"+1-706-549-4047"}}
+]}

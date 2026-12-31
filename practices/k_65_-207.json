@@ -1,0 +1,9 @@
+{"p":[
+{"lat":32.67096,"lon":-103.12684,"t":{"name":"Double J Animal Hospital","amenity":"veterinary","addr:street":"South Eunice Highway","addr:housenumber":"2804","addr:postcode":"88240","addr:city":"Hobbs","phone":"+1-575-738-0143","website":"https://doublejanimalhospital.com/"}},
+{"lat":32.70142,"lon":-103.13721,"t":{"name":"Sander's Orthopaedics","amenity":"clinic","healthcare:speciality":"orthopaedics","addr:street":"North Shipp Street","addr:housenumber":"112","addr:postcode":"88240","addr:city":"Hobbs"}},
+{"lat":32.71528,"lon":-103.13918,"t":{"name":"Freedom Care Abortion Clinic","amenity":"clinic","healthcare:speciality":"gynaecology;abortion","addr:street":"North Turner Street","addr:housenumber":"1601","addr:postcode":"88240","addr:city":"Hobbs","phone":"+1-575-205-8540","website":"https://www.freedomcare.org/","opening_hours":"Mo-Fr 09:00-17:00; Sa 09:00-12:00"}},
+{"lat":32.73082,"lon":-103.15077,"t":{"name":"Great Plains Veterinary Clinic & Hospital","amenity":"veterinary","addr:street":"North Lovington Highway","addr:housenumber":"2720","addr:postcode":"88240","addr:city":"Hobbs","phone":"+1-575-392-5513"}},
+{"lat":32.74238,"lon":-103.15697,"t":{"name":"Familia Dental","amenity":"dentist"}},
+{"lat":32.76046,"lon":-103.17968,"t":{"name":"Covenant Medical Group","amenity":"clinic","addr:street":"North Lovington Highway","addr:housenumber":"5320","addr:postcode":"88240","addr:city":"Hobbs","website":"https://www.providence.org/doctors/family-medicine/nm/hobbs/jeannene-wagner-1730635566?ls=provider"}},
+{"lat":32.95452,"lon":-103.34897,"t":{"name":"Lea County Dental","amenity":"dentist","addr:street":"North Main Street","addr:housenumber":"701","addr:postcode":"88260","addr:city":"Lovington","contact:phone":"+1-575-396-4074","contact:website":"https://www.leacountydentalcare.com/"}}
+]}

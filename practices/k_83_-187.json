@@ -1,0 +1,17 @@
+{"p":[
+{"lat":41.51698,"lon":-93.10225,"t":{"name":"Medical Clinic in Monroe","amenity":"doctors","addr:street":"East Sherman Street","addr:housenumber":"100","addr:postcode":"50170","addr:city":"Monroe","phone":"+1-888-628-3150","website":"https://www.pellahealth.org/locations/location-profile/?id=5","opening_hours":"Mo,We,Th,Fr 08:00-17:00; Tu 08:00-12:00"}},
+{"lat":41.52182,"lon":-93.10323,"t":{"name":"Monroe Animal Clinic","amenity":"veterinary","opening_hours":"Th,Sa 08:00-12:00; Mo-We,Fr 08:00-12:00,01:00-17:30"}},
+{"lat":41.59916,"lon":-93.23602,"t":{"name":"Prairie City Dental Services","amenity":"dentist","addr:street":"North Main Street","addr:housenumber":"111","addr:postcode":"50228","addr:city":"Prairie City","phone":"+1-515-994-2210","website":"https://www.colfaxdentalservices.com/","opening_hours":"Tu,We,Th 08:00-17:00"}},
+{"lat":41.59937,"lon":-93.4926,"t":{"name":"Mercy East Clinic","amenity":"clinic","addr:street":"East University Avenue","addr:housenumber":"5900","addr:postcode":"50327","addr:city":"Pleasant Hill"}},
+{"lat":41.62818,"lon":-93.46384,"t":{"name":"Altoona Smiles Family and Cosmetic Dentistry","amenity":"dentist","addr:street":"1st Avenue South","addr:housenumber":"2575","addr:postcode":"50009","addr:city":"Altoona","website":"https://altoonasmiles.com"}},
+{"lat":41.64326,"lon":-93.49623,"t":{"name":"UnityPoint Clinic Family Medicine – Altoona","amenity":"clinic","addr:street":"8th Street Southwest","addr:housenumber":"2720","addr:postcode":"50009","addr:city":"Altoona","phone":"+1-515-967-0133","website":"https://www.unitypoint.org/desmoines/clinic.aspx?id=104"}},
+{"lat":41.64455,"lon":-93.46336,"t":{"name":"Altoona Dental","amenity":"dentist","healthcare:speciality":"dentist","addr:street":"8th Street Southeast","addr:housenumber":"107","addr:postcode":"50009","addr:city":"Altoona"}},
+{"lat":41.64468,"lon":-93.49942,"t":{"name":"RC Dermatology","amenity":"doctors","healthcare:speciality":"dermatology","addr:street":"8th Street Southwest","addr:housenumber":"3053","addr:postcode":"50009","addr:city":"Altoona","phone":"+1-515-380-7348","website":"https://www.radiantcomplexions.com/locations/altoona","opening_hours":"Mo-Fr 08:00-17:00"}},
+{"lat":41.69578,"lon":-93.03324,"t":{"name":"Loucks/Buren Orthodontics","amenity":"dentist","healthcare:speciality":"orthodontics"}},
+{"lat":41.6967,"lon":-93.45186,"t":{"name":"Bondurant Family Clinic","amenity":"doctors"}},
+{"lat":41.69865,"lon":-93.02756,"t":{"name":"The Dental Practice","amenity":"dentist"}},
+{"lat":41.69877,"lon":-93.02994,"t":{"name":"QuickVisit Urgent Care - Newton, IA","amenity":"clinic"}},
+{"lat":41.69945,"lon":-93.02651,"t":{"name":"Parkview Animal Hospital","amenity":"veterinary","addr:street":"1st Avenue East","addr:housenumber":"2012","addr:postcode":"50208","phone":"+1-641-792-0340","website":"https://parkviewah.com/","opening_hours":"Mo-Fr 08:00-17:00"}},
+{"lat":41.70334,"lon":-93.05083,"t":{"name":"Newton Clinic","amenity":"doctors","addr:street":"North 4th Avenue East","addr:housenumber":"300","addr:postcode":"50208","addr:city":"Newton","phone":"+1-641-792-2112","website":"https://www.newtonclinic.com/","opening_hours":"Mo-Fr 07:30-18:00; Sa 09:00-12:00"}},
+{"lat":41.88761,"lon":-93.39939,"t":{"name":"Story Medical Clinic - Maxwell","amenity":"doctors","addr:street":"1st Street","addr:housenumber":"403","addr:postcode":"50201","addr:city":"Maxwell","phone":"+1-515-387-8815","website":"http://www.storymedical.org/Clinics/MMC/index.aspx","opening_hours":"Mo,Tu,Th,Fr 08:30-16:30; We 12:00-19:00"}}
+]}

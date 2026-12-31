@@ -1,0 +1,9 @@
+{"p":[
+{"lat":44.51134,"lon":-72.968,"t":{"name":"Dunkling and Penney Dentistry","amenity":"dentist","addr:street":"Raceway Road","addr:housenumber":"22","addr:postcode":"05465","addr:city":"Jericho","phone":"+1-802-899-3973","website":"https://www.bettersmilesvt.com/"}},
+{"lat":44.55448,"lon":-72.58959,"t":{"name":"Morrisville Family Health Care","amenity":"clinic"}},
+{"lat":44.55507,"lon":-72.58915,"t":{"name":"Mansfield Orthopedics At Copley","amenity":"clinic","addr:street":"Doctor Tinker Street","addr:housenumber":"90","addr:city":"Morrisville"}},
+{"lat":44.56124,"lon":-72.59259,"t":{"name":"Mount Mansfield Dentistry Morrisville","amenity":"dentist","addr:street":"Upper Main Street","addr:housenumber":"294","addr:postcode":"05661-8000","addr:city":"Morrisville","phone":"+1 802-888-7766"}},
+{"lat":44.56824,"lon":-72.59593,"t":{"name":"Lamoille County Mental Health Services","amenity":"clinic","healthcare:speciality":"psychiatry","addr:street":"Harrel Street","addr:housenumber":"72","addr:postcode":"05661","addr:city":"Morrisville","phone":"+1 802 888 5026","website":"https://lamoille.org/"}},
+{"lat":44.63629,"lon":-72.6831,"t":{"name":"The Johnson Health Center","amenity":"clinic","addr:street":"Lower Main Street West","addr:housenumber":"221","addr:postcode":"05656","addr:city":"Johnson","phone":"+1 802-730-8272","contact:website":"https://thejohnsonhealthcenter.org"}},
+{"lat":44.64424,"lon":-72.82878,"t":{"name":"Functional Nutrition, Paige Kelly, MSACN","amenity":"doctors","phone":"+1 802-644-8440"}}
+]}

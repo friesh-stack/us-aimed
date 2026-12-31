@@ -1,0 +1,17 @@
+{"p":[
+{"lat":34.13371,"lon":-79.93868,"t":{"name":"Hope Health","amenity":"clinic"}},
+{"lat":34.15577,"lon":-79.76764,"t":{"name":"Companion Veterinary Care Center","amenity":"veterinary"}},
+{"lat":34.15913,"lon":-79.75513,"t":{"name":"Florence Dentistry Co","amenity":"dentist"}},
+{"lat":34.17886,"lon":-79.7686,"t":{"name":"Bright Start Dental","amenity":"dentist","addr:street":"S Irby Street Unit A","addr:housenumber":"943","addr:postcode":"29501","addr:city":"Florence","opening_hours":"Mo,We 09:00-17:00; Tu,Th 09:00-18:00; Fr 08:00-12:00"}},
+{"lat":34.19188,"lon":-79.76984,"t":{"name":"Padgett Allen & Cates Dentists","amenity":"dentist","addr:street":"South Coit Street","addr:housenumber":"322","addr:postcode":"29501","addr:city":"Florence"}},
+{"lat":34.19406,"lon":-79.77285,"t":{"name":"CAROLINA REGIONAL DENTAL","amenity":"dentist"}},
+{"lat":34.19416,"lon":-79.77214,"t":{"name":"Sexton Dental Clinic","amenity":"dentist","addr:street":"West Palmetto Street","addr:housenumber":"377","addr:postcode":"29501","addr:city":"Florence"}},
+{"lat":34.19439,"lon":-79.7678,"t":{"name":"George P. Economy General Dentistry","amenity":"dentist"}},
+{"lat":34.19542,"lon":-79.75498,"t":{"name":"Encompass Health","amenity":"clinic","addr:street":"East Cheves Street","addr:housenumber":"900","addr:postcode":"29506","addr:city":"Florence","phone":"+1 843-679-9000","website":"https://www.encompasshealth.com/locations/florence-rehab","opening_hours":"24/7"}},
+{"lat":34.19688,"lon":-79.76137,"t":{"name":"Mcleod West","amenity":"clinic"}},
+{"lat":34.19714,"lon":-79.75551,"t":{"name":"McLeod East","amenity":"clinic"}},
+{"lat":34.20139,"lon":-79.79954,"t":{"name":"David S. Johnson, OD","amenity":"doctors","healthcare:speciality":"ophthalmology"}},
+{"lat":34.20201,"lon":-79.76764,"t":{"name":"HopeHealth","amenity":"clinic","addr:street":"North Irby Street","addr:housenumber":"360","addr:postcode":"29506","addr:city":"Florence"}},
+{"lat":34.23091,"lon":-79.75344,"t":{"name":"Animal Emergency Hospital of the Pee Dee","amenity":"veterinary","addr:street":"North Irby Street","addr:housenumber":"1926","addr:postcode":"29501","addr:city":"Florence","phone":"+1-843-713-1926","website":"https://www.animalemergencypeedee.com/"}},
+{"lat":34.3021,"lon":-79.8684,"t":{"name":"Darlington County Health Center","amenity":"doctors"}}
+]}

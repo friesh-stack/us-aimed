@@ -1,0 +1,15 @@
+{"p":[
+{"lat":37.05015,"lon":-80.78396,"t":{"name":"Pulaski County Health Center","amenity":"clinic"}},
+{"lat":37.05852,"lon":-80.74413,"t":{"name":"Tipton Ridge Veterinary Center","amenity":"veterinary","addr:street":"Bob White Boulevard","addr:housenumber":"1858","addr:postcode":"24301","addr:city":"Pulaski","phone":"+1-540-980-0186","opening_hours":"Mo-Fr 07:00-19:00; Sa-Su 08:00-18:00"}},
+{"lat":37.08179,"lon":-80.69361,"t":{"name":"EZCare Walk-In Medical Center","amenity":"clinic","healthcare:speciality":"general","addr:street":"Alexander Road","addr:housenumber":"5275","addr:postcode":"24084","addr:city":"Dublin","phone":"+1-540-307-5597","website":"https://ezcareclinics.com/","opening_hours":"Mo-Fr 08:00-18:00; Sa-Su 08:00-20:00"}},
+{"lat":37.104,"lon":-80.68724,"t":{"name":"Community Animal Hospital","amenity":"veterinary","addr:street":"Broad Street","addr:housenumber":"190","addr:postcode":"24084","addr:city":"Dublin"}},
+{"lat":37.10401,"lon":-80.68517,"t":{"name":"Henrtize Dentist Group","amenity":"dentist","addr:street":"West Main Street","addr:housenumber":"254","addr:postcode":"24084","addr:city":"Dublin"}},
+{"lat":37.13444,"lon":-80.5379,"t":{"name":"New River Valley Endodontics","amenity":"dentist","healthcare:speciality":"endodontics","addr:street":"East Main Street","addr:housenumber":"140","addr:postcode":"24141","addr:city":"Radford","phone":"+1-540-443-9220","website":"https://www.nrvendo.com/","opening_hours":"Mo-Th 08:00-17:00; Fr-Su off"}},
+{"lat":37.13459,"lon":-80.53824,"t":{"name":"Riverside Veterinary Clinic","amenity":"veterinary","addr:street":"East Main Street","addr:housenumber":"210","addr:postcode":"24141","addr:city":"Radford","phone":"+1-540-633-3900","website":"https://www.riversidevc.com/","opening_hours":"Mo-Fr 07:30-18:00; Sa 07:30-13:30; Su 16:30-17:00"}},
+{"lat":37.13868,"lon":-80.55857,"t":{"name":"Radford Health Clinic","amenity":"clinic"}},
+{"lat":37.32446,"lon":-80.73237,"t":{"name":"Pearisburg Dental Center","amenity":"dentist","addr:street":"Tazewell Street","addr:housenumber":"300","phone":"+1-540-921-3323"}},
+{"lat":37.32719,"lon":-80.73493,"t":{"name":"Giles County Health Department","amenity":"clinic","addr:street":"North Main Street","addr:housenumber":"120","addr:postcode":"24134","addr:city":"Pearisburg","phone":"+1-540-235-3135","opening_hours":"Mo-Fr 08:00-16:30"}},
+{"lat":37.33077,"lon":-80.81104,"t":{"name":"Hoke Family Dentistry, PLLC","amenity":"dentist","addr:street":"Center Street","addr:housenumber":"112","addr:postcode":"24124","addr:city":"Narrows","phone":"+1-540-726-3904"}},
+{"lat":37.33885,"lon":-80.79606,"t":{"name":"River Ridge Dermatology","amenity":"doctors","healthcare:speciality":"dermatology","addr:street":"Virginia Avenue","addr:housenumber":"2829","addr:postcode":"24124","addr:city":"Narrows","phone":"+1-540-951-3376","website":"https://riverridgederm.com/","opening_hours":"Mo-Th 08:00-16:00; We off; Fr 08:00-12:00"}},
+{"lat":37.3819,"lon":-80.82146,"t":{"name":"Brackenrich Family Practice","amenity":"clinic","addr:street":"Woodland Road","addr:housenumber":"363","addr:postcode":"24147","addr:city":"Rich Creek"}}
+]}

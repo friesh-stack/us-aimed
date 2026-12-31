@@ -1,0 +1,7 @@
+{"p":[
+{"lat":35.10391,"lon":-86.56588,"t":{"name":"Farrar Animal Clinic","amenity":"veterinary"}},
+{"lat":35.14806,"lon":-86.56237,"t":{"name":"Norris Creek Family Practice","amenity":"doctors"}},
+{"lat":35.44579,"lon":-86.77721,"t":{"name":"Fast Pace Health Urgent Care","amenity":"clinic","healthcare:speciality":"urgent_care","addr:street":"East Commerce Street","addr:housenumber":"641","addr:postcode":"37091","addr:city":"Lewisburg","phone":"+1-931-359-4555","website":"https://fastpacehealth.com","opening_hours":"Mo-Fr 08:00-20:00; Sa 08:00-18:00; Su 13:00-17:00"}},
+{"lat":35.44881,"lon":-86.78669,"t":{"name":"Mercy Community Healthcare","amenity":"clinic","addr:street":"122 E Commerce St,","phone":"+1-615-814-3400","website":"https://mercytn.org/","opening_hours":"Mo-Fr 07:30-17:00"}},
+{"lat":35.4491,"lon":-86.78701,"t":{"name":"Mercy Community Healthcare","amenity":"clinic","healthcare:speciality":"general_practice","addr:street":"East Commerce Street","addr:housenumber":"122","addr:postcode":"37091","addr:city":"Lewisburg","phone":"+1-615-814-3400","website":"https://mercytn.org","opening_hours":"We-Fr 08:30-12:30, 13:30-16:30; Mo 08:30-12:30, 13:30-16:30"}}
+]}

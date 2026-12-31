@@ -1,0 +1,6 @@
+{"p":[
+{"lat":33.93316,"lon":-96.42564,"t":{"name":"Urgent Care Family Care of Calera","amenity":"clinic","addr:street":"East Main Street","addr:housenumber":"213","addr:postcode":"74730","addr:city":"Calera"}},
+{"lat":33.99283,"lon":-96.38563,"t":{"name":"Integrity Urgent Care","amenity":"clinic"}},
+{"lat":33.99317,"lon":-96.38732,"t":{"name":"Mental Health Center","amenity":"clinic"}},
+{"lat":33.99772,"lon":-96.46392,"t":{"name":"Lake Texoma Smiles","amenity":"dentist","addr:street":"W Highway 70","addr:housenumber":"9072","addr:postcode":"74701","addr:city":"Durant","phone":"+1-580-931-9800","opening_hours":"Mo-Th 08:30-16:30; Fr 08:30-13:00"}}
+]}

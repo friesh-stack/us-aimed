@@ -1,0 +1,11 @@
+{"p":[
+{"lat":43.23082,"lon":-123.37008,"t":{"name":"Alason M. Randol, DDS","amenity":"dentist","addr:street":"Northwest Garden Valley Boulevard","addr:housenumber":"1100","addr:postcode":"97471","addr:city":"Roseburg"}},
+{"lat":43.2313,"lon":-123.37151,"t":{"name":"Aspen Dental","amenity":"dentist","addr:street":"Northwest Garden Valley Boulevard","addr:postcode":"97471","addr:city":"Roseburg"}},
+{"lat":43.2362,"lon":-123.37154,"t":{"name":"Willamette dental","amenity":"dentist","addr:street":"Northwest Stewart Parkway","addr:postcode":"97471","addr:city":"Roseburg"}},
+{"lat":43.23706,"lon":-123.36451,"t":{"name":"Centennial Pediatrics","amenity":"doctors","healthcare:speciality":"paediatrics"}},
+{"lat":43.23771,"lon":-123.3635,"t":{"name":"Evergreen Family Medicine","amenity":"clinic"}},
+{"lat":43.24602,"lon":-123.36112,"t":{"name":"Andrea V. Grey M.D. P.C.","amenity":"doctors","healthcare:speciality":"ophthalmology","addr:street":"Northwest Edenbower Boulevard","addr:housenumber":"2995","addr:postcode":"97470","addr:city":"Roseburg","phone":"+1-541-957-5400","website":"https://roseburgeye.com/"}},
+{"lat":43.30655,"lon":-123.07877,"t":{"name":"Glide Dental","amenity":"dentist"}},
+{"lat":43.38136,"lon":-123.31791,"t":{"name":"Calapooia Veterinary Center","amenity":"veterinary","addr:street":"South Calapooia Street","addr:housenumber":"835","addr:postcode":"97479","addr:city":"Sutherlin"}},
+{"lat":43.38715,"lon":-123.34518,"t":{"name":"Evergreen Family Medicine","amenity":"doctors","addr:street":"Dakota Street","addr:housenumber":"249","addr:postcode":"97479","phone":"+1-541-529-4711","website":"https://evergreenfamilymedicine.com","opening_hours":"Mo-Fr 08:00-18:00; Sa-Su 09:00-17:00"}}
+]}

@@ -1,0 +1,4 @@
+{"p":[
+{"lat":45.2601,"lon":-111.31306,"t":{"name":"Mountain Pearls Dentistry","amenity":"dentist","addr:street":"Snowy Mountain Circle","addr:housenumber":"40","addr:postcode":"59716","addr:city":"Big Sky","website":"https://www.mountainpearlsdentistry.com/"}},
+{"lat":45.26039,"lon":-111.30927,"t":{"name":"Medical Clinic of Big Sky","amenity":"doctors","addr:street":"Lone Peak Drive","addr:housenumber":"11","addr:postcode":"59716","addr:city":"Big Sky","phone":"+1 406 993 2797","website":"http://www.medicalclinicofbigsky.com/","opening_hours":"Mo-Fr 09:00-17:00"}}
+]}

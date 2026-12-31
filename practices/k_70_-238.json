@@ -1,0 +1,5 @@
+{"p":[
+{"lat":35.20937,"lon":-118.84254,"t":{"name":"Sandra J. Gong, D.D.S.","amenity":"dentist"}},
+{"lat":35.39348,"lon":-118.91783,"t":{"name":"Rio Bravo Cancer Center","amenity":"doctors","addr:street":"Morning Drive","addr:housenumber":"4500"}},
+{"lat":35.395,"lon":-118.95132,"t":{"name":"Kaiser Permanente East Hills Medical Offices","amenity":"clinic","addr:street":"Mall View Road","addr:housenumber":"3700","addr:postcode":"93306","addr:city":"Bakersfield"}}
+]}

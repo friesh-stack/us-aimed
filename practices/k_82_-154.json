@@ -1,0 +1,7 @@
+{"p":[
+{"lat":41.18334,"lon":-76.84971,"t":{"name":"UPMC Primary Care, Montgomery","amenity":"clinic","addr:street":"Park Drive","addr:housenumber":"45","addr:postcode":"17752","addr:city":"Montgomery","website":"https://www.upmc.com/services/primary-care/locations/north-central-pa/montgomery"}},
+{"lat":41.24944,"lon":-76.9685,"t":{"name":"Williamsport Dental&Dentures","amenity":"dentist"}},
+{"lat":41.26217,"lon":-76.96939,"t":{"name":"Loyalsock Animal Hospital","amenity":"veterinary","addr:street":"Northway Road","addr:housenumber":"1900","addr:postcode":"17701","addr:city":"Williamsport"}},
+{"lat":41.26301,"lon":-76.96955,"t":{"name":"Susquehanna Oral & Facial Surgery","amenity":"dentist","addr:street":"Four Mile Drive","addr:housenumber":"1701","addr:postcode":"17701","addr:city":"Williamsport"}},
+{"lat":41.27343,"lon":-76.92914,"t":{"name":"Valley View Rehab & Nursing Center","amenity":"doctors","addr:street":"Warrensville Road","addr:housenumber":"2140","addr:postcode":"17754","phone":"+1-570-433-3161","website":"https://valleyview.org/","opening_hours":"24/7"}}
+]}

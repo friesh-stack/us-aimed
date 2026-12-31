@@ -1,0 +1,7 @@
+{"p":[
+{"lat":39.00232,"lon":-87.92323,"t":{"name":"CMH Rural Health - Oblong","amenity":"clinic","addr:street":"East 1050th Avenue","addr:housenumber":"1366","addr:postcode":"62449","addr:city":"Oblong","website":"https://www.crawfordmh.org/"}},
+{"lat":39.00759,"lon":-87.68423,"t":{"name":"Robinson Hospital for Animals","amenity":"veterinary","addr:street":"IL 1","addr:housenumber":"10499","addr:postcode":"62454","addr:city":"Robinson"}},
+{"lat":39.29977,"lon":-87.99315,"t":{"name":"Casey Family Medical Center","amenity":"clinic","addr:street":"North Central Avenue","addr:housenumber":"11","addr:postcode":"62420","addr:city":"Casey","phone":"+1-217-932-5904"}},
+{"lat":39.31489,"lon":-87.98433,"t":{"name":"Casey Clinic","amenity":"doctors","addr:street":"North Route 49","addr:housenumber":"934","addr:postcode":"62420","addr:city":"Casey","phone":"+1 217 932 4061","website":"https://www.sarahbush.org/locations/clinics/casey-clinic/","opening_hours":"Mo-Fr 07:30-16:30"}},
+{"lat":39.39151,"lon":-87.70203,"t":{"name":"Cork Medical Center","amenity":"clinic","addr:street":"North 2nd Street","addr:housenumber":"408","addr:postcode":"62441","addr:city":"Marshall","phone":"+1 217 826 2361","website":"http://www.myunionhospital.org/unionhospital/cork-medical-center","opening_hours":"Mo-Fr 08:00-16:30"}}
+]}

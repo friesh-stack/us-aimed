@@ -1,0 +1,13 @@
+{"p":[
+{"lat":42.24131,"lon":-123.03481,"t":{"name":"Ruch Family Medicine","amenity":"doctors"}},
+{"lat":42.41826,"lon":-123.33708,"t":{"name":"Grants Pass Community Vet Clinic","amenity":"veterinary","addr:street":"Williams Highway","addr:housenumber":"1777","addr:postcode":"97527","addr:city":"Grants Pass","phone":"+1 541-476-8546","website":"https://gpvetclinic.com/","opening_hours":"Tu-Sa 09:00-16:00"}},
+{"lat":42.42051,"lon":-123.34017,"t":{"name":"Grants Pass Clinic","amenity":"clinic"}},
+{"lat":42.42057,"lon":-123.34397,"t":{"name":"Hematology Oncology Associates, PC","amenity":"doctors","healthcare:speciality":"oncology","addr:street":"Southwest Ramsey Avenue","addr:housenumber":"510","addr:postcode":"97527","addr:city":"Grants Pass","phone":"+15417894673","website":"https://www.hoapc.com/","opening_hours":"Mo-Fr 08:00-17:00"}},
+{"lat":42.42207,"lon":-123.3496,"t":{"name":"DaVita Grants Pass Ii Dialysis","amenity":"clinic","healthcare:speciality":"nephrology","addr:street":"Redwood Avenue","addr:housenumber":"1055","addr:postcode":"97527","addr:city":"Grants Pass","phone":"+18333442557","website":"https://www.davita.com/locations/OR/GrantsPass/1055RedwoodAve--2074"}},
+{"lat":42.43312,"lon":-123.16572,"t":{"name":"Animal clinic","amenity":"veterinary"}},
+{"lat":42.43587,"lon":-123.30845,"t":{"name":"Valley Immediate Care Grants Pass","amenity":"clinic","healthcare:speciality":"Urgent_Care;orthopaedics;occupational_health","addr:street":"Northeast Beacon Drive","addr:housenumber":"162","addr:postcode":"97526","addr:city":"Grants Pass","opening_hours":"Mo-Fr 08:00-20:00; Sa-Su 09:00-18:00"}},
+{"lat":42.43705,"lon":-123.3039,"t":{"name":"Aspen Dental","amenity":"dentist"}},
+{"lat":42.43727,"lon":-123.35161,"t":{"name":"Lincoln Road Veterinary Clinic","amenity":"veterinary","addr:street":"Lincoln Road","addr:housenumber":"585","addr:postcode":"97526","website":"https://lincolnroadvet.com/"}},
+{"lat":42.44181,"lon":-123.3263,"t":{"name":"Compassionate Dentistry","amenity":"dentist"}},
+{"lat":42.44865,"lon":-123.32132,"t":{"name":"Spendlove Dental of Grants Pass","amenity":"dentist","healthcare:speciality":"dentist","addr:street":"Northeast 7th Street","addr:housenumber":"1100","addr:postcode":"97526","addr:city":"Grants Pass"}}
+]}

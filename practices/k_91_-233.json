@@ -1,0 +1,7 @@
+{"p":[
+{"lat":45.92502,"lon":-116.11467,"t":{"name":"Camas Prairie Eye Clinic","amenity":"clinic"}},
+{"lat":45.92655,"lon":-116.1251,"t":{"name":"Nelson Family Dentistry","amenity":"dentist"}},
+{"lat":45.92714,"lon":-116.108,"t":{"name":"Mountain View Dentistry","amenity":"dentist"}},
+{"lat":45.93398,"lon":-116.13247,"t":{"name":"Tolo Veterinary Clinic","amenity":"veterinary","addr:street":"Highway 95","addr:housenumber":"83","addr:postcode":"83530","addr:city":"Grangeville","website":"https://www.tolovet.com/"}},
+{"lat":45.93551,"lon":-116.13163,"t":{"name":"Camas Veterinary Hospital","amenity":"veterinary"}}
+]}

@@ -1,0 +1,9 @@
+{"p":[
+{"lat":43.08927,"lon":-73.49792,"t":{"name":"Whipple City Health & Wellness Center","amenity":"clinic"}},
+{"lat":43.15673,"lon":-73.34079,"t":{"name":"Borador Animal Hospital","amenity":"veterinary","addr:street":"State Route 22","addr:housenumber":"4321","addr:postcode":"12865","addr:city":"Salem"}},
+{"lat":43.17059,"lon":-73.063,"t":{"name":"Mason Dental","amenity":"dentist","addr:street":"Long View Drive","addr:housenumber":"74","addr:postcode":"05255","addr:city":"Manchester","phone":"+1-802-362-1099","website":"https://www.manchestervtdentist.com/","opening_hours":"Mo-We 08:00-17:00; Th 07:00-17:00; Fr 08:00-16:00"}},
+{"lat":43.17375,"lon":-73.32811,"t":{"name":"Salem Family Health Center","amenity":"doctors","addr:street":"North Main Street","addr:housenumber":"213","addr:postcode":"12865","addr:city":"Salem"}},
+{"lat":43.1774,"lon":-73.05672,"t":{"name":"Manchester Medical Center","amenity":"clinic","addr:street":"Bonnet Street","addr:housenumber":"34","addr:postcode":"05255","addr:city":"Manchester Center","phone":"+1-802-768-1718","website":"https://www.manchestermedicalcenter.com","opening_hours":"Mo-Fr 09:00-18:00; Sa-Su 10:00-17:00"}},
+{"lat":43.17772,"lon":-73.0537,"t":{"name":"Equinox Dental","amenity":"dentist","addr:street":"Main Street","addr:housenumber":"5053","addr:postcode":"05255","addr:city":"Manchester Center","phone":"+1-802-768-8595","website":"https://equinoxdental.com","opening_hours":"Mo-Th 08:30-16:30 || \"by appointment\""}},
+{"lat":43.18757,"lon":-73.04455,"t":{"name":"Southwestern Vermont Medical Center Northshire Campus","amenity":"doctors","addr:street":"Main Street","addr:housenumber":"5957","addr:postcode":"05255","addr:city":"Manchester Center","phone":"+1 802 362 4440","website":"https://svhealthcare.org/locations/northshire-campus/"}}
+]}

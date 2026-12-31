@@ -1,0 +1,7 @@
+{"p":[
+{"lat":38.00309,"lon":-87.57383,"t":{"name":"North Park Veterinarian","amenity":"veterinary"}},
+{"lat":38.00683,"lon":-87.57459,"t":{"name":"Smiles on 1st","amenity":"dentist","addr:street":"North 1st Avenue","addr:housenumber":"3012","addr:postcode":"47710","phone":"+1-812-423-0113"}},
+{"lat":38.09493,"lon":-87.56297,"t":{"name":"Stone Ridge Animal Hospital","amenity":"veterinary"}},
+{"lat":38.26741,"lon":-87.56824,"t":{"name":"Fort Branch Veterinary Clinic","amenity":"veterinary"}},
+{"lat":38.35548,"lon":-87.56753,"t":{"name":"Tulip Tree Family Health Care","amenity":"doctors","addr:street":"North Main Street","addr:housenumber":"108","addr:postcode":"47670","website":"https://tuliptreehealth.org","opening_hours":"Mo-Fr 08:00-17:00"}}
+]}

@@ -1,0 +1,6 @@
+{"p":[
+{"lat":32.2286,"lon":-88.69992,"t":{"name":"Clarkdale Clinic","amenity":"clinic","addr:street":"MS 145","addr:housenumber":"6905","addr:postcode":"39301","addr:city":"Meridian","phone":"+1-601-282-3271","website":"https://clarkdaleclinic.com/","contact:website":"https://clarkdaleclinic.com/"}},
+{"lat":32.36922,"lon":-88.63762,"t":{"name":"Fresenius Kidney Care","amenity":"clinic","healthcare:speciality":"nephrology","website":"https://www.freseniuskidneycare.com/dialysis-centers/mississippi/100197"}},
+{"lat":32.37224,"lon":-88.70292,"t":{"name":"Fresenius Kidney Care","amenity":"clinic","healthcare:speciality":"nephrology","website":"https://www.freseniuskidneycare.com/dialysis-centers/mississippi/100816"}},
+{"lat":32.38073,"lon":-88.68342,"t":{"name":"Fresenius Kidney Care","amenity":"clinic","healthcare:speciality":"nephrology","website":"https://www.freseniuskidneycare.com/dialysis-centers/mississippi/4731"}}
+]}

@@ -1,0 +1,8 @@
+{"p":[
+{"lat":34.63697,"lon":-99.31711,"t":{"name":"Cancer Centers of Southwest Oklahoma","amenity":"clinic","healthcare:speciality":"oncology","addr:street":"East Broadway Street","addr:housenumber":"1200","addr:postcode":"73521","addr:city":"Altus","website":"https://www.ccswok.com/"}},
+{"lat":34.65841,"lon":-99.28918,"t":{"name":"46","amenity":"doctors"}},
+{"lat":34.66636,"lon":-99.31596,"t":{"name":"All Pets Medical Center","amenity":"veterinary","addr:street":"East Tamarack Road","addr:housenumber":"1300","addr:postcode":"73521","addr:city":"Altus","website":"https://allpetsaltus.com/","opening_hours":"Mo-Fr 08:00-17:30"}},
+{"lat":34.66649,"lon":-99.31952,"t":{"name":"JCMH - Counseling Center","amenity":"clinic","addr:street":"East Tamarack Road","addr:housenumber":"1200","addr:postcode":"73521","addr:city":"Atlus"}},
+{"lat":34.66723,"lon":-99.3237,"t":{"name":"Tamarack Dental Associates","amenity":"dentist","addr:street":"East Tamarack Road","addr:housenumber":"801","addr:postcode":"73521","addr:city":"Altus"}},
+{"lat":34.66738,"lon":-99.33053,"t":{"name":"Western Prarie Veterinary Hospital","amenity":"veterinary","addr:street":"East Tamarack Road","addr:housenumber":"311","addr:postcode":"73521","addr:city":"Altus"}}
+]}

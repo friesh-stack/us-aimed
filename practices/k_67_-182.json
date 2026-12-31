@@ -1,0 +1,12 @@
+{"p":[
+{"lat":33.74448,"lon":-90.72055,"t":{"name":"Chiro Elite","amenity":"clinic","healthcare:speciality":"chiorpractic"}},
+{"lat":33.74608,"lon":-90.70797,"t":{"name":"Cleveland Medical Mall","amenity":"clinic","addr:street":"East Sunflower Road","addr:housenumber":"810","addr:postcode":"38732","addr:city":"Cleveland"}},
+{"lat":33.74854,"lon":-90.71263,"t":{"name":"Jennings Family Dentist","amenity":"dentist","addr:street":"First Street","addr:housenumber":"716","addr:postcode":"38732","addr:city":"Cleveland","phone":"+16628432955"}},
+{"lat":33.74921,"lon":-90.71052,"t":{"name":"Delta Obstetrics & Gynecology","amenity":"doctors","healthcare:speciality":"gynaecology","addr:street":"First Street","addr:housenumber":"801","addr:postcode":"38732","addr:city":"Cleveland","phone":"+1 662 843 0880"}},
+{"lat":33.74926,"lon":-90.70988,"t":{"name":"Family Medical Clinic","amenity":"clinic","addr:street":"First Street","addr:housenumber":"803","addr:postcode":"38732","addr:city":"Cleveland","phone":"+1662 843 2721"}},
+{"lat":33.75007,"lon":-90.71636,"t":{"name":"Eye & Laser","amenity":"doctors","healthcare:speciality":"ophthalmology"}},
+{"lat":33.75147,"lon":-90.71634,"t":{"name":"Animal Medical Clinic","amenity":"veterinary","addr:street":"North Davis Avenue","addr:housenumber":"515","addr:postcode":"38732","addr:city":"Cleveland"}},
+{"lat":33.75386,"lon":-90.71653,"t":{"name":"Express Care of Mississippi","amenity":"clinic","addr:street":"North Davis Avenue","addr:housenumber":"609","addr:postcode":"38732","addr:city":"Cleveland"}},
+{"lat":33.8124,"lon":-90.52793,"t":{"name":"Gough's Family Medical Clinic","amenity":"doctors"}},
+{"lat":33.9481,"lon":-90.7675,"t":{"name":"Harrington Clinic","amenity":"clinic"}}
+]}

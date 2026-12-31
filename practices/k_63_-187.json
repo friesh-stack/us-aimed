@@ -1,0 +1,8 @@
+{"p":[
+{"lat":31.75321,"lon":-93.06893,"t":{"name":"PetStar","amenity":"veterinary","addr:street":"Keyser Ave","addr:housenumber":"820","addr:postcode":"71457","addr:city":"Natchitoches"}},
+{"lat":31.75394,"lon":-93.07345,"t":{"name":"Natchitoches Community Care Center","amenity":"clinic","addr:street":"Keyser Ave","addr:housenumber":"720","addr:postcode":"71457","addr:city":"Natchitoches"}},
+{"lat":31.75941,"lon":-93.08727,"t":{"name":"Chiro-Plus Associates","amenity":"doctors","addr:street":"Touline Street","addr:housenumber":"133","addr:postcode":"71457","addr:city":"Natchitoches"}},
+{"lat":31.75951,"lon":-93.08704,"t":{"name":"Dr. L Burke","amenity":"dentist","addr:street":"Touline Street","addr:housenumber":"122","addr:postcode":"71457","addr:city":"Natchitoches"}},
+{"lat":31.75952,"lon":-93.08713,"t":{"name":"Family NP Healthcare, LLC","amenity":"doctors","addr:street":"Touline Street","addr:housenumber":"126","addr:postcode":"71457","addr:city":"Natchitoches"}},
+{"lat":31.78098,"lon":-93.10319,"t":{"name":"Outpatient Medical Centers","amenity":"clinic","addr:street":"Breazeale Springs Street","addr:housenumber":"1640","addr:postcode":"71457","addr:city":"Natchitoches","phone":"+1 318 352 9299","website":"https://www.outpatientmedical.org/"}}
+]}

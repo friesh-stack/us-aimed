@@ -1,0 +1,7 @@
+{"p":[
+{"lat":33.25625,"lon":-88.09493,"t":{"name":"Whatley Health Services","amenity":"clinic"}},
+{"lat":33.28018,"lon":-88.08927,"t":{"name":"West Alabama Animal Hospital","amenity":"veterinary"}},
+{"lat":33.49166,"lon":-88.41972,"t":{"name":"MUW Speech & Hearing Center","amenity":"clinic","healthcare:speciality":"audiology;speech-language_pathology","opening_hours":"Mo-Fr 08:00-17:00"}},
+{"lat":33.49243,"lon":-88.41924,"t":{"name":"Eckford Hall Health Center","amenity":"clinic"}},
+{"lat":33.49294,"lon":-88.42037,"t":{"name":"MUW Counseling Center","amenity":"clinic"}}
+]}

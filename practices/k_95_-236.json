@@ -1,0 +1,20 @@
+{"p":[
+{"lat":47.50357,"lon":-117.56637,"t":{"name":"Mint Condition Dental","amenity":"dentist","contact:phone":"+1-509-235-2900"}},
+{"lat":47.50466,"lon":-117.56569,"t":{"name":"DaBell & Paventy Orthodontics","amenity":"dentist","healthcare:speciality":"Orthodontics;Invisalign","addr:street":"1st Street","addr:housenumber":"2640","addr:postcode":"99004","addr:city":"Cheney","phone":"+1-509-381-4200","website":"https://www.dabellpaventyortho.com/","opening_hours":"Mo 07:00-16:00; Tu-We 08:00-17:00; Th 07:00-16:00"}},
+{"lat":47.57263,"lon":-117.68074,"t":{"name":"Medical Lake Veterinary Clinic","amenity":"veterinary"}},
+{"lat":47.5735,"lon":-117.67874,"t":{"name":"Medical Lake Dental Clinic","amenity":"dentist"}},
+{"lat":47.57986,"lon":-117.67639,"t":{"name":"Rockwood","amenity":"clinic","opening_hours":"Mo-Fr 07:00-17:30"}},
+{"lat":47.57998,"lon":-117.68236,"t":{"name":"Best Impression Dental: Dr. Alicia G. Burton, DDS","amenity":"dentist","addr:street":"East Highway","addr:housenumber":"47","addr:postcode":"99022","addr:city":"Medical Lake","phone":"+1-509-260-2650","website":"https://www.bestimpressiondental.com/","opening_hours":"Mo, We , Th 07:00-15:00; Tu 09:00-17:00; Fr 07:00-13:00"}},
+{"lat":47.58,"lon":-117.67719,"t":{"name":"Natural Health Center","amenity":"clinic","healthcare:speciality":"acupuncture;chiropractic;massage;naturopathy"}},
+{"lat":47.58448,"lon":-117.65702,"t":{"name":"Medical Lake Veterinary Hospital","amenity":"veterinary","addr:street":"South Bartholomew Road","addr:housenumber":"7616","addr:postcode":"99022","addr:city":"Medical Lake","phone":"+15092993675","website":"https://medicallakeveterinaryhospital.com","opening_hours":"Mo-Fr 07:30-17:30"}},
+{"lat":47.6274,"lon":-117.67031,"t":{"name":"Fairchild Clinic and Pharmacy","amenity":"clinic","healthcare:speciality":"general;radiology;vaccination;blood_check","addr:street":"Hospital Loop","addr:housenumber":"701","addr:postcode":"99011","addr:city":"Fairchild AFB","phone":"+1-509-247-2361"}},
+{"lat":47.62823,"lon":-117.67109,"t":{"name":"Fairchild Dental Clinic","amenity":"dentist","healthcare:speciality":"dentistry","addr:street":"West McFarlane Road","addr:postcode":"99011","addr:city":"Fairchild AFB","phone":"+1-509-247-5820"}},
+{"lat":47.63264,"lon":-117.6577,"t":{"name":"Fairchild AFB Vet Clinic","amenity":"veterinary","addr:street":"N Vet Rd","addr:housenumber":"402","addr:postcode":"99011","addr:city":"Fairchild AFB","phone":"+1 509-247-2583"}},
+{"lat":47.64141,"lon":-117.56439,"t":{"name":"West Plains Animal Hospital","amenity":"veterinary"}},
+{"lat":47.64236,"lon":-117.57584,"t":{"name":"Dr. C Kids Dentistry","amenity":"dentist","healthcare:speciality":"kids_dentistry;laser_dentistry;emergency_dentistry;dentistry;restorative_dentistry;orthodontics","addr:street":"West Sunset Highway","addr:housenumber":"11919","addr:postcode":"99001","addr:city":"Airway Heights","phone":"+1-509-315-9840","website":"https://www.drckidsdentistry.com/airway-heights-wa/;https://www.drcfamilydentistry.com/airway-heights-wa/;https://www.drcorthodontics.com/airway-heights-wa/","opening_hours":"Tu-Th 09:00-17:00; Fr 08:15-15:30"}},
+{"lat":47.64249,"lon":-117.55392,"t":{"name":"Airway Heights Dental Center","amenity":"dentist"}},
+{"lat":47.6433,"lon":-117.59561,"t":{"name":"Airway Heights Dental Center","amenity":"dentist","addr:street":"West Sunset Highway","addr:housenumber":"13326","addr:postcode":"99001","addr:city":"Airway Heights","phone":"+1-509-244-3655","website":"https://www.airwayheightsdental.com/"}},
+{"lat":47.64366,"lon":-117.54774,"t":{"name":"Indigo Urgent Care","amenity":"clinic"}},
+{"lat":47.64532,"lon":-117.55598,"t":{"name":"MultiCare Rockwood Clinic","amenity":"clinic"}},
+{"lat":47.66997,"lon":-117.87048,"t":{"name":"Reardan Health Clinic","amenity":"clinic","addr:street":"East Broadway Avenue","addr:housenumber":"550","addr:postcode":"99029","addr:city":"Reardan"}}
+]}

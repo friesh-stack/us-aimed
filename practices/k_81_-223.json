@@ -1,0 +1,9 @@
+{"p":[
+{"lat":40.50661,"lon":-111.40336,"t":{"name":"Wasatch County Family Clinic","amenity":"clinic"}},
+{"lat":40.50728,"lon":-111.42663,"t":{"name":"Spring Creek Dental","amenity":"dentist"}},
+{"lat":40.50753,"lon":-111.42648,"t":{"name":"Heber Children's Dentistry","amenity":"dentist","healthcare:speciality":"paediatrics"}},
+{"lat":40.51188,"lon":-111.46746,"t":{"name":"Prince Dental Group","amenity":"dentist","phone":"+1 435-654-2822"}},
+{"lat":40.66243,"lon":-111.4979,"t":{"name":"Park City Dental Associates","amenity":"dentist"}},
+{"lat":40.66369,"lon":-111.49518,"t":{"name":"Mountain Dentistry","amenity":"dentist","addr:street":"Sidewinder Drive","addr:housenumber":"2053","phone":"+1 435-645-8500"}},
+{"lat":40.72366,"lon":-111.48539,"t":{"name":"Silver Creek Dental","amenity":"dentist"}}
+]}

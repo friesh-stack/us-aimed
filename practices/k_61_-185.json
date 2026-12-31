@@ -1,0 +1,10 @@
+{"p":[
+{"lat":30.5435,"lon":-92.07425,"t":{"name":"OGHS - Building K","amenity":"clinic"}},
+{"lat":30.54372,"lon":-92.07613,"t":{"name":"Family Practice","amenity":"clinic"}},
+{"lat":30.54375,"lon":-92.07382,"t":{"name":"OGHS - Building M","amenity":"clinic"}},
+{"lat":30.54377,"lon":-92.07468,"t":{"name":"OGHS - Building J","amenity":"clinic"}},
+{"lat":30.54381,"lon":-92.07582,"t":{"name":"OGHS - Building H","amenity":"clinic"}},
+{"lat":30.54383,"lon":-92.07408,"t":{"name":"OGHS - Building L","amenity":"clinic"}},
+{"lat":30.54428,"lon":-92.07704,"t":{"name":"Acadiana Practitioners, LLC","amenity":"clinic"}},
+{"lat":30.69714,"lon":-92.27846,"t":{"name":"Northside Community Center","amenity":"clinic","addr:street":"Lincoln Road","addr:housenumber":"505","website":"https://swlphc.org/locations/"}}
+]}

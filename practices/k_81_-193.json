@@ -1,0 +1,6 @@
+{"p":[
+{"lat":40.65333,"lon":-96.17826,"t":{"name":"Syracuse Dental Clinic","amenity":"dentist","addr:street":"1st Street","addr:housenumber":"935","addr:postcode":"68446","addr:city":"Syracuse","phone":"+1 402 269 3160","website":"https://www.syracusedentalclinic.com/"}},
+{"lat":40.66057,"lon":-96.18824,"t":{"name":"Syracuse Family Eyecare","amenity":"doctors","addr:street":"9th Street","addr:housenumber":"135","addr:postcode":"68446","addr:city":"Syracuse","phone":"+1 402 269 2321","website":"https://visionsource-syracusefamilyeyecare.com/"}},
+{"lat":40.81504,"lon":-96.43026,"t":{"name":"Eagle Family Dentistry","amenity":"dentist","addr:street":"South 4th Street","addr:housenumber":"4114","addr:postcode":"68347","addr:city":"Eagle"}},
+{"lat":40.87151,"lon":-96.14278,"t":{"name":"Weeping Water Medical Center","amenity":"doctors","addr:street":"North Randolph Street","addr:housenumber":"204","addr:postcode":"68463","addr:city":"Weeping Water","phone":"+1 402 267 5330","website":"http://www.syracusecmh.org/weeping-water-medical-center/"}}
+]}

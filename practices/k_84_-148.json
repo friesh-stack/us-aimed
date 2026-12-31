@@ -1,0 +1,10 @@
+{"p":[
+{"lat":42.0043,"lon":-73.86625,"t":{"name":"Red Hook Veterinary Hospital","amenity":"veterinary","addr:street":"Albany Post Road","addr:housenumber":"7686","addr:postcode":"12571","addr:city":"Red Hook","phone":"+1-845-758-2691","website":"https://www.facebook.com/rhvet/"}},
+{"lat":42.02895,"lon":-73.90525,"t":{"name":"Student Health Center","amenity":"clinic","addr:street":"Robbins Road","addr:housenumber":"43"}},
+{"lat":42.06229,"lon":-73.95019,"t":{"name":"Alan DeRosa, DDS, PLLC","amenity":"dentist","addr:street":"United States Highway 9W","addr:housenumber":"3210","addr:postcode":"12477","addr:city":"Saugerties"}},
+{"lat":42.10793,"lon":-73.539,"t":{"name":"Copake Veterinary Hospital","amenity":"veterinary","addr:street":"Route 22","addr:housenumber":"7915","addr:postcode":"12517","addr:city":"Copake Falls"}},
+{"lat":42.21609,"lon":-73.87773,"t":{"name":"Wellnow Urgent Care","amenity":"clinic","addr:street":"Maple Avenue"}},
+{"lat":42.21939,"lon":-73.78908,"t":{"name":"Mountainview Animal Hospital","amenity":"veterinary","addr:street":"Route 9","addr:housenumber":"4141","addr:postcode":"12534","addr:city":"Hudson","phone":"+1-518-828-1622","website":"https://mountainviewanimalhospital.net/"}},
+{"lat":42.23075,"lon":-73.87883,"t":{"name":"Greene Medical Arts","amenity":"clinic","addr:street":"Jefferson Heights","addr:housenumber":"159","addr:postcode":"12414","addr:city":"Catskill","website":"https://www.columbiamemorialhealth.org/towns/catskill/"}},
+{"lat":42.36304,"lon":-73.83234,"t":{"name":"Albany Med EmUrgentCare","amenity":"clinic","addr:street":"Route 9W","addr:housenumber":"11835","addr:postcode":"12051","phone":"+1 518-264-9000","website":"https://www.albanymed.org/location/emurgentcare-coxsackie/","opening_hours":"Mo-Sa 08:00-21:00; Su off"}}
+]}

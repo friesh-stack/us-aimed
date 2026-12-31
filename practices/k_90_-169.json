@@ -1,0 +1,5 @@
+{"p":[
+{"lat":45.00676,"lon":-84.15521,"t":{"name":"Thunder Bay Community Health Service","amenity":"clinic","addr:street":"M-32","addr:housenumber":"11899","addr:postcode":"49709","addr:city":"Atlanta","phone":"+1-989-785-4855","website":"https://www.tbchs.org/portfolio-items/atlanta-health-center/","opening_hours":"Mo 07:00-20:00; Tu-Fr 07:00-17:00"}},
+{"lat":45.35292,"lon":-84.23438,"t":{"name":"Onaway Family Dentistry","amenity":"dentist","addr:street":"Michigan Avenue","addr:housenumber":"4080","addr:postcode":"49765","addr:city":"Onaway","phone":"+1-989-733-8533","website":"https://www.onawayfamilydentistry.com"}},
+{"lat":45.35435,"lon":-84.24182,"t":{"name":"Thunder Bay Community Health Service, Incorporated","amenity":"clinic","addr:street":"M-68","addr:housenumber":"21258","addr:postcode":"49765","addr:city":"Onaway","phone":"+1-989-733-2082","website":"https://tbchs.org/portfolio-items/onaway-health-center/?portfolioCats=28","opening_hours":"Mo 07:00-20:00; Tu-Fr 07:00-17:00"}}
+]}

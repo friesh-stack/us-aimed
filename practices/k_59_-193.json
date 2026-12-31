@@ -1,0 +1,9 @@
+{"p":[
+{"lat":29.51951,"lon":-96.06867,"t":{"name":"Rice Medical Associates","amenity":"clinic"}},
+{"lat":29.53061,"lon":-96.07292,"t":{"name":"East Bernard Animal Hospital","amenity":"veterinary"}},
+{"lat":29.75992,"lon":-96.15003,"t":{"name":"Sealy Orthodontics","amenity":"dentist","healthcare:speciality":"orthodontics","addr:street":"TX-36","addr:housenumber":"2355","addr:postcode":"77474","addr:city":"Sealy","phone":"+1-979-201-5551","website":"https://www.sealyorthodontics.com/","opening_hours":"Mo-Th 08:00-17:00"}},
+{"lat":29.76002,"lon":-96.15009,"t":{"name":"Sealy Kids Dentistry","amenity":"dentist","addr:street":"TX-36","addr:housenumber":"2355","addr:postcode":"77474","addr:city":"Sealy","phone":"+1 979-987-6030","website":"https://www.sealykidsdentistry.com/","opening_hours":"Mo-Th 08:00-17:00; Fr 08:00-12:00"}},
+{"lat":29.77226,"lon":-96.15805,"t":{"name":"Sealy Emergency Room","amenity":"clinic","addr:street":"Circle Drive","addr:housenumber":"1036","addr:postcode":"77418","addr:city":"Sealy","phone":"+1 979 627 6224","website":"https://www.sealyemergency.com/","opening_hours":"24/7"}},
+{"lat":29.7751,"lon":-96.15564,"t":{"name":"Sealy Family Practice Clinic","amenity":"clinic","addr:street":"Meyer Street","addr:housenumber":"826","addr:city":"Sealy"}},
+{"lat":29.77926,"lon":-96.15659,"t":{"name":"Sealy Dental Center","amenity":"dentist","addr:street":"Meyer Street","addr:housenumber":"430","addr:postcode":"77474","addr:city":"Sealy","phone":"+1 979-885-4856","website":"https://www.sealydentalcenter.com/","opening_hours":"Mo-Fr 08:00-17:00"}}
+]}

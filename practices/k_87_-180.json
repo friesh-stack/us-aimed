@@ -1,0 +1,12 @@
+{"p":[
+{"lat":43.53953,"lon":-89.97558,"t":{"name":"Reedsburg Family Dental","amenity":"dentist","addr:street":"Crestview Drive","addr:housenumber":"764","addr:postcode":"53959","addr:city":"Reedsburg","website":"https://www.reedsburgfamilydental.com"}},
+{"lat":43.58647,"lon":-89.78523,"t":{"name":"SSM Health Dean Medical Group","amenity":"clinic","addr:street":"Wisconsin Dells Parkway South","addr:housenumber":"530","addr:postcode":"53940","addr:city":"Lake Delton","phone":"+1 608 254 5400","website":"https://www.deancare.com/doctors-locations/clinic/dean-clinic-profile/?id=107"}},
+{"lat":43.58868,"lon":-89.81381,"t":{"name":"DaVita Dialysis","amenity":"clinic","healthcare:speciality":"nephrology"}},
+{"lat":43.58982,"lon":-89.7918,"t":{"name":"Carbon World Health","amenity":"clinic","addr:street":"North Judson Street","addr:housenumber":"30","addr:postcode":"53965","addr:city":"Wisconsin Dells","phone":"+1-608-709-8089","website":"https://www.carbonworldhealth.com/"}},
+{"lat":43.62309,"lon":-89.76426,"t":{"name":"Midwest Dental","amenity":"dentist","addr:street":"Iowa Avenue","addr:housenumber":"910","addr:postcode":"53965","addr:city":"Wisconsin Dells","website":"https://midwest-dental.com/dental-office/wisconsin-dells/"}},
+{"lat":43.62428,"lon":-89.76431,"t":{"name":"Long Dental Studio","amenity":"dentist","addr:street":"Vine Street","addr:housenumber":"526","addr:postcode":"53965","addr:city":"Wisconsin Dells","website":"https://www.longdentalstudio.com"}},
+{"lat":43.65142,"lon":-89.76802,"t":{"name":"Dells Animal Hospital","amenity":"veterinary"}},
+{"lat":43.95675,"lon":-89.81788,"t":{"name":"Adams Dental Clinic","amenity":"dentist","addr:street":"South Main Street","addr:housenumber":"149","addr:postcode":"53910","addr:city":"Adams"}},
+{"lat":43.97431,"lon":-89.82083,"t":{"name":"Marshfield Clinic at Moundview Memorial Hospital","amenity":"clinic","healthcare:speciality":"cardiology;oncology;urology;orthopedics","addr:street":"West Lake Street","addr:housenumber":"402","addr:postcode":"53934","addr:city":"Friendship"}},
+{"lat":43.97449,"lon":-89.82116,"t":{"name":"Gundersen Moundview Hospital and Clinics","amenity":"clinic","healthcare:speciality":"oncology;hematology;urology","addr:street":"West Lake Street","addr:housenumber":"402","addr:postcode":"53934","addr:city":"Friendship","website":"https://www.gundersenhealth.org/moundview/hospital/"}}
+]}

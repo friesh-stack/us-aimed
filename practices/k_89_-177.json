@@ -1,0 +1,16 @@
+{"p":[
+{"lat":44.50008,"lon":-88.03987,"t":{"name":"Concentra Urgent Care","amenity":"clinic","addr:street":"South Ashland Avenue","addr:housenumber":"1620","addr:postcode":"54304","phone":"+1-920-787-5777","website":"https://www.concentra.com/urgent-care-centers/wisconsin/milwaukee/ashland-urgent-care","opening_hours":"Mo-Fr 08:00-17:00"}},
+{"lat":44.5001,"lon":-88.03982,"t":{"name":"Concentra Urgent Care","amenity":"clinic","addr:street":"South Ashland Avenue","addr:housenumber":"1620","addr:postcode":"54304","addr:city":"Green Bay","phone":"+1-920-787-5777","website":"https://www.concentra.com/urgent-care-centers/wisconsin/milwaukee/ashland-urgent-care","opening_hours":"Mo-Fr 08:00-17:00"}},
+{"lat":44.50114,"lon":-88.32144,"t":{"name":"Seymour Veterinary Hospital LLC","amenity":"veterinary","addr:street":"Woodland Plaza","addr:housenumber":"725","addr:postcode":"54165"}},
+{"lat":44.50253,"lon":-88.06699,"t":{"name":"Bellin Health Titletown Sports Medicine and Orthopedics","amenity":"clinic","addr:street":"South Ridge Road","addr:housenumber":"1970","addr:postcode":"54304","addr:city":"Green Bay"}},
+{"lat":44.50575,"lon":-88.07333,"t":{"name":"Forward Dental","amenity":"dentist"}},
+{"lat":44.5217,"lon":-88.08488,"t":{"name":"Aurora BayCare Health Center","amenity":"clinic","addr:street":"West Mason Street","addr:housenumber":"2253","addr:postcode":"54303","addr:city":"Green Bay","phone":"+1 920 327 7300","website":"https://www.aurorahealthcare.org/locations/aurora-baycare-health-center-green-bay","opening_hours":"Mo-Fr 07:00-17:00"}},
+{"lat":44.52577,"lon":-88.10556,"t":{"name":"Dental Hygiene Clinic","amenity":"dentist"}},
+{"lat":44.52578,"lon":-88.10583,"t":{"name":"N.E.W. Clinic","amenity":"clinic"}},
+{"lat":44.5258,"lon":-88.10573,"t":{"name":"N.E.W. Dental Clinic","amenity":"dentist"}},
+{"lat":44.52629,"lon":-88.09126,"t":{"name":"Aurora Quickcare","amenity":"clinic"}},
+{"lat":44.53092,"lon":-88.05994,"t":{"name":"Parkside Animal Care Center","amenity":"veterinary"}},
+{"lat":44.56793,"lon":-88.16724,"t":{"name":"Trout Creek Veterinary Center","amenity":"veterinary","addr:street":"Centennial Centre Boulevard","addr:housenumber":"560","addr:postcode":"54155","addr:city":"Hobart","phone":"+1-920-865-1010","website":"https://troutcreekveterinary.com/","opening_hours":"Mo-Th 07:00-16:00; Fr 08:00-12:00"}},
+{"lat":44.66852,"lon":-88.05323,"t":{"name":"Animal Clinic of Suamico LLC","amenity":"veterinary","addr:street":"Velp Avenue","addr:housenumber":"14605","addr:postcode":"54173","phone":"+1-920-662-1323"}},
+{"lat":44.8823,"lon":-88.14292,"t":{"name":"Hometown Veterinary Clinic LLC","amenity":"veterinary","addr:street":"East Highland Drive","addr:housenumber":"180","addr:postcode":"54154","phone":"+1-920-848-4280"}}
+]}

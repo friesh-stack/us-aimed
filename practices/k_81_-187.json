@@ -1,0 +1,8 @@
+{"p":[
+{"lat":40.68275,"lon":-93.12184,"t":{"name":"Seymour Medical Clinic","amenity":"doctors","addr:street":"West Wall Street","addr:housenumber":"515","addr:postcode":"52544","addr:city":"Centerville","phone":"+1-641-898-2898","website":"https://www.waynecountyhospital.org/clinics/seymour/","opening_hours":"Mo-Fr 08:30-17:00"}},
+{"lat":40.75315,"lon":-93.31801,"t":{"name":"Prairie Trails Dental Clinic","amenity":"dentist","phone":"+1-641-872-2514"}},
+{"lat":40.75398,"lon":-93.31114,"t":{"name":"South Central Iowa Medical Clinic","amenity":"doctors","website":"https://www.waynecountyhospital.org/clinics/south-central/"}},
+{"lat":40.75857,"lon":-93.31913,"t":{"name":"Community Health Centers of Southern Iowa","amenity":"doctors","healthcare:speciality":"psychiatry","addr:street":"North Franklin Street","addr:housenumber":"102-104","addr:postcode":"50060","addr:city":"Corydon","contact:phone":"+1 641 872 1750","contact:website":"http://chcsi.org/Locations/Corydon.aspx","opening_hours":"Tu,We,Fr 07:00-17:00; Th 08:00-17:00"}},
+{"lat":40.7586,"lon":-93.3191,"t":{"name":"Clark Eye Center","amenity":"doctors","healthcare:speciality":"optometry"}},
+{"lat":40.85906,"lon":-93.49876,"t":{"name":"Humeston Medical Clinic","amenity":"doctors","addr:street":"Broad Street","addr:housenumber":"109","addr:postcode":"50123","addr:city":"Humeston","phone":"+1-641-877-6108","website":"https://www.waynecountyhospital.org/clinics/humeston/","opening_hours":"Mo-Th 08:30-16:30"}}
+]}

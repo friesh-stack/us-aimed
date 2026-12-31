@@ -1,0 +1,6 @@
+{"p":[
+{"lat":43.59968,"lon":-70.59514,"t":{"name":"Hollis Animal Clinic","amenity":"veterinary","addr:street":"Little Falls Road","addr:housenumber":"20","addr:postcode":"04042","addr:city":"Hollis"}},
+{"lat":43.61642,"lon":-70.52561,"t":{"name":"Saco River Dentistry","amenity":"dentist","healthcare:speciality":"dentistry","addr:street":"Narragansett Trail","addr:housenumber":"440","addr:postcode":"04093","addr:city":"Buxton","opening_hours":"Mo-Sa 07:00-17:00"}},
+{"lat":43.73371,"lon":-70.54506,"t":{"name":"VCA Standish Animal Hospital","amenity":"veterinary","addr:street":"Rose Lane","addr:housenumber":"22","addr:postcode":"04084","addr:city":"Standish","website":"https://vcahospitals.com/standish"}},
+{"lat":43.81067,"lon":-70.88609,"t":{"name":"Sacopee Valley Health Center","amenity":"clinic","addr:street":"Main Street","addr:housenumber":"70","addr:postcode":"04068","addr:city":"Porter","website":"https://www.svhc.org/"}}
+]}

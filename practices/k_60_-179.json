@@ -1,0 +1,6 @@
+{"p":[
+{"lat":30.31389,"lon":-89.35688,"t":{"name":"Ledoux and Michaelis Orthodontics","amenity":"dentist","healthcare:speciality":"dentist;orthodontics","addr:street":"US-90","addr:housenumber":"1009","addr:postcode":"39520","addr:city":"Bay Saint Louis"}},
+{"lat":30.39589,"lon":-89.02626,"t":{"name":"Doctor's Nutrition","amenity":"doctors","addr:street":"Cowan Road","addr:housenumber":"721","addr:postcode":"39507","addr:city":"Gulfport","phone":"+1-800-824-0194","opening_hours":"Mo-Fr 10:00-17:00; Sa 11:00-14:00"}},
+{"lat":30.42453,"lon":-89.08984,"t":{"name":"South Mississippi Smiles","amenity":"dentist"}},
+{"lat":30.45872,"lon":-89.09853,"t":{"name":"Pure Smiles Dental of Gulfport","amenity":"dentist","healthcare:speciality":"dentist","addr:street":"Saint Charles Street","addr:housenumber":"15382-A","addr:postcode":"39503","addr:city":"Gulfport"}}
+]}

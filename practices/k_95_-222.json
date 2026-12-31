@@ -1,0 +1,8 @@
+{"p":[
+{"lat":47.81608,"lon":-110.66853,"t":{"name":"Zanto Medical Center","amenity":"clinic","addr:street":"Front Street","addr:housenumber":"1309","addr:postcode":"59442","addr:city":"Fort Benton","phone":"+14066229011","website":"https://zantomedicalcenter.com/"}},
+{"lat":47.81641,"lon":-110.67073,"t":{"name":"Dentist Robert Labrel","amenity":"dentist","addr:street":"Main Street","addr:housenumber":"1220","addr:postcode":"59442","addr:city":"Fort Benton","phone":"+1 406 622 3651"}},
+{"lat":47.82,"lon":-110.67202,"t":{"name":"Benton Eye Clinic","amenity":"doctors","healthcare:speciality":"optometry","addr:street":"Chouteau Street","addr:housenumber":"1203","addr:postcode":"59442","addr:city":"Fort Benton"}},
+{"lat":47.82012,"lon":-110.6718,"t":{"name":"Benton Medical Clinic","amenity":"doctors","addr:street":"Chouteau Street","addr:housenumber":"1203","addr:postcode":"59442","addr:city":"Fort Benton","phone":"+1 406 622 5485","website":"https://www.benefis.org/missouri-river-medical-center/benefis-missouri-river-medical-center"}},
+{"lat":47.82036,"lon":-110.67162,"t":{"name":"Benton Medical Clinic","amenity":"doctors","addr:street":"Chouteau Street","addr:housenumber":"1203","addr:postcode":"59442","addr:city":"Fort Benton","phone":"+1 406 622 5485","website":"https://www.benefis.org/missouri-river-medical-center/benefis-missouri-river-medical-center"}},
+{"lat":47.82938,"lon":-110.66406,"t":{"name":"Highwoods Veterinary Service","amenity":"veterinary","addr:street":"Saint Charles Street","addr:housenumber":"2410","addr:postcode":"59442","addr:city":"Fort Benton","opening_hours":"Mo-Fr 08:30-17:00"}}
+]}

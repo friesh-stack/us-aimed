@@ -1,0 +1,13 @@
+{"p":[
+{"lat":46.00791,"lon":-112.54535,"t":{"name":"Express Care","amenity":"doctors","addr:street":"South Crystal Street","addr:housenumber":"435","addr:postcode":"59701","addr:city":"Butte","phone":"+1 406 723 6889","website":"https://www.expresscarebutte.com/","opening_hours":"Mo-Fr 08:00-18:00; Sa 09:00-12:00"}},
+{"lat":46.00793,"lon":-112.54566,"t":{"name":"Summit Surgery Center","amenity":"clinic","healthcare:speciality":"surgery","addr:street":"South Clark Street","addr:housenumber":"430","addr:postcode":"59701","addr:city":"Butte","phone":"+1 406 496 3550","website":"http://www.summitsurgerymt.com/"}},
+{"lat":46.00797,"lon":-112.54534,"t":{"name":"Rocky Mountain Clinic","amenity":"doctors","addr:street":"South Crystal Street","addr:housenumber":"435","addr:postcode":"59701","addr:city":"Butte","phone":"+1 406 496 3600","website":"https://www.sclhealth.org/locations/rocky-mountain-clinic/"}},
+{"lat":46.00803,"lon":-112.54535,"t":{"name":"Montana Orthopedics","amenity":"doctors","healthcare:speciality":"orthopaedics","addr:street":"South Crystal Street","addr:housenumber":"435","addr:postcode":"59701","addr:city":"Butte","phone":"+1 406 496 3400","website":"http://montanaorthopedics.com/"}},
+{"lat":46.00813,"lon":-112.54819,"t":{"name":"Big Sky Diagnostic Imaging","amenity":"clinic"}},
+{"lat":46.00825,"lon":-112.54825,"t":{"name":"Advanced Dermatology of Butte","amenity":"doctors","healthcare:speciality":"dermatology"}},
+{"lat":46.00917,"lon":-112.54098,"t":{"name":"Butte Urology","amenity":"clinic"}},
+{"lat":46.01056,"lon":-112.54106,"t":{"name":"Mercury Street Medical","amenity":"doctors"}},
+{"lat":46.01075,"lon":-112.53891,"t":{"name":"Divide Creek","amenity":"doctors"}},
+{"lat":46.01346,"lon":-112.53057,"t":{"name":"Silver Creek Family Dentistry","amenity":"dentist","addr:street":"East Park Street","addr:housenumber":"245","addr:postcode":"59701","addr:city":"Butte","website":"https://www.silvercreekfamilydentistry.com/"}},
+{"lat":46.39687,"lon":-112.73504,"t":{"name":"Montana Valley Eye Clinic","amenity":"doctors","healthcare:speciality":"optometry"}}
+]}

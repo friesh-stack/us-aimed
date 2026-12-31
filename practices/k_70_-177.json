@@ -1,0 +1,16 @@
+{"p":[
+{"lat":35.19927,"lon":-88.24523,"t":{"name":"Apex Cardiology","amenity":"clinic","addr:street":"Pickwick Street South","addr:housenumber":"1960","addr:postcode":"38372","addr:city":"Savannah","phone":"+1-731-423-8200"}},
+{"lat":35.19939,"lon":-88.24523,"t":{"name":"Savannah Foot Clinic","amenity":"clinic","healthcare:speciality":"podiatry","addr:street":"Pickwick Street South","addr:housenumber":"1950","addr:postcode":"38372","addr:city":"Savannah","phone":"+1-731-925-3342","website":"https://bkboydpodiatrist.com/savannah-office/"}},
+{"lat":35.19948,"lon":-88.24424,"t":{"name":"Animal Clinic","amenity":"veterinary","addr:street":"Pickwick Street South","addr:housenumber":"1945","addr:postcode":"38372","addr:city":"Savannah"}},
+{"lat":35.19951,"lon":-88.24522,"t":{"name":"West Tennessee Bone & Joint","amenity":"clinic","healthcare:speciality":"orthopaedics","addr:street":"Pickwick Street South","addr:housenumber":"1940","addr:postcode":"38372","addr:city":"Savannah","phone":"+1-731-661-9825","opening_hours":"Mo-Fr 08:00-17:00"}},
+{"lat":35.19973,"lon":-88.24532,"t":{"name":"Hardin County Health Department","amenity":"clinic","healthcare:speciality":"vaccination;community;infectious_diseases","addr:street":"Pickwick Street South","addr:housenumber":"1920","addr:postcode":"38372","addr:city":"Savannah","website":"https://npin.cdc.gov/organization/tennessee-department-health-34","opening_hours":"Mo-Fr 08:00-16:30"}},
+{"lat":35.20313,"lon":-88.23961,"t":{"name":"Stacy R. Wilkerson, DDS","amenity":"dentist","addr:street":"Florence Road","addr:housenumber":"1480","addr:postcode":"38372","addr:city":"Savannah","phone":"+1-731-925-5346"}},
+{"lat":35.2133,"lon":-88.23857,"t":{"name":"Lifespan Health","amenity":"clinic","healthcare:speciality":"general;gynaecology;paediatrics;vaccination;neonatology","addr:street":"Florence Road","addr:housenumber":"765","addr:postcode":"38372","addr:city":"Savannah","phone":"+1-731-925-2300","opening_hours":"Mo-Fr 07:00-16:00"}},
+{"lat":35.22326,"lon":-88.24638,"t":{"name":"Tennessee Family Clinic","amenity":"clinic","healthcare:speciality":"general;primary_care","addr:street":"Pickwick Street South","addr:housenumber":"275","addr:postcode":"38372","addr:city":"Savannah","phone":"+1-731-727-8366","website":"https://www.tennesseefamilyclinic.com/","opening_hours":"Mo-Th 07:30-17:00; Fr 07:30-13:00"}},
+{"lat":35.22442,"lon":-88.24755,"t":{"name":"Rogers Eye Center","amenity":"clinic","healthcare:speciality":"ophthalmology","addr:street":"Main Street","addr:postcode":"38372","addr:city":"Savannah"}},
+{"lat":35.22575,"lon":-88.22811,"t":{"name":"West Tennessee Bone & Joint Clinic","amenity":"clinic","healthcare:speciality":"physiatry"}},
+{"lat":35.22679,"lon":-88.22927,"t":{"name":"Davis Centre","amenity":"clinic","addr:street":"Wayne Road","addr:housenumber":"1010","addr:postcode":"38372","addr:city":"Savannah"}},
+{"lat":35.22737,"lon":-88.22948,"t":{"name":"The Darryl Worley Cancer & Infusion Center","amenity":"clinic","addr:street":"Wayne Road","addr:postcode":"38372","addr:city":"Savannah"}},
+{"lat":35.22775,"lon":-88.22944,"t":{"name":"HMC Wound Care Services","amenity":"clinic"}},
+{"lat":35.22809,"lon":-88.22935,"t":{"name":"HMC Sleep Lab","amenity":"clinic"}}
+]}

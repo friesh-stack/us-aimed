@@ -1,0 +1,5 @@
+{"p":[
+{"lat":41.2427,"lon":-110.98688,"t":{"name":"Arrowhead Dental","amenity":"dentist","addr:street":"Overthrust Road","addr:housenumber":"185","addr:postcode":"82930","addr:city":"Evanston","opening_hours":"07:00-19:00"}},
+{"lat":41.25486,"lon":-110.96802,"t":{"name":"Evanston Community Health Center","amenity":"clinic"}},
+{"lat":41.25491,"lon":-110.97027,"t":{"name":"Evanston Regional Hospital Dialysis Center","amenity":"clinic"}}
+]}

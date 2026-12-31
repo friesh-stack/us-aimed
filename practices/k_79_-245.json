@@ -1,0 +1,5 @@
+{"p":[
+{"lat":39.52283,"lon":-122.19576,"t":{"name":"Northern Valley Indian Health","amenity":"clinic","addr:street":"North Butte Street","addr:housenumber":"207","addr:postcode":"95988","addr:city":"Willows"}},
+{"lat":39.53423,"lon":-122.19385,"t":{"name":"Willows Veterinary Clinic","amenity":"veterinary"}},
+{"lat":39.7476,"lon":-122.19605,"t":{"name":"Walker St. Veterinary Clinic","amenity":"veterinary"}}
+]}

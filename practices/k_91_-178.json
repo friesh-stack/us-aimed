@@ -1,0 +1,5 @@
+{"p":[
+{"lat":45.52695,"lon":-88.61348,"t":{"name":"Blackwell Job Corps Center Health & Wellness Center","amenity":"clinic"}},
+{"lat":45.56903,"lon":-88.84526,"t":{"name":"FCP Health & Wellness Center","amenity":"clinic","addr:street":"Mish ko swen Drive","addr:housenumber":"8201","addr:postcode":"54520","addr:city":"Crandon","website":"https://health.fcpotawatomi.com/"}},
+{"lat":45.57251,"lon":-88.90953,"t":{"name":"Crandon Clinic","amenity":"doctors","addr:street":"West Glen Street","addr:housenumber":"400","addr:postcode":"54520","addr:city":"Crandon","phone":"+1 715 478 6300","website":"http://ministryhealth.org/MinistryMedicalGroup/Locations/Crandon.nws"}}
+]}

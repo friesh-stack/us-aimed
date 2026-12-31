@@ -1,0 +1,5 @@
+{"p":[
+{"lat":40.54739,"lon":-84.57061,"t":{"name":"West Central Ohio Podiatry","amenity":"doctors","healthcare:speciality":"podiatry","addr:street":"South Main Street","addr:postcode":"45822","addr:city":"Celina","phone":"+1-419-586-7874"}},
+{"lat":40.59224,"lon":-84.95843,"t":{"name":"Geneva Family Medicine","amenity":"doctors","healthcare:speciality":"general"}},
+{"lat":40.85258,"lon":-84.59153,"t":{"name":"Van Wert Family Dentistry","amenity":"dentist"}}
+]}

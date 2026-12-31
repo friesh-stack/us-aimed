@@ -1,0 +1,20 @@
+{"p":[
+{"lat":43.0045,"lon":-88.78901,"t":{"name":"Area Dental Clinic","amenity":"dentist","addr:street":"East Reinel Street","addr:housenumber":"846","addr:postcode":"53549","addr:city":"Jefferson","phone":"+1-920-674-6714","website":"https://areadentalclinic.com","opening_hours":"Mo 12:00-19:00; Tu, Fr 06:30-13:30; We 08:00-13:00; Th 09:00-19:00"}},
+{"lat":43.08269,"lon":-88.76532,"t":{"name":"Three Oaks Health","amenity":"clinic"}},
+{"lat":43.0839,"lon":-88.76349,"t":{"name":"Bubon Orthodontics","amenity":"dentist","healthcare:speciality":"orthodontics"}},
+{"lat":43.08919,"lon":-88.90616,"t":{"name":"Lake Mills Clinic","amenity":"clinic","addr:street":"East Tyranena Park Road","addr:housenumber":"200","addr:postcode":"53551","addr:city":"Lake Mills","phone":"+1 920 648 8393","website":"https://www.forthealthcare.com/clinic/fort-healthcare-lake-mills-clinic/"}},
+{"lat":43.1605,"lon":-88.73021,"t":{"name":"DaVita Watertown Dialysis Center","amenity":"clinic","healthcare:speciality":"nephrology","addr:street":"Market Way","addr:housenumber":"1905","addr:postcode":"53094","addr:city":"Watertown","phone":"+18334601425","opening_hours":"Mo-Sa 05:30-15:00"}},
+{"lat":43.1629,"lon":-88.72792,"t":{"name":"ProHealth Medical Group","amenity":"clinic","addr:street":"Air Park Drive","addr:housenumber":"109","addr:postcode":"53094","addr:city":"Watertown"}},
+{"lat":43.19453,"lon":-88.72454,"t":{"name":"Alpha Resource Center","amenity":"clinic","healthcare:speciality":"abortion","addr:street":"East Main Street","addr:housenumber":"2","addr:postcode":"53094","addr:city":"Watertown","website":"https://alphalifecenter.org/"}},
+{"lat":43.19607,"lon":-88.69781,"t":{"name":"Area Dental Clinic","amenity":"dentist","addr:street":"Boughton Street","addr:housenumber":"1149","addr:postcode":"53094","phone":"+1-920-261-0495","website":"https://areadentalclinic.com/","opening_hours":"Tu-We, Fr 06:30-13:30; Mo 12:00-19:00; Th 09:00-19:00"}},
+{"lat":43.19716,"lon":-88.75414,"t":{"name":"Rock River Veterinary","amenity":"veterinary"}},
+{"lat":43.20629,"lon":-88.73288,"t":{"name":"Gental Healer","amenity":"veterinary"}},
+{"lat":43.45141,"lon":-88.62953,"t":{"name":"Preferred Dental Partners","amenity":"dentist"}},
+{"lat":43.45498,"lon":-88.82787,"t":{"name":"Family Health La Clinica","amenity":"dentist","addr:street":"South University Avenue","addr:housenumber":"207","addr:postcode":"53916","addr:city":"Beaver Dam"}},
+{"lat":43.45651,"lon":-88.83872,"t":{"name":"Schwab Orthodontics","amenity":"dentist","healthcare:speciality":"orthodontics"}},
+{"lat":43.45699,"lon":-88.83913,"t":{"name":"Church Health Services Foulkes Foundation Center for Community Health","amenity":"clinic","healthcare:speciality":"dental;psychiatry;psychology;addiction;behavior;dental_oral_maxillo_facial_surgery","addr:street":"North Center Street","addr:housenumber":"115","addr:postcode":"53916","addr:city":"Beaver Dam","contact:phone":"+1-920-887-1766","website":"https://www.churchclinic.org","opening_hours":"Mo-Th 08:00-17:00; Fr-Su off; PH off"}},
+{"lat":43.45786,"lon":-88.82731,"t":{"name":"Schoen Health Center","amenity":"clinic"}},
+{"lat":43.4587,"lon":-88.83737,"t":{"name":"Beaver Dam Dental","amenity":"dentist"}},
+{"lat":43.46865,"lon":-88.83042,"t":{"name":"Pregnancy Support Center","amenity":"clinic","healthcare:speciality":"abortion","addr:street":"Parallel Street","addr:housenumber":"108","addr:postcode":"53916","addr:city":"Beaver Dam","phone":"+19202199305","website":"https://pscdcsupport.com/"}},
+{"lat":43.47333,"lon":-88.81416,"t":{"name":"Wyllow Pet Hospital","amenity":"veterinary","addr:street":"Corporate Drive","addr:housenumber":"126","addr:postcode":"53916","addr:city":"Beaver Dam"}}
+]}

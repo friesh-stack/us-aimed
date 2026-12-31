@@ -1,0 +1,6 @@
+{"p":[
+{"lat":33.40841,"lon":-104.5147,"t":{"name":"College Garden Animal Hospital","amenity":"veterinary","addr:street":"East College Boulevard","addr:housenumber":"502","addr:postcode":"88201","addr:city":"Roswell","phone":"+1-575-578-3869","website":"https://www.collegegardenanimalhospital.com/","opening_hours":"Mo-Fr 08:00-17:30"}},
+{"lat":33.41741,"lon":-104.53673,"t":{"name":"Maupin & Brown Dentistry","amenity":"dentist","addr:street":"North Union Avenue","addr:housenumber":"2000","addr:postcode":"88201","addr:city":"Roswell","website":"https://www.maupinandbrowndentistry.com/"}},
+{"lat":33.42378,"lon":-104.53136,"t":{"name":"Covenant Medical Group Roswell","amenity":"clinic","addr:street":"West Country Club Road","addr:housenumber":"609","addr:postcode":"88201","addr:city":"Roswell","phone":"+1-575-637-7000"}},
+{"lat":33.44647,"lon":-104.52376,"t":{"name":"Aspen Dental","amenity":"dentist"}}
+]}

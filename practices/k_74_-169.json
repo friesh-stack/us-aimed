@@ -1,0 +1,7 @@
+{"p":[
+{"lat":37.10723,"lon":-84.08542,"t":{"name":"Fast Pace Health","amenity":"clinic"}},
+{"lat":37.10774,"lon":-84.0911,"t":{"name":"Modern Dermatology","amenity":"doctors","healthcare:speciality":"dermatology"}},
+{"lat":37.11575,"lon":-84.08884,"t":{"name":"Dowell Family Dentistry","amenity":"dentist","addr:street":"Meyers Baker Road","addr:housenumber":"615","addr:postcode":"40741","addr:city":"London"}},
+{"lat":37.14425,"lon":-84.10982,"t":{"name":"Laurel Medical Services","amenity":"doctors","addr:street":"W HWY 80","addr:housenumber":"421","addr:postcode":"40741","addr:city":"London","phone":"+1-606-657-2345","website":"https://www.instagram.com/Laurelmedicalservices"}},
+{"lat":37.15242,"lon":-84.11914,"t":{"name":"Grace Health - Mountain View Clinic","amenity":"clinic","addr:street":"London Mountain View Drive","addr:housenumber":"272","addr:city":"London"}}
+]}

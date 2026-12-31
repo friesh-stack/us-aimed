@@ -1,0 +1,8 @@
+{"p":[
+{"lat":34.00284,"lon":-88.76011,"t":{"name":"Okolona Medical Clinic","amenity":"doctors","addr:street":"Robertson Street","addr:housenumber":"119","addr:postcode":"38860","addr:city":"Okolona","phone":"+1 662 447 3882","website":"https://www.nmhs.net/okolona_clinic.php","opening_hours":"Mo-Fr 08:00-17:00"}},
+{"lat":34.21587,"lon":-88.71751,"t":{"name":"Fresenius Kidney Care","amenity":"clinic","healthcare:speciality":"nephrology"}},
+{"lat":34.23705,"lon":-88.72081,"t":{"name":"North Mississippi Medical Center","amenity":"clinic"}},
+{"lat":34.24157,"lon":-88.71831,"t":{"name":"Affordable Dentures & Implants","amenity":"dentist"}},
+{"lat":34.26947,"lon":-88.7738,"t":{"name":"Ward Veterinary Services","amenity":"veterinary","addr:street":"North Coley Road","addr:housenumber":"845","addr:postcode":"38801","addr:city":"Tupelo","phone":"+1-662-891-2737","website":"https://app.vello.idexx.com/","opening_hours":"Mo-Fr 07:30-17:30"}},
+{"lat":34.37214,"lon":-88.69879,"t":{"name":"Saltillo Medical Clinic","amenity":"clinic","addr:street":"Turner Park Road","addr:housenumber":"125","addr:postcode":"38866","phone":"+1-662-869-2122","opening_hours":"Mo-Fr 08:00-17:00"}}
+]}

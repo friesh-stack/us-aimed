@@ -1,0 +1,6 @@
+{"p":[
+{"lat":43.45851,"lon":-70.39116,"t":{"name":"Sanford F Petts Health Center","amenity":"doctors","phone":"+1-207-602-2358","website":"https://www.une.edu/studentlife/shc"}},
+{"lat":43.48475,"lon":-70.49175,"t":{"name":"Community Dental - Biddeford","amenity":"dentist"}},
+{"lat":43.4941,"lon":-70.4584,"t":{"name":"Planned Parenthood","amenity":"clinic","addr:street":"Main Street","addr:housenumber":"275","addr:postcode":"04005","addr:city":"Biddeford","phone":"+1-207-282-6620","website":"https://www.plannedparenthood.org/health-center/maine/biddeford/04005/biddeford-health-center-2943-91770"}},
+{"lat":43.49863,"lon":-70.44643,"t":{"name":"Southern Maine Health Care Sports Performance Center","amenity":"clinic","addr:street":"Thornton Avenue","addr:housenumber":"14","addr:postcode":"04072","addr:city":"Saco"}}
+]}

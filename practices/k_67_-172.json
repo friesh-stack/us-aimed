@@ -1,0 +1,18 @@
+{"p":[
+{"lat":33.60879,"lon":-85.78554,"t":{"name":"Aspen Dental","amenity":"dentist","addr:street":"Oxford Exchange Boulevard","addr:housenumber":"105","addr:postcode":"36203","addr:city":"Oxford","phone":"+1 256-676-2055","website":"https://www.aspendental.com/dentist/al/oxford/105-oxford-exchange-blvd/","opening_hours":"Mo-Th 07:30-17:00; Fr 07:30-13:30"}},
+{"lat":33.60923,"lon":-85.82685,"t":{"name":"American Family Care","amenity":"clinic","addr:street":"Holmes Drive","addr:housenumber":"30","addr:postcode":"36203","addr:city":"Oxford","phone":"+1 256-403-3534","website":"https://www.afcurgentcare.com/oxford/","opening_hours":"Mo-Fr 08:00-19:00; Sa-Su 08:00-18:00"}},
+{"lat":33.61413,"lon":-85.81939,"t":{"name":"Legacy Professional Plaza","amenity":"doctors","addr:street":"Snow Street","addr:housenumber":"912","addr:postcode":"36203"}},
+{"lat":33.65395,"lon":-85.82429,"t":{"name":"Tyler Center","amenity":"doctors","addr:street":"Leighton Avenue","addr:housenumber":"731","addr:postcode":"36207","addr:city":"Anniston"}},
+{"lat":33.65398,"lon":-85.82224,"t":{"name":"Anniston Family Practice","amenity":"doctors"}},
+{"lat":33.65535,"lon":-85.82448,"t":{"name":"RMC West","amenity":"doctors"}},
+{"lat":33.65587,"lon":-85.82439,"t":{"name":"RMC Physicians' Center","amenity":"doctors","addr:street":"Leighton Avenue","addr:housenumber":"901","addr:postcode":"36207","addr:city":"Anniston"}},
+{"lat":33.6569,"lon":-85.8254,"t":{"name":"Anniston Medical Arts","amenity":"doctors","addr:street":"East 10th Street","addr:housenumber":"230","addr:postcode":"36207"}},
+{"lat":33.65826,"lon":-85.82469,"t":{"name":"Larry B. Butler, DMD","amenity":"dentist"}},
+{"lat":33.66808,"lon":-85.82365,"t":{"name":"RMC Stringfellow","amenity":"clinic","addr:street":"East 18th Street","addr:housenumber":"301","addr:postcode":"36207","addr:city":"Anniston","phone":"+1 256 235 8900","website":"https://rmccares.org/locations/rmc-stringfellow/"}},
+{"lat":33.78679,"lon":-85.7656,"t":{"name":"Mediplex","amenity":"clinic"}},
+{"lat":33.78773,"lon":-85.76037,"t":{"name":"The Vision Source","amenity":"doctors"}},
+{"lat":33.79419,"lon":-85.76196,"t":{"name":"Clanton Animal Hospital","amenity":"veterinary"}},
+{"lat":33.79634,"lon":-85.76195,"t":{"name":"Doctor's Med Care of Jacksonville","amenity":"doctors"}},
+{"lat":33.80789,"lon":-85.76171,"t":{"name":"Eric Lafayette, DMD","amenity":"dentist","addr:street":"Pelham Road South","addr:housenumber":"703","addr:postcode":"36265","addr:city":"Jacksonville"}},
+{"lat":33.99819,"lon":-85.95589,"t":{"name":"Quality of Life Health Complex","amenity":"clinic","addr:street":"Piedmont Cutoff Highway","addr:housenumber":"1411","addr:postcode":"35903","addr:city":"Gadsden","phone":"+1 256 492 0131;+1 888 490 0131","website":"https://qolhs.org/quality-of-life-health-complex","opening_hours":"Mo 08:00-20:00; Tu-Fr 08:00-17:00; Sa 09:00-13:00"}}
+]}

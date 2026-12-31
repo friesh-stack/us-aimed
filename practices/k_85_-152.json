@@ -1,0 +1,15 @@
+{"p":[
+{"lat":42.53349,"lon":-75.52512,"t":{"name":"Enlightened Dentistry","amenity":"dentist","addr:street":"Henry Street","addr:housenumber":"10","addr:postcode":"13815","addr:city":"Norwich"}},
+{"lat":42.54284,"lon":-75.89594,"t":{"name":"Cincinnatus Health Center","amenity":"clinic","addr:street":"Cincinnatus Road","addr:housenumber":"2805","addr:postcode":"13040","addr:city":"Cincinnatus","website":"https://www.familyhealthnetwork.org/cincinnatus"}},
+{"lat":42.91949,"lon":-75.81381,"t":{"name":"Cazenovia Animal Hospital","amenity":"veterinary","addr:street":"Route 20 East","addr:housenumber":"2750","addr:postcode":"13035","addr:city":"Cazenovia","website":"http://www.cazenoviavet.com/"}},
+{"lat":42.92627,"lon":-75.84277,"t":{"name":"Cazenovia Dental","amenity":"dentist","addr:housenumber":"60 Nelson St","addr:postcode":"13035","addr:city":"Cazenovia","website":"https://cazdental.com/"}},
+{"lat":42.92731,"lon":-75.85246,"t":{"name":"Dr. David Konys","amenity":"dentist","addr:street":"Chenango Street","addr:housenumber":"4","addr:postcode":"13035","addr:city":"Cazenovia","website":"https://www.smilesbykonys.com/"}},
+{"lat":42.92774,"lon":-75.84109,"t":{"name":"Upstate Animal Clinic","amenity":"veterinary","addr:street":"Carriage House Lane","addr:housenumber":"2","addr:postcode":"13035","addr:city":"Cazenovia","website":"https://www.upstateanimalclinic.com/home/"}},
+{"lat":42.92873,"lon":-75.85008,"t":{"name":"St. Joseph's Physicians Family Medicine - The Heritage Group","amenity":"doctors","website":"https://www.sjphysicians.org/locations"}},
+{"lat":42.92926,"lon":-75.85281,"t":{"name":"Thomas Kozlowski DDS","amenity":"dentist","addr:street":"Mill Street","addr:housenumber":"7","addr:postcode":"13035","addr:city":"Cazenovia"}},
+{"lat":42.92953,"lon":-75.84951,"t":{"name":"Swick Chiropractic Office, LLC","amenity":"doctors","addr:street":"Albany Street","addr:housenumber":"132","addr:postcode":"13035","addr:city":"Cazenovia"}},
+{"lat":42.99067,"lon":-75.95728,"t":{"name":"Immediate Medical Care of CNY, PC","amenity":"doctors","addr:street":"Cazenovia Road","addr:housenumber":"8240","addr:postcode":"13104","addr:city":"Manlius","phone":"+1-315-682-0909","website":"http://www.imccny.com/","opening_hours":"Mo-Sa 09:00-20:00;Su 13:00-19:00"}},
+{"lat":42.99303,"lon":-75.95618,"t":{"name":"The Synergy Center","amenity":"doctors","addr:street":"Pewter Lane","addr:housenumber":"4500","addr:postcode":"13104","addr:city":"Manlius","website":"https://www.synergyhhw.com/"}},
+{"lat":42.99418,"lon":-75.9606,"t":{"name":"Manlius Veterinary Hospital","amenity":"veterinary","addr:street":"Cazenovia Road","addr:housenumber":"8160","addr:postcode":"13104","addr:city":"Manlius","phone":"+1-315-682-2200","website":"https://manliusvet.com/","opening_hours":"Mo-Fr 07:30-19:00; Sa 08:00-14:00"}},
+{"lat":42.99555,"lon":-75.98905,"t":{"name":"Family Care Medical Group","amenity":"doctors","addr:street":"West Seneca Street","addr:housenumber":"308","addr:postcode":"13104","addr:city":"Manlius"}}
+]}

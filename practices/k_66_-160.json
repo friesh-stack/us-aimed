@@ -1,0 +1,7 @@
+{"p":[
+{"lat":33.18767,"lon":-79.99897,"t":{"name":"Coastal Family Orthodontics","amenity":"dentist","healthcare:speciality":"orthodontics"}},
+{"lat":33.19397,"lon":-79.98412,"t":{"name":"Palmetto Primary Care","amenity":"doctors"}},
+{"lat":33.20212,"lon":-79.99316,"t":{"name":"Moncks Corner Medical Center","amenity":"clinic","addr:street":"North Live Oak Drive","addr:housenumber":"401","addr:postcode":"29461","addr:city":"Moncks Corner","phone":"+1 843 761 8742","website":"https://tridenthealthsystem.com/location/moncks-corner-medical-center","opening_hours":"24/7"}},
+{"lat":33.20705,"lon":-79.98528,"t":{"name":"Novant Health Urgent Care","amenity":"clinic"}},
+{"lat":33.20955,"lon":-79.98326,"t":{"name":"Book Chiropractic","amenity":"doctors","addr:street":"N Highway 52","addr:housenumber":"509 B","addr:postcode":"29461","phone":"+1-843-899-7777","website":"https://bookchiropracticsc.com/","opening_hours":"Mo, We-Th 09:00-18:00; Tu 09:00-13:00; Fr 09:00-12:00"}}
+]}

@@ -1,0 +1,6 @@
+{"p":[
+{"lat":37.12983,"lon":-85.96069,"t":{"name":"Best Care Medical Clinic","amenity":"clinic","addr:street":"South Dixie Highway","addr:housenumber":"701","addr:postcode":"42127","addr:city":"Cave City"}},
+{"lat":37.27411,"lon":-85.89381,"t":{"name":"Munfordville Medical Center","amenity":"clinic","addr:street":"Main Street","addr:housenumber":"600","addr:city":"Munfordville","website":"https://cfmcky.com/munfordville-medical-center/"}},
+{"lat":37.27539,"lon":-85.89664,"t":{"name":"Jason R. Smith Family Dentistry","amenity":"dentist"}},
+{"lat":37.27568,"lon":-85.88977,"t":{"name":"Hart County Health Center","amenity":"doctors"}}
+]}

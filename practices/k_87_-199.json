@@ -1,0 +1,8 @@
+{"p":[
+{"lat":43.77446,"lon":-99.31182,"t":{"name":"Mid River Veterinary Clinic","amenity":"veterinary","addr:postcode":"57325","addr:city":"Chamberlain"}},
+{"lat":43.78588,"lon":-99.31249,"t":{"name":"Pharmco Animal Health","amenity":"veterinary"}},
+{"lat":43.79609,"lon":-99.34053,"t":{"name":"Avera Community Clinic","amenity":"clinic","addr:street":"Lakeview Heights","addr:housenumber":"101","addr:postcode":"57325","addr:city":"Chamberlain"}},
+{"lat":43.81048,"lon":-99.33081,"t":{"name":"Insire Chiropractic","amenity":"clinic","addr:street":"South Main Street","addr:housenumber":"120","addr:postcode":"57325","addr:city":"Chamberlain"}},
+{"lat":43.81232,"lon":-99.3296,"t":{"name":"Dailey Dental Clinic","amenity":"dentist","addr:street":"North Main Street","addr:housenumber":"215","addr:postcode":"57325","addr:city":"Chamberlain","phone":"+1-605-734-6545","website":"https://www.daileydental.net/","opening_hours":"Mo-Th 08:00-17:00; Fr 08:00-12:00"}},
+{"lat":43.81278,"lon":-99.32934,"t":{"name":"Chamberlain Chiropractic","amenity":"doctors","addr:street":"North Main Street","addr:housenumber":"303","addr:postcode":"57325","addr:city":"Chamberlain","phone":"+1-605-234-6968","website":"http://chamberlainchiro.com/","opening_hours":"Mo-Th 09:00-17:00; Fr 09:00-12:00"}}
+]}

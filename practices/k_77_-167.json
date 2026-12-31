@@ -1,0 +1,5 @@
+{"p":[
+{"lat":38.94024,"lon":-83.41257,"t":{"name":"Southern Ohio Medical Incorporated","amenity":"doctors","addr:street":"State Route 41","addr:housenumber":"25800","addr:postcode":"45660","addr:city":"Peebles"}},
+{"lat":38.94048,"lon":-83.41239,"t":{"name":"Franklin Dental Care","amenity":"dentist","addr:street":"Shaker Run Road","addr:housenumber":"15","addr:postcode":"45660","addr:city":"Peebles"}},
+{"lat":38.95079,"lon":-83.4024,"t":{"name":"ACRMC Family Medicine","amenity":"clinic","healthcare:speciality":"general;paediatrics","addr:street":"Elliott Avenue","addr:housenumber":"154","addr:postcode":"45660","addr:city":"Peebles","website":"https://www.acrmcoh.com/peebles"}}
+]}

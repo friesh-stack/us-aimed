@@ -1,0 +1,4 @@
+{"p":[
+{"lat":40.23394,"lon":-100.4176,"t":{"name":"Indianola Medical Clinic","amenity":"doctors","addr:street":"South 4th Street","addr:housenumber":"119","addr:postcode":"69001","addr:city":"Indianola","phone":"+1 308 364 9290","website":"https://www.trivalleyhealth.com/MedicalClinics/IndianolaMedicalClinic.aspx","opening_hours":"Mo-Fr 09:00-17:00"}},
+{"lat":40.28044,"lon":-100.18032,"t":{"name":"Cambridge Medical Clinic","amenity":"doctors","addr:street":"Highway 6/34","addr:housenumber":"1305","addr:postcode":"69022","addr:city":"Cambridge","phone":"+1 308 697 3317","website":"https://www.trivalleyhealth.com/MedicalClinics/CambridgeMedicalClinic.aspx","opening_hours":"Mo-Fr 09:00-17:00; Sa 10:00-12:00"}}
+]}

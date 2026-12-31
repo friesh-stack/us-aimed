@@ -1,0 +1,6 @@
+{"p":[
+{"lat":33.18994,"lon":-87.48832,"t":{"name":"Tuscaloosa VA Medical Center","amenity":"clinic","addr:street":"Loop Road East","addr:housenumber":"3701","addr:postcode":"35404","addr:city":"Tuscaloosa","phone":"+1 205 554 2000"}},
+{"lat":33.21371,"lon":-87.16175,"t":{"name":"Woodstock Dental Care","amenity":"dentist"}},
+{"lat":33.32753,"lon":-87.0002,"t":{"name":"McAdory Dental Center","amenity":"dentist"}},
+{"lat":33.33348,"lon":-87.00279,"t":{"name":"McAdory Veterinary Clinic","amenity":"veterinary"}}
+]}

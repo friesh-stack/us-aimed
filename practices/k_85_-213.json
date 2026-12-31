@@ -1,0 +1,7 @@
+{"p":[
+{"lat":42.8144,"lon":-106.36536,"t":{"name":"Immediate Care","amenity":"clinic","addr:street":"American Way","addr:housenumber":"3632","addr:postcode":"82604","addr:city":"Casper"}},
+{"lat":42.83478,"lon":-106.26838,"t":{"name":"Casper Orthopedics Associates","amenity":"doctors","addr:street":"Centennial Hills Blvd Ste A","addr:housenumber":"4140","addr:postcode":"82609","addr:city":"Casper"}},
+{"lat":42.84249,"lon":-106.25966,"t":{"name":"Bio Life Plasma Services","amenity":"clinic","addr:street":"Landmark Drive","addr:housenumber":"733","addr:postcode":"82609","addr:city":"Casper"}},
+{"lat":42.84532,"lon":-106.32267,"t":{"name":"Deer Creek Dental","amenity":"dentist","addr:street":"South Durbin Street","addr:housenumber":"514","addr:postcode":"82601","addr:city":"Casper","phone":"+1-307-235-5344","website":"https://www.deercreekdentalcasper.com/","opening_hours":"Mo-Th 07:00-16:00"}},
+{"lat":42.85126,"lon":-106.27668,"t":{"name":"Denise R. Prugh, DDS","amenity":"dentist","addr:street":"North Walsh Drive","addr:housenumber":"295","addr:postcode":"82609","addr:city":"Casper"}}
+]}

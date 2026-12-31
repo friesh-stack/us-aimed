@@ -1,0 +1,8 @@
+{"p":[
+{"lat":38.01208,"lon":-79.81204,"t":{"name":"Bath County Community Hospital","amenity":"clinic"}},
+{"lat":38.05624,"lon":-79.77838,"t":{"name":"Valley Animal Hospital","amenity":"veterinary"}},
+{"lat":38.41039,"lon":-79.58111,"t":{"name":"The Highland Medical Center","amenity":"clinic"}},
+{"lat":38.41208,"lon":-79.57649,"t":{"name":"Highland County Health Department","amenity":"clinic","addr:street":"Fleisher Avenue","addr:housenumber":"140","addr:postcode":"24465","addr:city":"Monterey","phone":"+1-540-468-2270","opening_hours":"Mo-Fr 08:00-16:30"}},
+{"lat":38.41487,"lon":-79.84743,"t":{"name":"Community Care of Green Bank","amenity":"clinic","addr:street":"Potomac Highlands Trail","addr:housenumber":"4498","addr:postcode":"24944","addr:city":"Green Bank","phone":"+1 304 456 5115","website":"https://www.communitycarewv.org/green-bank-wv2.html","opening_hours":"Mo,Tu,Th,Fr 08:00-16:00; We 08:00-18:00"}},
+{"lat":38.42822,"lon":-79.81777,"t":{"name":"Community Care Dental","amenity":"dentist","addr:street":"Potomac Highlands Trail","addr:housenumber":"6404","addr:postcode":"24944","addr:city":"Green Bank","phone":"+1 304 456 5433","website":"https://www.communitycarewv.org/green-bank-wv.html","opening_hours":"Mo-Th 07:00-17:00"}}
+]}

@@ -1,0 +1,5 @@
+{"p":[
+{"lat":38.8244,"lon":-82.18924,"t":{"name":"Gallipolis Developmental Center","amenity":"clinic"}},
+{"lat":38.83258,"lon":-82.2107,"t":{"name":"Gallia County Infirmary","amenity":"doctors"}},
+{"lat":38.90637,"lon":-82.1199,"t":{"name":"Hope For Tomorrow","amenity":"clinic","healthcare:speciality":"addiction_treament;drug_addiction_treatment_center;psychiatry","addr:street":"Ohio River Rd","addr:housenumber":"3471","addr:postcode":"25550","addr:city":"Point Pleasant","phone":"+1 304-381-5859","website":"https://myhopefortomorrow.com/locations/point-pleasant-wv-main-office/"}}
+]}

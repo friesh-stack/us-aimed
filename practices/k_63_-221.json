@@ -1,0 +1,17 @@
+{"p":[
+{"lat":31.50465,"lon":-110.25582,"t":{"name":"Banner - University Medicine Multispecialty Clinic","amenity":"clinic","healthcare:speciality":"neurology","addr:street":"Canyon De Flores","addr:housenumber":"3533","addr:postcode":"85650","addr:city":"Sierra Vista"}},
+{"lat":31.53378,"lon":-110.25657,"t":{"name":"Affiliated Dental Center","amenity":"dentist"}},
+{"lat":31.53391,"lon":-110.25657,"t":{"name":"Sierra Hearing Center","amenity":"doctors"}},
+{"lat":31.53737,"lon":-110.25405,"t":{"name":"General Dental","amenity":"dentist","addr:street":"Paseo San Luis","addr:housenumber":"1729","addr:postcode":"85635","addr:city":"Sierra Vista"}},
+{"lat":31.53778,"lon":-110.25475,"t":{"name":"Cochise Children's Dentistry","amenity":"dentist"}},
+{"lat":31.53788,"lon":-110.25515,"t":{"name":"Andrew Rowen Orthodontics","amenity":"dentist"}},
+{"lat":31.55269,"lon":-110.26631,"t":{"name":"Chiracahua Community Health Center","amenity":"doctors"}},
+{"lat":31.55427,"lon":-110.28179,"t":{"name":"Family Vision","amenity":"doctors"}},
+{"lat":31.555,"lon":-110.29907,"t":{"name":"High Desert Clinic","amenity":"clinic","addr:street":"East Fry Boulevard","addr:housenumber":"77","addr:postcode":"85635","addr:city":"Sierra Vista"}},
+{"lat":31.55518,"lon":-110.2426,"t":{"name":"Cochise Oncology","amenity":"doctors","healthcare:speciality":"radiology","addr:street":"East Arizona State Highway 90","addr:housenumber":"5151","addr:postcode":"85635","addr:city":"Sierra Vista"}},
+{"lat":31.55594,"lon":-110.27548,"t":{"name":"Vital Forge Wellness Clinic","amenity":"clinic","healthcare:speciality":"general","addr:street":"E Fry Blvd","addr:housenumber":"2325","addr:postcode":"85635","addr:city":"Sierra Vista","phone":"+1-520-549-1508","website":"https://thevitalforge.com/"}},
+{"lat":31.55704,"lon":-110.35474,"t":{"name":"Army Wellness Clinic","amenity":"clinic"}},
+{"lat":31.70913,"lon":-110.05478,"t":{"name":"Copper Queen Community Hospital Tombstone Rural Health Clinic","amenity":"clinic","addr:street":"North San Diego Street","addr:housenumber":"7","addr:postcode":"85638","addr:city":"Tombstone","phone":"+1-520-432-2042","website":"https://cqch.org/cqch-clinics/copper-queen-community-hospital-tombstone-primary-care-clinic/"}},
+{"lat":31.96713,"lon":-110.30755,"t":{"name":"Progressive Healthcare Group","amenity":"doctors"}},
+{"lat":31.97037,"lon":-110.31217,"t":{"name":"Benson Family Dental Care","amenity":"dentist"}}
+]}

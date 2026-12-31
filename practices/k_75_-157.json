@@ -1,0 +1,13 @@
+{"p":[
+{"lat":37.54099,"lon":-78.47728,"t":{"name":"Buckingham Family Denistry","amenity":"dentist","addr:street":"North James Madison Highway","addr:housenumber":"15875","addr:postcode":"23936","addr:city":"Dillwyn"}},
+{"lat":37.541,"lon":-78.47729,"t":{"name":"Buckingham Family Dentistry","amenity":"dentist"}},
+{"lat":37.5414,"lon":-78.47667,"t":{"name":"Troublesome Creek Medicene","amenity":"doctors","healthcare:speciality":"general","addr:street":"North James Madison Highway","addr:housenumber":"15911","addr:postcode":"23936","addr:city":"Dillwyn"}},
+{"lat":37.63666,"lon":-78.35994,"t":{"name":"Central Virginia Health Services","amenity":"doctors","addr:street":"North James Madison Highway","addr:postcode":"23123","addr:city":"New Canton"}},
+{"lat":37.89771,"lon":-78.31353,"t":{"name":"Village Dental","amenity":"dentist","addr:street":"Joshua Lane","addr:housenumber":"40","addr:postcode":"22963","addr:city":"Palmyra","phone":"+1-434-589-6999"}},
+{"lat":37.90319,"lon":-78.34188,"t":{"name":"Commonwealth Dentistry","amenity":"dentist"}},
+{"lat":37.97086,"lon":-78.21833,"t":{"name":"Affordable Family Dentistry Zion Crossroads","amenity":"dentist","addr:street":"Three Notch Road","addr:housenumber":"10046","addr:postcode":"22974","addr:city":"Troy","phone":"+1-434-591-5075","website":"https://affordabledentistryzioncrossroads.com/","opening_hours":"Mo-Th 08:30-16:30"}},
+{"lat":37.9752,"lon":-78.21442,"t":{"name":"UVA Zions Crossroads Dialysis","amenity":"clinic","addr:street":"Circle Pointe Drive","addr:housenumber":"75","addr:postcode":"22942"}},
+{"lat":37.98207,"lon":-78.21321,"t":{"name":"Crossroads Animal Hospital","amenity":"veterinary"}},
+{"lat":37.98211,"lon":-78.21226,"t":{"name":"Spring Creek Family Medicine","amenity":"doctors"}},
+{"lat":37.98277,"lon":-78.21259,"t":{"name":"Spring Creek Family Dentistry","amenity":"dentist"}}
+]}

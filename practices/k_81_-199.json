@@ -1,0 +1,13 @@
+{"p":[
+{"lat":40.69862,"lon":-99.07925,"t":{"name":"Mother Hull Home","amenity":"doctors"}},
+{"lat":40.69895,"lon":-99.11572,"t":{"name":"West Villa Animal Hospital","amenity":"veterinary"}},
+{"lat":40.69908,"lon":-99.084,"t":{"name":"Contemporary Obstetrics and Gynecology","amenity":"doctors","addr:street":"West 24th Street","addr:housenumber":"101","addr:postcode":"68847","addr:city":"Kearney","contact:website":"https://www.cobgyn.com/"}},
+{"lat":40.70461,"lon":-99.08444,"t":{"name":"Central Endocrinology And Wellness Clinic","amenity":"clinic","addr:street":"West 29th Street","addr:housenumber":"215 Suite A","addr:postcode":"68845","website":"https://centralendocrinology.com/","opening_hours":"Mo 08:00-16:00; We 08:00-18:00; Th 08:00-15:00"}},
+{"lat":40.70896,"lon":-99.08497,"t":{"name":"Kearney Clinic","amenity":"clinic","addr:street":"West 33rd Street","addr:housenumber":"211","addr:postcode":"68845","addr:city":"Kearney"}},
+{"lat":40.70921,"lon":-99.08492,"t":{"name":"Kearney Clinic","amenity":"clinic","addr:street":"West 33rd Street","addr:housenumber":"211","addr:postcode":"68845","addr:city":"Kearney","phone":"+1 308 865 2141","website":"http://www.kearneyclinic.com/"}},
+{"lat":40.70942,"lon":-99.11995,"t":{"name":"New West Sports Medicine & Orthopaedic Surgery","amenity":"clinic","healthcare:speciality":"orthopaedics","addr:street":"West 35th Street","addr:housenumber":"2810","addr:postcode":"68845","addr:city":"Kearney","phone":"+1 308 865 2570","website":"https://www.newwestsportsmedicine.com/"}},
+{"lat":40.71064,"lon":-99.12133,"t":{"name":"Heartland Surgery Center","amenity":"clinic","healthcare:speciality":"surgery","addr:street":"30th Avenue","addr:housenumber":"3515","addr:postcode":"68845","addr:city":"Kearney","phone":"+1 308 865 2670","website":"https://www.heartlandsurgery.com/","opening_hours":"Mo-Fr 06:00-17:00"}},
+{"lat":40.71307,"lon":-99.08259,"t":{"name":"Platte Valley Foot Clinic","amenity":"doctors"}},
+{"lat":40.72046,"lon":-99.08237,"t":{"name":"Great Plains Dental Associates","amenity":"dentist"}},
+{"lat":40.72893,"lon":-99.07564,"t":{"name":"Northgate Veterinary Clinic","amenity":"veterinary","addr:street":"East 56th Street","addr:housenumber":"404","addr:postcode":"68847","addr:city":"Kearney"}}
+]}

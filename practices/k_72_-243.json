@@ -1,0 +1,15 @@
+{"p":[
+{"lat":36.00598,"lon":-121.23631,"t":{"name":"Fort Hunter Liggett Troop Medical Clinic","amenity":"clinic"}},
+{"lat":36.20335,"lon":-121.11412,"t":{"name":"King City Veterinary Hospital","amenity":"veterinary"}},
+{"lat":36.20461,"lon":-121.13141,"t":{"name":"Friendly Smiles Family Dentistry","amenity":"dentist","healthcare:speciality":"dentistry"}},
+{"lat":36.20517,"lon":-121.13897,"t":{"name":"Agile Occupational Medicine","amenity":"clinic"}},
+{"lat":36.20568,"lon":-121.13185,"t":{"name":"Central Coast VNA & Hospice","amenity":"clinic","healthcare:speciality":"palliative","addr:street":"Canal Street","addr:housenumber":"400","addr:postcode":"93930","addr:city":"King City"}},
+{"lat":36.20695,"lon":-121.13325,"t":{"name":"King City Clinic - Mee Memorial Healthcare System","amenity":"clinic","addr:street":"Canal Street","addr:postcode":"93930","addr:city":"King City"}},
+{"lat":36.20753,"lon":-121.13313,"t":{"name":"Mee Memorial Children's Health & Wellness Center","amenity":"doctors","healthcare:speciality":"paediatrics","addr:street":"Broadway Street","addr:housenumber":"809","addr:postcode":"93930","addr:city":"King City"}},
+{"lat":36.21955,"lon":-121.13132,"t":{"name":"Clínica de Salud del Valle de Salinas","amenity":"dentist"}},
+{"lat":36.3254,"lon":-121.24841,"t":{"name":"Albert & Donna Oliveira Mee Memorial Clinic","amenity":"clinic","addr:street":"El Camino Real","addr:housenumber":"467","addr:postcode":"93927","addr:city":"Greenfield"}},
+{"lat":36.41688,"lon":-121.32063,"t":{"name":"Mission Center Healthcare","amenity":"doctors"}},
+{"lat":36.42629,"lon":-121.32618,"t":{"name":"Soledad Dental","amenity":"dentist"}},
+{"lat":36.43311,"lon":-121.32398,"t":{"name":"Soledad Medical Clinic","amenity":"doctors"}},
+{"lat":36.43679,"lon":-121.3283,"t":{"name":"Behavioral Health","amenity":"doctors"}}
+]}

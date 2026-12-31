@@ -1,0 +1,5 @@
+{"p":[
+{"lat":46.10737,"lon":-97.63599,"t":{"name":"Sanford Health Forman Clinic","amenity":"clinic","addr:street":"Main Street Southwest","addr:housenumber":"336","addr:postcode":"58032","addr:city":"Forman","phone":"+1-701-724-3221","website":"https://www.sanfordhealth.org","opening_hours":"Mo 09:00-16:00; Tu-Fr 09:00-12:00"}},
+{"lat":46.43785,"lon":-97.68086,"t":{"name":"Essentia Health","amenity":"clinic","healthcare:speciality":"general","addr:street":"Main Street","addr:housenumber":"819","addr:postcode":"58054","addr:city":"Lisbon","phone":"+1-701-683-4134","website":"https://www.essentiahealth.org/find-facility/essentia-health-lisbon-clinic","opening_hours":"Mo-Fr 08:00-17:00"}},
+{"lat":46.44219,"lon":-97.69187,"t":{"name":"Lisbon Veterinary Service","amenity":"veterinary","addr:street":"5th Avenue West","addr:housenumber":"702","addr:postcode":"58054","phone":"+17016834686","website":"https://lisbonvet.com/"}}
+]}

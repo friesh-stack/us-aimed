@@ -1,0 +1,7 @@
+{"p":[
+{"lat":37.55153,"lon":-76.44846,"t":{"name":"Hartfield Animal Hospital","amenity":"veterinary","addr:street":"General Puller Highway","addr:housenumber":"10948","addr:postcode":"23071","website":"https://www.hartfieldanimalhospital.com"}},
+{"lat":37.55371,"lon":-76.34941,"t":{"name":"Riverside Fishing Bay Family Practice","amenity":"doctors","healthcare:speciality":"general","addr:street":"General Puller Highway","addr:housenumber":"16681","addr:postcode":"23043","addr:city":"Deltaville","website":"https://www.riversideonline.com/rmg/pcp/fishing_bay/index.cfm"}},
+{"lat":37.6446,"lon":-76.3956,"t":{"name":"Riverside White Stone Family Practice","amenity":"doctors","addr:street":"Shady Lane","addr:housenumber":"30","addr:postcode":"22578","addr:city":"White Stone","phone":"+1-804-435-3133","website":"https://www.riversideonline.com/locations/primary-care/riverside-white-stone-family-practice"}},
+{"lat":37.72043,"lon":-76.38305,"t":{"name":"Bon Secours Kilmarnock Prmary Care","amenity":"doctors","healthcare:speciality":"general","addr:street":"North Main Street","addr:housenumber":"402","addr:postcode":"22482","addr:city":"Kilmarnock","opening_hours":"Mo-Fr 07:00-17:00"}},
+{"lat":37.7684,"lon":-76.45232,"t":{"name":"Lancaster County Health Clinic","amenity":"clinic","addr:street":"Mary Ball Road","addr:housenumber":"9049","addr:postcode":"22503","addr:city":"Lancaster","phone":"+1-804-462-5197","website":"https://opa-fpclinicdb.hhs.gov/site/three-rivers-health-district-lancaster-co-health-dept"}}
+]}

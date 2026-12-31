@@ -1,0 +1,5 @@
+{"p":[
+{"lat":44.65697,"lon":-83.29599,"t":{"name":"Alcona Health Center","amenity":"clinic","addr:street":"North State Street","addr:housenumber":"205","addr:postcode":"48740","addr:city":"Harrisville","phone":"+1-989-724-5655","website":"https://www.alconahealthcenters.org/"}},
+{"lat":44.66116,"lon":-83.40365,"t":{"name":"Alcona Health Center","amenity":"clinic","addr:street":"North Barlow Road","addr:housenumber":"177","addr:postcode":"48742","addr:city":"Lincoln","phone":"+1-989-736-8157","website":"https://www.alconahealthcenters.org/"}},
+{"lat":44.90601,"lon":-83.44221,"t":{"name":"Alcona Health Center","amenity":"clinic","addr:street":"US 23 South","addr:housenumber":"11745","addr:postcode":"49766","addr:city":"Ossineke","phone":"+1-989-471-2156","website":"https://www.alconahealthcenters.org/location/ossineke-clinic","opening_hours":"Mo-Fr 07:30-17:00"}}
+]}

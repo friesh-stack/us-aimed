@@ -1,0 +1,6 @@
+{"p":[
+{"lat":31.04104,"lon":-84.88197,"t":{"name":"Jeffrey Holley MD","amenity":"doctors","healthcare:speciality":"general","addr:street":"Cherry Street","addr:housenumber":"214","addr:postcode":"39845","addr:city":"Donalsonville"}},
+{"lat":31.37077,"lon":-84.9558,"t":{"name":"Dialysis Clinic","amenity":"clinic","healthcare:speciality":"nephrology"}},
+{"lat":31.38421,"lon":-84.91525,"t":{"name":"Brooks Dental Associates","amenity":"dentist"}},
+{"lat":31.3994,"lon":-84.93162,"t":{"name":"Payton Veterinary Hospital","amenity":"veterinary"}}
+]}

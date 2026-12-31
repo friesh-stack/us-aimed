@@ -1,0 +1,20 @@
+{"p":[
+{"lat":35.50712,"lon":-77.98204,"t":{"name":"Northern Wayne Animal Hospital","amenity":"veterinary","addr:street":"US Hwy 117 N","addr:housenumber":"5393","addr:postcode":"27863","addr:city":"Pikeville"}},
+{"lat":35.54284,"lon":-77.97394,"t":{"name":"Fremont Family Dentistry","amenity":"dentist","addr:street":"South Sycamore Street","addr:housenumber":"102","addr:postcode":"27830","addr:city":"Fremont","phone":"+1-919-242-5500"}},
+{"lat":35.54313,"lon":-77.97435,"t":{"name":"Goshen Medical Center - Fremont","amenity":"clinic","addr:street":"South Sycamore Street","addr:housenumber":"109","addr:postcode":"27830","addr:city":"Fremont","phone":"+1-919-242-4382","website":"https://www.goshenmedical.org/fremont.html"}},
+{"lat":35.5796,"lon":-77.59413,"t":{"name":"Fresenius Kidney Care","amenity":"clinic","healthcare:speciality":"nephrology","addr:street":"South Main Street","addr:housenumber":"4302","addr:postcode":"27828","addr:city":"Farmville","phone":"+1-800-881-5101"}},
+{"lat":35.59254,"lon":-77.69749,"t":{"name":"Walstonburg Medical Center","amenity":"clinic","addr:street":"South Main Street","addr:housenumber":"204","addr:postcode":"27888","addr:city":"Walstonburg"}},
+{"lat":35.59818,"lon":-77.58394,"t":{"name":"Physicians East, PA - Farmville","amenity":"doctors","addr:street":"North Main Street","addr:housenumber":"3681","addr:postcode":"27828","addr:city":"Farmville","phone":"+12527537141"}},
+{"lat":35.70185,"lon":-77.92836,"t":{"name":"Countryside Animal Hospital","amenity":"veterinary","addr:street":"US-301","addr:housenumber":"2003","addr:postcode":"27893","addr:city":"Wilson","phone":"+1-252-243-6952"}},
+{"lat":35.71649,"lon":-77.95149,"t":{"name":"Sunny Skies Pediatric Dentistry","amenity":"dentist","healthcare:speciality":"dentist;pediatric_dentist","addr:street":"Forest Hills Road Southwest","addr:housenumber":"2605","addr:postcode":"27893","addr:city":"Wilson","phone":"+1-252-512-4144","website":"https://www.sunnyskiespediatricdentistry.com/","opening_hours":"Mo-We 08:30-16:00"}},
+{"lat":35.71824,"lon":-77.95783,"t":{"name":"Dialysis Clinic","amenity":"clinic","healthcare:speciality":"dialysis"}},
+{"lat":35.73754,"lon":-77.96437,"t":{"name":"Wilson Family Medicine, PA","amenity":"doctors"}},
+{"lat":35.75103,"lon":-77.96147,"t":{"name":"Liles Family Chiropractic","amenity":"doctors","addr:street":"Airport Boulevard","addr:housenumber":"2519","addr:postcode":"27896","addr:city":"Wilson","phone":"+1-252-201-8990"}},
+{"lat":35.76218,"lon":-77.99981,"t":{"name":"Points East Veterinary Specialty Hospital","amenity":"veterinary","addr:street":"Raleigh Road Parkway","addr:housenumber":"4935","addr:postcode":"27896","addr:city":"Wilson","phone":"+12529916560"}},
+{"lat":35.78853,"lon":-77.62824,"t":{"name":"Vidant Family Medicine - Pinetops","amenity":"clinic","addr:street":"NC-42","addr:housenumber":"1473","addr:postcode":"27864","addr:city":"Pinetops","phone":"+1-252-827-5231"}},
+{"lat":35.78853,"lon":-77.62816,"t":{"name":"Vidant Family Medicine - Pinetops","amenity":"clinic"}},
+{"lat":35.79088,"lon":-77.64023,"t":{"name":"H. B. Saunders Family Dentistry","amenity":"dentist","addr:street":"West Burnett Street","addr:housenumber":"207","addr:postcode":"27864","addr:city":"Pinetops"}},
+{"lat":35.92405,"lon":-77.55475,"t":{"name":"Vident Multispecialty Care Clinic","amenity":"clinic"}},
+{"lat":35.97035,"lon":-77.9489,"t":{"name":"Nash County Animal Hospital","amenity":"veterinary","addr:street":"Eastern Avenue","addr:housenumber":"926","addr:postcode":"27856","addr:city":"Nashville","phone":"+12524594001"}},
+{"lat":35.97316,"lon":-77.96681,"t":{"name":"Daughtridge Mary Grace","amenity":"dentist","addr:street":"West Church Street","addr:housenumber":"105","addr:postcode":"27856","addr:city":"Nashville","phone":"+12524592561"}}
+]}

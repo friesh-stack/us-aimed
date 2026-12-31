@@ -1,0 +1,16 @@
+{"p":[
+{"lat":37.51443,"lon":-76.98703,"t":{"name":"Maidstone Dental","amenity":"dentist"}},
+{"lat":37.5146,"lon":-76.98557,"t":{"name":"Holbert Family Orthodontics","amenity":"dentist","healthcare:speciality":"orthodontics"}},
+{"lat":37.55223,"lon":-76.80867,"t":{"name":"DaVita Dialysis","amenity":"clinic","healthcare:speciality":"dialysis","addr:street":"Winters Street","addr:housenumber":"100","addr:postcode":"23181","addr:city":"West Point"}},
+{"lat":37.55237,"lon":-76.80742,"t":{"name":"DaVita Dialysis","amenity":"clinic","healthcare:speciality":"dialysis"}},
+{"lat":37.59424,"lon":-76.60443,"t":{"name":"Bay Medical and Wellness","amenity":"doctors","healthcare:speciality":"general","addr:street":"Tidewater Trail","addr:housenumber":"13794","addr:postcode":"23149","addr:city":"Saluda","phone":"+1-804-286-9377"}},
+{"lat":37.60187,"lon":-76.56338,"t":{"name":"Middlesex County Health Clinic","amenity":"clinic","addr:street":"General Puller Highway","addr:housenumber":"2780","addr:postcode":"23149","addr:city":"Saluda"}},
+{"lat":37.66869,"lon":-76.87806,"t":{"name":"King and Queen County Health Department","amenity":"clinic"}},
+{"lat":37.92752,"lon":-76.86003,"t":{"name":"Ledwith-Lewis Free Clinic","amenity":"clinic","addr:street":"Duke Street","addr:housenumber":"317","addr:postcode":"22560","addr:city":"Tappahannock","website":"https://ledwithlewisfreeclinic.org/"}},
+{"lat":37.95891,"lon":-76.76207,"t":{"name":"Richmond County Health Department","amenity":"clinic","addr:street":"West Richmond Road","addr:housenumber":"5591","addr:postcode":"22572","addr:city":"Warsaw"}},
+{"lat":37.96106,"lon":-76.75694,"t":{"name":"Anchor Primary Care","amenity":"clinic","addr:street":"Main Street","addr:housenumber":"199","addr:postcode":"22572","addr:city":"Warsaw"}},
+{"lat":37.96166,"lon":-76.75623,"t":{"name":"Chandler Family Dentistry","amenity":"dentist","addr:street":"Main Street","addr:housenumber":"253","addr:postcode":"22572","addr:city":"Warsaw"}},
+{"lat":37.96704,"lon":-76.56246,"t":{"name":"VCU Health Primary Care at Callao","amenity":"doctors"}},
+{"lat":37.96713,"lon":-76.55408,"t":{"name":"Callao Family Dentistry","amenity":"dentist"}},
+{"lat":37.96719,"lon":-76.55617,"t":{"name":"East Coast Family Medicine","amenity":"doctors"}}
+]}

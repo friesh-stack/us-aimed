@@ -1,0 +1,10 @@
+{"p":[
+{"lat":48.2286,"lon":-116.54192,"t":{"name":"Fry Creek Animal Clinic","amenity":"veterinary"}},
+{"lat":48.27873,"lon":-116.54992,"t":{"name":"Family Health Center","amenity":"doctors","healthcare:speciality":"general;paediatrics","addr:street":"North 3rd Avenue","addr:housenumber":"606","addr:postcode":"83864","addr:city":"Sandpoint","website":"https://fhcsandpoint.com/"}},
+{"lat":48.28127,"lon":-116.55457,"t":{"name":"Kaniksu Community Health","amenity":"clinic","healthcare:speciality":"general;paediatrics;dental","addr:street":"North 6th Avenue","addr:housenumber":"810","addr:postcode":"83864","addr:city":"Sandpoint"}},
+{"lat":48.28588,"lon":-116.56739,"t":{"name":"Northern Peaks Dental","amenity":"dentist","addr:street":"Ponderosa Drive","addr:housenumber":"1310","addr:postcode":"83864","addr:city":"Sandpoint","phone":"+1-208-263-7641","website":"https://www.northernpeaksdental.com/","opening_hours":"Mo-Th 08:00-17:00"}},
+{"lat":48.29861,"lon":-116.54124,"t":{"name":"Pend Oreille Surgery Center","amenity":"doctors","addr:street":"ID-200","addr:housenumber":"30544","addr:postcode":"83852","website":"https://poscllc.com/"}},
+{"lat":48.29862,"lon":-116.54195,"t":{"name":"Woodlands Family Medicine","amenity":"doctors","addr:street":"ID-200","addr:housenumber":"30544","addr:postcode":"83852","website":"https://woodlandsfamilymed.com/"}},
+{"lat":48.29924,"lon":-116.54132,"t":{"name":"North Idaho Orthopedic & Sports Medicine","amenity":"doctors","addr:street":"ID-200","addr:housenumber":"30544","addr:postcode":"83852","website":"https://www.niosm.com/"}},
+{"lat":48.30899,"lon":-116.53623,"t":{"name":"Pend Oreille Veterinary","amenity":"veterinary","addr:street":"Kootenai Cutoff Road","addr:housenumber":"895","addr:postcode":"83852","addr:city":"Ponderay","opening_hours":"Mo-Fr 07:30-18:00"}}
+]}

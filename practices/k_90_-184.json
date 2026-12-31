@@ -1,0 +1,7 @@
+{"p":[
+{"lat":45.09904,"lon":-91.51093,"t":{"name":"Marshfield Clinic Bloomer Center","amenity":"clinic","addr:street":"York Street","addr:housenumber":"1711","addr:postcode":"54724","addr:city":"Bloomer"}},
+{"lat":45.3418,"lon":-91.65318,"t":{"name":"Animal Hospital of Chetek","amenity":"veterinary","addr:street":"24 1/2 Street","addr:housenumber":"941","addr:postcode":"54728","phone":"+1-715-859-6650","website":"https://www.animalhospitalofchetek.com/","opening_hours":"Mo-Fr 07:30-17:30; Sa 08:00-12:30"}},
+{"lat":45.42232,"lon":-91.73573,"t":{"name":"Mayo Clinic Health System – Northland","amenity":"clinic","addr:street":"15th Avenue","addr:housenumber":"2049","addr:postcode":"54822","addr:city":"Cameron","phone":"+1 715 458 4380","website":"https://www.mayoclinichealthsystem.org/locations/cameron","opening_hours":"Mo-Fr 08:00-17:00"}},
+{"lat":45.47271,"lon":-91.73074,"t":{"name":"Rice Lake Animal Hospital","amenity":"veterinary","addr:street":"Kern","addr:housenumber":"110","addr:postcode":"54868","phone":"+1-715-234-4709","opening_hours":"Mo-Fr 08:00-17:00"}},
+{"lat":45.4823,"lon":-91.73595,"t":{"name":"ClaraVita Medical","amenity":"clinic","healthcare:speciality":"abortion","addr:street":"Macauley Avenue","addr:housenumber":"1800","addr:postcode":"54868","addr:city":"Rice Lake","website":"https://www.claravitamed.org/"}}
+]}

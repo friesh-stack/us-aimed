@@ -1,0 +1,4 @@
+{"p":[
+{"lat":36.08348,"lon":-93.74648,"t":{"name":"Madison County Emergency Medical Service","amenity":"doctors"}},
+{"lat":36.09513,"lon":-93.74231,"t":{"name":"Boston Mountain Rural Health Center","amenity":"clinic","healthcare:speciality":"family_medicine","addr:street":"North Gaskill Street","addr:housenumber":"934","addr:postcode":"72712","addr:city":"Huntsville","phone":"+1 479 738 5500","website":"https://www.bmrhc.net/","opening_hours":"Mo-Th 07:45-17:15; Fr 07:45-11:45"}}
+]}

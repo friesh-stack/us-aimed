@@ -1,0 +1,15 @@
+{"p":[
+{"lat":33.00208,"lon":-83.54654,"t":{"name":"U.S. Renal Care","amenity":"clinic","healthcare:speciality":"nephrology","addr:street":"Boulder Drive","addr:housenumber":"1002","addr:postcode":"31032","addr:city":"Gray"}},
+{"lat":33.00567,"lon":-83.54706,"t":{"name":"Gray Family Health","amenity":"doctors"}},
+{"lat":33.00618,"lon":-83.54513,"t":{"name":"Gray Dental","amenity":"dentist"}},
+{"lat":33.00636,"lon":-83.53606,"t":{"name":"Jones County Health Center","amenity":"doctors"}},
+{"lat":33.00662,"lon":-83.54126,"t":{"name":"Sanchez & Craig","amenity":"dentist"}},
+{"lat":33.03902,"lon":-83.94103,"t":{"name":"Navicent Health","amenity":"clinic","addr:street":"North Lee Street","addr:housenumber":"120","addr:postcode":"31029","addr:city":"Forsyth"}},
+{"lat":33.03957,"lon":-83.94084,"t":{"name":"Care Connect","amenity":"doctors","opening_hours":"09:00-20:00"}},
+{"lat":33.04054,"lon":-83.94132,"t":{"name":"Primary Pediatrics, P.C.","amenity":"clinic","healthcare:speciality":"paediatrics","opening_hours":"Mo-Th 08:30-17:00"}},
+{"lat":33.29459,"lon":-83.9695,"t":{"name":"Bhat Dental","amenity":"dentist"}},
+{"lat":33.29559,"lon":-83.96364,"t":{"name":"Jackson Verterinary Clinic","amenity":"veterinary"}},
+{"lat":33.29778,"lon":-83.94814,"t":{"name":"Butts County Health Department","amenity":"clinic"}},
+{"lat":33.30315,"lon":-83.68038,"t":{"name":"Jasper County Health Department","amenity":"clinic"}},
+{"lat":33.31479,"lon":-83.68665,"t":{"name":"Primary Care Center of Monticello","amenity":"doctors"}}
+]}

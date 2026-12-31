@@ -1,0 +1,8 @@
+{"p":[
+{"lat":33.64906,"lon":-95.51232,"t":{"name":"Northeast Texas Periodontal Specialists - Paris","amenity":"dentist","healthcare:speciality":"periodontics","addr:street":"Clarksville St","addr:housenumber":"3420","addr:postcode":"75460","addr:city":"Paris","phone":"+1-903-785-4832","website":"https://ntxperioandimplants.com"}},
+{"lat":33.66143,"lon":-95.53164,"t":{"name":"Paris Family Dental","amenity":"dentist","healthcare:speciality":"dentist;dental_surgery;clinic;orthodontics;osteopathy","addr:street":"Lamar Avenue","addr:housenumber":"233","addr:postcode":"75460","addr:city":"Paris","phone":"+1-903-732-0061","website":"https://www.dentistparistx.com/","opening_hours":"Mo 08:00-16:00; Tu-Th 07:30-17:00"}},
+{"lat":33.6779,"lon":-95.52785,"t":{"name":"Paris Cardiology","amenity":"clinic","addr:street":"FM 195","addr:housenumber":"1775","addr:postcode":"75460","addr:city":"Paris"}},
+{"lat":33.67889,"lon":-95.52457,"t":{"name":"Frank A. Williams, M.D.","amenity":"doctors","addr:street":"FM 195","addr:housenumber":"1900","addr:postcode":"75460","addr:city":"Paris"}},
+{"lat":33.68395,"lon":-95.54756,"t":{"name":"Fresnius Kidney Care","amenity":"clinic","addr:street":"Northeast Loop 286","addr:housenumber":"870","addr:postcode":"75460","addr:city":"Paris"}},
+{"lat":33.6881,"lon":-95.5518,"t":{"name":"Paris Smiles","amenity":"dentist","addr:street":"Deshong Drive","addr:housenumber":"580","addr:postcode":"75460","addr:city":"Paris"}}
+]}

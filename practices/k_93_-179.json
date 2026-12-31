@@ -1,0 +1,5 @@
+{"p":[
+{"lat":46.53338,"lon":-89.17896,"t":{"name":"Aspirus U.P. Clinic - Bruce Crossing","amenity":"clinic","addr:street":"US 45","addr:housenumber":"13833","addr:postcode":"49912","addr:city":"Bruce Crossing","phone":"+1-906-827-3201","website":"http://aspirus.org/Main/Bruce-Crossing.aspx"}},
+{"lat":46.86617,"lon":-89.3015,"t":{"name":"Aspirus Ontonagon Clinic","amenity":"clinic","addr:street":"South 7th Street","addr:housenumber":"601","addr:postcode":"49953","addr:city":"Ontonagon","phone":"+1-906-884-8240","website":"https://www.aspirus.org/find-a-location/aspirus-ontonagon-clinic-113"}},
+{"lat":46.8675,"lon":-89.3025,"t":{"name":"Strong Medical Center","amenity":"clinic"}}
+]}

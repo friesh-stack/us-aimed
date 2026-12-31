@@ -1,0 +1,5 @@
+{"p":[
+{"lat":43.96818,"lon":-124.10439,"t":{"name":"Florence Denture & Implant Clinic","amenity":"dentist","addr:street":"Nopal Street","addr:housenumber":"208","addr:postcode":"97439","addr:city":"Florence","phone":"+1 541 997 6226","website":"https://florenceimplantclinic.com/"}},
+{"lat":43.97757,"lon":-124.10181,"t":{"name":"Advantage Dental","amenity":"dentist","addr:street":"Oregon Coast Highway","addr:housenumber":"1225","phone":"+1 541-901-7022"}},
+{"lat":43.99248,"lon":-124.10101,"t":{"name":"Oregon Integrated Health","amenity":"clinic","addr:street":"Oregon Coast Highway","addr:housenumber":"2970","addr:postcode":"97439","addr:city":"Florence","phone":"+1 503 972 0235;+1 800 972 0235","website":"https://www.oregonih.com/florence","opening_hours":"Mo-Fr 08:00-16:30"}}
+]}

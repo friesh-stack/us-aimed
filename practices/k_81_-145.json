@@ -1,0 +1,6 @@
+{"p":[
+{"lat":40.89499,"lon":-72.42005,"t":{"name":"Southampton Medical Oncology","amenity":"clinic","addr:street":"County Road 39","addr:housenumber":"640","addr:postcode":"11968","addr:city":"Tuckahoe"}},
+{"lat":40.89741,"lon":-72.37361,"t":{"name":"Hamptons Gynecology and Obstetrics","amenity":"doctors","healthcare:speciality":"gynaecology;Obstetrics","addr:street":"Hampton Road","addr:housenumber":"595","addr:postcode":"11968","addr:city":"Southampton","phone":"+1 631 283 0918","website":"https://www.stonybrookmedicine.edu/hamptonsobgyn"}},
+{"lat":40.8987,"lon":-72.3754,"t":{"name":"Stony Brook Cardiology & Specialty Care","amenity":"doctors","healthcare:speciality":"cardiology","addr:street":"County Road 39A","addr:housenumber":"676","addr:postcode":"11968","addr:city":"Southampton"}},
+{"lat":40.9,"lon":-72.38532,"t":{"name":"Olde Towne Animal Hospital","amenity":"veterinary","addr:street":"County Road 39A","addr:housenumber":"380","addr:postcode":"11968","addr:city":"Southampton"}}
+]}

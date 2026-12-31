@@ -1,0 +1,8 @@
+{"p":[
+{"lat":37.55134,"lon":-78.55602,"t":{"name":"Buckingham Health Clinic","amenity":"clinic"}},
+{"lat":37.70686,"lon":-78.934,"t":{"name":"Nelson County Health Department","amenity":"clinic"}},
+{"lat":37.70714,"lon":-78.93357,"t":{"name":"Blue Ridge Dental Center","amenity":"dentist"}},
+{"lat":37.86517,"lon":-78.55584,"t":{"name":"Piedmont Veterinary Service","amenity":"veterinary","addr:street":"Plank Road","addr:housenumber":"1418","addr:postcode":"22946","addr:city":"Keene"}},
+{"lat":37.89102,"lon":-78.87303,"t":{"name":"Rice Dentistry of Nellysford","amenity":"dentist","addr:street":"Rockfish Valley Highway","addr:housenumber":"2905","addr:postcode":"22958","addr:city":"Nellysford","phone":"+1-434-277-2232","website":"https://nellysforddentist.com","opening_hours":"Mo-Th 08:00-17:00"}},
+{"lat":37.99134,"lon":-78.83629,"t":{"name":"Sentara","amenity":"clinic","addr:street":"Rockfish Valley Highway","addr:housenumber":"10950","addr:postcode":"22920","addr:city":"Afton","phone":"+1-434-654-2700","website":"https://www.sentara.com/hospitalslocations/martha-jefferson-family-medicine-physicians/locations/afton-family-medicine","opening_hours":"Mo-Fr 08:30-16:45"}}
+]}

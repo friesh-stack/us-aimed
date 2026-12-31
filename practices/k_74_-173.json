@@ -1,0 +1,9 @@
+{"p":[
+{"lat":37.18383,"lon":-86.24676,"t":{"name":"Graves Gilbert Clinic","amenity":"doctors"}},
+{"lat":37.48407,"lon":-86.29365,"t":{"name":"St. Camillus Urgent Care & Family Practice","amenity":"clinic","healthcare:speciality":"general"}},
+{"lat":37.48491,"lon":-86.27044,"t":{"name":"Intrepid USA Healthcare Services","amenity":"clinic"}},
+{"lat":37.48559,"lon":-86.26838,"t":{"name":"Wilson Dental Clinic","amenity":"dentist","addr:street":"Elizabethtown Road","addr:housenumber":"1713","addr:postcode":"42754","addr:city":"Leitchfield"}},
+{"lat":37.48586,"lon":-86.26423,"t":{"name":"Twin Lakes Family Dental","amenity":"dentist","addr:street":"Elizabethtown Road","addr:housenumber":"1919","addr:postcode":"42754","addr:city":"Leitchfield"}},
+{"lat":37.48655,"lon":-86.26474,"t":{"name":"Owensboro Health Medical Group Urgent Care","amenity":"clinic"}},
+{"lat":37.48664,"lon":-86.2648,"t":{"name":"Kenneth Green","amenity":"doctors"}}
+]}

@@ -1,0 +1,5 @@
+{"p":[
+{"lat":33.96453,"lon":-112.75147,"t":{"name":"Wickenburg Veterinary Clinic","amenity":"veterinary","addr:street":"West Wickenburg Way","addr:housenumber":"1127","addr:postcode":"85390","addr:city":"Wickenburg","phone":"+1-928-684-7866","website":"https://wickenburgveterinaryclinic.com","opening_hours":"Mo-Fr 08:00-17:00"}},
+{"lat":33.96672,"lon":-112.80839,"t":{"name":"Bar S Animal Clinic","amenity":"veterinary","addr:street":"West Industrial Road","addr:housenumber":"3920","addr:postcode":"85390","addr:city":"Wickenburg","phone":"+1-928-684-7846","website":"https://barsanimalclinic.com","opening_hours":"Mo-Fr 08:30-17:30"}},
+{"lat":33.9776,"lon":-112.73956,"t":{"name":"QwickCare Urgent Care","amenity":"clinic","healthcare:speciality":"emergency","addr:street":"Rose Lane","addr:housenumber":"519","addr:city":"Wickenburg","phone":"+1-928-668-1838","website":"https://wickhosp.com/qwickcare/","opening_hours":"Mo-Sa 07:00-17:00"}}
+]}

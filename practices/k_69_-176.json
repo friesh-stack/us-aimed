@@ -1,0 +1,20 @@
+{"p":[
+{"lat":34.7321,"lon":-87.70102,"t":{"name":"Tennessee River Urgent Care","amenity":"doctors","addr:street":"East 5th Street","addr:housenumber":"218","addr:postcode":"35674","addr:city":"Tuscumbia","phone":"+1-256-320-7365","website":"http://www.tennesseeriverurgentcare.com/","opening_hours":"Mo-Fr 09:00-18:00"}},
+{"lat":34.79472,"lon":-87.6836,"t":{"name":"River Bend Center for Mental Health","amenity":"clinic","healthcare:speciality":"psychiatry","addr:street":"West College Street","addr:housenumber":"635","contact:phone":"+1 256 764 3431","contact:website":"http://www.rcmh.org/"}},
+{"lat":34.79665,"lon":-87.68056,"t":{"name":"Singing River Healthcare","amenity":"doctors","addr:street":"West College Street","addr:housenumber":"503","addr:postcode":"35630","addr:city":"Florence","contact:phone":"+1-256-767-1779","contact:website":"https://singingriverhc.com/"}},
+{"lat":34.79873,"lon":-87.67276,"t":{"name":"Heart Health Center","amenity":"doctors","healthcare:speciality":"cardiology","addr:street":"East Doctor Hicks Boulevard","addr:housenumber":"201","addr:postcode":"35630","addr:city":"Florence","phone":"+1-256-766-8570","website":"http://hearthealthcenterpc.com/"}},
+{"lat":34.8003,"lon":-87.67478,"t":{"name":"Florence Family Practice","amenity":"doctors","addr:street":"East Tennessee Street","addr:housenumber":"122","addr:postcode":"35630","addr:city":"Florence","phone":"+1-256-764-9830","website":"http://florencefamilypractice.com/"}},
+{"lat":34.8078,"lon":-87.68326,"t":{"name":"Bennett Infirmary","amenity":"clinic"}},
+{"lat":34.82588,"lon":-87.62824,"t":{"name":"Clearview Cancer Institute","amenity":"doctors","healthcare:speciality":"oncology","addr:street":"South Cox Creek Parkway","addr:housenumber":"180","addr:postcode":"35630","addr:city":"Florence"}},
+{"lat":34.83077,"lon":-87.62775,"t":{"name":"Huntsville Hospital Urgent Care","amenity":"clinic","addr:street":"Cox Creek Parkway","addr:housenumber":"202","addr:postcode":"35630","addr:city":"Florence","phone":"+1 256-349-5496"}},
+{"lat":34.8319,"lon":-87.62659,"t":{"name":"B&B ENT Center","amenity":"clinic","healthcare:speciality":"Sinus & Allergy","addr:street":"Seville Street","addr:housenumber":"210","addr:postcode":"35630","addr:city":"Florence","phone":"+1 256-814-7934"}},
+{"lat":34.83204,"lon":-87.66687,"t":{"name":"Helton Plaza Veterinary Hospital","amenity":"veterinary","addr:street":"Helton Drive","addr:housenumber":"2130","phone":"+1-256-767-0150","website":"https://www.heltonplazavet.com/"}},
+{"lat":34.83468,"lon":-87.6334,"t":{"name":"Singing River Dentistry","amenity":"dentist","addr:street":"Hough Road","addr:housenumber":"2604","addr:postcode":"35630","addr:city":"Florence"}},
+{"lat":34.83708,"lon":-87.64737,"t":{"name":"ECM East Diagnostic and Business Center","amenity":"clinic","addr:street":"Cloyd Boulevard","addr:housenumber":"2111","addr:postcode":"35630","addr:city":"Florence","website":"http://ecmhospital.com/"}},
+{"lat":34.83986,"lon":-87.68606,"t":{"name":"Express Med","amenity":"clinic","addr:street":"Cox Creek Parkway","addr:housenumber":"970","addr:postcode":"35630","addr:city":"Florence"}},
+{"lat":34.84021,"lon":-87.63854,"t":{"name":"Med+Plus","amenity":"doctors","addr:street":"Mall Road","addr:housenumber":"2908","addr:postcode":"35630","addr:city":"Florence","phone":"+1-256-767-2702"}},
+{"lat":34.84385,"lon":-87.68936,"t":{"name":"Medical Associates","amenity":"clinic","addr:street":"Cloverdale Road","addr:housenumber":"2735","addr:postcode":"35633","addr:city":"Florence"}},
+{"lat":34.8572,"lon":-87.54703,"t":{"name":"Shoal Creek Dental","amenity":"dentist","addr:street":"US 72","addr:housenumber":"1303","addr:postcode":"35645","addr:city":"Killen"}},
+{"lat":34.85744,"lon":-87.54594,"t":{"name":"Treehouse Children's Dentistry","amenity":"dentist","addr:street":"US 72","addr:housenumber":"1367","addr:postcode":"35645","addr:city":"Killen"}},
+{"lat":34.92934,"lon":-87.52673,"t":{"name":"Medical Associates Greenhill","amenity":"doctors","addr:street":"Alabama Highway 64","addr:housenumber":"5461","addr:postcode":"35645","addr:city":"Killen"}}
+]}

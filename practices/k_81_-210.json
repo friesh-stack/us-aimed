@@ -1,0 +1,15 @@
+{"p":[
+{"lat":40.51961,"lon":-104.99133,"t":{"name":"Pediatric Urgent Care","amenity":"doctors","addr:street":"Weitzel Street","addr:housenumber":"4845","addr:postcode":"80547","addr:city":"Timnath","contact:phone":"+1-970-494-2626","contact:website":"https://pediatricurgentcareofnortherncolorado.com/","opening_hours":"Mo-Fr 16:00-22:00; Sa-Su 08:00-20:00"}},
+{"lat":40.51962,"lon":-104.99088,"t":{"name":"Smile Doctors Braces","amenity":"dentist","healthcare:speciality":"orthodontics"}},
+{"lat":40.52158,"lon":-104.71138,"t":{"name":"Eaton Animal Den","amenity":"veterinary","addr:street":"South Elm Avenue","addr:housenumber":"231","addr:postcode":"80615","addr:city":"Eaton","opening_hours":"Mo-Sa 08:00-18:00; Sa 09:00-16:00"}},
+{"lat":40.52175,"lon":-104.97748,"t":{"name":"Banner Health","amenity":"clinic"}},
+{"lat":40.52181,"lon":-104.97644,"t":{"name":"Banner Health","amenity":"clinic"}},
+{"lat":40.52216,"lon":-104.97751,"t":{"name":"Seitz Dermatology","amenity":"doctors","healthcare:speciality":"dermatology"}},
+{"lat":40.52247,"lon":-104.97587,"t":{"name":"Signal Tree Family Dental","amenity":"dentist","addr:street":"Signal Tree Drive","addr:housenumber":"4650","addr:postcode":"80547","addr:city":"Timnath","phone":"+1-970-449-0306","website":"https://signaltreefamilydental.com/"}},
+{"lat":40.52252,"lon":-104.97652,"t":{"name":"UCHealth Timnath Medical Center","amenity":"doctors","addr:street":"Signal Tree Drive","addr:housenumber":"4650","addr:postcode":"80547","addr:city":"Timnath","phone":"+1-970-237-7415","website":"https://www.uchealth.org/locations/uchealth-primary-care-timnath/"}},
+{"lat":40.52294,"lon":-104.85779,"t":{"name":"Severance Dental","amenity":"dentist"}},
+{"lat":40.52299,"lon":-104.85558,"t":{"name":"Platte Valley Veternary","amenity":"veterinary","addr:street":"West 4th Avenue","addr:housenumber":"231","website":"https://plattevalleyvet.com/"}},
+{"lat":40.52338,"lon":-104.97419,"t":{"name":"Raintree Animal Hospital","amenity":"veterinary"}},
+{"lat":40.52376,"lon":-104.72981,"t":{"name":"Kendra Beeners NP: Family Medicine","amenity":"clinic","addr:street":"South Cherry Avenue","addr:housenumber":"100","addr:postcode":"80615","addr:city":"Eaton"}},
+{"lat":40.52585,"lon":-104.71329,"t":{"name":"Dana Morgan, MD: Family Medicine Physician","amenity":"doctors","healthcare:speciality":"family_medicine","addr:street":"1st Street","addr:housenumber":"208","addr:postcode":"80615","addr:city":"Eaton","phone":"+1-970-413-6448","website":"https://www.hopedrdanamorgan.com/","opening_hours":"Mo-Fr 08:00-17:00"}}
+]}

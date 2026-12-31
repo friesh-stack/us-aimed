@@ -1,0 +1,23 @@
+{"p":[
+{"lat":46.54246,"lon":-87.39438,"t":{"name":"UP Health System - Marquette Digestive & Liver Specialists","amenity":"doctors","addr:street":"Main Street","addr:housenumber":"107","addr:postcode":"49855","addr:city":"Marquette","phone":"+1-906-225-7188"}},
+{"lat":46.54575,"lon":-87.40897,"t":{"name":"Washington Dental","amenity":"dentist"}},
+{"lat":46.54979,"lon":-87.45839,"t":{"name":"Chris Wilkinson, DDS","amenity":"dentist"}},
+{"lat":46.55001,"lon":-87.43963,"t":{"name":"Superior Walk-In and Family Health","amenity":"clinic","addr:street":"US-41/M-28","addr:housenumber":"2382","addr:postcode":"49855","addr:city":"Marquette","phone":"+1-906-226-2233"}},
+{"lat":46.55002,"lon":-87.45182,"t":{"name":"Aspen Dental","amenity":"dentist","opening_hours":"Mo-We 08:00-18:00; Th 10:00-20:00; Fr 08:00-13:00"}},
+{"lat":46.55037,"lon":-87.39501,"t":{"name":"Upper Peninsula Periodontics, P.C.","amenity":"dentist","phone":"+1-906-228-6830","website":"https://www.up-perio.com/"}},
+{"lat":46.55275,"lon":-87.39439,"t":{"name":"Village Chiropractic","amenity":"clinic","healthcare:speciality":"chiropractic","addr:street":"North 3rd Street","addr:housenumber":"1012","phone":"+1-906-225-8000"}},
+{"lat":46.55299,"lon":-87.39522,"t":{"name":"Marquette Pediatric Dentistry","amenity":"dentist","healthcare:speciality":"paediatrics"}},
+{"lat":46.5539,"lon":-87.45874,"t":{"name":"Animal Medical Center of Marquette","amenity":"veterinary","addr:street":"Wright Street","addr:housenumber":"3052","addr:postcode":"49855","addr:city":"Marquette","phone":"+1 906-226-7400"}},
+{"lat":46.5553,"lon":-87.44976,"t":{"name":"Northern Orthotics & Prosthetics","amenity":"doctors","healthcare:speciality":"orthopaedics","addr:street":"Commerce Drive","addr:housenumber":"1015","addr:postcode":"49855","addr:city":"Marquette","phone":"+1 906 273 2444","website":"https://www.northernoandp.org/","opening_hours":"Mo-Fr 08:00-16:30"}},
+{"lat":46.55532,"lon":-87.3951,"t":{"name":"Planned Parenthood","amenity":"clinic","opening_hours":"closed"}},
+{"lat":46.55659,"lon":-87.41767,"t":{"name":"Marquette Rehabilitation and Sports Medicine Center","amenity":"clinic","healthcare:speciality":"physiatry","contact:phone":"+1 906 226 0574","contact:website":"http://mqtrehab.com"}},
+{"lat":46.55742,"lon":-87.41707,"t":{"name":"Eye Associates of Marquette","amenity":"doctors","addr:street":"West Fair Avenue","addr:housenumber":"1414","addr:postcode":"49855","addr:city":"Marquette","phone":"+1-906-226-2531","website":"https://www.marquetteeye.com/","opening_hours":"Tu-Th 08:00-17:00; Mo 09:00-17:00; Fr 07:00-15:00"}},
+{"lat":46.55747,"lon":-87.41707,"t":{"name":"Marquette Foot Care","amenity":"doctors","addr:street":"West Fair Avenue","addr:housenumber":"1414","addr:postcode":"49855","addr:city":"Marquette","phone":"+1-906-225-7709","website":"https://www.upfootcare.com/","opening_hours":"Mo-Th 07:30-17:00; Fr 07:30-15:00"}},
+{"lat":46.5575,"lon":-87.45621,"t":{"name":"Specialty Infusion Center","amenity":"clinic"}},
+{"lat":46.55752,"lon":-87.45599,"t":{"name":"Peninsula Family Dentistry","amenity":"dentist"}},
+{"lat":46.55752,"lon":-87.41708,"t":{"name":"Superior Ear, Nose and Throat Specialists","amenity":"doctors","addr:street":"West Fair Avenue","addr:housenumber":"1414","addr:postcode":"49855","addr:city":"Marquette","phone":"+1-906-225-7660","website":"http://www.superiorent.org/","opening_hours":"Mo,Tu,Th 08:00-17:00; We 07:00-16:00"}},
+{"lat":46.55757,"lon":-87.41708,"t":{"name":"Marquette Internal Medicine & Pediatric Associates","amenity":"doctors","addr:street":"West Fair Avenue","addr:housenumber":"1414","addr:postcode":"49855","addr:city":"Marquette","phone":"+1-906-225-4500","website":"https://www.mimpapc.com/"}},
+{"lat":46.55764,"lon":-87.41754,"t":{"name":"Upper Peninsula Medical Center","amenity":"clinic","addr:street":"West Fair Avenue","addr:housenumber":"1414","addr:postcode":"49855","addr:city":"Marquette","phone":"+1-906-225-3905","website":"http://www.penmed.com/"}},
+{"lat":46.56149,"lon":-87.41134,"t":{"name":"NMU WellBeing Center","amenity":"clinic","healthcare:speciality":"pharmacy;health_center;laboratory;counseling","phone":"+1-906-227-2355","website":"https://nmu.edu/wellbeing/wellbeing-center"}},
+{"lat":46.56157,"lon":-87.41095,"t":{"name":"NMU WellBeing Center","amenity":"clinic","healthcare:speciality":"general;pharmacy;counseling","addr:postcode":"49855","addr:city":"Marquette"}}
+]}

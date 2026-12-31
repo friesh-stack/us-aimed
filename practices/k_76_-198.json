@@ -1,0 +1,6 @@
+{"p":[
+{"lat":38.35781,"lon":-98.79253,"t":{"name":"Animal Medical Center","amenity":"veterinary","addr:street":"McKinley Street","addr:housenumber":"622","addr:postcode":"67530","addr:city":"Great Bend","phone":"+1-620-792-1265","website":"https://www.myamcvets.com/"}},
+{"lat":38.36121,"lon":-98.81204,"t":{"name":"Interventional Pain Management Spine Clinic","amenity":"doctors"}},
+{"lat":38.36557,"lon":-98.78865,"t":{"name":"St. Rose Health Center","amenity":"clinic","addr:street":"Broadway Avenue","addr:housenumber":"3515","addr:postcode":"67530","addr:city":"Great Bend","phone":"+1 620 792 2511","website":"http://www.stroseasc.org/"}},
+{"lat":38.49223,"lon":-98.77564,"t":{"name":"Hoisington Veterinary Hospital","amenity":"veterinary","website":"https://www.hoisingtonvet.net/"}}
+]}

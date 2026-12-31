@@ -1,0 +1,4 @@
+{"p":[
+{"lat":42.62277,"lon":-75.33791,"t":{"name":"Guthrie Clinic New Berlin","amenity":"clinic","healthcare:speciality":"general","addr:street":"School Street","addr:housenumber":"12","addr:postcode":"13411","addr:city":"New Berlin","phone":"+1-607-352-3590","website":"https://www.guthrie.org/locations/new-berlin","opening_hours":"Mo-Fr 08:00-16:30"}},
+{"lat":42.88081,"lon":-75.19224,"t":{"name":"Dental Association","amenity":"dentist","healthcare:speciality":"dentist"}}
+]}

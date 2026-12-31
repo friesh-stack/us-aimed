@@ -1,0 +1,11 @@
+{"p":[
+{"lat":29.70775,"lon":-99.05786,"t":{"name":"Bandera Hill Country Vet Hospital","amenity":"veterinary","addr:street":"State Highway 173 South","addr:housenumber":"1413","addr:postcode":"78003","addr:city":"Bandera"}},
+{"lat":29.72475,"lon":-99.06998,"t":{"name":"Bandera Tri County Home Health","amenity":"clinic","addr:street":"State Highway 16 South","addr:housenumber":"158","addr:postcode":"78003","addr:city":"Bandera"}},
+{"lat":29.72481,"lon":-99.0699,"t":{"name":"River City Hospice","amenity":"clinic","addr:street":"State Highway 16 South","addr:housenumber":"158","addr:postcode":"78003","addr:city":"Bandera"}},
+{"lat":29.72519,"lon":-99.07005,"t":{"name":"Bandera Speech Therapy","amenity":"doctors","addr:street":"State Highway 16 South","addr:housenumber":"157","addr:postcode":"78003","addr:city":"Bandera"}},
+{"lat":29.72622,"lon":-99.07003,"t":{"name":"Frontier Family Dentistry","amenity":"dentist","addr:street":"13th Street","addr:housenumber":"315","addr:postcode":"78003","addr:city":"Bandera"}},
+{"lat":29.72688,"lon":-99.07381,"t":{"name":"Bandera Family Dentistry","amenity":"dentist","addr:street":"Main Street","addr:housenumber":"607","addr:postcode":"78003","addr:city":"Bandera"}},
+{"lat":29.73044,"lon":-99.07524,"t":{"name":"Margo A. Denke, M.D.","amenity":"doctors"}},
+{"lat":29.7308,"lon":-99.09178,"t":{"name":"Bandera Veterinary Clinic","amenity":"veterinary","addr:street":"State Highway 16 North","addr:housenumber":"1989","addr:postcode":"78003","addr:city":"Bandera"}},
+{"lat":29.73102,"lon":-99.05872,"t":{"name":"Bandera Family Practice Clinic","amenity":"clinic","addr:street":"State Highway 16 South","addr:housenumber":"1050","addr:postcode":"78003","addr:city":"Bandera"}}
+]}

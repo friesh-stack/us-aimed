@@ -1,0 +1,4 @@
+{"p":[
+{"lat":47.05718,"lon":-109.44252,"t":{"name":"Mental Health Center","amenity":"doctors","healthcare:speciality":"psychiatry","addr:street":"Wendell Avenue","addr:housenumber":"212","addr:postcode":"59457","addr:city":"Lewistown","phone":"+1 406 538 7483","website":"https://www.mhcbillings.org/","opening_hours":"Mo-Fr 08:00-17:00"}},
+{"lat":47.07061,"lon":-109.40298,"t":{"name":"SCL Health Medical Group","amenity":"clinic","addr:city":"Lewistown"}}
+]}

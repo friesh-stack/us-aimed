@@ -1,0 +1,20 @@
+{"p":[
+{"lat":46.00125,"lon":-123.91776,"t":{"name":"Providence ElderPlace","amenity":"clinic","addr:street":"North Roosevelt Drive","addr:housenumber":"1150","addr:postcode":"97138","addr:city":"Seaside","website":"https://www.providence.org/locations/or/elderplace-in-north-coast"}},
+{"lat":46.00834,"lon":-123.91359,"t":{"name":"Seaside Family Dentistry","amenity":"dentist","addr:street":"North Roosevelt Drive","addr:housenumber":"2283","addr:postcode":"97138","addr:city":"Seaside","website":"https://seasidefamilydentistry.com/"}},
+{"lat":46.01063,"lon":-123.91343,"t":{"name":"Seaside Pet Clinic","amenity":"veterinary"}},
+{"lat":46.01997,"lon":-123.9111,"t":{"name":"Sentinel Perodontics","amenity":"dentist"}},
+{"lat":46.02556,"lon":-123.91136,"t":{"name":"Hope Abounds","amenity":"doctors"}},
+{"lat":46.02556,"lon":-123.91136,"t":{"name":"Hope Abounds","amenity":"doctors"}},
+{"lat":46.02708,"lon":-123.91155,"t":{"name":"Providence","amenity":"clinic"}},
+{"lat":46.03191,"lon":-123.91237,"t":{"name":"Gearhart Dentist","amenity":"dentist"}},
+{"lat":46.09381,"lon":-123.91777,"t":{"name":"Safe Harbor Animal Hospital","amenity":"veterinary"}},
+{"lat":46.14946,"lon":-123.91974,"t":{"name":"Alexandroff Dental","amenity":"dentist","healthcare:speciality":"stomatology","addr:street":"Ensign Lane","addr:housenumber":"1630","addr:city":"Warrenton"}},
+{"lat":46.16211,"lon":-123.89914,"t":{"name":"Providence","amenity":"clinic","addr:city":"Warrenton"}},
+{"lat":46.16429,"lon":-123.90943,"t":{"name":"North Coast Dental Clinic Jon D Bletscher DMD, MAGD","amenity":"dentist","healthcare:speciality":"stomatology","addr:street":"East Harbor Street","addr:housenumber":"1085","addr:postcode":"97146","addr:city":"Warrenton","phone":"+1 503 8613707","website":"https://www.ncoastdentalclinic.com/"}},
+{"lat":46.18809,"lon":-123.82331,"t":{"name":"Shakespear Family Dentistry","amenity":"dentist","addr:street":"Exchange Street","addr:housenumber":"1775","addr:postcode":"97103","addr:city":"Astoria","phone":"+1-503-325-3533"}},
+{"lat":46.18816,"lon":-123.82154,"t":{"name":"CMH-OHSU Knight Cancer Collaborative","amenity":"clinic","addr:street":"Exchange Street","addr:housenumber":"1905","addr:postcode":"97103","addr:city":"Astoria","website":"https://www.ohsu.edu/knight-cancer-institute/cmh-ohsu-knight-cancer-collaborative"}},
+{"lat":46.18843,"lon":-123.81622,"t":{"name":"Columbia Memorial Hospital Health Wellness Pavilion","amenity":"clinic","healthcare:speciality":"emergency","addr:street":"Exchange Street","addr:housenumber":"2265","addr:postcode":"97103","addr:city":"Astoria","phone":"+1 503 3384050","website":"https://columbiamemorial.org/services/urgent-care-clinics","opening_hours":"Mo-Fr 09:00-18:30, Sa 09:00-17:00"}},
+{"lat":46.18885,"lon":-123.81825,"t":{"name":"Coastal Family Health Center","amenity":"clinic","healthcare:speciality":"general","addr:street":"Exchange Street","addr:housenumber":"2158","addr:postcode":"97103","addr:city":"Astoria","contact:website":"https://www.yvfwc.com/locations/coastal-family-health-center/"}},
+{"lat":46.19084,"lon":-123.83627,"t":{"name":"Fresenius Kidney Care","amenity":"clinic","healthcare:speciality":"nephrology"}},
+{"lat":46.19145,"lon":-123.80965,"t":{"name":"Colombia Veterinary Hospital","amenity":"veterinary","addr:street":"31st Street","addr:housenumber":"576","addr:postcode":"97103","phone":"+1-503-325-2250"}}
+]}

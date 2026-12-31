@@ -1,0 +1,11 @@
+{"p":[
+{"lat":34.1717,"lon":-80.0659,"t":{"name":"Lamar Family Care","amenity":"doctors"}},
+{"lat":34.21738,"lon":-80.24813,"t":{"name":"Lee County Health Center","amenity":"doctors"}},
+{"lat":34.22171,"lon":-80.24352,"t":{"name":"Bishopville Animal Clinic","amenity":"veterinary"}},
+{"lat":34.22904,"lon":-80.23645,"t":{"name":"Peace Love Glory Homecare","amenity":"doctors","healthcare:speciality":"general"}},
+{"lat":34.35725,"lon":-80.06109,"t":{"name":"Caresouth","amenity":"doctors"}},
+{"lat":34.36736,"lon":-80.09083,"t":{"name":"K Dargan Flowers, DMD","amenity":"dentist","addr:street":"W Carolina Ave","addr:housenumber":"756","addr:postcode":"29550","addr:city":"Hartsville"}},
+{"lat":34.37126,"lon":-80.07204,"t":{"name":"Sandy Memorial Animal Hospital","amenity":"veterinary","addr:street":"South 5th Street","addr:housenumber":"318","addr:postcode":"29550","addr:city":"Hartsville"}},
+{"lat":34.37475,"lon":-80.07115,"t":{"name":"Black Creek Medical","amenity":"doctors"}},
+{"lat":34.45973,"lon":-80.25943,"t":{"name":"Sandhills Medical Foundation","amenity":"clinic","healthcare:speciality":"general","addr:street":"South 7th Street","addr:housenumber":"645","addr:postcode":"29101","addr:city":"McBee","phone":"+1-843-335-8291","website":"https://sandhillsmedical.org/locations/mcbee/"}}
+]}

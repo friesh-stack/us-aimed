@@ -1,0 +1,7 @@
+{"p":[
+{"lat":32.50566,"lon":-86.21427,"t":{"name":"American Family Care Wetumpka","amenity":"clinic","addr:street":"US 231","addr:housenumber":"4452","addr:postcode":"36092","addr:city":"Wetumpka","phone":"+1 334-472-3150","website":"https://www.afcurgentcare.com/wetumpka/","opening_hours":"Mo-Fr 07:30-19:00; Sa-Su 08:00-18:00"}},
+{"lat":32.50774,"lon":-86.3838,"t":{"name":"Millbrook","amenity":"dentist"}},
+{"lat":32.51167,"lon":-86.38111,"t":{"name":"Chiropractice","amenity":"clinic"}},
+{"lat":32.53725,"lon":-86.20548,"t":{"name":"McCulloch Family Dentistry","amenity":"dentist"}},
+{"lat":32.97418,"lon":-86.02594,"t":{"name":"Pediatric Associates of Kellyton","amenity":"doctors","healthcare:speciality":"paediatrics","addr:street":"County Road 50","addr:housenumber":"21","addr:postcode":"35089","addr:city":"Kellyton","phone":"+1-256-234-5021","website":"https://www.paacmd.com/"}}
+]}

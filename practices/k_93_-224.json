@@ -1,0 +1,22 @@
+{"p":[
+{"lat":46.56938,"lon":-111.97148,"t":{"name":"Helena VA Clinic","amenity":"clinic"}},
+{"lat":46.57119,"lon":-111.97114,"t":{"name":"Montana Implants and Perio","amenity":"clinic"}},
+{"lat":46.57277,"lon":-111.97433,"t":{"name":"Prickly Pear Pediatric Dentistry","amenity":"dentist"}},
+{"lat":46.5734,"lon":-111.97878,"t":{"name":"Fyre Aesthetics","amenity":"clinic"}},
+{"lat":46.57356,"lon":-111.97859,"t":{"name":"Coonen Dental","amenity":"dentist"}},
+{"lat":46.57457,"lon":-111.97896,"t":{"name":"Great Divide Dental","amenity":"dentist"}},
+{"lat":46.5804,"lon":-111.99522,"t":{"name":"Helena OB/GYN Associates","amenity":"clinic"}},
+{"lat":46.58046,"lon":-111.99434,"t":{"name":"Montana Oral Surgery & Dental Implant Center","amenity":"clinic"}},
+{"lat":46.58049,"lon":-111.99518,"t":{"name":"Montana Ultrasound","amenity":"clinic"}},
+{"lat":46.5806,"lon":-111.99603,"t":{"name":"South Hills Dental","amenity":"dentist","addr:street":"Tracy Drive","addr:housenumber":"2480","addr:postcode":"59601","addr:city":"Helena","contact:phone":"+1-406-443-2780","contact:website":"https://www.southhillsdental.com/","opening_hours":"Mo-Th 07:30-16:30; Fr 07:00-14:00"}},
+{"lat":46.58088,"lon":-111.99537,"t":{"name":"Helena Cardiology Clinic","amenity":"clinic"}},
+{"lat":46.5809,"lon":-111.9945,"t":{"name":"Chamberlain Dental","amenity":"dentist"}},
+{"lat":46.58109,"lon":-111.9962,"t":{"name":"Sound Health Imaging","amenity":"clinic"}},
+{"lat":46.58221,"lon":-111.99372,"t":{"name":"Jackson Orthodontics","amenity":"dentist"}},
+{"lat":46.58335,"lon":-111.98896,"t":{"name":"Montana Roots Dental Care","amenity":"dentist"}},
+{"lat":46.58345,"lon":-111.99227,"t":{"name":"Helena Foot Specialists","amenity":"clinic"}},
+{"lat":46.58351,"lon":-111.99668,"t":{"name":"Women's Health Care Center","amenity":"doctors","addr:street":"East Broadway Street","addr:housenumber":"2525","addr:postcode":"59601","addr:city":"Helena","phone":"+1 406 457 4366","website":"https://www.whccmt.com/"}},
+{"lat":46.58493,"lon":-111.99548,"t":{"name":"Saint Peter's Medical Group","amenity":"clinic"}},
+{"lat":46.58543,"lon":-111.99263,"t":{"name":"Nielson Dental PC","amenity":"dentist"}},
+{"lat":46.58967,"lon":-111.92212,"t":{"name":"Rocky Mountain Dental Clinic","amenity":"dentist"}}
+]}

@@ -1,0 +1,10 @@
+{"p":[
+{"lat":40.09654,"lon":-99.3618,"t":{"name":"Alma Family Dentistry","amenity":"dentist"}},
+{"lat":40.10524,"lon":-99.36537,"t":{"name":"Heartland Family Medicine","amenity":"doctors","website":"https://harlancountyhealth.com/heartland-family-medicine/"}},
+{"lat":40.33813,"lon":-99.04323,"t":{"name":"Franklin County Memorial Hospital - Medical Clinic","amenity":"doctors","addr:street":"Hubbard Street","addr:housenumber":"511","addr:postcode":"68947","addr:city":"Hildreth","phone":"+1 308 938 4885","website":"https://www.fcmh.com/FCMH-Medical-Clinics.html"}},
+{"lat":40.43925,"lon":-99.38396,"t":{"name":"Holdrege Family Vision Clinic","amenity":"doctors","addr:street":"McMillan Street","addr:housenumber":"503","addr:postcode":"68949","addr:city":"Holdrege","phone":"+1 308 995 8697","website":"https://visionsource-holdrege.com/"}},
+{"lat":40.44672,"lon":-99.38401,"t":{"name":"Great Plains Surgery","amenity":"doctors","addr:street":"Miller Street","addr:housenumber":"1138","addr:postcode":"68949","addr:city":"Holdrege"}},
+{"lat":40.44844,"lon":-99.38239,"t":{"name":"High Plains Medicine","amenity":"doctors","addr:street":"Tibbals Street","addr:housenumber":"1315","addr:postcode":"68949","addr:city":"Holdrege","phone":"+1 308 995 6111","website":"http://www.highplainsmedicine.com/","opening_hours":"Mo-Fr 08:00-12:00,13:00-17:00; Sa 08:00-12:00"}},
+{"lat":40.44944,"lon":-99.38619,"t":{"name":"Family Medical Specialties","amenity":"clinic","addr:street":"West 14th Avenue","addr:housenumber":"516","addr:postcode":"68949","addr:city":"Holdrege","phone":"+1 308 995 4431","website":"http://www.fammedspec.com/","opening_hours":"Mo-Fr 08:00-17:00; Sa 08:00-12:00"}},
+{"lat":40.45142,"lon":-99.38004,"t":{"name":"North Park Animal Hospital","amenity":"veterinary","addr:street":"Burlington Street","addr:housenumber":"1625","addr:postcode":"68949","addr:city":"Holdrege","contact:website":"http://northparkah.com"}}
+]}

@@ -1,0 +1,6 @@
+{"p":[
+{"lat":29.08743,"lon":-97.2718,"t":{"name":"Parkside Family Clinic","amenity":"clinic","addr:street":"East Broadway Street","addr:housenumber":"1109","addr:postcode":"77954","addr:city":"Cuero","phone":"+1 833 242 3627","website":"https://cueroregionalhospital.org/page.php?p=Parkside-Family-Clinic"}},
+{"lat":29.42932,"lon":-97.17335,"t":{"name":"Kody Selzer, MD","amenity":"doctors","addr:street":"West 7th Street","addr:housenumber":"207","addr:postcode":"77984","addr:city":"Shiner"}},
+{"lat":29.43229,"lon":-97.17252,"t":{"name":"Shiner Dental","amenity":"dentist"}},
+{"lat":29.44409,"lon":-97.19822,"t":{"name":"Shiner Animal Hospital","amenity":"veterinary","addr:street":"US Hwy 90A","addr:housenumber":"2785","addr:postcode":"77984","addr:city":"Shiner","phone":"+1 361-594-2971","opening_hours":"Mo-Fr 08:00-17:00, Sa 08:00-12:00"}}
+]}

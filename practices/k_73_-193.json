@@ -1,0 +1,5 @@
+{"p":[
+{"lat":36.6639,"lon":-96.34182,"t":{"name":"Green Country Dental","amenity":"dentist"}},
+{"lat":36.66552,"lon":-96.33784,"t":{"name":"Ascension Saint John Clinic","amenity":"doctors","addr:street":"Leahy Avenue","addr:housenumber":"701","phone":"+1-918-287-1310"}},
+{"lat":36.66664,"lon":-96.34028,"t":{"name":"Wah-Zha-Zhi Health Clinic","amenity":"clinic","addr:street":"Grandview Avenue","addr:housenumber":"715","addr:postcode":"74056","addr:city":"Pawhuska","phone":"+1 918 287 9300","website":"https://www.osagenation-nsn.gov/what-we-do/wah-zha-zhi-health-center","opening_hours":"Mo-Fr 08:00-16:30"}}
+]}

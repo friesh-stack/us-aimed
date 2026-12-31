@@ -1,0 +1,7 @@
+{"p":[
+{"lat":34.24279,"lon":-116.88693,"t":{"name":"Bear Mountain Family Medicine","amenity":"doctors","healthcare:speciality":"general","phone":"+1-909-878-3696","website":"https://urgentcarebigbear.com/","opening_hours":"Mo-Fr 09:00-17:00; Sa-Su off"}},
+{"lat":34.24367,"lon":-116.89394,"t":{"name":"Bear Valley Dental Care","amenity":"dentist"}},
+{"lat":34.26026,"lon":-116.86288,"t":{"name":"Joel Bickler","amenity":"dentist"}},
+{"lat":34.26088,"lon":-116.84804,"t":{"name":"Big Bear City Animal Hospital","amenity":"veterinary"}},
+{"lat":34.2629,"lon":-116.88497,"t":{"name":"Lakeside Animal Hospital","amenity":"veterinary"}}
+]}

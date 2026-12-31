@@ -1,0 +1,7 @@
+{"p":[
+{"lat":29.64243,"lon":-81.69407,"t":{"name":"Putnam Cancer Specialist","amenity":"doctors","healthcare:speciality":"oncology"}},
+{"lat":29.64247,"lon":-81.69406,"t":{"name":"Florida Cancer Specialist","amenity":"doctors","healthcare:speciality":"oncology"}},
+{"lat":29.64629,"lon":-81.60141,"t":{"name":"Island Doctor's","amenity":"doctors"}},
+{"lat":29.71688,"lon":-81.51062,"t":{"name":"Hastings Medical Clinic","amenity":"clinic"}},
+{"lat":29.94585,"lon":-81.50079,"t":{"name":"Mura Bella Animal Hospital","amenity":"veterinary","addr:street":"Pacetti Road","addr:housenumber":"3625","addr:postcode":"32092","addr:city":"Saint Augustine"}}
+]}

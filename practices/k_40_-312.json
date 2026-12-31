@@ -1,0 +1,6 @@
+{"p":[
+{"lat":20.01953,"lon":-155.67155,"t":{"name":"Waimea Smiles","amenity":"dentist","healthcare:speciality":"dentist;general;cosmetic;family_medicine","addr:street":"Mamalahoa Highway","addr:housenumber":"65-1230","addr:postcode":"96743","addr:city":"Kamuela","phone":"+1-808-887-8801"}},
+{"lat":20.02122,"lon":-155.66651,"t":{"name":"North Hawaiʻi Community Hospital Specialty Clinic","amenity":"clinic"}},
+{"lat":20.02174,"lon":-155.66676,"t":{"name":"Animal Clinic","amenity":"veterinary"}},
+{"lat":20.02449,"lon":-155.66,"t":{"name":"Hawaii Holistic Dentistry","amenity":"dentist","addr:street":"Kinohou Street","addr:housenumber":"64-5191","addr:postcode":"96743","addr:city":"Kamuela","phone":"+1-808-885-7794","opening_hours":"Mo-Fr 10:00-15:00"}}
+]}

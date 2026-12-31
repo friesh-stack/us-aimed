@@ -1,0 +1,7 @@
+{"p":[
+{"lat":58.30489,"lon":-134.42678,"t":{"name":"Glacier Pediatrics","amenity":"doctors","healthcare:speciality":"paediatrics","addr:street":"Glacier Avenue","addr:housenumber":"1600","addr:postcode":"99801","addr:city":"Juneau","phone":"+1-888-504-2423","website":"https://www.glacierpediatrics.com/"}},
+{"lat":58.32954,"lon":-134.46512,"t":{"name":"Rainforest Pediatrics","amenity":"doctors","healthcare:speciality":"paediatrics","addr:street":"Hospital Drive","addr:housenumber":"3260","addr:postcode":"99801","addr:city":"Juneau","website":"https://www.pcpcc.org/practice/rainforest-pediatric-care"}},
+{"lat":58.32973,"lon":-134.46923,"t":{"name":"SERHC","amenity":"doctors"}},
+{"lat":58.33027,"lon":-134.47279,"t":{"name":"Planned Parenthood","amenity":"clinic"}},
+{"lat":58.33126,"lon":-134.46715,"t":{"name":"SEARHC","amenity":"doctors"}}
+]}

@@ -1,0 +1,7 @@
+{"p":[
+{"lat":46.09589,"lon":-123.02823,"t":{"name":"Valley Veterinary Clinic","amenity":"veterinary","addr:street":"Columbia River Highway","addr:city":"Rainier"}},
+{"lat":46.10448,"lon":-123.20916,"t":{"name":"Community Health Center of Clatskanie","amenity":"clinic","addr:street":"Southwest Bel Air Drive","addr:housenumber":"401","addr:postcode":"97016","addr:city":"Clatskanie","contact:website":"https://www.yvfwc.com/locations/community-health-center-clatskanie/"}},
+{"lat":46.1055,"lon":-123.20181,"t":{"name":"John A. Briggs","amenity":"clinic"}},
+{"lat":46.1725,"lon":-123.01484,"t":{"name":"Fresenius Medical Care","amenity":"clinic","healthcare:speciality":"nephrology"}},
+{"lat":46.20574,"lon":-123.38475,"t":{"name":"Wahkiakum Family Practice Clinic","amenity":"doctors","website":"https://www.co.wahkiakum.wa.us/depts/famprac/index.htm"}}
+]}

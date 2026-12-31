@@ -1,0 +1,5 @@
+{"p":[
+{"lat":40.135,"lon":-97.18031,"t":{"name":"Fairbury Dental Associates","amenity":"dentist","addr:street":"4th Street","addr:housenumber":"416","addr:postcode":"68352","addr:city":"Fairbury","phone":"+1 402 729 6177","website":"https://www.fairburydental.com/"}},
+{"lat":40.13644,"lon":-97.18109,"t":{"name":"Behavioral Medicine Clinic","amenity":"doctors"}},
+{"lat":40.15673,"lon":-97.1743,"t":{"name":"Fairbury Clinic","amenity":"doctors","addr:street":"22nd Street","addr:housenumber":"825","addr:postcode":"68352","addr:city":"Fairbury","phone":"+1 402 729 3361","website":"http://jchc.us/fairbury-clinic/"}}
+]}

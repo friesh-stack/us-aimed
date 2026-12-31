@@ -1,0 +1,16 @@
+{"p":[
+{"lat":32.35739,"lon":-99.78392,"t":{"name":"Morris Dental Associates","amenity":"dentist","addr:street":"Marlboro Drive","addr:housenumber":"4709","addr:postcode":"79606","addr:city":"Abilene","phone":"+1-325-692-1100","website":"https://www.morrisdentalassociates.com/","opening_hours":"Mo-Th 08:00-17:00"}},
+{"lat":32.37974,"lon":-99.74334,"t":{"name":"Windmill Animal Hospital","amenity":"veterinary","addr:street":"Windmill Circle","addr:housenumber":"2","addr:postcode":"79606","addr:city":"Abilene","phone":"+1-325-698-8387","website":"https://www.windmillvet.com/","opening_hours":"Mo-Fr 09:00-18:00"}},
+{"lat":32.39714,"lon":-99.76153,"t":{"name":"Hendrick Urgent Care","amenity":"clinic","addr:street":"Buffalo Gap Road","addr:housenumber":"4424","addr:postcode":"79606","addr:city":"Abilene","website":"https://hendrickurgentcare.com/locations/buffalo-gap-road/"}},
+{"lat":32.39934,"lon":-99.71785,"t":{"name":"Big Country Dental","amenity":"dentist","addr:street":"Treanor Drive","addr:housenumber":"4373","addr:postcode":"79602","addr:city":"Abilene"}},
+{"lat":32.40263,"lon":-99.75715,"t":{"name":"Express ER","amenity":"clinic"}},
+{"lat":32.40487,"lon":-99.76429,"t":{"name":"Aspen Dental","amenity":"dentist","addr:street":"South Clack Street","addr:housenumber":"3882","addr:postcode":"79606","addr:city":"Abilene"}},
+{"lat":32.40558,"lon":-99.77496,"t":{"name":"Baylor Scott & White Urgent Care+ Abilene (Catclaw)","amenity":"clinic","addr:street":"Catclaw Drive","addr:housenumber":"3802","addr:postcode":"79606","addr:city":"Abilene","website":"https://www.bswhealth.com/locations/urgent-care/uc-plus-abilene-catclaw"}},
+{"lat":32.41195,"lon":-99.75285,"t":{"name":"Dr. Susan Payne, DDS - Payne and King, PLLC","amenity":"dentist","addr:street":"S 32nd St","addr:housenumber":"2381","phone":"+1-325-672-9191","website":"https://www.healthysmilestx.com/","opening_hours":"Mo-Fr 09:00-17:00"}},
+{"lat":32.41497,"lon":-99.77869,"t":{"name":"Lee Orthodontics","amenity":"dentist"}},
+{"lat":32.41696,"lon":-99.75098,"t":{"name":"Southwest Animal Clinic","amenity":"veterinary","addr:street":"South 27th Street","addr:housenumber":"2301","addr:postcode":"79605","addr:city":"Abilene"}},
+{"lat":32.45902,"lon":-99.70637,"t":{"name":"Abilene Animal Hospital","amenity":"veterinary","addr:street":"North Judge Ely Boulevard","addr:housenumber":"950","addr:postcode":"79601","addr:city":"Abilene"}},
+{"lat":32.4594,"lon":-99.70352,"t":{"name":"Radford Hills Animal Clinic","amenity":"veterinary","addr:street":"East North 10th Street","addr:housenumber":"1165","addr:postcode":"79601","addr:city":"Abilene"}},
+{"lat":32.46214,"lon":-99.76457,"t":{"name":"Smile Crafters","amenity":"dentist","addr:street":"North Willis Street","addr:housenumber":"1034","addr:postcode":"79603","addr:city":"Abilene"}},
+{"lat":32.47174,"lon":-99.72967,"t":{"name":"Hendrick Dialysis Center, 820 N. 19th St.","amenity":"clinic","healthcare:speciality":"dialysis"}}
+]}

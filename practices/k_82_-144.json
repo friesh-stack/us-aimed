@@ -1,0 +1,13 @@
+{"p":[
+{"lat":41.16406,"lon":-71.5616,"t":{"name":"Block Island Medical Center","amenity":"clinic","addr:street":"Payne Road","addr:housenumber":"6","addr:postcode":"02807","addr:city":"New Shore","phone":"+1 401-466-2974","website":"https://bihealthservices.com/"}},
+{"lat":41.35614,"lon":-71.96329,"t":{"name":"James P. Watts, DMD","amenity":"dentist","addr:street":"Denison Avenue","addr:housenumber":"85","addr:postcode":"06378","addr:city":"Stonington","phone":"+1 860 536 6446","website":"https://www.jameswattsdmd.com/"}},
+{"lat":41.35783,"lon":-71.80966,"t":{"name":"Rhode Island Blood Center","amenity":"clinic"}},
+{"lat":41.37258,"lon":-71.94384,"t":{"name":"Hartford HealthCare HealthCenter - Mystic","amenity":"clinic","addr:street":"Perkins Farm Drive","addr:housenumber":"100","addr:postcode":"06355","addr:city":"Mystic","website":"https://hartfordhealthcare.org/locations-partners/health-centers/mystic-perkins-farm"}},
+{"lat":41.38426,"lon":-71.95614,"t":{"name":"Northeastern Veterinary Care Center","amenity":"veterinary","addr:street":"Whitehall Avenue","addr:housenumber":"142","addr:postcode":"06378","addr:city":"Stonington"}},
+{"lat":41.38613,"lon":-71.64212,"t":{"name":"Atlantic Animal Hospital & Wellness Center","amenity":"veterinary","addr:street":"South County Trail","addr:housenumber":"5001","addr:postcode":"02813","addr:city":"Charlestown","phone":"+1-401-364-2275","website":"https://www.atlanticanimalhospital.com/","opening_hours":"Mo 09:00-17:00; Tu 09:00-19:00; We 09:00-17:00; Th 09:00-19:00; Fr 09:00-17:00; Sa 09:00-12:00"}},
+{"lat":41.38689,"lon":-71.64208,"t":{"name":"Arrowhead Dental Associates","amenity":"dentist","addr:street":"South County Trail","addr:housenumber":"4995","addr:postcode":"02813","addr:city":"Charlestown","phone":"+1-401-364-6300","website":"https://www.arrowhead-dental.com/","opening_hours":"Mo-Th 07:30-19:00; Fr 07:30-17:00; Sa 07:30-13:00"}},
+{"lat":41.39786,"lon":-71.8462,"t":{"name":"Hartford HealthCare HealthCenter","amenity":"clinic"}},
+{"lat":41.40956,"lon":-71.5116,"t":{"name":"YMCA Camp Fuller Nurses Office","amenity":"clinic"}},
+{"lat":41.45574,"lon":-71.96642,"t":{"name":"Pequot Health Care","amenity":"clinic","addr:street":"Annie George Drive","addr:housenumber":"1","addr:postcode":"06338","addr:city":"Mashantucket","phone":"+1 800 219 1226","website":"https://pequothealthcare.com/"}},
+{"lat":41.48976,"lon":-71.73657,"t":{"name":"Wood River Health Services","amenity":"clinic","addr:street":"Main Street","addr:housenumber":"832","addr:postcode":"02832","addr:city":"Hope Valley","phone":"+1 401 539 2461","website":"http://woodriverhealthservices.org/"}}
+]}

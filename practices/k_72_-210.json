@@ -1,0 +1,5 @@
+{"p":[
+{"lat":36.00878,"lon":-104.70558,"t":{"name":"Wagon Mound Medical Clinic","amenity":"doctors","healthcare:speciality":"general","addr:street":"Catron Avenue","addr:housenumber":"604","addr:postcode":"87752","addr:city":"Wagon Mound","phone":"+1 575 666 2288","website":"https://ecfh.org/index.php?option=com_content&view=article&id=188:wagon-mound-medical-clinic&catid=87&Itemid=652"}},
+{"lat":36.45534,"lon":-104.95571,"t":{"name":"Philmont Infirmary","amenity":"clinic","addr:street":"Conejo Road","addr:city":"Cimarron"}},
+{"lat":36.45576,"lon":-104.95611,"t":{"name":"Medical Recheck","amenity":"clinic"}}
+]}

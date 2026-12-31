@@ -1,0 +1,10 @@
+{"p":[
+{"lat":35.54765,"lon":-100.90347,"t":{"name":"Every Living Thing Veterinary Services","amenity":"veterinary","addr:street":"County Road E","addr:housenumber":"12300","addr:postcode":"79065","addr:city":"Pampa"}},
+{"lat":35.54817,"lon":-100.97049,"t":{"name":"Sparkman Orthodontics","amenity":"dentist","addr:street":"North Coffee Street","addr:housenumber":"1304","addr:postcode":"79065","addr:city":"Pampa"}},
+{"lat":35.55715,"lon":-100.99054,"t":{"name":"Gray County Veterinary Clinic","amenity":"veterinary","addr:street":"North Price Road","addr:housenumber":"1901","addr:postcode":"79065","addr:city":"Pampa"}},
+{"lat":35.5612,"lon":-100.97159,"t":{"name":"Interim HealthCare of Pampa","amenity":"clinic","addr:street":"Perryton Parkway","addr:housenumber":"2217","addr:postcode":"79065","addr:city":"Pampa"}},
+{"lat":35.5643,"lon":-100.97248,"t":{"name":"Harwell & Cook Orthodontics","amenity":"dentist","addr:street":"North Crest Road","addr:housenumber":"908","addr:postcode":"79065","addr:city":"Pampa"}},
+{"lat":35.56491,"lon":-100.97235,"t":{"name":"Pampa Dental Arts","amenity":"dentist","addr:street":"North Hobart Street","addr:housenumber":"2427","addr:postcode":"79065","addr:city":"Pampa"}},
+{"lat":35.56945,"lon":-100.96705,"t":{"name":"Pampa Dental","amenity":"dentist","addr:street":"West 28th Avenue","addr:housenumber":"208","addr:postcode":"79065","addr:city":"Pampa"}},
+{"lat":35.58039,"lon":-100.95387,"t":{"name":"Easley Animal Hospital","amenity":"veterinary","addr:street":"Loop 171","addr:housenumber":"8741","addr:postcode":"79065","addr:city":"Pampa"}}
+]}

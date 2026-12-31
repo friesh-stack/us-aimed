@@ -1,0 +1,11 @@
+{"p":[
+{"lat":38.53186,"lon":-99.30988,"t":{"name":"Align Chiropractic & Wellness","amenity":"doctors","healthcare:speciality":"chiropractic"}},
+{"lat":38.86406,"lon":-99.31675,"t":{"name":"Hays Veterinary Hospital","amenity":"veterinary","addr:street":"East 8th Street","addr:housenumber":"1016","phone":"+1-785-625-2719","website":"https://haysvethosp.com/","opening_hours":"Mo-Fr 08:00-17:30"}},
+{"lat":38.87372,"lon":-99.329,"t":{"name":"eyeSMILE Vision & Dental","amenity":"dentist","website":"https://www.eyesmilehays.com/"}},
+{"lat":38.87394,"lon":-99.32969,"t":{"name":"First Care Clinic","amenity":"clinic","opening_hours":"Mo,Tu 08:00-19:00; We-Fr 08:00-17:00; Sa 08:00-12:00"}},
+{"lat":38.87964,"lon":-99.31743,"t":{"name":"Cedar Lodge Dental Group","amenity":"dentist","opening_hours":"Mo-Th 08:00-17:00"}},
+{"lat":38.8859,"lon":-99.30281,"t":{"name":"Lifetime Dental Care","amenity":"dentist","addr:street":"Sternberg Drive","addr:housenumber":"2701","addr:postcode":"67601","addr:city":"Hays","website":"https://www.hayscosmeticdentist.com/","opening_hours":"Mo-Th 08:00-17:00"}},
+{"lat":38.88859,"lon":-99.35511,"t":{"name":"Big Creek Veterinary Services","amenity":"veterinary","addr:street":"Highway 183 Alternate","addr:housenumber":"2807","website":"https://www.bigcreekvethays.com/","opening_hours":"Mo-Fr 08:00-17:30; Sa 09:00-12:00"}},
+{"lat":38.90081,"lon":-99.31889,"t":{"name":"Robert J. Dole VA Medical Center Community-Based Outpatient Clinic","amenity":"clinic","addr:street":"North Vine Street","addr:housenumber":"4107","addr:postcode":"67601","addr:city":"Hays"}},
+{"lat":38.90765,"lon":-99.3149,"t":{"name":"Daniel I. Miner DDS","amenity":"dentist","addr:street":"General Hays Road","addr:housenumber":"4800","website":"https://www.danieliminerdds.com/"}}
+]}

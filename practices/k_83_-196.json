@@ -1,0 +1,5 @@
+{"p":[
+{"lat":41.56866,"lon":-97.85552,"t":{"name":"Saint Edward Family Dentistry","amenity":"dentist","addr:street":"Water Street","addr:housenumber":"1102","addr:postcode":"68660","addr:city":"Saint Edward","phone":"+1 402 678 2275"}},
+{"lat":41.56882,"lon":-97.85553,"t":{"name":"Saint Edward Medical Clinic","amenity":"doctors","addr:street":"Water Street","addr:housenumber":"1102","addr:postcode":"68660","addr:city":"Saint Edward","phone":"+1 402 678 2232","website":"https://www.megavision.net/stedmed/","opening_hours":"Mo,Tu,We,Fr 08:00-17:00; Th 08:00-12:00; Sa 09:00-12:00; Sa[5] off"}},
+{"lat":41.74695,"lon":-97.78393,"t":{"name":"Newman Grove Medical Clinic","amenity":"doctors","addr:street":"North 1st Street","addr:housenumber":"104","addr:postcode":"68758","addr:city":"Newman Grove","phone":"+1 402 447 6214","website":"https://www.boonecohealth.org/getpage.php?name=ngmc","opening_hours":"Mo-Fr 08:00-17:00"}}
+]}

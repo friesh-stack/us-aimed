@@ -1,0 +1,21 @@
+{"p":[
+{"lat":39.36547,"lon":-81.38847,"t":{"name":"VA Clinic","amenity":"clinic"}},
+{"lat":39.39812,"lon":-81.40774,"t":{"name":"Beverly Medical Center","amenity":"clinic","addr:street":"Pike Street","phone":"+1-740-373-4200"}},
+{"lat":39.39834,"lon":-81.40804,"t":{"name":"River City Pet Hospital","amenity":"clinic","addr:street":"Pike Street"}},
+{"lat":39.40039,"lon":-81.44812,"t":{"name":"Marietta Memorial Hospital","amenity":"doctors","addr:street":"Highland Avenue","addr:housenumber":"501"}},
+{"lat":39.40092,"lon":-81.44704,"t":{"name":"Williamstown Dental","amenity":"dentist","addr:street":"Oakwood Avenue","addr:housenumber":"447"}},
+{"lat":39.40254,"lon":-81.44855,"t":{"name":"Marietta Memorial Hospital","amenity":"doctors","addr:street":"Highland Avenue","addr:housenumber":"424"}},
+{"lat":39.40433,"lon":-81.44929,"t":{"name":"Williamstown Animal Hospital","amenity":"veterinary","addr:street":"West 3rd Street","addr:housenumber":"105","addr:postcode":"26187","addr:city":"Williamstown","phone":"+1-304-375-2676","website":"https://williamstownvet.com/"}},
+{"lat":39.41128,"lon":-81.4284,"t":{"name":"Dialysis Specialists","amenity":"clinic"}},
+{"lat":39.41129,"lon":-81.45945,"t":{"name":"Back in Line Chiropractic","amenity":"doctors","addr:street":"Maple Street","addr:housenumber":"130","phone":"+1-740-525-5155"}},
+{"lat":39.41177,"lon":-81.42836,"t":{"name":"Family tree Dental","amenity":"dentist"}},
+{"lat":39.4175,"lon":-81.45718,"t":{"name":"McCarthy Dentistry","amenity":"dentist","addr:street":"2nd Street","addr:housenumber":"405","addr:postcode":"45750","addr:city":"Marietta","phone":"+1-740-546-5178","website":"https://www.mytotaldentistry.com/"}},
+{"lat":39.41785,"lon":-81.45895,"t":{"name":"QCA Urgent Care & Wellness Center","amenity":"clinic","addr:street":"Front Street","phone":"+1-740-236-4131","website":"https://www.yourqualitycareassociates.com/","opening_hours":"Mo-Fr 09:00-18:00; Sa 09:00-14:00"}},
+{"lat":39.4183,"lon":-81.45811,"t":{"name":"Ohio Valley Veterinary Hospital","amenity":"veterinary","addr:street":"2nd Street","addr:housenumber":"423","addr:postcode":"45750","addr:city":"Marietta"}},
+{"lat":39.41981,"lon":-81.45888,"t":{"name":"Les L. Rymer, D.D.S.","amenity":"dentist","addr:street":"2nd Street","addr:housenumber":"506","opening_hours":"Mo,We,Fr 09:00-17:00; Tu,Th 12:00-20:00"}},
+{"lat":39.42003,"lon":-81.4591,"t":{"name":"Marietta Dental Works","amenity":"dentist","addr:street":"2nd Street","addr:housenumber":"510","phone":"+1-740-371-4659","website":"https://www.mariettadentalworks.com/"}},
+{"lat":39.42197,"lon":-81.46215,"t":{"name":"Marietta Surgery Center","amenity":"clinic","website":"https://mariettasurgicalcenter.com/"}},
+{"lat":39.42591,"lon":-81.4255,"t":{"name":"Frye Dental Group Marietta","amenity":"dentist","healthcare:speciality":"general","addr:street":"Greene Street","addr:housenumber":"1309","addr:postcode":"45750","addr:city":"Marietta","phone":"+1-704-374-0123","contact:phone":"+1-740-374-0123","website":"https://fryedental.com/"}},
+{"lat":39.43089,"lon":-81.4653,"t":{"name":"Akron Children's Hospital - Cardiology","amenity":"clinic","healthcare:speciality":"cardiology;paediatrics","addr:street":"East 8th Street","addr:housenumber":"320","addr:postcode":"45750","addr:city":"Marietta","website":"https://www.akronchildrens.org/locations/Cardiology-Marietta.html"}},
+{"lat":39.45742,"lon":-81.45031,"t":{"name":"Mercy Now","amenity":"veterinary"}}
+]}

@@ -1,0 +1,18 @@
+{"p":[
+{"lat":38.61802,"lon":-83.80902,"t":{"name":"Family Practice Associates","amenity":"doctors","healthcare:speciality":"family_medicine"}},
+{"lat":38.6294,"lon":-83.79366,"t":{"name":"River Valley Dental","amenity":"dentist","opening_hours":"Mo 08:00-13:20,14:00-19:00; Tu 08:00-17:00; We,Th 07:00-19:00; Fr 07:00-14:00; Sa,Su off"}},
+{"lat":38.68705,"lon":-83.60835,"t":{"name":"Dinesh Nayak, M.D.","amenity":"doctors","addr:street":"East 2nd Street","addr:housenumber":"28","addr:postcode":"45144","addr:city":"Manchester","phone":"+1 937 549 2691","website":"https://acrmc.com/","opening_hours":"Mo-Fr 08:00-16:00; Sa 08:00-10:00"}},
+{"lat":38.69495,"lon":-83.58888,"t":{"name":"Valley View Health Centers","amenity":"doctors","addr:street":"Wayne Frye Drive","addr:housenumber":"130","addr:postcode":"45144","addr:city":"Manchester","website":"https://www.valleyviewhealth.org/"}},
+{"lat":38.778,"lon":-83.56944,"t":{"name":"VA Clinic","amenity":"clinic"}},
+{"lat":38.77974,"lon":-83.56513,"t":{"name":"ACRMC Family Medicine","amenity":"clinic","addr:street":"SR 41","addr:housenumber":"11100","addr:postcode":"45693","addr:city":"West Union","website":"https://www.acrmcoh.com/west-union","opening_hours":"Mo-Fr 07:00-19:30; Sa 09:00-13:00"}},
+{"lat":38.78726,"lon":-83.55785,"t":{"name":"SOMC Family Health Center","amenity":"clinic","addr:street":"CIC Boulevard","addr:housenumber":"90","addr:postcode":"45693","addr:city":"West Union"}},
+{"lat":38.78752,"lon":-83.55933,"t":{"name":"SOMC West Union Pediatrics Associates","amenity":"doctors","healthcare:speciality":"paediatrics","addr:street":"CIC Boulevard","addr:housenumber":"131","addr:postcode":"45693","addr:city":"West Union","phone":"+1 937-544-5888","website":"https://www.somc.org/locations/locations-profile/somc-west-union-pediatrics-associates/","opening_hours":"Mo-Fr 08:00-16:30"}},
+{"lat":38.79309,"lon":-83.55099,"t":{"name":"Adams County Veterinary Services","amenity":"veterinary","addr:street":"Manchester Street","addr:housenumber":"125","addr:postcode":"45693","addr:city":"West Union","phone":"+1-937-779-3032","website":"https://acvetservices.com/"}},
+{"lat":38.79461,"lon":-83.53684,"t":{"name":"David B. Parret, M.D.","amenity":"doctors","addr:street":"North Wilson Drive","addr:housenumber":"211","addr:postcode":"45693","addr:city":"West Union","phone":"+1 937-544-2022"}},
+{"lat":38.79683,"lon":-83.56006,"t":{"name":"Smile Designs of Southern Ohio","amenity":"dentist","addr:street":"State Route 125","addr:housenumber":"7750","addr:postcode":"45693","addr:city":"West Union","phone":"+1-937-544-3808","website":"https://www.smiledesignsohio.com/","opening_hours":"Mo 08:00-17:00; Tu 07:00-17:00; We-Th 07:00-16:00; Fr 07:00-15:00"}},
+{"lat":38.8096,"lon":-83.60582,"t":{"name":"Adams County Child & Family Health Clinic","amenity":"clinic","addr:street":"SR 136","addr:housenumber":"9139","addr:postcode":"45693","addr:city":"West Union","phone":"+1-937-544-3796"}},
+{"lat":38.85652,"lon":-83.89506,"t":{"name":"Brown County Recovery Services","amenity":"clinic","addr:street":"Banting Drive","addr:housenumber":"85","addr:postcode":"45121","addr:city":"Georgetown"}},
+{"lat":38.86506,"lon":-83.90797,"t":{"name":"Dr. Biehl Animal Hospital","amenity":"veterinary","addr:street":"West State Street","addr:housenumber":"318","addr:postcode":"45121","addr:city":"Georgetown"}},
+{"lat":38.86776,"lon":-83.90435,"t":{"name":"A.F. McCarren","amenity":"dentist","addr:street":"North Main Street","addr:housenumber":"301","addr:postcode":"45121","addr:city":"Georgetown"}},
+{"lat":38.88867,"lon":-83.88864,"t":{"name":"Georgetown Animal Hospital","amenity":"veterinary","addr:street":"Hamer Road","addr:housenumber":"9242","addr:postcode":"45121","addr:city":"Georgetown"}}
+]}

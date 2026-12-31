@@ -1,0 +1,10 @@
+{"p":[
+{"lat":38.67696,"lon":-84.33376,"t":{"name":"Pendleton County Outpatient Service","amenity":"clinic","phone":"+1-859-578-3200"}},
+{"lat":38.67743,"lon":-84.352,"t":{"name":"Pendleton County Health Center","amenity":"clinic","addr:street":"Highway 330 West","addr:housenumber":"329","addr:postcode":"41040","addr:city":"Falmouth","contact:phone":"+1-859-654-6985","contact:website":"https://www.trdhd.com/page/locations","opening_hours":"Mo 08:00-16:30; Tu 08:00-18:30; We-Fr 08:00-16:30"}},
+{"lat":38.67885,"lon":-84.33334,"t":{"name":"Pendleton County Veterinary Hospital","amenity":"veterinary","addr:street":"Park Street","addr:housenumber":"204","addr:postcode":"41040","addr:city":"Falmouth","website":"https://www.grantslickvet.com/pendleton-county/"}},
+{"lat":38.9346,"lon":-84.39362,"t":{"name":"Total Care Weight Loss","amenity":"clinic","phone":"+1-859-609-3407","website":"https://nkytotalcareweightloss.com"}},
+{"lat":38.93472,"lon":-84.39362,"t":{"name":"Total Car Chiropractic","amenity":"clinic","healthcare:speciality":"chiropractic","phone":"+1-859-448-0858","website":"https://nkytotalcare.com"}},
+{"lat":38.96396,"lon":-84.08333,"t":{"name":"Bethel Family Dentistry","amenity":"dentist","addr:street":"West Plane Street","addr:housenumber":"420","addr:postcode":"45106","addr:city":"Bethel"}},
+{"lat":38.96686,"lon":-84.09615,"t":{"name":"Bethel Community Pet Hospital","amenity":"veterinary","addr:street":"West Plane Street","addr:housenumber":"680","addr:postcode":"45106","addr:city":"Bethel","website":"https://bethelvet.com/"}},
+{"lat":38.96931,"lon":-84.28516,"t":{"name":"New Richmond Family Practice","amenity":"clinic","addr:street":"River Valley Boulevard","addr:housenumber":"100","addr:postcode":"45157","addr:city":"New Richmond"}}
+]}

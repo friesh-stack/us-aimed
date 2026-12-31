@@ -1,0 +1,9 @@
+{"p":[
+{"lat":30.51665,"lon":-89.67499,"t":{"name":"Picayune Urgent Care","amenity":"clinic"}},
+{"lat":30.5279,"lon":-89.68079,"t":{"name":"moore chiropractor","amenity":"doctors"}},
+{"lat":30.7795,"lon":-89.86699,"t":{"name":"Susan Anthony Crawford MD","amenity":"clinic","addr:street":"Red Cross Place","addr:housenumber":"100","addr:postcode":"70427","addr:city":"Bogalusa","contact:phone":"+1 985-735-6408"}},
+{"lat":30.78172,"lon":-89.87213,"t":{"name":"Parkview Medical Clinic","amenity":"clinic"}},
+{"lat":30.78269,"lon":-89.87119,"t":{"name":"Bogalusa Mental Health Clinic","amenity":"doctors"}},
+{"lat":30.78589,"lon":-89.86507,"t":{"name":"Rapid Urgent Care","amenity":"doctors"}},
+{"lat":30.78929,"lon":-89.86037,"t":{"name":"Our Lady of the Angels Hospital Outpatient Campus","amenity":"clinic","addr:street":"Memphis Street","addr:housenumber":"400","addr:postcode":"70427","addr:city":"Bogalusa","phone":"+1 985 730 6700","website":"https://oloah.org/"}}
+]}

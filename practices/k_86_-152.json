@@ -1,0 +1,5 @@
+{"p":[
+{"lat":43.08692,"lon":-75.66932,"t":{"name":"Willow Network Pregnancy Center","amenity":"clinic","healthcare:speciality":"abortion","addr:street":"Lenox Avenue","addr:housenumber":"730","addr:postcode":"13421","addr:city":"Oneida"}},
+{"lat":43.33305,"lon":-75.7481,"t":{"name":"Willow Network Pregnancy Center","amenity":"clinic","healthcare:speciality":"abortion","addr:street":"Main Street","addr:housenumber":"20","addr:postcode":"13316","addr:city":"Camden"}},
+{"lat":43.33474,"lon":-75.75188,"t":{"name":"Queen Village Animal Hospital","amenity":"veterinary","addr:street":"Mexico Street","addr:housenumber":"46","addr:postcode":"13316","addr:city":"Camden"}}
+]}

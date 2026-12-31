@@ -1,0 +1,6 @@
+{"p":[
+{"lat":30.6913,"lon":-95.55619,"t":{"name":"Huntsville Family Dental","amenity":"dentist","healthcare:speciality":"dentist;Pediatric_Dentist;Cosmetic_Dentist;Dental_Implants","addr:street":"Collard Road","addr:housenumber":"3301","addr:postcode":"77340","addr:city":"Huntsville","phone":"+1-936-295-5437","website":"https://www.huntsvilletxdental.com/","opening_hours":"Mo-Th 08:00-17:00; Fr-Su off"}},
+{"lat":30.70018,"lon":-95.55943,"t":{"name":"Kelsey-Seybold Clinic","amenity":"doctors","addr:street":"Medical Center Parkway","addr:housenumber":"100","addr:postcode":"77340","phone":"+1-936-295-8000","website":"https://kelsey-seybold.com/","opening_hours":"Mo-Fr 08:00-17:00; Sa 08:00-11:00"}},
+{"lat":30.70859,"lon":-95.56591,"t":{"name":"Element Dental & Orthodontics","amenity":"dentist","healthcare:speciality":"orthodontics"}},
+{"lat":30.96118,"lon":-95.89185,"t":{"name":"QuickVisit Urgent Care","amenity":"clinic"}}
+]}

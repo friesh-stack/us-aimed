@@ -1,0 +1,10 @@
+{"p":[
+{"lat":45.0703,"lon":-85.26341,"t":{"name":"Central Lake Family Health Center","amenity":"doctors","addr:street":"West Old State Road","addr:housenumber":"7960","addr:postcode":"49622","addr:city":"Central Lake","phone":"+1-231-544-3700","website":"https://ejfhc.org/","opening_hours":"Mo,We,Fr 09:00-17:00; Tu 09:00-13:00"}},
+{"lat":45.15007,"lon":-85.13786,"t":{"name":"East Jordan Family Health Center","amenity":"clinic","addr:street":"Bridge Street","addr:housenumber":"601","addr:postcode":"49727","addr:city":"East Jordan","phone":"+1-231-536-2206","website":"https://ejfhc.org/"}},
+{"lat":45.21689,"lon":-85.0134,"t":{"name":"Boyne Area Medical Center","amenity":"clinic","addr:street":"North Park Street","addr:housenumber":"223","addr:postcode":"49712","addr:city":"Boyne City","phone":"+1-231-582-5314","website":"http://www.cah.org/Physicians/clinics.html"}},
+{"lat":45.22186,"lon":-85.01605,"t":{"name":"Lake Street Veterinary Clinic","amenity":"veterinary"}},
+{"lat":45.30767,"lon":-85.25828,"t":{"name":"Charlevoix Foot Clinic","amenity":"doctors"}},
+{"lat":45.35786,"lon":-85.02477,"t":{"name":"Bay Street Orthopaedics","amenity":"clinic","addr:street":"Cedar Bluff Drive","addr:housenumber":"4048","addr:postcode":"49770","addr:city":"Petoskey","phone":"+1-231-347-5155","website":"https://baystreetortho.com/"}},
+{"lat":45.35798,"lon":-85.0249,"t":{"name":"Northern Michigan Sports Medicine Center","amenity":"clinic","addr:street":"Cedar Bluff Drive","addr:housenumber":"4048","addr:postcode":"49770","addr:city":"Petoskey","phone":"+1-231-347-9300","website":"http://www.northernmichigansportsmed.com/"}},
+{"lat":45.35807,"lon":-85.02505,"t":{"name":"Dermatology Associates of Northern Michigan","amenity":"doctors","addr:street":"Cedar Bluff Drive","addr:housenumber":"4170","addr:postcode":"49770","addr:city":"Petoskey","phone":"+1-231-487-2230","website":"http://dermatologyassociatesonline.com/"}}
+]}

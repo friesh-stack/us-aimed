@@ -1,0 +1,23 @@
+{"p":[
+{"lat":39.12752,"lon":-123.21173,"t":{"name":"Hillside Health Center","amenity":"clinic","healthcare:speciality":"urgent","addr:street":"Laws Avenue","addr:housenumber":"333","addr:city":"Ukiah"}},
+{"lat":39.1285,"lon":-123.19946,"t":{"name":"Mendocino Orthopedic Medical Clinc","amenity":"clinic","healthcare:speciality":"orthopaedics"}},
+{"lat":39.1286,"lon":-123.19908,"t":{"name":"Park Falls Dental","amenity":"dentist"}},
+{"lat":39.12861,"lon":-123.19948,"t":{"name":"Barr Fmaily Chropratic","amenity":"clinic","healthcare:speciality":"chiropractic"}},
+{"lat":39.12913,"lon":-123.19954,"t":{"name":"IndianHealth Service","amenity":"clinic"}},
+{"lat":39.12933,"lon":-123.19918,"t":{"name":"Wow Similes","amenity":"dentist"}},
+{"lat":39.13099,"lon":-123.20521,"t":{"name":"Ukiah Veterinary Hospital","amenity":"veterinary"}},
+{"lat":39.13533,"lon":-123.20481,"t":{"name":"Ukiah Family Dentistry","amenity":"dentist"}},
+{"lat":39.13793,"lon":-123.20962,"t":{"name":"Inner Harmony Wellness Center","amenity":"clinic"}},
+{"lat":39.13816,"lon":-123.21024,"t":{"name":"Mayacama Industries","amenity":"clinic","addr:street":"South Dora Street","addr:housenumber":"990"}},
+{"lat":39.13859,"lon":-123.21057,"t":{"name":"Andrews Chriropractic","amenity":"clinic","healthcare:speciality":"chiropractic"}},
+{"lat":39.13861,"lon":-123.21041,"t":{"name":"Laser Dentistry Center","amenity":"dentist","addr:street":"Luce","addr:housenumber":"307"}},
+{"lat":39.14025,"lon":-123.21059,"t":{"name":"Alchemy MD","amenity":"doctors","healthcare:speciality":"general"}},
+{"lat":39.14033,"lon":-123.21062,"t":{"name":"Robert Rushton MD","amenity":"doctors"}},
+{"lat":39.14436,"lon":-123.20315,"t":{"name":"Mendocino Animal Hospital","amenity":"veterinary","addr:street":"East Gobbi Street","addr:housenumber":"290","addr:postcode":"95482","addr:city":"Ukiah","phone":"+1-707-462-8833","website":"https://mendocinoanimalhospital.net/","opening_hours":"Mo-Fr 07:30-17:30"}},
+{"lat":39.14596,"lon":-123.2113,"t":{"name":"Redwood Family Dermatology","amenity":"doctors","healthcare:speciality":"dermatology","addr:street":"South Dora Street","addr:housenumber":"555","addr:postcode":"95482","addr:city":"Ukiah"}},
+{"lat":39.14848,"lon":-123.1977,"t":{"name":"San Francisco Veterans Affairs Medical Center Outpatient Clinic","amenity":"clinic","addr:street":"Kings Court","addr:housenumber":"630","addr:postcode":"95482","addr:city":"Ukiah"}},
+{"lat":39.14921,"lon":-123.19768,"t":{"name":"Dialysis Clinic","amenity":"clinic","healthcare:speciality":"nephrology"}},
+{"lat":39.15099,"lon":-123.2031,"t":{"name":"Heart & Vascular: Adventist Health","amenity":"clinic","healthcare:speciality":"cardiology","addr:street":"Hospital Drive","addr:housenumber":"115","addr:postcode":"95482","addr:city":"Ukiah","phone":"+1-707-463-2400","website":"https://www.adventisthealth.org/ukiah-valley/locations/adventist-heart-and-vascular-institute-4260","opening_hours":"Mo-Th 08:00-17:00; Fr 06:00-15:00"}},
+{"lat":39.1534,"lon":-123.2045,"t":{"name":"Ukiah Valley Rural Health Center","amenity":"clinic","addr:street":"Hospital Drive","addr:housenumber":"260","addr:postcode":"95482","addr:city":"Ukiah"}},
+{"lat":39.18038,"lon":-123.21019,"t":{"name":"Yokayo Veterinary Center","amenity":"veterinary"}}
+]}

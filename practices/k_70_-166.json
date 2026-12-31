@@ -1,0 +1,13 @@
+{"p":[
+{"lat":35.11084,"lon":-82.9433,"t":{"name":"Toxaway Health Center","amenity":"clinic","addr:street":"Rosman Highway","addr:housenumber":"16825","addr:postcode":"28747","addr:city":"Lake Toxaway","phone":"+18288626900"}},
+{"lat":35.16469,"lon":-82.81249,"t":{"name":"Animals Of Eden Veterinary Hospital PLLC","amenity":"veterinary","addr:street":"Cassell Road","addr:housenumber":"68","addr:postcode":"28712","addr:city":"Brevard","phone":"+18288843647"}},
+{"lat":35.27434,"lon":-82.70273,"t":{"name":"UNC Health Pardee","amenity":"clinic"}},
+{"lat":35.38595,"lon":-82.56804,"t":{"name":"Mills River Family Clinic","amenity":"doctors","opening_hours":"Mo-Fr 08:30-17:00"}},
+{"lat":35.39549,"lon":-82.56745,"t":{"name":"The Surgery Center at Mills River","amenity":"clinic"}},
+{"lat":35.40046,"lon":-82.5715,"t":{"name":"Pardee Urgent Care","amenity":"clinic"}},
+{"lat":35.44044,"lon":-82.50599,"t":{"name":"Mosaic Pediatric Therapy","amenity":"doctors","healthcare:speciality":"psychiatry","website":"https://mosaictherapy.com/location/fletcher/"}},
+{"lat":35.44077,"lon":-82.50528,"t":{"name":"Fletcher Family Dentistry","amenity":"dentist","healthcare:speciality":"dentistry","addr:street":"Saint John Road","addr:housenumber":"235","addr:city":"Fletcher","website":"https://www.fletcherfamilydentistry.com"}},
+{"lat":35.48375,"lon":-82.52352,"t":{"name":"WNC Veterinary Hospital","amenity":"veterinary","addr:street":"Pond Street","addr:housenumber":"2","addr:postcode":"28704","addr:city":"Arden","phone":"+1 828 684 3531","website":"https://www.wncveterinaryhospital.com/","opening_hours":"Mo,We,Fr 07:30-17:00; Tu,Th 07:30-19:00; Sa 08:00-12:00"}},
+{"lat":35.48806,"lon":-82.99054,"t":{"name":"Balsam Dental","amenity":"dentist"}},
+{"lat":35.49246,"lon":-82.98834,"t":{"name":"Animal Hospital of Waynesville","amenity":"veterinary","addr:street":"Depot Street","addr:housenumber":"91","addr:postcode":"28786","addr:city":"Waynesville"}}
+]}

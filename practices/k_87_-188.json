@@ -1,0 +1,8 @@
+{"p":[
+{"lat":43.74182,"lon":-93.72502,"t":{"name":"Wells Clinic","amenity":"clinic","addr:street":"South Broadway","addr:housenumber":"301","addr:postcode":"56097","addr:city":"Wells","opening_hours":"Mo-Fr 08:00-12:00,13:00-17:00"}},
+{"lat":43.74809,"lon":-93.72733,"t":{"name":"Midwest Dental","amenity":"dentist","addr:street":"3rd Street Northwest","addr:housenumber":"150","addr:postcode":"56097","addr:city":"Wells"}},
+{"lat":43.92689,"lon":-93.94743,"t":{"name":"All Pets","amenity":"veterinary","addr:street":"MN 22","addr:housenumber":"106","addr:postcode":"56065","addr:city":"Mapleton"}},
+{"lat":43.92859,"lon":-93.95535,"t":{"name":"Mankato Clinic Mapleton","amenity":"clinic","addr:street":"Main Street Northeast","addr:housenumber":"305","addr:postcode":"56065","addr:city":"Mapleton"}},
+{"lat":43.92861,"lon":-93.95496,"t":{"name":"Mapleton Family Dentistry","amenity":"dentist","addr:street":"Main Street Northeast","addr:housenumber":"313","addr:postcode":"56065","addr:city":"Mapleton"}},
+{"lat":43.9291,"lon":-93.95825,"t":{"name":"Mapleton Family Dentistry","amenity":"dentist","healthcare:speciality":"dentistry","addr:street":"Main Street Northeast","addr:housenumber":"102","addr:postcode":"56065","addr:city":"Mapleton","phone":"+1-507-524-3830","website":"https://www.mapletonfamilydental.com/"}}
+]}

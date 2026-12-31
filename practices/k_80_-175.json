@@ -1,0 +1,5 @@
+{"p":[
+{"lat":40.11543,"lon":-87.27438,"t":{"name":"West Central Veterinary Services","amenity":"veterinary","addr:street":"US HWY 136","addr:housenumber":"212","addr:postcode":"47987","addr:city":"Veedersburg","phone":"+17652942203","website":"http://www.westcentralvet.com/"}},
+{"lat":40.11763,"lon":-87.28303,"t":{"name":"Ascension Medical Group St. Vincent - Veedersburg Primary Care","amenity":"clinic","addr:street":"Songer Ln","addr:housenumber":"440","addr:postcode":"47987","addr:city":"Veedersburg","phone":"+17657624180","opening_hours":"Mo-Th 08:00-17:00"}},
+{"lat":40.14189,"lon":-87.38157,"t":{"name":"Fountain County Dental","amenity":"dentist","addr:street":"Pearl Street","addr:housenumber":"1302","addr:postcode":"47932","addr:city":"Covington","opening_hours":"Mo,Tu,Th,Fr 07:30-17:30"}}
+]}

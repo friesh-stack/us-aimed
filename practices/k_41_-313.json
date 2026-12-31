@@ -1,0 +1,23 @@
+{"p":[
+{"lat":20.68634,"lon":-156.43772,"t":{"name":"Urgent Care Wailea Makena","amenity":"clinic","addr:street":"Wailea Ike Drive","addr:housenumber":"100","addr:postcode":"96753","addr:city":"Wailea","phone":"+1 808-281-6580","website":"https://www.urgentcarewaileamakena.com/","opening_hours":"Mo-Su 08:00-20:00"}},
+{"lat":20.6873,"lon":-156.44071,"t":{"name":"Doctors on Call","amenity":"doctors"}},
+{"lat":20.72161,"lon":-156.44664,"t":{"name":"Maui Medical Group","amenity":"doctors","healthcare:speciality":"internal;general","addr:street":"South Kihei Road","addr:housenumber":"2349","website":"https://www.mauimedical.com/"}},
+{"lat":20.74912,"lon":-156.45614,"t":{"name":"Jonathan Thomas DDS","amenity":"dentist"}},
+{"lat":20.74958,"lon":-156.45428,"t":{"name":"Kaiser Permanente","amenity":"clinic"}},
+{"lat":20.75216,"lon":-156.4496,"t":{"name":"Kihei-Wailea Medical Center","amenity":"doctors","addr:street":"Piikea Avenue","addr:housenumber":"221","addr:postcode":"96753","addr:city":"Kihei","contact:phone":"+1 808 874 81 00","opening_hours":"Mo-Fr 08:00-20:00; Sa-Su 08:00-13:00"}},
+{"lat":20.82144,"lon":-156.33038,"t":{"name":"Upcountry Urgent Care","amenity":"clinic"}},
+{"lat":20.82144,"lon":-156.33038,"t":{"name":"Upcountry Urgent Care","amenity":"clinic"}},
+{"lat":20.82155,"lon":-156.33043,"t":{"name":"Pukalani Dental","amenity":"dentist"}},
+{"lat":20.82155,"lon":-156.33043,"t":{"name":"Pukalani Dental","amenity":"dentist"}},
+{"lat":20.82163,"lon":-156.33048,"t":{"name":"Maui Care Physicians","amenity":"doctors"}},
+{"lat":20.82163,"lon":-156.33048,"t":{"name":"Maui Care Physicians","amenity":"doctors"}},
+{"lat":20.82174,"lon":-156.32964,"t":{"name":"Bontham & Bontham Orthodontics","amenity":"dentist","healthcare:speciality":"orthodontics"}},
+{"lat":20.82174,"lon":-156.32964,"t":{"name":"Bontham & Bontham Orthodontics","amenity":"dentist","healthcare:speciality":"orthodontics"}},
+{"lat":20.82197,"lon":-156.33063,"t":{"name":"Dr. Sonny Wong Cardiology","amenity":"doctors","healthcare:speciality":"cardiology"}},
+{"lat":20.82197,"lon":-156.33063,"t":{"name":"Dr. Sonny Wong Cardiology","amenity":"doctors","healthcare:speciality":"cardiology"}},
+{"lat":20.88842,"lon":-156.46429,"t":{"name":"Planned Parenthood","amenity":"clinic","healthcare:speciality":"venereology;abortion;fertility","addr:street":"Hoohana Street","addr:housenumber":"140","addr:postcode":"96732","addr:city":"Kahului","phone":"+1 800 769 0045","website":"https://www.plannedparenthood.org/health-center/hawaii/kahului/96732/kahului-health-center-2950-91810","opening_hours":"Tu-We,Fr 08:00-16:00"}},
+{"lat":20.88893,"lon":-156.46991,"t":{"name":"At Home Animal Hospital and Mobile Veterinary Services","amenity":"veterinary"}},
+{"lat":20.89008,"lon":-156.46628,"t":{"name":"Maui Diagnostic Imaging","amenity":"doctors"}},
+{"lat":20.89215,"lon":-156.46336,"t":{"name":"Doctors on Call","amenity":"doctors"}},
+{"lat":20.91501,"lon":-156.38006,"t":{"name":"Paia Family Dental","amenity":"dentist"}}
+]}

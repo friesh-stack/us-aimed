@@ -1,0 +1,9 @@
+{"p":[
+{"lat":40.15666,"lon":-89.37545,"t":{"name":"Memorial Care","amenity":"doctors","addr:street":"North College Street","addr:housenumber":"515","addr:postcode":"62656","phone":"+1-217-732-9681","website":"https://memorial.health/memorial-care-in-lincoln/overview","opening_hours":"Mo-Fr 07:30-18:00"}},
+{"lat":40.1576,"lon":-89.35047,"t":{"name":"Animal Hospital","amenity":"veterinary"}},
+{"lat":40.45783,"lon":-89.00145,"t":{"name":"Highland Pet Hospital and Wellness Center","amenity":"veterinary","addr:street":"Greenwood Avenue","addr:housenumber":"118","opening_hours":"Mo-Fr 07:00-17:30"}},
+{"lat":40.48519,"lon":-89.00064,"t":{"name":"Chestnut Family Health Center","amenity":"clinic","addr:street":"West Chestnut Street","addr:housenumber":"702","addr:city":"Bloomington"}},
+{"lat":40.48522,"lon":-89.00159,"t":{"name":"Chestnut Family Dental","amenity":"dentist","addr:street":"West Chestnut Street","addr:housenumber":"720","addr:city":"Bloomington","contact:phone":"+1-309-557-1400","opening_hours":"Mo-Fr 08:00-17:00"}},
+{"lat":40.49123,"lon":-89.022,"t":{"name":"Chestnut Health Systems","amenity":"clinic","addr:street":"Martin Luther King Junior Drive","addr:housenumber":"1003","addr:postcode":"61701","addr:city":"Bloomington","opening_hours":"Mo-Th 07:00-21:00; Fr 07:00-17:00"}},
+{"lat":40.49502,"lon":-89.0323,"t":{"name":"Pentus Health Medical Clinic","amenity":"clinic","addr:street":"Wiley Drive","addr:housenumber":"448","addr:postcode":"61761","addr:city":"Normal","website":"https://www.pentushealth.com/"}}
+]}

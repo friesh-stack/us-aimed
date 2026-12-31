@@ -1,0 +1,4 @@
+{"p":[
+{"lat":30.10635,"lon":-85.2026,"t":{"name":"Wewahitchka Medical Center","amenity":"doctors","addr:street":"West River Road","addr:housenumber":"255","addr:postcode":"32465","addr:city":"Wewahitchka","phone":"+1 850 639 5828","website":"https://www.northfloridamedicalcenters.org/locations/wewahitchka-medical-center/"}},
+{"lat":30.119,"lon":-85.2097,"t":{"name":"Sacred Heart Medical Group at Wewahitchka","amenity":"doctors","addr:street":"FL 22","addr:housenumber":"807","addr:postcode":"32465","addr:city":"Wewahitchka","website":"http://www.sacred-heart.org/medicalgroup/officelocation.asp?L=Wewahitchka","opening_hours":"Mo-Fr 08:00-17:00"}}
+]}

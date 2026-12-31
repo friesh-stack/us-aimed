@@ -1,0 +1,12 @@
+{"p":[
+{"lat":31.15118,"lon":-81.48671,"t":{"name":"Dr. Johnson Office","amenity":"doctors"}},
+{"lat":31.16106,"lon":-81.39652,"t":{"name":"Island Animal Hospital","amenity":"veterinary","addr:street":"Demere Road","addr:housenumber":"2603","addr:postcode":"31522","addr:city":"Saint Simons Island"}},
+{"lat":31.16812,"lon":-81.40649,"t":{"name":"Immediate Care","amenity":"doctors"}},
+{"lat":31.17206,"lon":-81.47381,"t":{"name":"Glynn Immediate Care Center","amenity":"clinic","healthcare:speciality":"emergency","addr:street":"Parkwood Drive","addr:housenumber":"3400","addr:postcode":"31520","addr:city":"Brunswick"}},
+{"lat":31.17214,"lon":-81.47614,"t":{"name":"DaVita Brunswick South Dialysis","amenity":"clinic","healthcare:speciality":"nephrology","addr:street":"Springdale Road","addr:housenumber":"2930","addr:postcode":"31520","addr:city":"Brunswick"}},
+{"lat":31.17462,"lon":-81.48444,"t":{"name":"Renue Plastic Surgery","amenity":"doctors","healthcare:speciality":"plastic_surgery","addr:street":"Starling Street","addr:housenumber":"2500","addr:postcode":"31520","addr:city":"Brunswick"}},
+{"lat":31.18207,"lon":-81.47346,"t":{"name":"Community Care Center","amenity":"clinic"}},
+{"lat":31.21454,"lon":-81.4871,"t":{"name":"Howard Family Dental","amenity":"dentist"}},
+{"lat":31.23335,"lon":-81.49854,"t":{"name":"Aspen Dental","amenity":"dentist","healthcare:speciality":"general","addr:street":"Canal Crossing","addr:housenumber":"11455","addr:postcode":"31525","addr:city":"Brunswick","opening_hours":"Mo-Fr 08:00-17:00"}},
+{"lat":31.23648,"lon":-81.49647,"t":{"name":"Fresenius Medical Care","amenity":"clinic","healthcare:speciality":"dialysis"}}
+]}

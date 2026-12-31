@@ -1,0 +1,10 @@
+{"p":[
+{"lat":36.17771,"lon":-94.54652,"t":{"name":"Siloam Springs Veterinary Clinic","amenity":"veterinary","addr:street":"West Tulsa Street","addr:housenumber":"504","addr:postcode":"72761","addr:city":"Siloam Springs"}},
+{"lat":36.18035,"lon":-94.50493,"t":{"name":"Stroop Dental Care","amenity":"dentist"}},
+{"lat":36.18117,"lon":-94.54205,"t":{"name":"Siloam Springs Community Clinic","amenity":"clinic","addr:street":"South Mount Olive Street","addr:housenumber":"500","addr:postcode":"72761","addr:city":"Siloam Springs","website":"https://www.communityclinicnwa.org/"}},
+{"lat":36.1813,"lon":-94.50699,"t":{"name":"Aspen Dental","amenity":"dentist","addr:street":"Highway 412 East","addr:housenumber":"3555","addr:postcode":"72761","addr:city":"Siloam Springs"}},
+{"lat":36.18142,"lon":-94.50619,"t":{"name":"Siloam Springs Medical Plaza","amenity":"clinic"}},
+{"lat":36.1815,"lon":-94.51197,"t":{"name":"Westrock Orthodontics","amenity":"dentist"}},
+{"lat":36.18154,"lon":-94.51212,"t":{"name":"River Dental","amenity":"dentist","addr:street":"Highway 412 East","addr:housenumber":"3121","addr:postcode":"72761","addr:city":"Siloam Springs"}},
+{"lat":36.42196,"lon":-94.80468,"t":{"name":"Sam Hider Community Clinic","amenity":"clinic","addr:street":"West Weshbourne Street","addr:housenumber":"1015","addr:postcode":"74346","addr:city":"Jay"}}
+]}

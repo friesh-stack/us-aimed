@@ -1,0 +1,12 @@
+{"p":[
+{"lat":42.71911,"lon":-90.4579,"t":{"name":"Dean Clinic - Platteville","amenity":"clinic","addr:street":"Eastside Rd","addr:housenumber":"1450","addr:postcode":"53818","addr:city":"Platteville","phone":"+1 608 348-4330","website":"https://www.deancare.com/"}},
+{"lat":42.71984,"lon":-90.48627,"t":{"name":"Medical Associates Clinic - Platteville","amenity":"clinic","addr:street":"Big Jack Road","addr:housenumber":"1240","addr:postcode":"53818","addr:city":"Platteville","website":"https://www.mahealthcare.com/locations/locations-profile/medical-associates-clinic-platteville-platteville-wi-1240-big-jack-rd-2"}},
+{"lat":42.73086,"lon":-90.47537,"t":{"name":"Clarity Clinic","amenity":"clinic","healthcare:speciality":"abortion","addr:street":"South Water Street","addr:housenumber":"165","addr:postcode":"53818","addr:city":"Platteville"}},
+{"lat":42.73147,"lon":-90.44217,"t":{"name":"Family Pet Hospital LLC","amenity":"veterinary","addr:street":"Means Drive","addr:housenumber":"1620","addr:postcode":"53818","phone":"+1-608-348-9581"}},
+{"lat":42.73388,"lon":-90.48117,"t":{"name":"Neighborhood Health Partners","amenity":"clinic","addr:street":"South Elm Street","addr:housenumber":"65","addr:postcode":"53818","addr:city":"Platteville","opening_hours":"Mo-Fr 08:00-16:30; Sa,Su off"}},
+{"lat":42.74258,"lon":-90.46729,"t":{"name":"Link Family Dental","amenity":"dentist","addr:street":"Kase Street","addr:housenumber":"580","addr:postcode":"53818","addr:city":"Platteville","website":"https://www.linkfamilydental.com"}},
+{"lat":42.74397,"lon":-90.486,"t":{"name":"Platteville Dental","amenity":"dentist","addr:street":"North Washington Street","addr:housenumber":"960","addr:postcode":"53818","addr:city":"Platteville","website":"https://www.plattevilledental.com"}},
+{"lat":42.86011,"lon":-90.19855,"t":{"name":"Country View Veterinary Clinic","amenity":"veterinary","addr:street":"Fountain Street","addr:housenumber":"960","addr:postcode":"53565"}},
+{"lat":42.96618,"lon":-90.43476,"t":{"name":"Montfort","amenity":"veterinary","addr:street":"US -18","addr:housenumber":"200","addr:postcode":"53569"}},
+{"lat":42.98179,"lon":-90.11364,"t":{"name":"Military Ridge Veterinary Service","amenity":"veterinary","addr:street":"County Highway YZ","addr:housenumber":"4788","addr:postcode":"53533","phone":"+1-608-935-1406"}}
+]}

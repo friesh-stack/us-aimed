@@ -1,0 +1,5 @@
+{"p":[
+{"lat":44.55168,"lon":-70.55768,"t":{"name":"VA Clinic","amenity":"clinic","addr:street":"Franklin Street","addr:housenumber":"431","addr:postcode":"04276","addr:city":"Rumford"}},
+{"lat":44.55205,"lon":-70.55717,"t":{"name":"Swift River Family Medicine","amenity":"doctors","addr:street":"Franklin Street","addr:housenumber":"430","addr:postcode":"04276","addr:city":"Rumford","phone":"+1-207-369-0146","website":"http://www.cmmc.org/cmmg-practice-details?practice_id=43"}},
+{"lat":44.55235,"lon":-70.55728,"t":{"name":"Crooked River Counseling","amenity":"doctors","addr:street":"Lincoln Avenue","addr:housenumber":"209","addr:postcode":"04276","addr:city":"Rumford"}}
+]}

@@ -1,0 +1,6 @@
+{"p":[
+{"lat":40.56596,"lon":-86.65498,"t":{"name":"Wabash Valley Alliance","amenity":"doctors","healthcare:speciality":"psychiatry","addr:street":"North Bradford Drive","addr:housenumber":"1265","addr:postcode":"46923","addr:city":"Delphi","phone":"+1 765 564 2247","website":"http://www.wvamhc.org/locations/delphi","opening_hours":"Mo-Fr 08:00-17:00"}},
+{"lat":40.58269,"lon":-86.66677,"t":{"name":"Family Health Clinic - Delphi","amenity":"clinic","addr:street":"Prince William Road","addr:housenumber":"901","addr:postcode":"46923","addr:city":"Delphi"}},
+{"lat":40.59326,"lon":-86.73208,"t":{"name":"Horizon Veterinary Clinic","amenity":"veterinary","addr:street":"IN-18","addr:housenumber":"11152","addr:postcode":"46923","addr:city":"Delphi"}},
+{"lat":40.59328,"lon":-86.73206,"t":{"name":"Horizon Veterinary Service","amenity":"veterinary"}}
+]}

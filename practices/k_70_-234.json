@@ -1,0 +1,5 @@
+{"p":[
+{"lat":35.25573,"lon":-116.68616,"t":{"name":"Veterinary Treatment Facility","amenity":"veterinary"}},
+{"lat":35.26667,"lon":-116.68828,"t":{"name":"Shuttleworth Dental Clinic","amenity":"dentist","addr:street":"Inner Loop Road","addr:housenumber":"171","addr:city":"Fort Irwin"}},
+{"lat":35.26854,"lon":-116.68189,"t":{"name":"Troop Medical Clinic","amenity":"clinic"}}
+]}

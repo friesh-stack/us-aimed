@@ -1,0 +1,10 @@
+{"p":[
+{"lat":32.77024,"lon":-115.55843,"t":{"name":"Clinica De Salud Del Pueblo","amenity":"clinic"}},
+{"lat":32.77285,"lon":-115.52766,"t":{"name":"Innercare","amenity":"clinic"}},
+{"lat":32.78043,"lon":-115.55157,"t":{"name":"Planned Parenthood","amenity":"clinic"}},
+{"lat":32.78244,"lon":-115.55144,"t":{"name":"El Centro Dental","amenity":"dentist","phone":"+1-760-356-8057","website":"https://www.elcentrodental.com/"}},
+{"lat":32.79152,"lon":-115.55489,"t":{"name":"Methadone Clinic","amenity":"clinic","addr:postcode":"92243","addr:city":"El Centro"}},
+{"lat":32.7932,"lon":-115.54846,"t":{"name":"El Centro Animal Clinic","amenity":"veterinary"}},
+{"lat":32.79359,"lon":-115.56325,"t":{"name":"El Centro Health Department","amenity":"clinic"}},
+{"lat":32.80587,"lon":-115.57037,"t":{"name":"Western Dental","amenity":"dentist","addr:street":"West Pico Avenue","addr:housenumber":"1552","addr:postcode":"92243","addr:city":"El Centro"}}
+]}

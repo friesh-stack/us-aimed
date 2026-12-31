@@ -1,0 +1,8 @@
+{"p":[
+{"lat":36.61775,"lon":-78.56604,"t":{"name":"Sentara Clarksville Family Medicine","amenity":"doctors","healthcare:speciality":"general","phone":"+1 434-374-5344","website":"https://www.sentara.com/hospitalslocations/sentara-halifax-rural-health-clinics-family-medicine/locations/sentara-clarksville-family-medicine","opening_hours":"Mo-Fr 08:00-17:00; Sa 08:00-12:00"}},
+{"lat":36.62298,"lon":-78.55889,"t":{"name":"Lake Country Dental Care","amenity":"dentist","addr:street":"Virginia Avenue","addr:housenumber":"611","addr:postcode":"23927","addr:city":"Clarksville","phone":"+1-434-374-2137","website":"https://www.drreggieyoung.com/","opening_hours":"Mo-We 08:00-17:00; Th 08:00-13:00"}},
+{"lat":36.62352,"lon":-78.55978,"t":{"name":"Clarksville Veterinary Clinic","amenity":"veterinary","addr:street":"Seventh Street","addr:housenumber":"113","addr:postcode":"23927","addr:city":"Clarksville","phone":"+1 434-374-0166","website":"https://clarksvillevet.com/","opening_hours":"Mo-Fr 08:00-17:00; Sa 08:00-12:00"}},
+{"lat":36.69837,"lon":-78.90133,"t":{"name":"Sang H. Yu, DDS General Dentistry","amenity":"dentist"}},
+{"lat":36.71144,"lon":-78.91301,"t":{"name":"Sentara Halifax Pediatrics","amenity":"doctors","healthcare:speciality":"paediatrics","addr:street":"Wilborn Avenue","addr:housenumber":"2100","addr:postcode":"24592","addr:city":"South Boston","phone":"+1 434-517-8022","website":"https://www.sentara.com/hospitalslocations/sentara-halifax-pediatrics","opening_hours":"Mo-Fr 08:00-17:00"}},
+{"lat":36.76825,"lon":-78.9216,"t":{"name":"Halifax County Health Clinic","amenity":"clinic"}}
+]}

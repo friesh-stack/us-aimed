@@ -1,0 +1,5 @@
+{"p":[
+{"lat":40.13301,"lon":-99.83459,"t":{"name":"Beaver Valley Animal Hospital","amenity":"veterinary","addr:street":"Floyd Street","addr:housenumber":"410","addr:postcode":"68926","addr:city":"Beaver City","phone":"+1 308 268 2405","website":"https://beavervalleyah.com/"}},
+{"lat":40.25592,"lon":-99.63863,"t":{"name":"Oxford Medical Clinic","amenity":"doctors","website":"https://harlancountyhealth.com/heartland-family-medicine/"}},
+{"lat":40.30141,"lon":-99.89804,"t":{"name":"Arapahoe Medical Clinic","amenity":"doctors","addr:street":"Nebraska Avenue","addr:housenumber":"305","addr:postcode":"68922","addr:city":"Arapahoe","phone":"+1 308 962 8495","website":"https://www.trivalleyhealth.com/medicalclinics/arapahoemedicalclinic.aspx","opening_hours":"Mo-Fr 09:00-17:00"}}
+]}

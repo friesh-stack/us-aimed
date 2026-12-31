@@ -1,0 +1,6 @@
+{"p":[
+{"lat":33.07844,"lon":-97.54677,"t":{"name":"Boyd Animal Hospital","amenity":"veterinary"}},
+{"lat":33.07911,"lon":-97.56776,"t":{"name":"Boyd Family Dentistry","amenity":"dentist"}},
+{"lat":33.21768,"lon":-97.59762,"t":{"name":"Medical City Decatur Outpatient Behavioral Health","amenity":"clinic","healthcare:speciality":"psychiatry","addr:street":"South FM 51","addr:housenumber":"2000","addr:postcode":"76234","addr:city":"Decatur","phone":"+1 940 627 5921","website":"https://www.medicalcityhealthcare.com/locations/medical-city-decatur-outpatient-behavioral-health"}},
+{"lat":33.25769,"lon":-97.61114,"t":{"name":"Pet Health Center","amenity":"veterinary","addr:street":"North US Highway 287","addr:housenumber":"1879","addr:postcode":"76234","addr:city":"Decatur"}}
+]}

@@ -1,0 +1,14 @@
+{"p":[
+{"lat":41.10227,"lon":-77.48452,"t":{"name":"Fishing Creek Veterinary Centery","amenity":"veterinary"}},
+{"lat":41.12923,"lon":-77.46564,"t":{"name":"Medical Plaza at Lock Haven","amenity":"clinic","healthcare:speciality":"family_medicine;orthopedics;sports_medicine;rheumatology;heart_&_vascular","addr:street":"High Street","addr:housenumber":"610","addr:city":"Flemington","website":"https://www.susquehannahealth.org/locations/medical-plaza-at-lock-haven-0","opening_hours":"Mo-Fr 08:00-17:00"}},
+{"lat":41.13023,"lon":-77.4655,"t":{"name":"Geisinger Lock Haven","amenity":"clinic","healthcare:speciality":"paediatrics;family_medicine;gastroenterology;nephrology;rheumatology;cardiovascular_disease","addr:street":"Bellefonte Avenue","addr:housenumber":"955","addr:postcode":"17745","addr:city":"Lock Haven","phone":"+1 570-748-7714","website":"https://locations.geisinger.org/details.cfm?id=6","opening_hours":"Mo-Th 07:00-20:00, Fr 08:00-17:00"}},
+{"lat":41.13695,"lon":-77.45474,"t":{"name":"Geisinger Medical Clinic Lock Haven","amenity":"clinic","addr:street":"Spring Street","addr:housenumber":"68","addr:postcode":"17745","addr:city":"Lock Haven"}},
+{"lat":41.13995,"lon":-77.46262,"t":{"name":"Student Health Services","amenity":"doctors"}},
+{"lat":41.15244,"lon":-77.35667,"t":{"name":"UPMC Outpatient Center","amenity":"clinic","healthcare:speciality":"primary_care;general_surgery;urology;neurosurgery;digestive_disease;orthopedics;radiology;lab;ent","addr:street":"Outlet Lane","addr:housenumber":"1","addr:postcode":"17745","addr:city":"Lock Haven","phone":"+1 570-769-1300","opening_hours":"Mo-Th 07:00-19:00, Fr 07:00-17:00, Sa 08:00-12:00"}},
+{"lat":41.15505,"lon":-77.35714,"t":{"name":"Urgent Care at McElhattan","amenity":"clinic","healthcare:speciality":"urgent_care","addr:street":"McElhattan Drive","addr:housenumber":"560","addr:postcode":"17745","addr:city":"Lock Haven","phone":"+1 570-263-4042","opening_hours":"Mo-Fr 09:30-21:00, Sa-Su 09:30-19:00"}},
+{"lat":41.1855,"lon":-77.31253,"t":{"name":"Geisinger Jersey Shore Medical Associates - Avis","amenity":"clinic","addr:street":"East Central Avenue","addr:housenumber":"104","addr:postcode":"17721","addr:city":"Avis","phone":"+1 570-753-8620"}},
+{"lat":41.18591,"lon":-77.30759,"t":{"name":"Pine Creek Podiatry: William J. Schlorff, DPM","amenity":"doctors"}},
+{"lat":41.23463,"lon":-77.08707,"t":{"name":"Williamsport West Vet Clinic","amenity":"veterinary"}},
+{"lat":41.24221,"lon":-77.00294,"t":{"name":"BNG Aesthetics Skin & Laser Center","amenity":"doctors","healthcare:speciality":"dermatology"}},
+{"lat":41.30213,"lon":-77.01272,"t":{"name":"Laurel Highland Veterinary Clinic","amenity":"veterinary","addr:street":"Northway Road Extension","addr:housenumber":"2586","addr:postcode":"17701","addr:city":"Williamsport"}}
+]}

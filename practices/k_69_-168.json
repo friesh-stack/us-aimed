@@ -1,0 +1,12 @@
+{"p":[
+{"lat":34.51829,"lon":-83.52876,"t":{"name":"Habersham Family Dental","amenity":"dentist","addr:street":"Clarkesville Street","addr:housenumber":"603","addr:postcode":"30531","addr:city":"Cornelia","phone":"+1-706-778-1790","website":"https://www.habershamfamilydental.com/","opening_hours":"Mo-We 08:00-17:00; Th 07:00-15:30"}},
+{"lat":34.5247,"lon":-83.92028,"t":{"name":"VCA Chestatee Animal Hospital","amenity":"veterinary","addr:street":"Westbrook","addr:housenumber":"16","addr:postcode":"30533","addr:city":"Dahlonega","phone":"+1-706-864-1005","website":"https://vcahospitals.com/chestatee","contact:website":"https://vcahospitals.com/chestatee"}},
+{"lat":34.5319,"lon":-83.98566,"t":{"name":"Ronald E. Williams, D.M.D.","amenity":"dentist","addr:street":"West Main Street","addr:housenumber":"43","addr:postcode":"30533","addr:city":"Dahlonega"}},
+{"lat":34.59406,"lon":-83.76178,"t":{"name":"Associates of Family Dentistry","amenity":"dentist","addr:street":"Quillian Street","addr:housenumber":"166","addr:postcode":"30528","addr:city":"Cleveland"}},
+{"lat":34.63472,"lon":-83.74569,"t":{"name":"Northeast Georgia Physicians Group","amenity":"doctors","addr:street":"Helen Highway","addr:housenumber":"2578","addr:postcode":"30528","addr:city":"Cleveland","phone":"+1-706-865-1234","website":"https://www.ngpg.org/"}},
+{"lat":34.70167,"lon":-83.73337,"t":{"name":"Castle Rock Hormone Health","amenity":"clinic","healthcare:speciality":"endocrinology;blood_check;peptide_therapy;hormone_therapy;low_testosterone;testosterone_treatment;weight_loss;hair_loss;menopause_management;erectile_dysfunctio","addr:street":"North Main Street","addr:housenumber":"8797","addr:postcode":"30545","addr:city":"Helen","phone":"+1-404-900-7378","website":"https://crhormonehealth.com/locations/ga/helen/","opening_hours":"Mo-Fr 09:00-17:00"}},
+{"lat":34.9419,"lon":-83.75115,"t":{"name":"General Dentistry and Mountain Periodontist","amenity":"dentist"}},
+{"lat":34.9422,"lon":-83.75062,"t":{"name":"Synergy Health","amenity":"doctors"}},
+{"lat":34.94767,"lon":-83.75643,"t":{"name":"Worthy Family Dentistry","amenity":"dentist"}},
+{"lat":34.97318,"lon":-83.82644,"t":{"name":"Lake Chatuge Animal Hospital","amenity":"veterinary"}}
+]}

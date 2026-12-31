@@ -1,0 +1,18 @@
+{"p":[
+{"lat":39.50202,"lon":-84.73468,"t":{"name":"Harris Hall","amenity":"clinic"}},
+{"lat":39.5061,"lon":-84.75072,"t":{"name":"Richard Kennedy, DMD & Brad Skelton, DMD","amenity":"dentist","healthcare:speciality":"paediatrics"}},
+{"lat":39.50627,"lon":-84.75045,"t":{"name":"Nathan Lloyd, D.M.D.","amenity":"dentist","phone":"+1 513-523-7515","website":"www.DentalCareOxford.com","opening_hours":"Mo-Th 08:00-16:00; We 07:00-15:00; Fr \"by appointment\""}},
+{"lat":39.5076,"lon":-84.75103,"t":{"name":"Mercy Health The Health Institute Oxford OH","amenity":"doctors"}},
+{"lat":39.50862,"lon":-84.75059,"t":{"name":"Hornfeck Family Dentistry","amenity":"dentist","addr:street":"Lynn Avenue","addr:housenumber":"135","addr:postcode":"45056","addr:city":"Oxford","phone":"+1-513-523-4554","website":"https://www.hornfeckdds.com/","opening_hours":"Mo-Th 08:30-17:00"}},
+{"lat":39.509,"lon":-84.75056,"t":{"name":"Family Vision Care","amenity":"doctors"}},
+{"lat":39.50934,"lon":-84.75045,"t":{"name":"Animal Care Clinic","amenity":"veterinary","phone":"+1 513-523-5272"}},
+{"lat":39.56846,"lon":-84.8167,"t":{"name":"TriHealth Oxford Internal Medicine","amenity":"doctors","healthcare:speciality":"internal","website":"https://www.trihealth.com/hospitals-and-practices/oxford-internal-medicine"}},
+{"lat":39.75811,"lon":-84.64495,"t":{"name":"Greenbriar Nursing Center","amenity":"clinic"}},
+{"lat":39.76144,"lon":-84.64662,"t":{"name":"Westview Acres Care Center","amenity":"clinic"}},
+{"lat":39.83142,"lon":-84.84908,"t":{"name":"Aspen Dental","amenity":"dentist"}},
+{"lat":39.84101,"lon":-84.89177,"t":{"name":"Reid Health Residency Clinic","amenity":"doctors","addr:street":"Sim Hodgin Pkwy","addr:housenumber":"795","phone":"+1-765-966-5949","website":"https://www.reidhealth.org/services/locations","opening_hours":"Mo-Th 08:00-16:30; Fr 08:30-13:00"}},
+{"lat":39.847,"lon":-84.88867,"t":{"name":"Smile Time Kids","amenity":"dentist","healthcare:speciality":"paediatrics","addr:street":"Oak Drive","addr:housenumber":"1002","addr:postcode":"47374","addr:city":"Richmond","phone":"+1-765-373-3100","website":"https://www.smiletimekids.com"}},
+{"lat":39.88702,"lon":-84.8772,"t":{"name":"Reid Health North Complex","amenity":"doctors"}},
+{"lat":39.97229,"lon":-84.70222,"t":{"name":"Family Health Services of Darke County","amenity":"clinic","addr:street":"Anderson Street","addr:housenumber":"101","addr:postcode":"45346","addr:city":"New Madison","phone":"+1 937 996 0023","website":"https://www.familyhealthservices.org/new-madison","opening_hours":"Mo-Fr 08:00-17:00"}},
+{"lat":39.99965,"lon":-84.55452,"t":{"name":"Family Health Services of Darke County","amenity":"clinic","addr:street":"North Main Street","addr:housenumber":"702","addr:postcode":"45380","addr:city":"Versailles","phone":"+1 937 692 6601","website":"https://www.familyhealthservices.org/arcanum","opening_hours":"Mo-Fr 08:00-12:00,13:00-17:00"}}
+]}

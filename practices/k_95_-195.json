@@ -1,0 +1,9 @@
+{"p":[
+{"lat":47.87775,"lon":-97.0499,"t":{"name":"Forensic Pathology","amenity":"doctors","healthcare:speciality":"pathology"}},
+{"lat":47.87787,"lon":-97.04865,"t":{"name":"Aurora Clinic","amenity":"clinic"}},
+{"lat":47.88857,"lon":-97.07477,"t":{"name":"Department of Veterans Affairs Grand Forks Outpatient Clinic","amenity":"clinic","addr:street":"32nd Avenue South","addr:housenumber":"3221","addr:postcode":"58201","addr:city":"Grand Forks","opening_hours":"Mo-Fr 08:00-16:30"}},
+{"lat":47.90464,"lon":-97.0861,"t":{"name":"Dakota Dental Associates","amenity":"dentist"}},
+{"lat":47.93239,"lon":-97.0213,"t":{"name":"DeMers Dental","amenity":"dentist"}},
+{"lat":47.94525,"lon":-97.02212,"t":{"name":"Peterson Veterinary Clinic","amenity":"veterinary","addr:street":"20th Street Northwest","addr:housenumber":"229","addr:postcode":"56721","addr:city":"East Grand Forks","opening_hours":"Mo-Fr 08:00-17:00"}},
+{"lat":47.95062,"lon":-97.37395,"t":{"name":"319th Medical Group - Grand Forks Airforce Base Medical Facility","amenity":"clinic","website":"https://grandforks.tricare.mil"}}
+]}

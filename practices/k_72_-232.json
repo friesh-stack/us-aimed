@@ -1,0 +1,9 @@
+{"p":[
+{"lat":36.19219,"lon":-115.9901,"t":{"name":"Reiner Medical","amenity":"doctors","healthcare:speciality":"general;family","addr:street":"East Calvada Boulevard","addr:housenumber":"1320","addr:postcode":"89048","addr:city":"Pahrump"}},
+{"lat":36.19942,"lon":-115.97069,"t":{"name":"Pahrump Tecopa myGeneration Senior Clinic","amenity":"clinic","addr:street":"South Loop Road","addr:housenumber":"1397","addr:postcode":"89048","addr:city":"Pahrump","website":"https://intermountainnv.org/clinic/pahrump-tecopa/"}},
+{"lat":36.20303,"lon":-115.97552,"t":{"name":"Spring Mountain Medical","amenity":"clinic","addr:housenumber":"1151","addr:postcode":"89048","addr:city":"Pahrump","website":"https://www.springmtnmed.com"}},
+{"lat":36.20306,"lon":-115.97475,"t":{"name":"Nyc County Medical Clinic LLC","amenity":"clinic","addr:postcode":"89048","addr:city":"Pahrump"}},
+{"lat":36.21792,"lon":-115.99523,"t":{"name":"Quest Diagnostics","amenity":"clinic","addr:postcode":"89048","addr:city":"Pahrump","opening_hours":"Mo-Fr 07:00-15:00; Sa,Su off"}},
+{"lat":36.21796,"lon":-115.99524,"t":{"name":"American Dental","amenity":"dentist","addr:street":"South Highway 160","addr:housenumber":"11/12","addr:postcode":"89048","addr:city":"Pahrump"}},
+{"lat":36.21831,"lon":-115.99542,"t":{"name":"Keney Behavioral Health Service","amenity":"clinic","addr:postcode":"89048","addr:city":"Pahrump"}}
+]}

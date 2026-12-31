@@ -1,0 +1,5 @@
+{"p":[
+{"lat":37.62887,"lon":-107.81061,"t":{"name":"Mercy Medical Clinic","amenity":"clinic"}},
+{"lat":37.93681,"lon":-107.80861,"t":{"name":"Epiphany Dermatology","amenity":"doctors","healthcare:speciality":"dermatology"}},
+{"lat":37.93735,"lon":-107.81058,"t":{"name":"Elevated Dental","amenity":"dentist"}}
+]}

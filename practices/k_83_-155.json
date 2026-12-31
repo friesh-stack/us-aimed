@@ -1,0 +1,4 @@
+{"p":[
+{"lat":41.7443,"lon":-77.28082,"t":{"name":"Guthrie Clinic Wellsboro","amenity":"clinic","healthcare:speciality":"general;gynaecology;paediatrics","addr:street":"Plaza Lane","addr:housenumber":"110","addr:postcode":"16901","addr:city":"Wellsboro","phone":"+1-570-724-4241","website":"https://www.guthrie.org/locations/wellsboro","opening_hours":"Mo-Fr 07:00-17:00; Sa 08:00-12:00"}},
+{"lat":41.80582,"lon":-77.06439,"t":{"name":"Mansfield Veterinarian Clinic","amenity":"veterinary"}}
+]}

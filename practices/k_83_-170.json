@@ -1,0 +1,10 @@
+{"p":[
+{"lat":41.83889,"lon":-84.74764,"t":{"name":"Reading Health Clinic","amenity":"doctors","addr:street":"South Main Street","addr:housenumber":"143","addr:postcode":"49274","addr:city":"Reading","phone":"+1-517-283-1772","website":"http://www.hchc.com/service_directory_details.cfm?rowID=46"}},
+{"lat":41.9092,"lon":-84.62781,"t":{"name":"Hillsdale Veterinary Hospital","amenity":"veterinary"}},
+{"lat":41.91098,"lon":-84.63135,"t":{"name":"Pediatrics","amenity":"doctors"}},
+{"lat":41.9143,"lon":-84.63155,"t":{"name":"Gentle Dental Care","amenity":"dentist"}},
+{"lat":41.93011,"lon":-84.63111,"t":{"name":"Ambler Health and Wellness Center","amenity":"doctors"}},
+{"lat":41.93759,"lon":-84.98941,"t":{"name":"Family Medicine Clinic","amenity":"doctors","phone":"+1-517-279-5378","website":"https://www.chcbc.com/getpage.php?name=FMC_20130424134007","opening_hours":"Mo-Fr 08:00-17:00"}},
+{"lat":41.95396,"lon":-84.97091,"t":{"name":"Family Practice and Orthopedic Care Center","amenity":"doctors","addr:street":"North Willowbrook Road","addr:housenumber":"410","addr:postcode":"49036","addr:city":"Coldwater","phone":"+1-517-279-9599","website":"https://www.hartmansjoint.com/"}},
+{"lat":41.97898,"lon":-84.66629,"t":{"name":"Jonesville Health Care","amenity":"doctors"}}
+]}

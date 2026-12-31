@@ -1,0 +1,11 @@
+{"p":[
+{"lat":37.03693,"lon":-88.66201,"t":{"name":"Lone Oak Animal Clinic","amenity":"veterinary","addr:street":"Augusta Avenue","addr:housenumber":"125","addr:postcode":"42003","addr:city":"Paducah"}},
+{"lat":37.04136,"lon":-88.66223,"t":{"name":"Holland Dental Care","amenity":"dentist"}},
+{"lat":37.05201,"lon":-88.67463,"t":{"name":"Ceglinski Animal Clinic","amenity":"veterinary"}},
+{"lat":37.06267,"lon":-88.5963,"t":{"name":"Healthy Smiles Family Dental Care","amenity":"dentist"}},
+{"lat":37.06955,"lon":-88.68428,"t":{"name":"Freeman Dental, P.L.L.C.","amenity":"dentist"}},
+{"lat":37.0696,"lon":-88.68468,"t":{"name":"Paducah Primary Care PSC","amenity":"doctors"}},
+{"lat":37.07151,"lon":-88.69844,"t":{"name":"GLOW Med Spa & Wellness","amenity":"clinic","addr:street":"West Park Drive","addr:housenumber":"2747","addr:postcode":"42001","addr:city":"Paducah","phone":"+1-270-366-5062","website":"https://www.glowmedspaandwellness.com/","opening_hours":"Sa-Su \"by appointment\"; Mo-We 09:00-19:00; Th-Fr 09:00-15:00"}},
+{"lat":37.07473,"lon":-88.69499,"t":{"name":"Aspen Dental","amenity":"dentist"}},
+{"lat":37.07607,"lon":-88.625,"t":{"name":"Midtown Dental Center","amenity":"dentist"}}
+]}

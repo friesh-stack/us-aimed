@@ -1,0 +1,6 @@
+{"p":[
+{"lat":39.59685,"lon":-119.19922,"t":{"name":"Banner Health","amenity":"doctors"}},
+{"lat":39.60389,"lon":-119.2517,"t":{"name":"Moffitt","amenity":"veterinary"}},
+{"lat":39.60456,"lon":-119.23355,"t":{"name":"Vial Family Dentistry","amenity":"dentist","addr:street":"East Main Street","addr:housenumber":"805","addr:city":"Fernly","opening_hours":"\"By appointment\""}},
+{"lat":39.82176,"lon":-119.36356,"t":{"name":"Pyramid Lake Health Clinic","amenity":"doctors"}}
+]}

@@ -1,0 +1,7 @@
+{"p":[
+{"lat":44.55028,"lon":-90.58756,"t":{"name":"Marshfield Clinic Neillsville Dental Center","amenity":"dentist","addr:street":"Boon Boulevard","addr:housenumber":"8","addr:postcode":"54456","addr:city":"Neillsville"}},
+{"lat":44.76005,"lon":-90.5987,"t":{"name":"Marshfield Clinic Greenwood Center","amenity":"clinic","addr:street":"Cannery Street","addr:housenumber":"102","addr:postcode":"54437","addr:city":"Greenwood"}},
+{"lat":44.95831,"lon":-90.80247,"t":{"name":"Dental Health Center","amenity":"dentist","phone":"+1-715-669-5620","website":"https://www.dhcwi.com/","opening_hours":"Mo,Tu,Th 08:00-17:00"}},
+{"lat":44.96011,"lon":-90.9386,"t":{"name":"Stanley Veterinary Services","amenity":"veterinary","addr:street":"West 1st Avenue","addr:housenumber":"108","addr:postcode":"54768","addr:city":"Stanley"}},
+{"lat":44.9626,"lon":-90.93936,"t":{"name":"Stanley Hometown Dentistry","amenity":"dentist","healthcare:speciality":"dentistry","addr:street":"West 4th Avenue","addr:housenumber":"120","addr:postcode":"54768","addr:city":"Stanley","opening_hours":"Mo-Th 08:00-17:00"}}
+]}

@@ -1,0 +1,8 @@
+{"p":[
+{"lat":38.75183,"lon":-105.19385,"t":{"name":"Cripple Creek Medical Plaza","amenity":"clinic","addr:street":"Teller County Road 1","addr:housenumber":"1101"}},
+{"lat":38.98213,"lon":-105.04661,"t":{"name":"Rampart Range Veterinary Hospital","amenity":"veterinary","addr:street":"US 24","addr:housenumber":"1111","addr:postcode":"80863","addr:city":"Woodland Park","phone":"+1 719-297-9011","website":"https://rampartrangevet.com/","opening_hours":"Mo-Fr 08:00-17:00; Sa 09:00-14:00"}},
+{"lat":38.98691,"lon":-105.04678,"t":{"name":"The Animal Clinic of Woodland Park","amenity":"veterinary"}},
+{"lat":38.99163,"lon":-105.04856,"t":{"name":"Woodland Veterinary Clinic","amenity":"veterinary"}},
+{"lat":38.99314,"lon":-105.06109,"t":{"name":"Penrose Mountain Urgent Care","amenity":"clinic","addr:street":"CO 67","addr:housenumber":"41","addr:postcode":"80863","addr:city":"Woodland Park","phone":"+1-719-686-0551","website":"https://www.penrosestfrancis.org/psf/specialties/urgent-care/our-locations/","opening_hours":"Mo-Fr 09:00-19:00; Sa,Su 09:00-17:00"}},
+{"lat":38.99432,"lon":-105.05638,"t":{"name":"Compassion Animal Hospital","amenity":"veterinary","addr:street":"US 24","addr:housenumber":"312","addr:postcode":"80863","addr:city":"Woodland Park","phone":"+1 719-687-6000","website":"https://compassionanimalhospital.com/","opening_hours":"Mo-Fr 08:00-17:00"}}
+]}

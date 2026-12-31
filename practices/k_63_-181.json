@@ -1,0 +1,17 @@
+{"p":[
+{"lat":31.53154,"lon":-90.10968,"t":{"name":"Animal Health Center of Lawrence County","amenity":"veterinary","phone":"+1 601 587 4680","opening_hours":"Mo-Tu, Th-Fr 08:00-17:30; We, Sa 08:00-12:00"}},
+{"lat":31.54578,"lon":-90.10744,"t":{"name":"Burris Medical Clinic","amenity":"clinic","healthcare:speciality":"general","addr:street":"F E Sellers Highway","addr:housenumber":"823"}},
+{"lat":31.54585,"lon":-90.10707,"t":{"name":"Eye Care Associates","amenity":"clinic","addr:street":"F E Sellers Highway","addr:housenumber":"827","opening_hours":"Mo-Th 08:00-17:00; Fr 08:00-12:00; PH closed"}},
+{"lat":31.5528,"lon":-90.10503,"t":{"name":"Caring Hands Childrens Clinic","amenity":"doctors","healthcare:speciality":"psychiatry","addr:street":"Jefferson Street","addr:housenumber":"149","addr:postcode":"39654","addr:city":"Monticello","contact:phone":"+1 601-587-4304","opening_hours":"Mo-Th 08:00-17:00; Fr 08:00-12:00; PH closed"}},
+{"lat":31.55288,"lon":-90.10504,"t":{"name":"Caring Hands Family Practice","amenity":"doctors","addr:street":"Jefferson Street","addr:housenumber":"149","addr:postcode":"39654","addr:city":"Monticello","contact:phone":"+1 601-393-1953","opening_hours":"Mo-Th 08:00-17:00; Fr 08:00-12:00; PH closed"}},
+{"lat":31.55304,"lon":-90.10503,"t":{"name":"Caring Hands Behavioral Health & Wellness","amenity":"doctors","healthcare:speciality":"psychiatry","addr:street":"Jefferson Street","addr:housenumber":"149","addr:postcode":"39654","addr:city":"Monticello","contact:phone":"+1 601-393-1953","opening_hours":"Mo-Th 08:00-17:00; Fr 08:00-12:00; PH closed"}},
+{"lat":31.55374,"lon":-90.09795,"t":{"name":"Lawrence County Family Practice","amenity":"clinic","addr:street":"East Broad Street","addr:housenumber":"1167","contact:phone":"+1 601-587-1433","opening_hours":"Mo-Fr 08:00-17:00; PH closed"}},
+{"lat":31.55384,"lon":-90.12648,"t":{"name":"Oak Lane Family Dental","amenity":"dentist","contact:phone":"+1 601-587-7737"}},
+{"lat":31.55402,"lon":-90.10416,"t":{"name":"Monticello Family Medicine","amenity":"clinic","addr:street":"Courthouse Square","addr:housenumber":"128","phone":"+1 601 587 0209","opening_hours":"Mo, We-Fr 08:00-17:00"}},
+{"lat":31.55549,"lon":-90.11113,"t":{"name":"Family Health Care Clinic","amenity":"clinic","addr:street":"West Broad Street","addr:housenumber":"430","opening_hours":"Mo-Fr 08:00-17:00"}},
+{"lat":31.55579,"lon":-90.11154,"t":{"name":"Kings Daughters Monticello","amenity":"doctors","addr:street":"West Broad Street","addr:housenumber":"502","opening_hours":"Mo-Fr 09:30-17:30"}},
+{"lat":31.57626,"lon":-90.47823,"t":{"name":"Brookhaven Smile Center Inc.","amenity":"dentist","addr:street":"Johnny Johnson Drive","addr:housenumber":"1381","addr:postcode":"39601","addr:city":"Brookhaven","phone":"+1-601-823-2990","website":"http://brookhavensmilecenter.com"}},
+{"lat":31.57959,"lon":-90.46752,"t":{"name":"Kings Daughters Medical Clinic","amenity":"clinic","addr:street":"Brookway Boulevard","addr:housenumber":"950","opening_hours":"Mo-Fr 08:00-17:00; Sa 08:00-12:00; PH closed"}},
+{"lat":31.5796,"lon":-90.46692,"t":{"name":"Kings Daughters Specialty Clinic","amenity":"clinic","healthcare:speciality":"internal;neurology","addr:street":"Brookway Boulevard","addr:housenumber":"940"}},
+{"lat":31.57996,"lon":-90.45922,"t":{"name":"Fast Pace Health","amenity":"clinic","addr:street":"Brookway Boulevard","addr:housenumber":"760","opening_hours":"Mo-Fr 08:00-20:00; Sa 08:00-18:00; Su 01:00-17:00"}}
+]}

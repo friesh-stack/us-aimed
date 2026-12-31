@@ -1,0 +1,12 @@
+{"p":[
+{"lat":43.61695,"lon":-88.50078,"t":{"name":"Fond du Lac Regional Clinic, Brownsville","amenity":"clinic","opening_hours":"Mo-Fr 08:00-17:00"}},
+{"lat":43.6323,"lon":-88.74526,"t":{"name":"Agnesian Waupun Internal Medical","amenity":"clinic"}},
+{"lat":43.63283,"lon":-88.74535,"t":{"name":"Waupun Dialysis Center","amenity":"clinic"}},
+{"lat":43.84327,"lon":-88.84185,"t":{"name":"Health Services","amenity":"clinic"}},
+{"lat":43.85181,"lon":-88.84702,"t":{"name":"Hillside Dental Associates","amenity":"dentist","addr:street":"West Oshkosh Street","addr:housenumber":"644","addr:postcode":"54971","addr:city":"Ripon"}},
+{"lat":43.97626,"lon":-88.56967,"t":{"name":"First Aid Station","amenity":"clinic"}},
+{"lat":43.97818,"lon":-88.94149,"t":{"name":"Ear, Nose and Throat Specialists of Wisconsin","amenity":"doctors","healthcare:speciality":"otolaryngology","addr:street":"Memorial Drive","addr:housenumber":"225","addr:postcode":"54923","addr:city":"Berlin","phone":"+1-866-664-4327","website":"https://audiologyandhearingaids.net/"}},
+{"lat":43.98191,"lon":-88.56095,"t":{"name":"EAA First Aid","amenity":"clinic","opening_hours":"08:00-20:00"}},
+{"lat":43.99495,"lon":-88.55852,"t":{"name":"Dr. Robert F. Mann Neurosurgeon","amenity":"clinic"}},
+{"lat":43.99846,"lon":-88.58123,"t":{"name":"Ascension Medical Group at Koeller Street","amenity":"clinic"}}
+]}

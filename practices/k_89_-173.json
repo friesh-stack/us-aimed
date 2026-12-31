@@ -1,0 +1,8 @@
+{"p":[
+{"lat":44.62937,"lon":-86.11496,"t":{"name":"Crystal Lake Health Center Benzonia Clinic","amenity":"clinic","addr:street":"Frankfort Highway","addr:housenumber":"6227","addr:postcode":"49616","addr:city":"Benzonia","phone":"+1-231-882-9616","website":"https://www.crystallakeclinic.com/"}},
+{"lat":44.6328,"lon":-86.2295,"t":{"name":"Betsie Bay Medical Center","amenity":"doctors"}},
+{"lat":44.63338,"lon":-86.23102,"t":{"name":"Crystal Lake Health Center Frankfort Clinic","amenity":"clinic","addr:street":"Forest Avenue","addr:housenumber":"826","addr:postcode":"49635","addr:city":"Frankfort","phone":"+1-231-352-6384","website":"https://www.crystallakeclinic.com/"}},
+{"lat":44.66671,"lon":-86.02672,"t":{"name":"Honor Family Medicine Clinic","amenity":"doctors"}},
+{"lat":44.81421,"lon":-86.05723,"t":{"name":"Empire Community Health Center","amenity":"clinic","addr:street":"West Ottawa Avenue","addr:housenumber":"9975","addr:postcode":"49630","addr:city":"Empire"}},
+{"lat":44.81459,"lon":-86.05769,"t":{"name":"Empire Family Dental","amenity":"dentist","addr:street":"South Leelanau Highway","addr:housenumber":"11470","addr:postcode":"49630","addr:city":"Empire"}}
+]}

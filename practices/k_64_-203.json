@@ -1,0 +1,5 @@
+{"p":[
+{"lat":32.21472,"lon":-101.47378,"t":{"name":"Highland Animal Hospital","amenity":"veterinary","addr:street":"South US Highway 87","addr:housenumber":"3600","addr:postcode":"79720","addr:city":"Big Spring"}},
+{"lat":32.22587,"lon":-101.47953,"t":{"name":"Multi Specialty Clinic of Big Spring","amenity":"clinic","addr:street":"Wasson Road","addr:housenumber":"2601","addr:postcode":"79720","addr:city":"Big Spring"}},
+{"lat":32.23208,"lon":-101.47056,"t":{"name":"Gregg Street Family Medicine","amenity":"doctors","addr:street":"South Gregg Street","addr:housenumber":"2301"}}
+]}

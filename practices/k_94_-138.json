@@ -1,0 +1,5 @@
+{"p":[
+{"lat":47.25932,"lon":-68.59022,"t":{"name":"AMHC Outpatient Services","amenity":"clinic","addr:street":"East Main Street","addr:housenumber":"104","addr:postcode":"04743","addr:city":"Fort Kent","phone":"+1-207-834-3186","website":"https://www.amhc.org/"}},
+{"lat":47.26565,"lon":-68.59077,"t":{"name":"Northern Maine Medical Center","amenity":"clinic","addr:street":"East Main Street","addr:housenumber":"197","addr:postcode":"04743","addr:city":"Fort Kent"}},
+{"lat":47.2777,"lon":-68.58158,"t":{"name":"Fort Kent Animal Hospital","amenity":"veterinary","addr:street":"Frenchville Road","addr:housenumber":"402","addr:postcode":"04743","addr:city":"Fort Kent","phone":"+1-207-834-5077"}}
+]}

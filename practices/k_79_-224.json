@@ -1,0 +1,7 @@
+{"p":[
+{"lat":39.52519,"lon":-111.58265,"t":{"name":"Intermountain Moroni Clinic","amenity":"clinic"}},
+{"lat":39.62435,"lon":-111.63957,"t":{"name":"CVMC Fountain Green Medical Clinic","amenity":"clinic"}},
+{"lat":39.70937,"lon":-111.83573,"t":{"name":"Nephi Smiles & Orthodontics","amenity":"dentist","healthcare:speciality":"orthodontics","addr:street":"Main Street","addr:housenumber":"54 N","addr:postcode":"84648","addr:city":"Nephi","contact:phone":"+1 435-580-5055","website":"https://www.swansmiles.com/nephi-office"}},
+{"lat":39.97536,"lon":-111.78075,"t":{"name":"Central Valley Medical Center","amenity":"clinic","addr:street":"Main Street","addr:housenumber":"210 E","addr:postcode":"84655","addr:city":"Santaquin"}},
+{"lat":39.97591,"lon":-111.78704,"t":{"name":"Canyon View Medical Center","amenity":"clinic","healthcare:speciality":"emergency","addr:street":"Main Street;West Main Street","addr:housenumber":"94 W;94","addr:postcode":"84655","addr:city":"Santaquin;Santaquin City (Utah Co)"}}
+]}

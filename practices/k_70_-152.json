@@ -1,0 +1,7 @@
+{"p":[
+{"lat":35.11241,"lon":-75.97848,"t":{"name":"Ocracoke Health Center","amenity":"clinic","addr:street":"Back Road","addr:housenumber":"305","addr:postcode":"27960","addr:city":"Ocracoke","phone":"+1 252 928 1511"}},
+{"lat":35.21833,"lon":-75.68945,"t":{"name":"Hatteras Village Medical Center","amenity":"clinic","phone":"+1 252 986 2756","opening_hours":"Mo-Fr 08:00-12:00, 13:00-17:00"}},
+{"lat":35.25984,"lon":-75.58736,"t":{"name":"Mead L Slagle, DDS","amenity":"dentist","addr:street":"North Carolina Highway 12","addr:housenumber":"50716","addr:postcode":"27936","addr:city":"Frisco","phone":"+12529954101"}},
+{"lat":35.26832,"lon":-75.5401,"t":{"name":"Coastal Animal Hospital of Hatteras Island","amenity":"veterinary","addr:street":"North Carolina Highway 12","addr:housenumber":"47959","addr:postcode":"27920","addr:city":"Buxton","phone":"+12529953960","website":"https://www.coastalanimalhospital.com/"}},
+{"lat":35.34851,"lon":-75.50426,"t":{"name":"Outer Banks Family Medicine - Avon","amenity":"clinic","addr:street":"North Carolina Highway 12","addr:housenumber":"40894","addr:postcode":"27915","addr:city":"Avon","phone":"+1 252 995 3073","website":"https://www.theouterbankshospital.com/Locations/Family-Medicine-Avon","opening_hours":"Mo-Fr 08:00-16:45"}}
+]}

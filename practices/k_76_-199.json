@@ -1,0 +1,5 @@
+{"p":[
+{"lat":38.17944,"lon":-99.09796,"t":{"name":"Heart of Kansas Healthcare","amenity":"clinic"}},
+{"lat":38.18934,"lon":-99.10688,"t":{"name":"Smith Dental Clinic","amenity":"dentist"}},
+{"lat":38.19537,"lon":-99.11469,"t":{"name":"Larned Veterinary Clinic, PA","amenity":"veterinary","addr:street":"120th Ave","addr:housenumber":"1443","addr:postcode":"67550","addr:city":"Larned"}}
+]}

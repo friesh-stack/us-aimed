@@ -1,0 +1,10 @@
+{"p":[
+{"lat":40.40292,"lon":-91.39135,"t":{"name":"Blessing Health - Keokuk Clinic","amenity":"clinic"}},
+{"lat":40.40484,"lon":-91.39343,"t":{"name":"Community Health Centers of Southeastern Iowa - Keokuk Dental Clinic","amenity":"dentist"}},
+{"lat":40.40668,"lon":-91.38743,"t":{"name":"Keokuk Clinic","amenity":"clinic","addr:street":"Morgan Street","addr:housenumber":"1603","addr:postcode":"52632","addr:city":"Keokuk","phone":"+1-319-524-6274","website":"http://greatrivermedical.org/keokuk-clinic/"}},
+{"lat":40.40685,"lon":-91.39547,"t":{"name":"Krichel Animal Hospital","amenity":"veterinary"}},
+{"lat":40.40753,"lon":-91.38763,"t":{"name":"River Cities Ophthalmology","amenity":"doctors","healthcare:speciality":"ophthalmology","contact:phone":"+1 319 524 4422","contact:website":"http://www.rivercitiesophthalmology.com/"}},
+{"lat":40.40868,"lon":-91.39614,"t":{"name":"American Eyecare Center","amenity":"doctors","healthcare:speciality":"optometry","addr:street":"Main Street","addr:housenumber":"2025","addr:postcode":"52632","addr:city":"Keokuk","contact:phone":"+1 319 524 2020","contact:website":"http://www.americaneyecare.com/","opening_hours":"Mo-Fr 09:00-18:00; Sa 09:00-13:00"}},
+{"lat":40.42041,"lon":-91.40824,"t":{"name":"Two Rivers Veterinary Center","amenity":"veterinary"}},
+{"lat":40.42222,"lon":-91.40965,"t":{"name":"Kircher Family Dentistry","amenity":"dentist"}}
+]}

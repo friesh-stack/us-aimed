@@ -1,0 +1,12 @@
+{"p":[
+{"lat":36.50701,"lon":-81.12199,"t":{"name":"Glade Creek Animal Hospital","amenity":"veterinary"}},
+{"lat":36.50869,"lon":-81.11631,"t":{"name":"William B. Arnold, DMD","amenity":"dentist","addr:street":"Doctors Street","addr:housenumber":"146","addr:postcode":"28675","addr:city":"Sparta","phone":"+1-336-372-8299"}},
+{"lat":36.50932,"lon":-81.1281,"t":{"name":"Ashley Flowers Family Dentistry","amenity":"dentist"}},
+{"lat":36.52824,"lon":-81.16204,"t":{"name":"Twin Oaks Veterinary Hospital","amenity":"veterinary","addr:street":"US 21","addr:housenumber":"2970","addr:postcode":"28675","addr:city":"Sparta"}},
+{"lat":36.6213,"lon":-81.15384,"t":{"name":"Grayson County Health Clinic","amenity":"clinic","addr:street":"West Main Street","addr:housenumber":"186","addr:postcode":"24348","addr:city":"Independence","phone":"+1-276-773-2961","website":"https://www.graysoncountyva.gov/grayson-county-health-department/","opening_hours":"Mo-Fr 08:00-16:30"}},
+{"lat":36.94665,"lon":-81.08407,"t":{"name":"Wythe County Health Clinic","amenity":"clinic"}},
+{"lat":36.9494,"lon":-81.08436,"t":{"name":"Wythe Physicians For Women","amenity":"doctors","healthcare:speciality":"gynaecology","addr:street":"West Main Street","addr:housenumber":"184","addr:postcode":"24382","addr:city":"Wytheville"}},
+{"lat":36.94968,"lon":-81.08184,"t":{"name":"Wilson Dental","amenity":"dentist","addr:street":"East Spring Street","addr:housenumber":"195","addr:postcode":"24382","addr:city":"Wytheville","phone":"+1-276-228-8571","website":"https://www.wilsondentalpc.com/","opening_hours":"Mo-Th 08:00-17:00; Fr 08:00-12:00"}},
+{"lat":36.95153,"lon":-81.05546,"t":{"name":"Vistar Eye Center","amenity":"clinic","addr:street":"Lithia Road","addr:housenumber":"470","addr:postcode":"24382","phone":"+15408555100","website":"https://www.vistareye.com/locations/wytheville/","opening_hours":"Mo-Fr 08:00-17:00"}},
+{"lat":36.95404,"lon":-81.07386,"t":{"name":"Heartland Rehabilitation Services","amenity":"doctors"}}
+]}

@@ -1,0 +1,6 @@
+{"p":[
+{"lat":44.22817,"lon":-86.01245,"t":{"name":"Wellston Medical Center","amenity":"clinic","addr:street":"Caberfae Highway","addr:housenumber":"14477"}},
+{"lat":44.26888,"lon":-86.29983,"t":{"name":"Parkdale Veterinarian","amenity":"veterinary"}},
+{"lat":44.28416,"lon":-86.24045,"t":{"name":"Little River Band Health Center","amenity":"clinic","addr:street":"Government Center Drive","addr:housenumber":"2608","addr:postcode":"49660","addr:city":"Manistee"}},
+{"lat":44.42678,"lon":-86.13513,"t":{"name":"Crystal Lake Health Center Bear Lake Clinic","amenity":"doctors","addr:street":"Lake Street","addr:housenumber":"8225","addr:postcode":"49614","addr:city":"Bear Lake","phone":"+1-231-864-3314","website":"https://www.crystallakeclinic.com/"}}
+]}

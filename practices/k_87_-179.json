@@ -1,0 +1,8 @@
+{"p":[
+{"lat":43.53941,"lon":-89.46055,"t":{"name":"Planned Parenthood","amenity":"clinic","addr:street":"West Cook Street","addr:housenumber":"132","addr:postcode":"53901","addr:city":"Portage"}},
+{"lat":43.5607,"lon":-89.47011,"t":{"name":"Midwest Dental","amenity":"dentist"}},
+{"lat":43.56739,"lon":-89.4628,"t":{"name":"Dean Clinic - Portage","amenity":"clinic","addr:street":"Hunters Trail","addr:housenumber":"2825","addr:postcode":"53901","addr:city":"Portage"}},
+{"lat":43.56765,"lon":-89.46629,"t":{"name":"Aspirus Portage Clinic","amenity":"clinic"}},
+{"lat":43.72723,"lon":-89.00525,"t":{"name":"Markesan Veterinary Clinic","amenity":"veterinary","addr:street":"County Road H","addr:housenumber":"W2455","addr:postcode":"53946","phone":"+1-920-398-2319"}},
+{"lat":43.78232,"lon":-89.32631,"t":{"name":"River Country Animal Wellness","amenity":"veterinary","addr:street":"Main St","addr:housenumber":"431","addr:postcode":"53949","phone":"+1-608-297-7995"}}
+]}

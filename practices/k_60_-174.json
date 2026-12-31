@@ -1,0 +1,11 @@
+{"p":[
+{"lat":30.4076,"lon":-86.84745,"t":{"name":"Medical Services of Northwest Florida","amenity":"clinic"}},
+{"lat":30.40985,"lon":-86.65609,"t":{"name":"Animal Hospital of the Emerald Coast","amenity":"veterinary","addr:street":"East Miracle Strip Parkway","addr:housenumber":"350","addr:postcode":"32569","addr:city":"Mary Esther"}},
+{"lat":30.41677,"lon":-86.70474,"t":{"name":"Hurlburt Field Mental Health & Physical Therapy","amenity":"clinic"}},
+{"lat":30.4194,"lon":-86.68102,"t":{"name":"1st Special Operations Medical Group - Hurlburt Field","amenity":"clinic","addr:street":"Lielmanis Avenue","addr:housenumber":"113","addr:postcode":"32544-5600","addr:city":"Hurlburt Field","phone":"+1 850 881 1020","website":"https://hurlburt.tricare.mil"}},
+{"lat":30.44175,"lon":-86.59448,"t":{"name":"Sandy Smiles","amenity":"dentist","healthcare:speciality":"orthodontics"}},
+{"lat":30.45434,"lon":-86.63612,"t":{"name":"Okaloosa Heart & Vascular","amenity":"doctors"}},
+{"lat":30.45441,"lon":-86.6382,"t":{"name":"Ascension Sacred Heart Regional Perinatal Center","amenity":"doctors","addr:street":"Beal Parkway Northwest","addr:housenumber":"1025","addr:postcode":"32547","phone":"+1 850-278-3490","website":"https://healthcare.ascension.org/locations/florida/flpen/fort-walton-beach-ascension-sacred-heart-regional-perinatal-center-at-fort-walton-beach","opening_hours":"Mo-Th 07:30-16:30; Fr 08:00-12:00"}},
+{"lat":30.45639,"lon":-86.6332,"t":{"name":"White-Wilson Medical Clinic","amenity":"clinic"}},
+{"lat":30.46216,"lon":-86.55869,"t":{"name":"Eglin VA Clinic","amenity":"clinic"}}
+]}

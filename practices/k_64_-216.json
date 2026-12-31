@@ -1,0 +1,7 @@
+{"p":[
+{"lat":32.2443,"lon":-107.72849,"t":{"name":"High Desert Vet","amenity":"veterinary","addr:street":"J Street Southeast","addr:housenumber":"2900","addr:postcode":"88030","addr:city":"Deming"}},
+{"lat":32.25337,"lon":-107.76827,"t":{"name":"Southwestern Eye Center","amenity":"doctors","healthcare:speciality":"ophthalmology","addr:street":"South 8th Street","addr:housenumber":"1515","addr:postcode":"88030","addr:city":"Deming"}},
+{"lat":32.25446,"lon":-107.75113,"t":{"name":"Urgent Care Family Health Clinic","amenity":"doctors"}},
+{"lat":32.25748,"lon":-107.76912,"t":{"name":"Southwest Pediatric and Family Care","amenity":"doctors","healthcare:speciality":"general;paediatrics","addr:street":"South 8th Street","addr:housenumber":"1020","addr:postcode":"88030","addr:city":"Deming","contact:phone":"+1 575-936-4350","contact:website":"https://www.swpedscare.com","opening_hours":"Mo-Fr 09:00-18:00"}},
+{"lat":32.26848,"lon":-107.76839,"t":{"name":"Divine Smile Dentistry","amenity":"dentist","addr:street":"North 8th Street","addr:housenumber":"119","addr:postcode":"88030","addr:city":"Deming"}}
+]}

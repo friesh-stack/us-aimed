@@ -1,0 +1,6 @@
+{"p":[
+{"lat":27.53137,"lon":-99.5124,"t":{"name":"Gateway Community Health Center West","amenity":"clinic","addr:street":"Lafayette Street","addr:housenumber":"1702","addr:city":"Laredo"}},
+{"lat":27.54347,"lon":-99.50066,"t":{"name":"Smile Magic of Laredo","amenity":"dentist","addr:street":"San Dario Avenue","addr:housenumber":"4817","addr:postcode":"78041","addr:city":"Laredo"}},
+{"lat":27.55132,"lon":-99.50493,"t":{"name":"Valley Day & Night Clinic","amenity":"clinic","addr:street":"San Bernardo Avenue","addr:housenumber":"5502","addr:postcode":"78041","addr:city":"Laredo"}},
+{"lat":27.56846,"lon":-99.50173,"t":{"name":"Rodeo Dental & Orthodontics","amenity":"dentist","healthcare:speciality":"dentist;orthodontics;pediatric_dentist;endodontist;cosmetic_dentist;Dental_Implants;Endodontics;teeth_whitening;Dentista;oral_surgeon","addr:street":"San Dario Avenue","addr:housenumber":"7305","addr:postcode":"78045","addr:city":"Laredo","phone":"+1-956-370-3733","website":"https://www.rodeodentaltexas.com/locations/laredo-del-mar/","opening_hours":"Tu-Fr 10:00-19:00; Sa 09:00-16:00"}}
+]}

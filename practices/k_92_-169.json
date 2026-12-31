@@ -1,0 +1,9 @@
+{"p":[
+{"lat":46.15464,"lon":-84.36395,"t":{"name":"Pickford Medical Center","amenity":"clinic","addr:street":"North M-129","addr:housenumber":"7742","addr:postcode":"49774","addr:city":"Pickford","phone":"+1-906-647-2217","website":"https://www.mackinacstraitshealth.org/our-services/clinics/mackinac-island-medical-center-2.html","opening_hours":"Mo-Fr 09:00-17:00"}},
+{"lat":46.26627,"lon":-84.4667,"t":{"name":"War Memorial Hospital Community Care - Kinross","amenity":"clinic","addr:street":"South Water Tower Drive","addr:housenumber":"16523","addr:postcode":"49788","addr:city":"Kincheloe","phone":"+1-906-495-1344","website":"https://www.warmemorialhospital.org/member-12/wmh-community-care---kinross-344.html"}},
+{"lat":46.46235,"lon":-84.33172,"t":{"name":"Chippewa Animal Clinic","amenity":"veterinary","addr:street":"East 3 Mile Road","addr:housenumber":"1554","addr:postcode":"49783","addr:city":"Sault Ste Marie","phone":"+1-906-635-5814"}},
+{"lat":46.49139,"lon":-84.36333,"t":{"name":"Edna M. Youngs Student Health Center","amenity":"clinic","addr:street":"West Easterday Avenue","addr:housenumber":"621","addr:postcode":"49783","addr:city":"Sault Sainte Marie","phone":"+1-906-635-2110","website":"https://www.lssu.edu/health/","opening_hours":"Mo-Fr 08:00-16:30"}},
+{"lat":46.49374,"lon":-84.32515,"t":{"name":"Saint Mary's Medical Center","amenity":"clinic"}},
+{"lat":46.49696,"lon":-84.34852,"t":{"name":"Lakeview Internal Medicine","amenity":"clinic"}},
+{"lat":46.49757,"lon":-84.34824,"t":{"name":"Chippewa Medical Associates","amenity":"clinic","addr:street":"Ashmun Street","addr:housenumber":"510","addr:postcode":"49783","addr:city":"Sault Sainte Marie","phone":"+1-877-823-6196"}}
+]}

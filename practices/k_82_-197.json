@@ -1,0 +1,9 @@
+{"p":[
+{"lat":41.10613,"lon":-98.00339,"t":{"name":"Central City Family Dental","amenity":"dentist","addr:street":"18th Avenue","addr:housenumber":"2602","addr:postcode":"68826","addr:city":"Central City","phone":"+1 308 946 3059","website":"http://www.ccfamilydental.com/"}},
+{"lat":41.10715,"lon":-98.00357,"t":{"name":"Lone Tree Medical Clinic","amenity":"doctors","addr:street":"18th Avenue","addr:housenumber":"2510","addr:postcode":"68826","addr:city":"Central City","phone":"+1 308 946 3845","website":"http://www.lmchealth.com/getpage.php?name=lonetree&sub=Lone+Tree+Medical+Clinic","opening_hours":"Mo-Fr 08:00-17:00; Sa 08:00-12:00"}},
+{"lat":41.11529,"lon":-98.00145,"t":{"name":"Central City Dental Clinic","amenity":"dentist"}},
+{"lat":41.1155,"lon":-98.0026,"t":{"name":"EyeCare Associates","amenity":"doctors","website":"https://visionsource-eyecareyork.com/"}},
+{"lat":41.21262,"lon":-98.45647,"t":{"name":"Saint Paul Dental Office","amenity":"dentist","addr:city":"Saint Paul"}},
+{"lat":41.21321,"lon":-98.45835,"t":{"name":"Family Eyecare Center","amenity":"doctors","addr:street":"Howard Avenue","addr:housenumber":"624","addr:postcode":"68873","addr:city":"Saint Paul","phone":"+1 308 754 5609","website":"https://fecvision.com/","opening_hours":"Mo,Th 08:30-17:00; Tu,We 08:30-18:00"}},
+{"lat":41.21718,"lon":-98.46324,"t":{"name":"Howard County Medical Clinic","amenity":"doctors","phone":"+1 308 754 5447","opening_hours":"Mo-Th 07:00-18:00; Fr 08:00-17:00; Sa 08:00-12:00"}}
+]}

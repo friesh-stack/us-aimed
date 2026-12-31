@@ -1,0 +1,21 @@
+{"p":[
+{"lat":45.59395,"lon":-89.42953,"t":{"name":"Buck Lake Veterinary Service","amenity":"veterinary","addr:street":"Newman Drive"}},
+{"lat":45.62819,"lon":-89.41307,"t":{"name":"Rhinelander Medical Center","amenity":"doctors"}},
+{"lat":45.62861,"lon":-89.41479,"t":{"name":"Eye Clinic of Wisconsin","amenity":"clinic","addr:street":"East Ocala Street","addr:housenumber":"2","addr:postcode":"54501","addr:city":"Rhinelander"}},
+{"lat":45.63324,"lon":-89.40039,"t":{"name":"Rhinelander Dental","amenity":"dentist","addr:street":"Lincoln Street","addr:housenumber":"803","addr:postcode":"54501","addr:city":"Rhinelander","phone":"+1-715-365-5900"}},
+{"lat":45.63494,"lon":-89.39324,"t":{"name":"Northern Paws Animal Hospita","amenity":"veterinary","addr:street":"Lincoln Street","addr:housenumber":"1175","addr:postcode":"54501","phone":"+1-715-369-4900","website":"https://www.northernpawsanimalhospital.com/"}},
+{"lat":45.6366,"lon":-89.37282,"t":{"name":"Marshfield Clinic Rhinelander Center","amenity":"clinic","addr:street":"North Shore Drive","addr:housenumber":"2260","addr:postcode":"54501","addr:city":"Rhinelander"}},
+{"lat":45.63676,"lon":-89.37449,"t":{"name":"Marshfield Clinic Rhinelander Dental Center","amenity":"dentist","addr:street":"North Shore Drive","addr:housenumber":"2568","addr:postcode":"54501","addr:city":"Rhinelander"}},
+{"lat":45.63765,"lon":-89.37336,"t":{"name":"Aspirus Cardiology - Rhinelander","amenity":"clinic","addr:street":"North Shore Drive","addr:housenumber":"2275","addr:postcode":"54501","addr:city":"Rhinelander"}},
+{"lat":45.63766,"lon":-89.37325,"t":{"name":"Aspirus Pulmonary & Critical Care - Rhinelander - Sleep","amenity":"clinic","addr:street":"North Shore Drive","addr:housenumber":"2275","addr:postcode":"54501","addr:city":"Rhinelander"}},
+{"lat":45.63767,"lon":-89.3731,"t":{"name":"Business Health at Aspirus Rhinelander Clinic","amenity":"clinic","addr:street":"North Shore Drive","addr:housenumber":"2275","addr:postcode":"54501","addr:city":"Rhinelander"}},
+{"lat":45.64451,"lon":-89.40226,"t":{"name":"Timber Drive Dental","amenity":"dentist","addr:street":"East Timber Drive","addr:housenumber":"521"}},
+{"lat":45.64623,"lon":-89.39852,"t":{"name":"Acacia Lane Dental","amenity":"dentist","addr:street":"Acacia Lane","addr:housenumber":"664","addr:postcode":"54501","addr:city":"Rhinelander","phone":"+1-715-365-8664","website":"https://acacialanedental.com/","opening_hours":"Mo-We 08:00-17:00; Th 08:00-16:00; Fr 08:00-12:00 open \"Business office only\""}},
+{"lat":45.65492,"lon":-89.39012,"t":{"name":"Animal Health Care Center","amenity":"veterinary","addr:street":"North Stevens Street","addr:housenumber":"1848","addr:postcode":"54501","addr:city":"Rhinelander","website":"https://animalhealthcarenorth.com/"}},
+{"lat":45.65528,"lon":-89.39022,"t":{"name":"Animal Health Care Center","amenity":"veterinary","addr:street":"North Stevens Street","addr:housenumber":"1848","addr:postcode":"54501","phone":"+1-715-365-8387","website":"https://animalhealthcarenorth.com/"}},
+{"lat":45.65821,"lon":-89.37902,"t":{"name":"Aspirus Rhinelander Clinic","amenity":"clinic","addr:street":"North Chippewa Drive","addr:housenumber":"1630","addr:postcode":"54501","addr:city":"Rhinelander"}},
+{"lat":45.76521,"lon":-89.4458,"t":{"name":"Peyton's Place","amenity":"doctors"}},
+{"lat":45.90681,"lon":-89.22387,"t":{"name":"Dr John’s Dog and Car Repair","amenity":"veterinary","addr:street":"US Highway 45","addr:housenumber":"1100","addr:postcode":"54521","phone":"+1-715-337-2700"}},
+{"lat":45.90748,"lon":-89.28606,"t":{"name":"Northwoods Animal Hospital","amenity":"veterinary","addr:street":"State Highway 70","addr:housenumber":"5239","addr:postcode":"54521","phone":"+1-715-479-6992","website":"https://northwoodsanimal.com"}},
+{"lat":45.9121,"lon":-89.24243,"t":{"name":"Marshfield Clinic Eagle River Center","amenity":"clinic","addr:street":"Commerce Loop","addr:housenumber":"500","addr:postcode":"54521","addr:city":"Eagle River"}}
+]}

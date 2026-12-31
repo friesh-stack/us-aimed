@@ -1,0 +1,6 @@
+{"p":[
+{"lat":45.31741,"lon":-118.07506,"t":{"name":"Grande Ronde Animal Hospital","amenity":"veterinary"}},
+{"lat":45.32229,"lon":-118.09415,"t":{"name":"Student Health","amenity":"clinic"}},
+{"lat":45.3296,"lon":-118.09888,"t":{"name":"Steve McLean D.M.D.","amenity":"dentist","addr:street":"Adams Avenue","addr:housenumber":"802","opening_hours":"\"By Appointment\""}},
+{"lat":45.33015,"lon":-118.10372,"t":{"name":"Valley Veterinary Care","amenity":"veterinary"}}
+]}

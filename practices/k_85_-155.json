@@ -1,0 +1,19 @@
+{"p":[
+{"lat":42.66262,"lon":-77.05517,"t":{"name":"Care Net - Penn Yan","amenity":"clinic","healthcare:speciality":"abortion","addr:street":"Main Street","addr:housenumber":"162","addr:postcode":"14527","addr:city":"Penn Yan","website":"https://carenetpy.com/"}},
+{"lat":42.86297,"lon":-77.01017,"t":{"name":"UR Medicine Urgent Care","amenity":"clinic","healthcare:speciality":"urgent","addr:street":"Pre-Emption Road","addr:housenumber":"789","addr:postcode":"14456","addr:city":"Geneva","phone":"+1 315-781-2000","website":"https://www.urmc.rochester.edu/locations/urgent-care-geneva"}},
+{"lat":42.8736,"lon":-77.28912,"t":{"name":"Canandaigua Medical Group","amenity":"clinic","addr:street":"Parrish Street","addr:housenumber":"335","addr:postcode":"14424","addr:city":"Canandaigua","phone":"+1 585 393 2888","website":"http://canandaiguamedical.com/"}},
+{"lat":42.87721,"lon":-77.27163,"t":{"name":"UR Medicine Urgent Care","amenity":"clinic","healthcare:speciality":"urgent","addr:street":"South Main Street","addr:housenumber":"699","addr:postcode":"14424","addr:city":"Canandaigua","phone":"+1 585-978-8240","website":"https://www.urmc.rochester.edu/locations/urgent-care-canandaigua"}},
+{"lat":42.87867,"lon":-77.25646,"t":{"name":"Aspen Dental","amenity":"dentist","addr:street":"Eastern Boulevard","addr:housenumber":"308"}},
+{"lat":42.87873,"lon":-77.25762,"t":{"name":"WellNow Urgent Care","amenity":"clinic"}},
+{"lat":42.89096,"lon":-77.28531,"t":{"name":"Care Net Pregnancy Center","amenity":"clinic","healthcare:speciality":"abortion","addr:street":"North Main Street","addr:housenumber":"120","addr:postcode":"14424","addr:city":"Canandaigua","website":"https://www.carenetcan.org"}},
+{"lat":42.92832,"lon":-77.08883,"t":{"name":"Health Lodge","amenity":"clinic"}},
+{"lat":42.95304,"lon":-77.22981,"t":{"name":"Thompson Health Family Practice Shortsville","amenity":"doctors","addr:street":"Canandaigua Street","addr:housenumber":"15","addr:postcode":"14548","addr:city":"Shortsville"}},
+{"lat":42.95379,"lon":-77.34207,"t":{"name":"UR Thompson","amenity":"doctors"}},
+{"lat":42.95594,"lon":-77.22116,"t":{"name":"Duba, Joseph R MD - Shortsville Family Health Center","amenity":"doctors","addr:street":"West Main Street","addr:housenumber":"8-10","addr:postcode":"14548","addr:city":"Shortsville"}},
+{"lat":42.96568,"lon":-77.34781,"t":{"name":"Farmington Veterinary Hospital","amenity":"veterinary"}},
+{"lat":42.96804,"lon":-77.13819,"t":{"name":"UR Medicine Cardiac Care","amenity":"clinic","healthcare:speciality":"cardiology","addr:street":"Clifton Springs Professional Park","addr:housenumber":"410"}},
+{"lat":42.96805,"lon":-77.13793,"t":{"name":"Interlakes Orthopedic Surgery","amenity":"doctors","healthcare:speciality":"orthopaedics","addr:street":"Clifton Springs Professional Park","addr:housenumber":"430"}},
+{"lat":42.98056,"lon":-77.35879,"t":{"name":"UR Medicine Urgent Care","amenity":"clinic","healthcare:speciality":"urgent","addr:street":"East Corporate Drive","addr:housenumber":"1160","addr:postcode":"14425","addr:city":"Farmington","phone":"+1 585-924-1510","website":"https://www.urmc.rochester.edu/locations/urgent-care-farmington"}},
+{"lat":42.99299,"lon":-77.42885,"t":{"name":"Victor Smiles","amenity":"dentist","healthcare:speciality":"orthodontics;paediatric_dentistry","addr:street":"Victor-Pittsford Road","addr:housenumber":"7249","addr:postcode":"14564","addr:city":"Victor"}},
+{"lat":42.99989,"lon":-77.47027,"t":{"name":"Cognivue","amenity":"doctors","phone":"+1 585-203-1969","website":"https://www.cognivue.com/contact/"}}
+]}

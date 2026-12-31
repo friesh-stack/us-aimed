@@ -1,0 +1,6 @@
+{"p":[
+{"lat":30.28526,"lon":-89.75669,"t":{"name":"Instant Care Family Medical Center","amenity":"doctors"}},
+{"lat":30.28631,"lon":-89.77566,"t":{"name":"DOT Physicals On The Geaux","amenity":"doctors","addr:street":"7th Street","addr:housenumber":"1290","addr:postcode":"70458-2042","addr:city":"Slidell","phone":"+1-985-265-7020","website":"https://www.dotphysicalslidell.com/","opening_hours":"Mo-Fr 07:00-17:00; Sa \"by appointment\""}},
+{"lat":30.28724,"lon":-89.76956,"t":{"name":"Slidell Memorial Hospital Regional Cancer Center","amenity":"clinic","healthcare:speciality":"oncology","addr:street":"Robert Boulevard","addr:housenumber":"1120","addr:postcode":"70458","addr:city":"Slidell","contact:phone":"+1 985 280 6600","contact:website":"http://slidellmemorial.org/cancer-services"}},
+{"lat":30.29053,"lon":-89.72534,"t":{"name":"Ochsner Health Center - Slidell","amenity":"clinic","addr:street":"Gause Boulevard East","addr:housenumber":"2750","addr:postcode":"70461","addr:city":"Slidell","phone":"+1 985 639 3777","website":"https://www.ochsner.org/locations/ochsner-health-center-slidell","opening_hours":"Mo-Fr 07:30-17:00; Sa 08:00-12:00"}}
+]}

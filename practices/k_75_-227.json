@@ -1,0 +1,13 @@
+{"p":[
+{"lat":37.65463,"lon":-113.08421,"t":{"name":"Childrens Dental","amenity":"dentist","addr:street":"Providence Center Drive","addr:housenumber":"1321 S","addr:postcode":"84720","addr:city":"Cedar City","contact:phone":"+1-435-865-9111","website":"https://www.childrensdentalutah.com/contact-cedar-city"}},
+{"lat":37.65672,"lon":-113.08567,"t":{"name":"Cedar Smiles Orthodontics","amenity":"dentist","healthcare:speciality":"orthodontics","addr:street":"Royal Hunte Drive","addr:housenumber":"1751 W","addr:postcode":"84720","addr:city":"Cedar City"}},
+{"lat":37.6606,"lon":-113.08147,"t":{"name":"Cedar City InstaCare","amenity":"clinic","healthcare:speciality":"emergency","addr:street":"Sage Drive","addr:housenumber":"962 S","addr:postcode":"84720","addr:city":"Cedar City"}},
+{"lat":37.66913,"lon":-113.06213,"t":{"name":"Better Balance Psychiatry","amenity":"doctors","healthcare:speciality":"psychiatry","addr:street":"Main Street","addr:housenumber":"444","addr:postcode":"84720"}},
+{"lat":37.68408,"lon":-113.0581,"t":{"name":"FourPoints Health","amenity":"doctors","addr:street":"Paiute Drive","addr:housenumber":"376","addr:postcode":"84721","addr:city":"Cedar City"}},
+{"lat":37.68467,"lon":-113.06246,"t":{"name":"Southwest Oral Facial & Implant Surgery","amenity":"dentist","addr:street":"North Main Street","addr:housenumber":"415","addr:postcode":"84721","addr:city":"Cedar City","phone":"+1 435-867-1474","website":"https://sworalsurgeons.com","opening_hours":"Mo-Th 08:30-17:00; Fr 08:30-13:00; Sa-Su off"}},
+{"lat":37.69931,"lon":-113.06879,"t":{"name":"Cedar View Professional Plaza","amenity":"doctors","addr:street":"North Field Road","addr:housenumber":"1251","addr:postcode":"84721","addr:city":"Cedar City","opening_hours":"Mo-Fr 08:00-17:00"}},
+{"lat":37.69995,"lon":-113.06883,"t":{"name":"University of Utah Health Care","amenity":"doctors","addr:street":"North Field Road","addr:housenumber":"1277","addr:postcode":"84721","addr:city":"Cedar City","phone":"+1-435-867-8175"}},
+{"lat":37.70158,"lon":-113.06875,"t":{"name":"Cedar Orthopedics","amenity":"doctors","addr:street":"North Field Road","addr:housenumber":"1335","addr:postcode":"84721","addr:city":"Cedar City"}},
+{"lat":37.7018,"lon":-113.06443,"t":{"name":"Valley View Family Medicine","amenity":"doctors","addr:street":"Main Street","addr:housenumber":"1333 N","addr:postcode":"84721","addr:city":"Cedar City","phone":"+1-435-868-5500","website":"https://intermountainhealthcare.org/locations/valley-view-family-medicine/","opening_hours":"Mo-Fr 08:00-16:00"}},
+{"lat":37.71395,"lon":-113.0597,"t":{"name":"Cedar Valley Medical Clinic","amenity":"clinic"}}
+]}

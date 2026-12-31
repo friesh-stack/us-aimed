@@ -1,0 +1,12 @@
+{"p":[
+{"lat":27.50663,"lon":-97.84179,"t":{"name":"Hubert Veterinary Hospital","amenity":"veterinary","addr:street":"East Caesar Avenue","addr:housenumber":"2103","addr:postcode":"78363","addr:city":"Kingsville"}},
+{"lat":27.79038,"lon":-97.66464,"t":{"name":"Dr Phil Jackson, AME","amenity":"doctors","addr:street":"N 4th St","addr:housenumber":"110"}},
+{"lat":27.85518,"lon":-97.63654,"t":{"name":"You're Welcome Dental","amenity":"dentist","healthcare:speciality":"dentist","addr:street":"Northwest Boulevard","addr:housenumber":"13725","addr:postcode":"78410","addr:city":"Corpus Christi"}},
+{"lat":27.85536,"lon":-97.63087,"t":{"name":"Future Focus Family Medicine","amenity":"doctors"}},
+{"lat":27.85547,"lon":-97.63785,"t":{"name":"Radiology Associates - Northwest","amenity":"clinic"}},
+{"lat":27.85616,"lon":-97.6412,"t":{"name":"Eyemart","amenity":"doctors"}},
+{"lat":27.85622,"lon":-97.64204,"t":{"name":"Almouie Pediatrics","amenity":"doctors"}},
+{"lat":27.85761,"lon":-97.64337,"t":{"name":"CHRISTUS Spohn Cancer Center - Calallen","amenity":"clinic"}},
+{"lat":27.85794,"lon":-97.64867,"t":{"name":"Riverside Veterinary Clinic","amenity":"veterinary","addr:street":"Northwest Boulevard","addr:housenumber":"14446","addr:postcode":"78410","addr:city":"Corpus Christi","phone":"+1 361-387-2427","website":"https://www.riversideveterinarytx.com/site/home","opening_hours":"Mo-Fr 08:00-17:30"}},
+{"lat":27.86001,"lon":-97.63035,"t":{"name":"Fresenius Kidney Care Center","amenity":"clinic","healthcare:speciality":"dialysis","addr:street":"Interstate 69E Frontage Road","addr:housenumber":"4147","addr:postcode":"78410","addr:city":"Corpus Christi"}}
+]}

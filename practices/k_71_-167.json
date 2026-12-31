@@ -1,0 +1,8 @@
+{"p":[
+{"lat":35.72606,"lon":-83.49015,"t":{"name":"Urgent Care of the Smokies","amenity":"clinic","healthcare:speciality":"general","addr:street":"East Parkway","addr:housenumber":"1015","addr:postcode":"37738","addr:city":"Gatlinburg","phone":"+1-865-412-1225","website":"https://www.urgentcareofthesmokies.com/","opening_hours":"Mo-Fr 08:00-17:00"}},
+{"lat":35.75647,"lon":-83.44535,"t":{"name":"Echota Family and Urgent Care","amenity":"clinic"}},
+{"lat":35.88096,"lon":-83.31518,"t":{"name":"English Mountain Recovery Center","amenity":"clinic","addr:street":"Alpine Drive","addr:housenumber":"1096","addr:postcode":"37876","addr:city":"Seviervill"}},
+{"lat":35.91704,"lon":-83.0235,"t":{"name":"Mountain Health Clinic","amenity":"clinic"}},
+{"lat":35.9305,"lon":-83.33613,"t":{"name":"Rural Medical Service","amenity":"clinic","addr:street":"Chestnut Hill School Road","addr:housenumber":"3222","addr:city":"Dandridge","website":"https://ruralmedicalservices.org/chestnut-hill-center/"}},
+{"lat":35.96764,"lon":-83.19045,"t":{"name":"Kickliter Dental","amenity":"dentist","addr:street":"East Broadway Street","addr:housenumber":"136","addr:postcode":"37821","addr:city":"Newport","opening_hours":"Mo-Th 08:00-17:00"}}
+]}

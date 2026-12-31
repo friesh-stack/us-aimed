@@ -1,0 +1,11 @@
+{"p":[
+{"lat":32.5478,"lon":-98.36968,"t":{"name":"Palo Pinto Rural Health Clinic","amenity":"clinic","addr:street":"South Main Street","addr:housenumber":"118","addr:postcode":"76453","addr:city":"Gordon","phone":"+1-254-693-5211","website":"https://ppgh.com/gordon-family-health/"}},
+{"lat":32.80314,"lon":-98.14523,"t":{"name":"Lori S. Hopper","amenity":"doctors","addr:street":"Highway 180 West","addr:housenumber":"2515","addr:postcode":"76067","addr:city":"Mineral Wells"}},
+{"lat":32.80805,"lon":-98.10884,"t":{"name":"Four Season Dental","amenity":"dentist","addr:street":"Southeast 1st Street","addr:housenumber":"510","addr:postcode":"76067","addr:city":"Mineral Wells","contact:phone":"+1-940-328-1131","contact:website":"https://www.fourseasonssmiles.com/"}},
+{"lat":32.80852,"lon":-98.11265,"t":{"name":"Wic Clinic","amenity":"clinic"}},
+{"lat":32.81017,"lon":-98.06378,"t":{"name":"Baum Dental Clinic","amenity":"dentist","addr:street":"East US 180","addr:housenumber":"4508","addr:postcode":"76067","addr:city":"Mineral Wells"}},
+{"lat":32.81118,"lon":-98.05699,"t":{"name":"Pet Western Animal Hospital","amenity":"veterinary","addr:street":"East US 180","addr:housenumber":"6701","addr:postcode":"76067","addr:city":"Mineral Wells"}},
+{"lat":32.81204,"lon":-98.07087,"t":{"name":"Texas State Health Services","amenity":"clinic","addr:street":"East US 180","addr:housenumber":"4113","addr:postcode":"76067","addr:city":"Mineral Wells"}},
+{"lat":32.81549,"lon":-98.08351,"t":{"name":"Crown Dental","amenity":"dentist","addr:street":"North FM 1821","addr:housenumber":"931","addr:postcode":"76067","addr:city":"Mineral Wells"}},
+{"lat":32.85862,"lon":-98.48438,"t":{"name":"First Aid Lodge","amenity":"clinic"}}
+]}

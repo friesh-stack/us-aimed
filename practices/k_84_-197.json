@@ -1,0 +1,7 @@
+{"p":[
+{"lat":42.12817,"lon":-98.03161,"t":{"name":"Neligh Eye Clinic","amenity":"doctors"}},
+{"lat":42.13512,"lon":-98.0308,"t":{"name":"Antelope Memorial Hospital Family Practice","amenity":"clinic"}},
+{"lat":42.13612,"lon":-98.03701,"t":{"name":"Neligh Clinic","amenity":"doctors"}},
+{"lat":42.2581,"lon":-98.34496,"t":{"name":"Avera Medical Group Ewing","amenity":"doctors","addr:street":"Nebraska Street","addr:housenumber":"202","addr:postcode":"68735","addr:city":"Ewing","phone":"+1 402 336 2903","website":"https://www.avera.org/locations/profile/?id=598"}},
+{"lat":42.33478,"lon":-98.23488,"t":{"name":"Orchard Clinic","amenity":"doctors","addr:street":"Washington Street","addr:housenumber":"103","addr:postcode":"68764","addr:city":"Orchard","phone":"+1 402 893 5155","website":"https://www.amhne.org/pages/clinic/clinics/orchard.html","opening_hours":"Mo 14:00-17:00; Th,Fr 09:30-12:00"}}
+]}

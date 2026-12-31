@@ -1,0 +1,9 @@
+{"p":[
+{"lat":44.25472,"lon":-105.47774,"t":{"name":"Red Hills Veterinary Hospital","amenity":"veterinary","addr:street":"Butler Spaeth Road","addr:housenumber":"4340","addr:postcode":"82718","addr:city":"Gillette"}},
+{"lat":44.27102,"lon":-105.49272,"t":{"name":"Community Veterinary Clinic","amenity":"veterinary","addr:street":"South Douglas Highway","addr:housenumber":"2701","addr:postcode":"82718","addr:city":"Gillette","website":"https://gilletteveterinarian.com/community-clinic/"}},
+{"lat":44.27477,"lon":-105.49325,"t":{"name":"Black Hills Urgent Care","amenity":"clinic","healthcare:speciality":"general","addr:street":"South Douglas Highway","addr:housenumber":"2201","addr:postcode":"82718","addr:city":"Gillette","phone":"+1-307-670-8170","website":"https://bhucare.com/"}},
+{"lat":44.27477,"lon":-105.49316,"t":{"name":"Black Hills Orthopedic & Spine Center","amenity":"doctors","healthcare:speciality":"orthopaedics","addr:street":"South Douglas Highway","addr:housenumber":"2201","addr:postcode":"82718","addr:city":"Gillette","website":"https://www.bhosc.com/"}},
+{"lat":44.27692,"lon":-105.49159,"t":{"name":"Elevation Medical Imaging","amenity":"doctors","healthcare:speciality":"radiology","addr:street":"East Boxelder Road","addr:housenumber":"913","addr:postcode":"82718","addr:city":"Gillette","phone":"+1-307-682-1779","website":"https://www.emimed.us/"}},
+{"lat":44.28263,"lon":-105.49345,"t":{"name":"Powder River Dental","amenity":"dentist","addr:street":"South Douglas Highway","addr:housenumber":"1211","addr:postcode":"82716","addr:city":"Gillette","phone":"+1-307-682-6771","website":"https://powderriverdental.com/"}},
+{"lat":44.28658,"lon":-105.46473,"t":{"name":"Thunder Basin Veterinary Clinic","amenity":"veterinary","addr:street":"Axel's Avenue","addr:housenumber":"900","addr:postcode":"82718","addr:city":"Gillette"}}
+]}

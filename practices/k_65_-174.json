@@ -1,0 +1,11 @@
+{"p":[
+{"lat":32.82092,"lon":-86.61362,"t":{"name":"Dr. Rickty C. Dy","amenity":"doctors"}},
+{"lat":32.84301,"lon":-86.62579,"t":{"name":"Children Pediatrics P. C.","amenity":"doctors","healthcare:speciality":"paediatrics"}},
+{"lat":32.85445,"lon":-86.62328,"t":{"name":"Clanton Pediatric","amenity":"doctors","healthcare:speciality":"paediatrics"}},
+{"lat":32.85532,"lon":-86.62321,"t":{"name":"Clinic W","amenity":"clinic"}},
+{"lat":32.87371,"lon":-86.62393,"t":{"name":"Chilton Surgical Associates PC","amenity":"doctors","healthcare:speciality":"surgery"}},
+{"lat":32.95739,"lon":-86.74256,"t":{"name":"Jemison Internal Medicine","amenity":"clinic"}},
+{"lat":32.95906,"lon":-86.7285,"t":{"name":"Blue Bonnet Animal Clinic","amenity":"veterinary","addr:street":"County Road 42","addr:housenumber":"9711","addr:postcode":"35085","addr:city":"Jemison"}},
+{"lat":32.96585,"lon":-86.74693,"t":{"name":"Hornsby Family Dentistry","amenity":"dentist"}},
+{"lat":32.96868,"lon":-86.74783,"t":{"name":"Brookwood Baptist Health","amenity":"clinic"}}
+]}

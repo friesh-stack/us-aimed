@@ -1,0 +1,4 @@
+{"p":[
+{"lat":64.67841,"lon":-147.09262,"t":{"name":"354th Medical Group","amenity":"clinic","addr:street":"Central Avenue","addr:housenumber":"2630","addr:postcode":"99702-2325","addr:city":"Eielson AFB","phone":"+1 907 377 1847","website":"https://eielson.tricare.mil"}},
+{"lat":64.76284,"lon":-147.34652,"t":{"name":"North Pole Veterinary Hospital","amenity":"veterinary","addr:street":"Hurst Road","addr:housenumber":"2942","addr:postcode":"99705","addr:city":"North Pole","phone":"+1-907-488-2335","website":"https://northpolevet.com/","opening_hours":"Mo-Fr 08:00-18:00; Sa 09:00-17:00; Su Closed"}}
+]}

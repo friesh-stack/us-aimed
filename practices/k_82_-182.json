@@ -1,0 +1,11 @@
+{"p":[
+{"lat":41.19954,"lon":-90.74095,"t":{"name":"All Animal Health Care","amenity":"veterinary","addr:street":"Southeast 3rd Street","addr:housenumber":"800","addr:postcode":"61231","addr:city":"Aledo","website":"https://allanimalhealthcare.com/"}},
+{"lat":41.20002,"lon":-90.72757,"t":{"name":"Aledo Veterinary Clinic","amenity":"veterinary","addr:street":"Southeast 3rd Street","addr:housenumber":"1903","addr:postcode":"61231","addr:city":"Aledo"}},
+{"lat":41.20505,"lon":-90.75997,"t":{"name":"Genesis Health Group, Aledo","amenity":"clinic","addr:street":"Northwest 3rd Street","addr:housenumber":"1007","addr:postcode":"61231","addr:city":"Aledo"}},
+{"lat":41.46603,"lon":-90.53872,"t":{"name":"Eye Surgeons Associates","amenity":"doctors","healthcare:speciality":"ophthalmology"}},
+{"lat":41.46705,"lon":-90.52913,"t":{"name":"Quad Cities Rehabilitation Institute","amenity":"clinic","addr:street":"52nd Avenue","addr:housenumber":"653","addr:postcode":"61265","addr:city":"Moline","website":"https://www.encompasshealth.com/locations/quad-cities-rehab"}},
+{"lat":41.47102,"lon":-90.52313,"t":{"name":"Moline Family Dental","amenity":"dentist"}},
+{"lat":41.48512,"lon":-90.58263,"t":{"name":"Animal Care Clinic","amenity":"veterinary","addr:street":"11th Street","addr:housenumber":"2529","addr:postcode":"61201","phone":"+1-309-788-2232","website":"https://animalcareclinicpc.com/","opening_hours":"Mo-Fr 08:00-17:00"}},
+{"lat":41.49002,"lon":-90.53672,"t":{"name":"City Line Veterinary Center","amenity":"veterinary","addr:street":"1st Street A","addr:housenumber":"2141","addr:postcode":"61265","addr:city":"Moline"}},
+{"lat":41.49279,"lon":-90.53706,"t":{"name":"Trinity Medical Center","amenity":"clinic","addr:street":"19th Avenue","addr:housenumber":"106","addr:postcode":"61265","addr:city":"Moline","phone":"+1-309-779-5000","website":"https://www.unitypoint.org/"}}
+]}

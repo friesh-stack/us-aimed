@@ -1,0 +1,16 @@
+{"p":[
+{"lat":44.54713,"lon":-69.71846,"t":{"name":"Lakes Region Dental Center","amenity":"dentist","addr:street":"Center Street","addr:housenumber":"6","addr:postcode":"04963","addr:city":"Oakland","phone":"+1-207-465-7300","website":"https://www.lakesregiondentalcenter.info/","opening_hours":"Mo-We 08:00-16:00; Th 08:00-13:00"}},
+{"lat":44.54756,"lon":-69.6339,"t":{"name":"Silver Street Dentistry","amenity":"dentist","healthcare:speciality":"dentist","addr:street":"Silver Street","addr:housenumber":"57","addr:postcode":"04901","addr:city":"Waterville","opening_hours":"Mo-Th 08:00-17:00"}},
+{"lat":44.55003,"lon":-69.63188,"t":{"name":"Northern Light Health","amenity":"doctors","addr:street":"Concourse West","addr:housenumber":"16","addr:postcode":"04901","addr:city":"Waterville"}},
+{"lat":44.55046,"lon":-69.63192,"t":{"name":"Apex Endodontics","amenity":"dentist","addr:street":"Concourse West","addr:housenumber":"30","addr:postcode":"04901","addr:city":"Waterville"}},
+{"lat":44.55414,"lon":-69.63097,"t":{"name":"MaineGeneral Express Care","amenity":"clinic","addr:street":"Main Street","addr:housenumber":"211","addr:postcode":"04901","addr:city":"Waterville"}},
+{"lat":44.55508,"lon":-69.63037,"t":{"name":"High Hopes Club House","amenity":"clinic","healthcare:speciality":"psychiatry","addr:street":"College Avenue","addr:housenumber":"26","addr:postcode":"04901","addr:city":"Waterville","phone":"+1-207-877-0038"}},
+{"lat":44.55671,"lon":-69.6302,"t":{"name":"Kennebec Medical Consultants","amenity":"doctors","addr:street":"Railroad Square","addr:housenumber":"13","addr:postcode":"04901","addr:city":"Waterville","phone":"+1-207-877-9562","website":"https://www.kennebecmedical.com/","opening_hours":"Mo-Th 08:00-15:00; Fr 08:00-12:00"}},
+{"lat":44.56191,"lon":-69.66248,"t":{"name":"Counseling and Health Center","amenity":"clinic"}},
+{"lat":44.56432,"lon":-69.64588,"t":{"name":"Kennebec Behavioral Health - Waterville Clinic","amenity":"clinic","addr:street":"Eustis Parkway","addr:housenumber":"67","addr:postcode":"04901","addr:city":"Waterville"}},
+{"lat":44.56906,"lon":-69.64134,"t":{"name":"Aspen Dental","amenity":"dentist","addr:street":"Elm Plaza","addr:housenumber":"160","addr:postcode":"04901","addr:city":"Waterville","phone":"+1-866-568-2580","website":"https://aspendental.com/","opening_hours":"Mo 10:00-19:00; Tu-Fr 08:00-17:00; Sa \"on appointment\""}},
+{"lat":44.59457,"lon":-69.6221,"t":{"name":"Dialysis Clinic","amenity":"clinic","healthcare:speciality":"dialysis","addr:street":"Ridge Road","addr:housenumber":"205","addr:postcode":"04937","addr:city":"Fairfield"}},
+{"lat":44.76598,"lon":-69.72603,"t":{"name":"Maine Center for Dental Medicine","amenity":"dentist","addr:street":"Pleasant Street","addr:housenumber":"59","addr:postcode":"04976","addr:city":"Skowhegan","phone":"+12074749503","website":"https://dental-holistic.com/"}},
+{"lat":44.79675,"lon":-69.88034,"t":{"name":"Gentle Family Dentistry","amenity":"dentist","addr:street":"Old Point Avenue","addr:housenumber":"21","addr:postcode":"04950","addr:city":"Madison"}},
+{"lat":44.80386,"lon":-69.83935,"t":{"name":"Madison Animal Hospital","amenity":"veterinary","addr:street":"Business Park Drive","addr:housenumber":"36","addr:postcode":"04950","addr:city":"Madison"}}
+]}

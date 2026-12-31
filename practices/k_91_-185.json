@@ -1,0 +1,10 @@
+{"p":[
+{"lat":45.52972,"lon":-92.28429,"t":{"name":"St. Croix Tribal Health Clinic-Round Lake","amenity":"clinic","addr:street":"60th Street","addr:housenumber":"2221","addr:postcode":"54853","addr:city":"Luck"}},
+{"lat":45.53252,"lon":-92.04358,"t":{"name":"Marshfield Clinic Cumberland Center","amenity":"clinic","addr:street":"State Highway 48","addr:housenumber":"1200","addr:postcode":"54829","addr:city":"Cumberland"}},
+{"lat":45.57321,"lon":-92.48066,"t":{"name":"Luck Dental Clinic","amenity":"dentist"}},
+{"lat":45.57695,"lon":-92.4893,"t":{"name":"Luck Clinic","amenity":"clinic","addr:street":"State Highway 35","addr:housenumber":"2547","addr:postcode":"54853","addr:city":"Luck","phone":"+1 715 472 2177","opening_hours":"Mo-Fr 08:00-17:00"}},
+{"lat":45.65895,"lon":-92.46812,"t":{"name":"St. Croix Regional Medical Center Frederic Clinic","amenity":"clinic","addr:street":"Oak Street West","addr:housenumber":"205","addr:postcode":"54837","addr:city":"Frederic","website":"https://www.scrmc.org/our-locations/community-clinics/frederic-clinic/"}},
+{"lat":45.80947,"lon":-92.20687,"t":{"name":"St. Croix Tribal Health Clinic","amenity":"clinic","addr:street":"State Highway 70","addr:housenumber":"4404","addr:postcode":"54893","addr:city":"Webster"}},
+{"lat":45.87525,"lon":-92.36525,"t":{"name":"Webster Dental Clinic","amenity":"dentist","addr:street":"Lakeland Avenue South","addr:housenumber":"26425","addr:postcode":"54893","addr:city":"Webster","website":"https://www.scrmc.org/our-locations/community-clinics/webster-dental-clinic/"}},
+{"lat":45.87537,"lon":-92.36527,"t":{"name":"Webster Health Center","amenity":"clinic","addr:street":"Lakeland Avenue South","addr:housenumber":"26425","addr:postcode":"54893","addr:city":"Webster","website":"https://www.scrmc.org/our-locations/community-clinics/webster-health-center/"}}
+]}

@@ -1,0 +1,10 @@
+{"p":[
+{"lat":46.72836,"lon":-95.70122,"t":{"name":"Dr. Steven M. Sampson, MD","amenity":"doctors"}},
+{"lat":46.7308,"lon":-95.71074,"t":{"name":"Acorn Lake Veterinary Service","amenity":"veterinary"}},
+{"lat":46.80976,"lon":-95.84468,"t":{"name":"Sanford Health Detroit Lakes","amenity":"clinic","website":"https://www.sanfordhealth.org/locations/sanford-health-detroit-lakes-clinic-and-same-day-surgery-center"}},
+{"lat":46.81085,"lon":-95.82792,"t":{"name":"Lakeridge Dental","amenity":"dentist"}},
+{"lat":46.81885,"lon":-95.84545,"t":{"name":"Whitney Sleep Diagnostics","amenity":"doctors","healthcare:speciality":"sleep","website":"https://whitneysleep.com"}},
+{"lat":46.82491,"lon":-95.82786,"t":{"name":"Detroit Lakes Animal Hospital","amenity":"veterinary"}},
+{"lat":46.8252,"lon":-95.82879,"t":{"name":"West River Dental","amenity":"dentist","website":"https://www.westriverdental.com/"}},
+{"lat":46.82535,"lon":-95.83709,"t":{"name":"Salter Family Dentistry","amenity":"dentist","healthcare:speciality":"orthodontics"}}
+]}

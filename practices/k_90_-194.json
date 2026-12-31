@@ -1,0 +1,6 @@
+{"p":[
+{"lat":45.21014,"lon":-96.64166,"t":{"name":"Johnson Family Dentistry","amenity":"dentist","addr:street":"South Dakota Street","addr:housenumber":"1016","addr:postcode":"57252","addr:city":"Milbank"}},
+{"lat":45.21865,"lon":-96.63912,"t":{"name":"VanLaecken Orthodontics","amenity":"dentist","healthcare:speciality":"orthodontics"}},
+{"lat":45.21946,"lon":-96.64977,"t":{"name":"Homestead Animal Health","amenity":"veterinary","addr:street":"West 4th Avenue","addr:housenumber":"517","addr:postcode":"57252","addr:city":"Milbank"}},
+{"lat":45.22406,"lon":-96.6189,"t":{"name":"Bjordahl Dental Care","amenity":"dentist"}}
+]}

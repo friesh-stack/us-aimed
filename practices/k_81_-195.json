@@ -1,0 +1,13 @@
+{"p":[
+{"lat":40.64139,"lon":-97.45347,"t":{"name":"Exeter Medical Clinic","amenity":"doctors"}},
+{"lat":40.65341,"lon":-97.282,"t":{"name":"Zimmer Medical Clinic","amenity":"doctors","phone":"+1 402 947 2541","website":"https://www.friendmed.org/zmc/","opening_hours":"Mo-Fr 08:00-12:00,13:00-17:00"}},
+{"lat":40.65395,"lon":-97.27808,"t":{"name":"Friend Medical Center","amenity":"doctors","addr:street":"2nd Street","addr:housenumber":"1210","addr:postcode":"68359","addr:city":"Friend","phone":"+1 402 947 2021","website":"https://www.serpa-ne.org/clinics/21","opening_hours":"Mo,Tu,We,Fr 08:00-17:00; Th,Sa 08:00-12:00"}},
+{"lat":40.77347,"lon":-97.05349,"t":{"name":"Milford Family Medical Center","amenity":"doctors","addr:street":"South C Street","addr:housenumber":"119","addr:postcode":"68405","addr:city":"Milford","phone":"+1 402 761 3307","website":"https://www.mhcs.us/clinics/milford-family-medical-center","opening_hours":"Mo-Fr 08:00-17:00"}},
+{"lat":40.77388,"lon":-97.05152,"t":{"name":"Milford Dental Clinic","amenity":"dentist","addr:street":"South B Street","addr:housenumber":"112","addr:postcode":"68405","addr:city":"Milford","phone":"+1 402 761 2351","website":"https://www.milfordnedentist.com/"}},
+{"lat":40.89795,"lon":-97.34927,"t":{"name":"Utica Family Medical Center","amenity":"doctors","addr:street":"4th Street","addr:housenumber":"100","addr:postcode":"68456","addr:city":"Utica","phone":"+1 402 534 2081","website":"https://www.mhcs.us/clinics/utica-family-medical-center","opening_hours":"Mo-Fr 08:00-17:00"}},
+{"lat":40.90577,"lon":-97.09631,"t":{"name":"Seward Dental Clinic","amenity":"dentist","addr:street":"South 4th Street","addr:housenumber":"306"}},
+{"lat":40.90623,"lon":-97.09163,"t":{"name":"Seward Vision Clinic","amenity":"doctors","addr:street":"South Columbia Road","addr:housenumber":"236","addr:postcode":"68434","addr:city":"Seward","phone":"+1 402 643 2944","website":"https://sewardvision.com/"}},
+{"lat":40.90835,"lon":-97.09573,"t":{"name":"Seward Dental Clinic","amenity":"dentist","addr:city":"Seward"}},
+{"lat":40.90848,"lon":-97.10056,"t":{"name":"Seward Foot Clinic","amenity":"doctors","addr:city":"Seward"}},
+{"lat":40.90915,"lon":-97.09136,"t":{"name":"Seward Family Medical Center","amenity":"doctors","addr:street":"North Columbia Avenue","addr:housenumber":"250","addr:postcode":"68434","addr:city":"Seward","phone":"+1 402 643 4800","website":"https://www.mhcs.us/clinics/seward-family-medical-center","opening_hours":"Mo-Fr 08:00-17:00; Sa 08:00-12:00"}}
+]}

@@ -1,0 +1,13 @@
+{"p":[
+{"lat":29.50338,"lon":-94.98893,"t":{"name":"Neighborhood Veterinary Centers","amenity":"veterinary","addr:street":"Grand Avenue","addr:housenumber":"826","addr:postcode":"77518","addr:city":"Bacliff","phone":"+1 281-339-3285","website":"https://gonvc.com/locations/bacliff","opening_hours":"Mo-Fr 07:30-17:30"}},
+{"lat":29.73609,"lon":-94.97579,"t":{"name":"Sports Medic Clinic","amenity":"clinic","healthcare:speciality":"body","addr:street":"West Sterling Avenue","addr:housenumber":"801","addr:postcode":"77520","addr:city":"Baytown"}},
+{"lat":29.7447,"lon":-94.97668,"t":{"name":"Baytown Health Center","amenity":"clinic","addr:street":"Garth Road","addr:housenumber":"1602","addr:postcode":"77520","addr:city":"Baytown","phone":"+1 281 837 2700","website":"https://www.harrishealth.org/locations-hh/Pages/baytown-health-center.aspx"}},
+{"lat":29.76087,"lon":-94.97855,"t":{"name":"Legacy Community Health","amenity":"clinic","addr:street":"Garth Road","addr:housenumber":"3509"}},
+{"lat":29.8029,"lon":-94.97959,"t":{"name":"Kam Dental - Baytown","amenity":"dentist","healthcare:speciality":"dentist","addr:street":"Garth Road","addr:housenumber":"6920","addr:postcode":"77521","addr:city":"Baytown","opening_hours":"Mo-Th 09:00-17:00; Fr 09:00-15:00; Sa-Su closed"}},
+{"lat":29.80434,"lon":-94.97808,"t":{"name":"Family First ER: Baytown Emergency Room","amenity":"clinic","healthcare:speciality":"emergency","addr:street":"East Freeway","addr:housenumber":"5410","addr:postcode":"77521","addr:city":"Baytown","phone":"+1 346-437-9888","website":"https://familyfirster.com/","opening_hours":"24/7"}},
+{"lat":29.81024,"lon":-94.98354,"t":{"name":"Garth Animal Hospital","amenity":"veterinary","addr:street":"Garth Road","addr:housenumber":"7599","addr:postcode":"77521","addr:city":"Baytown","phone":"+1-281-868-6070","website":"https://garthanimalhospital.com/","opening_hours":"Mo-Fr 08:00-17:00; Sa 09:00-12:00"}},
+{"lat":29.82818,"lon":-94.84827,"t":{"name":"Knecht Orthodontics","amenity":"dentist","healthcare:speciality":"orthodontics"}},
+{"lat":29.82867,"lon":-94.84833,"t":{"name":"Mont Belvieu Dental & Orthodontics","amenity":"dentist"}},
+{"lat":29.82876,"lon":-94.84834,"t":{"name":"Mont Belvieu MD","amenity":"doctors"}},
+{"lat":29.83782,"lon":-94.69236,"t":{"name":"Neighborhood Veterinary Centers","amenity":"veterinary","addr:street":"Farm to Market Road 563","addr:housenumber":"6318","addr:postcode":"77597","addr:city":"Wallisville","phone":"+1 409-276-6392","website":"https://gonvc.com/locations/wallisville","opening_hours":"Mo-Fr 08:00-17:00; Sa 08:00-12:00"}}
+]}

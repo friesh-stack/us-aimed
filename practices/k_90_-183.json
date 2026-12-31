@@ -1,0 +1,10 @@
+{"p":[
+{"lat":45.16381,"lon":-91.15018,"t":{"name":"Choices Health Network","amenity":"clinic","healthcare:speciality":"abortion","addr:street":"South 2nd Street","addr:housenumber":"401","addr:postcode":"54732","addr:city":"Cornell","website":"https://www.pregnancyoptionsonline.org/","opening_hours":"Fr 12:00-16:30"}},
+{"lat":45.17315,"lon":-91.14723,"t":{"name":"Marshfield Clinic Cornell Center","amenity":"clinic","addr:street":"Woodside Drive","addr:housenumber":"600","addr:postcode":"54732","addr:city":"Cornell"}},
+{"lat":45.45531,"lon":-91.11603,"t":{"name":"Marshfield Medical Center - Ladysmith","amenity":"clinic","addr:street":"Port Arthur Road","addr:housenumber":"1200","addr:postcode":"54848","addr:city":"Ladysmith","website":"https://www.marshfieldclinic.org/locations/ladysmith-marshfield-medical-center"}},
+{"lat":45.45569,"lon":-91.11463,"t":{"name":"Choices Health Network","amenity":"clinic","healthcare:speciality":"abortion","addr:street":"Port Arthur","addr:housenumber":"1108","addr:postcode":"54848","addr:city":"Ladysmith"}},
+{"lat":45.46448,"lon":-91.10436,"t":{"name":"Marshfield Clinic Ladysmith Dental Center","amenity":"dentist","addr:street":"Miner Avenue West","addr:housenumber":"315","addr:postcode":"54848","addr:city":"Ladysmith"}},
+{"lat":45.46576,"lon":-91.11449,"t":{"name":"Prevea Ladysmith Health Center","amenity":"clinic","addr:street":"Lake Avenue West","addr:housenumber":"1101","addr:postcode":"54848","addr:city":"Ladysmith"}},
+{"lat":45.46681,"lon":-91.11184,"t":{"name":"Marshfield Clinic Ladysmith Physical Therapy Center","amenity":"clinic","addr:street":"West 9th Street North","addr:housenumber":"312","addr:postcode":"54848","addr:city":"Ladysmith"}},
+{"lat":45.46968,"lon":-91.10973,"t":{"name":"Northwoods Dentistry","amenity":"dentist","addr:street":"Garfield Avenue","addr:housenumber":"720","addr:postcode":"54848","addr:city":"Ladysmith","phone":"+1-715-532-7054","website":"https://northwoodsdentistry.com/locations/ladysmith/"}}
+]}

@@ -1,0 +1,4 @@
+{"p":[
+{"lat":30.73031,"lon":-94.94113,"t":{"name":"Dr. Timothy Shaw","amenity":"doctors","healthcare:speciality":"orthopaedics","addr:street":"West Park Drive","addr:housenumber":"210","addr:postcode":"77351","addr:city":"Livingston","phone":"+1 936 328 8080","website":"https://ehr.wrshealth.com/live/patient_v2/index.php?id=2427086"}},
+{"lat":30.7321,"lon":-94.93766,"t":{"name":"Livingston Pediatric Clinic","amenity":"clinic","addr:street":"Ogletree Drive","addr:housenumber":"400","addr:postcode":"77351","addr:city":"Livingston"}}
+]}

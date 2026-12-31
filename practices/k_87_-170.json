@@ -1,0 +1,18 @@
+{"p":[
+{"lat":43.57479,"lon":-84.74822,"t":{"name":"Isabella Urgent Care","amenity":"doctors"}},
+{"lat":43.57576,"lon":-84.7652,"t":{"name":"Aspen Dental","amenity":"dentist"}},
+{"lat":43.58327,"lon":-84.75259,"t":{"name":"Isabella Cat Clinic","amenity":"veterinary"}},
+{"lat":43.58366,"lon":-84.75379,"t":{"name":"Family Health Psychiatric","amenity":"doctors","healthcare:speciality":"psychiatry"}},
+{"lat":43.58754,"lon":-84.76711,"t":{"name":"McLaren Redicare","amenity":"clinic"}},
+{"lat":43.58759,"lon":-84.76665,"t":{"name":"Fresenius Kidney Care","amenity":"clinic","healthcare:speciality":"nephrology"}},
+{"lat":43.59459,"lon":-84.7488,"t":{"name":"Messenger Dermatology","amenity":"doctors","healthcare:speciality":"dermatology","addr:street":"East Bellows Street","addr:housenumber":"1775","addr:postcode":"48858","addr:city":"Mount Pleasant","phone":"+1 989-773-0096","website":"https://messengerdermatology.com","opening_hours":"Mo-Fr 08:00-17:00"}},
+{"lat":43.5982,"lon":-84.75462,"t":{"name":"Central Michigan Orthopaedics","amenity":"doctors","addr:street":"Health Parkway","addr:housenumber":"2890","addr:postcode":"48858","addr:city":"Mount Pleasant"}},
+{"lat":43.60208,"lon":-84.74753,"t":{"name":"Sound Asleep Lab","amenity":"doctors","addr:street":"South Isabella Road","addr:housenumber":"2705","addr:postcode":"48858","phone":"+1-989-792-2792","website":"https://soundasleeplab.com/mount-pleasant-office/"}},
+{"lat":43.60291,"lon":-84.70647,"t":{"name":"Nimkee Memorial Wellness Center","amenity":"clinic","healthcare:speciality":"general;dentistry;community","addr:street":"South Leaton Road","addr:housenumber":"2591","addr:postcode":"48858","addr:city":"Mount Pleasant"}},
+{"lat":43.61208,"lon":-84.80261,"t":{"name":"Pleasant Pediatrics","amenity":"doctors","healthcare:speciality":"paediatrics"}},
+{"lat":43.613,"lon":-84.80259,"t":{"name":"Midmichigan Pain","amenity":"doctors"}},
+{"lat":43.65442,"lon":-84.92702,"t":{"name":"Pol Veterinary Services","amenity":"veterinary","addr:street":"West Jordan Road","addr:housenumber":"3959","addr:postcode":"48893","addr:city":"Weidman","phone":"+1 989 644 5044","website":"https://thedrpol.com/pol-veterinary-services/","opening_hours":"Mo,Fr 08:00-18:00; Tu-Th 08:00-17:00; Sa 08:30-12:00; Su off"}},
+{"lat":43.82031,"lon":-84.76971,"t":{"name":"MidMichigan Medical Offices - Clare","amenity":"clinic","addr:street":"Beech Street","addr:housenumber":"602","addr:postcode":"48617","addr:city":"Clare","website":"https://www.midmichigan.org/locations/Facilities/MedicalOffices/midmichigan-medical-offices-clare/"}},
+{"lat":43.98155,"lon":-84.53188,"t":{"name":"Gladwin Veterinary Clinic","amenity":"veterinary","addr:street":"State Highway 61","addr:housenumber":"4196","addr:postcode":"48624","addr:city":"Gladwin","phone":"+1-989-426-6566","opening_hours":"Mo-Fr 08:30-17:30; Sa 09:00-12:00"}},
+{"lat":43.99844,"lon":-84.7898,"t":{"name":"MidMichigan Health Park - Harrison","amenity":"clinic","addr:street":"North Clare Avenue","addr:housenumber":"815","addr:postcode":"48625","addr:city":"Harrison","phone":"+1-989-539-4434","website":"https://www.midmichigan.org/locations/Facilities/HealthParks/midmichigan-health-park-harrison/"}}
+]}

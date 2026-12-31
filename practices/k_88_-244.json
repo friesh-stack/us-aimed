@@ -1,0 +1,10 @@
+{"p":[
+{"lat":44.29112,"lon":-121.54668,"t":{"name":"Sisters Veterinary Clinic","amenity":"veterinary","addr:street":"East Cascade Avenue","addr:housenumber":"371","addr:postcode":"97759","addr:city":"Sisters","phone":"+1-541-549-6961","website":"https://sistersvetclinic.com/"}},
+{"lat":44.29124,"lon":-121.54826,"t":{"name":"Summit Health","amenity":"clinic"}},
+{"lat":44.29234,"lon":-121.55367,"t":{"name":"Conscious Systems","amenity":"doctors","addr:street":"West Main Avenue","addr:housenumber":"392","addr:postcode":"97759","addr:city":"Sisters"}},
+{"lat":44.29236,"lon":-121.5466,"t":{"name":"Newport Aesthetics","amenity":"doctors","healthcare:speciality":"dermatology","addr:street":"East Main Avenue","addr:housenumber":"392","addr:postcode":"97759","addr:city":"Sisters"}},
+{"lat":44.29236,"lon":-121.5466,"t":{"name":"Kristen Falco. PsyD","amenity":"doctors","healthcare:speciality":"psychiatry","addr:street":"East Main Avenue","addr:housenumber":"392","addr:postcode":"97759","addr:city":"Sisters"}},
+{"lat":44.29361,"lon":-121.55325,"t":{"name":"Advantage Dentist","amenity":"dentist","addr:street":"West Adams Avenue","addr:housenumber":"354","addr:postcode":"97759","addr:city":"Sisters"}},
+{"lat":44.29681,"lon":-121.56108,"t":{"name":"St. Charles Family Care","amenity":"doctors","addr:postcode":"97759","addr:city":"Sisters"}},
+{"lat":44.3715,"lon":-121.86617,"t":{"name":"BLYC Clinic","amenity":"clinic"}}
+]}

@@ -1,0 +1,21 @@
+{"p":[
+{"lat":40.15963,"lon":-85.3682,"t":{"name":"Open Door Health Services","amenity":"clinic"}},
+{"lat":40.1803,"lon":-85.47852,"t":{"name":"Animal Medical Centerr","amenity":"veterinary"}},
+{"lat":40.18702,"lon":-85.41764,"t":{"name":"Open Door Pediatrics","amenity":"clinic"}},
+{"lat":40.19127,"lon":-85.38229,"t":{"name":"Open Door Health Services","amenity":"clinic"}},
+{"lat":40.19194,"lon":-85.33025,"t":{"name":"Riverview Animal Hospital","amenity":"veterinary"}},
+{"lat":40.19332,"lon":-85.42981,"t":{"name":"Westview Animal Clinic","amenity":"veterinary"}},
+{"lat":40.19525,"lon":-85.41619,"t":{"name":"Ball Memorial Family Residency Center and Research Laboratory","amenity":"clinic","healthcare:speciality":"gynaecology;obstetrics","addr:street":"North Celia Avenue","addr:housenumber":"221","addr:postcode":"47303","addr:city":"Muncie"}},
+{"lat":40.21028,"lon":-85.3819,"t":{"name":"Maplewood Animal Hospital","amenity":"veterinary"}},
+{"lat":40.21634,"lon":-85.40853,"t":{"name":"Jennifer Lee DDS","amenity":"dentist"}},
+{"lat":40.21771,"lon":-85.43503,"t":{"name":"Concentra Urgent Care","amenity":"clinic","addr:street":"West Clara Lane","addr:housenumber":"4125","addr:postcode":"47304","addr:city":"Muncie"}},
+{"lat":40.21806,"lon":-85.44552,"t":{"name":"Affordable Dentures","amenity":"dentist"}},
+{"lat":40.21846,"lon":-85.40149,"t":{"name":"Well Now Urgent Care","amenity":"clinic"}},
+{"lat":40.21855,"lon":-85.40778,"t":{"name":"Aspen Dental","amenity":"dentist"}},
+{"lat":40.22421,"lon":-85.40735,"t":{"name":"Muncie Smiles","amenity":"dentist"}},
+{"lat":40.22469,"lon":-85.40712,"t":{"name":"Rector Dentistry","amenity":"dentist"}},
+{"lat":40.22482,"lon":-85.40638,"t":{"name":"Rosenthall Orthodontist","amenity":"dentist","healthcare:speciality":"orthodontics"}},
+{"lat":40.23003,"lon":-85.40955,"t":{"name":"Muncie Allergy Center","amenity":"doctors"}},
+{"lat":40.45796,"lon":-85.49311,"t":{"name":"Upland Health and Diagnostic Center","amenity":"doctors","addr:street":"South Main Street","addr:housenumber":"1809","addr:postcode":"46989","addr:city":"Upland","phone":"+1 765 660 7520","website":"https://www.taylor.edu/about/services/ehs/health-services.shtml","opening_hours":"Mo-Fr 09:00-17:00"}},
+{"lat":40.46083,"lon":-85.36934,"t":{"name":"Maddox Family Dental Center","amenity":"dentist","addr:street":"1200 North Walnut Street","addr:postcode":"47348","addr:city":"Hartford City","website":"https://www.maddoxfamilydentalcenter.com/"}}
+]}

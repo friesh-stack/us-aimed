@@ -1,0 +1,9 @@
+{"p":[
+{"lat":39.0521,"lon":-78.97461,"t":{"name":"Hardy County Medical","amenity":"clinic"}},
+{"lat":39.06952,"lon":-78.96057,"t":{"name":"Potomac Valley Family Medicine","amenity":"clinic"}},
+{"lat":39.07299,"lon":-78.96734,"t":{"name":"Dr. Rajan B. Masih, MD","amenity":"doctors","addr:street":"North Main Street","addr:postcode":"26836","addr:city":"Moorefield"}},
+{"lat":39.07582,"lon":-78.96448,"t":{"name":"EZCare Walk-In Medical Center","amenity":"clinic","healthcare:speciality":"general","addr:street":"North Main Street","addr:housenumber":"747","addr:postcode":"26836","addr:city":"Moorefield","phone":"+1-304-538-8000","website":"https://ezcareclinics.com/","opening_hours":"Mo-Fr 08:30-19:30; Sa 09:00-17:00"}},
+{"lat":39.33651,"lon":-78.74866,"t":{"name":"Dr Haywood","amenity":"doctors"}},
+{"lat":39.34145,"lon":-78.75735,"t":{"name":"Augusta Animal Hospital","amenity":"veterinary","addr:street":"West Gravel Lane","addr:housenumber":"51","addr:postcode":"26757","addr:city":"Romney"}},
+{"lat":39.45533,"lon":-78.69754,"t":{"name":"Spring Valley Wellness","amenity":"clinic"}}
+]}

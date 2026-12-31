@@ -1,0 +1,7 @@
+{"p":[
+{"lat":40.66254,"lon":-100.02875,"t":{"name":"Plum Creek Medical Group","amenity":"doctors","addr:street":"East Railroad Street","addr:housenumber":"106","addr:postcode":"69028","addr:city":"Eustis","website":"https://www.plumcreekmedicalgroup.com/eustis/"}},
+{"lat":40.92741,"lon":-100.1594,"t":{"name":"The Remedy","amenity":"doctors","addr:street":"10th Street","addr:housenumber":"619","addr:postcode":"69138","addr:city":"Gothenburg","phone":"+1 308 221 4450","website":"http://www.theremedyclinic.com/"}},
+{"lat":40.92779,"lon":-100.16114,"t":{"name":"Gothenburg Dental Clinic","amenity":"dentist"}},
+{"lat":40.92785,"lon":-100.16063,"t":{"name":"Gothenburg Vision Clinic","amenity":"clinic","healthcare:speciality":"ophthalmology"}},
+{"lat":40.9388,"lon":-100.15326,"t":{"name":"The Medical Clinic at Gothenburg Health","amenity":"doctors","addr:street":"20th Street","addr:housenumber":"918","addr:postcode":"69138","addr:city":"Gothenburg","phone":"+1 308 537 4066","website":"https://www.gothenburghealth.org/gothenburg-clinic","opening_hours":"Mo-Fr 08:00-17:00; Sa 08:30-23:30"}}
+]}

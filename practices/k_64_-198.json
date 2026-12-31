@@ -1,0 +1,6 @@
+{"p":[
+{"lat":32.3995,"lon":-98.84699,"t":{"name":"Eastland Memorial Hospital District Regional Healthcare Clinic","amenity":"clinic","addr:street":"West Commerce Street","addr:housenumber":"2314","addr:postcode":"76448","addr:city":"Eastland","phone":"+1-254-629-5001","website":"https://www.eastlandmemorial.com/getpage.php?name=home"}},
+{"lat":32.39985,"lon":-98.79746,"t":{"name":"Eastland County Vet Clinic","amenity":"veterinary","addr:street":"Pogue Avenue","addr:housenumber":"200","addr:postcode":"76448","addr:city":"Eastland","phone":"+1-254-629-8766","website":"https://eastlandctyvc.com/"}},
+{"lat":32.39997,"lon":-98.8466,"t":{"name":"Eastland Dialysis Clinic","amenity":"clinic","addr:street":"West Commerce Street","addr:housenumber":"2300","addr:postcode":"76448","addr:city":"Eastland","phone":"+1-254-629-3600","website":"https://www.eastlandmemorial.com/getpage.php?name=home"}},
+{"lat":32.40196,"lon":-98.79343,"t":{"name":"Stephen LaDuque, DDS","amenity":"dentist","addr:street":"East Main Street","addr:housenumber":"1420","addr:postcode":"76448","addr:city":"Eastland"}}
+]}

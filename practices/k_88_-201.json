@@ -1,0 +1,6 @@
+{"p":[
+{"lat":44.36263,"lon":-100.34717,"t":{"name":"Floss","amenity":"dentist","addr:street":"East Sioux Avenue","addr:housenumber":"603","addr:postcode":"57501","addr:city":"Pierre","phone":"+1-605-224-2161","website":"https://dentistryinpierre.com","opening_hours":"Mo-Th 07:30-15:30"}},
+{"lat":44.36409,"lon":-100.35539,"t":{"name":"Animal Clinic of Pierre","amenity":"veterinary"}},
+{"lat":44.37615,"lon":-100.32169,"t":{"name":"All Creatures Animal Hospital","amenity":"veterinary"}},
+{"lat":44.37685,"lon":-100.32043,"t":{"name":"Anderson Dental","amenity":"dentist","healthcare:speciality":"dentistry","addr:street":"North Harrison Avenue","addr:housenumber":"1521","addr:postcode":"57501","addr:city":"Pierre","phone":"+1 605-224-6111"}}
+]}

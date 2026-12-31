@@ -1,0 +1,7 @@
+{"p":[
+{"lat":44.62412,"lon":-123.94542,"t":{"name":"Toledo Dental Care","amenity":"dentist","addr:street":"West Highway 20","addr:housenumber":"680","addr:postcode":"97391-1125","addr:city":"Toledo","phone":"+1-541-336-2122","website":"https://toledodentalcare.com/","opening_hours":"Mo-Th 08:00-17:00"}},
+{"lat":44.72123,"lon":-123.90442,"t":{"name":"Siletz Community Health Clinic","amenity":"clinic","addr:street":"Gwee-Shut Road","addr:housenumber":"200","addr:postcode":"97380","addr:city":"Siletz","phone":"+1-541-444-1030","website":"https://ctsi.nsn.us/tribal-services/healthcare/","opening_hours":"Mo-Tu 08:00-17:00; We 13:00-17:00; Th-Fr 08:00-17:00"}},
+{"lat":44.98499,"lon":-123.99732,"t":{"name":"Gentle Dental","amenity":"dentist","addr:street":"Northeast West Devils Lake Road","addr:housenumber":"2825","addr:postcode":"97367","addr:city":"Lincoln City","phone":"+1 541 418 4483","website":"https://gentledental.interdent.com/locations/or/lincoln-city","opening_hours":"Mo-Th 07:00-17:00"}},
+{"lat":44.98765,"lon":-123.99735,"t":{"name":"Coastal Health Practitioners","amenity":"doctors","healthcare:speciality":"general"}},
+{"lat":44.98799,"lon":-123.99742,"t":{"name":"Lakeside Family Dentistry","amenity":"dentist"}}
+]}

@@ -1,0 +1,14 @@
+{"p":[
+{"lat":34.03217,"lon":-106.91769,"t":{"name":"Fresenius Kidney Care","amenity":"clinic"}},
+{"lat":34.03331,"lon":-106.91694,"t":{"name":"Ark of Socorro Veterinary Clinic","amenity":"veterinary","addr:street":"Enterprise","addr:housenumber":"1302","addr:postcode":"87801","addr:city":"Socorro"}},
+{"lat":34.0342,"lon":-106.91622,"t":{"name":"Presbyterian Medical Services","amenity":"clinic"}},
+{"lat":34.03633,"lon":-106.91138,"t":{"name":"Socorro General Hospital Outpatient Laboratory","amenity":"clinic"}},
+{"lat":34.03897,"lon":-106.91088,"t":{"name":"Socorro Mental Health","amenity":"clinic","healthcare:speciality":"psychiatry"}},
+{"lat":34.04628,"lon":-106.90601,"t":{"name":"Tiny Teeth Children's Dentistry","amenity":"dentist"}},
+{"lat":34.05739,"lon":-106.89013,"t":{"name":"Duane H. Beers, DMD, PC","amenity":"dentist","addr:street":"Manzanares Avenue East","addr:housenumber":"200","addr:postcode":"87801","addr:city":"Socorro","phone":"+1 575 835 3662"}},
+{"lat":34.05969,"lon":-106.89899,"t":{"name":"Bhasker Medical Clinic","amenity":"clinic","addr:street":"Neel Street","addr:housenumber":"200","addr:postcode":"87801","addr:city":"Socorro"}},
+{"lat":34.06003,"lon":-106.89949,"t":{"name":"Oates Family Dentistry","amenity":"dentist","addr:street":"Neel Street","addr:housenumber":"210","addr:postcode":"87801","addr:city":"Socorro"}},
+{"lat":34.06484,"lon":-106.89286,"t":{"name":"Southwest Vascular and Vein Center","amenity":"doctors"}},
+{"lat":34.06603,"lon":-106.90651,"t":{"name":"Health and Disability Services","amenity":"doctors"}},
+{"lat":34.0843,"lon":-106.89673,"t":{"name":"Animal Haven Veterinary Clinic","amenity":"veterinary","addr:street":"Northwest Frontage Road","addr:housenumber":"1433","addr:postcode":"87801","addr:city":"Socorro"}}
+]}

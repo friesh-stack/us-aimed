@@ -1,0 +1,5 @@
+{"p":[
+{"lat":36.86431,"lon":-104.44406,"t":{"name":"Nazeri Family Dentistry","amenity":"dentist","addr:street":"Hospital Drive","addr:housenumber":"162","addr:postcode":"87740","addr:city":"Raton"}},
+{"lat":36.87296,"lon":-104.43795,"t":{"name":"Department of Veterans Affairs Raton Clinic","amenity":"clinic","addr:street":"Whittier Street","addr:housenumber":"1493","addr:postcode":"87740","addr:city":"Raton"}},
+{"lat":36.8864,"lon":-104.42906,"t":{"name":"Raton Veterinary Hospital","amenity":"veterinary","addr:street":"Frontage Road","addr:housenumber":"1101","addr:postcode":"87740","addr:city":"Raton"}}
+]}

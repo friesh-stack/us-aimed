@@ -1,0 +1,12 @@
+{"p":[
+{"lat":45.29357,"lon":-92.36416,"t":{"name":"River Place Dental","amenity":"dentist"}},
+{"lat":45.29937,"lon":-92.36698,"t":{"name":"Painted Sky Veterinary Services","amenity":"veterinary"}},
+{"lat":45.30698,"lon":-92.36235,"t":{"name":"Gosso-Waidelich Chiropractor","amenity":"doctors"}},
+{"lat":45.31066,"lon":-92.36252,"t":{"name":"Toftness Chiropractic","amenity":"doctors"}},
+{"lat":45.31227,"lon":-92.36182,"t":{"name":"Dr. Daniel C. Satterlund Optometrist","amenity":"doctors"}},
+{"lat":45.31345,"lon":-92.36196,"t":{"name":"Rehabilitation Services","amenity":"clinic"}},
+{"lat":45.38778,"lon":-92.16282,"t":{"name":"NorthLakes Community Clinic-Turtle Lake","amenity":"clinic","healthcare:speciality":"dentist;psychology","addr:street":"Swede Avenue","addr:housenumber":"730","addr:postcode":"54889","addr:city":"Turtle Lake","phone":"+1-715-986-2599","website":"https://nlccwi.org/locations/turtle-lake/"}},
+{"lat":45.45462,"lon":-92.46744,"t":{"name":"Northlakes Community Clinic","amenity":"dentist","addr:street":"Polk County Plaza","addr:housenumber":"100","addr:postcode":"54810","addr:city":"Balsam Lake"}},
+{"lat":45.48288,"lon":-92.47098,"t":{"name":"Unity Veterinary Center","amenity":"veterinary"}},
+{"lat":45.48299,"lon":-92.46919,"t":{"name":"St. Croix Regional Medical Center Unity Clinic","amenity":"clinic","addr:street":"190th Avenue","addr:housenumber":"1504","addr:postcode":"54810","addr:city":"Balsam Lake","website":"https://www.scrmc.org/our-locations/community-clinics/unity-clinic/"}}
+]}

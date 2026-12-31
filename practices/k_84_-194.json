@@ -1,0 +1,9 @@
+{"p":[
+{"lat":42.01406,"lon":-96.57308,"t":{"name":"Bancroft Medical Clinic","amenity":"doctors","addr:street":"Main Street","addr:housenumber":"219","addr:postcode":"68004","addr:city":"Bancroft","phone":"+1 402 648 7606","website":"http://www.mercysiouxcity.com/bancroft","opening_hours":"Tu 08:30-12:00; Th 13:00-16:30"}},
+{"lat":42.10813,"lon":-96.70614,"t":{"name":"Pender Medical Clinic","amenity":"doctors","addr:street":"Valley View Drive","addr:housenumber":"100","addr:postcode":"68047","addr:city":"Pender","phone":"+1 402 385 3033","website":"http://www.pendercommunityhospital.com/getpage.php?name=pmc&sub=Static"}},
+{"lat":42.10984,"lon":-96.70669,"t":{"name":"Pender Vet Clinic","amenity":"veterinary"}},
+{"lat":42.2685,"lon":-96.87278,"t":{"name":"Wakefield Family Medicine","amenity":"doctors","addr:street":"Ash Street","addr:housenumber":"308","addr:postcode":"68784","addr:city":"Wakefield","phone":"+1 402 287 2267","website":"https://frpsclinics.org/clinics/faith-regional-physician-services-wakefield-family-medicine/"}},
+{"lat":42.26944,"lon":-96.86532,"t":{"name":"Wakefield Dental Practice","amenity":"dentist"}},
+{"lat":42.27783,"lon":-96.72687,"t":{"name":"Emerson Medical Clinic","amenity":"doctors","addr:street":"South Main Street","addr:housenumber":"1012","addr:postcode":"68733","addr:city":"Emerson","phone":"+1 402 695 2453","website":"http://www.mercysiouxcity.com/emerson"}},
+{"lat":42.2779,"lon":-96.72636,"t":{"name":"Pender Veterinary Clinic - Emerson","amenity":"veterinary","addr:street":"South Main Street","addr:postcode":"68733","addr:city":"Emerson"}}
+]}

@@ -1,0 +1,18 @@
+{"p":[
+{"lat":40.6112,"lon":-80.57166,"t":{"name":"Weirton Medical Center - Chester Office","amenity":"doctors","addr:street":"California Avenue","addr:housenumber":"101","addr:postcode":"26034","addr:city":"Chester","website":"https://wvumedicine.org/weirton/services/primary-care/primary-care-locations-and-directions/"}},
+{"lat":40.61557,"lon":-80.61575,"t":{"name":"Change Inc.","amenity":"doctors"}},
+{"lat":40.67511,"lon":-80.57876,"t":{"name":"Akron Children's Hospital Pediatrics - East Liverpool","amenity":"doctors","healthcare:speciality":"general;paediatrics","addr:street":"State Route 170","addr:housenumber":"15655","addr:postcode":"43920","addr:city":"East Liverpool"}},
+{"lat":40.67628,"lon":-80.57949,"t":{"name":"Craig E Dietz DMD","amenity":"dentist","addr:street":"Calcutta-Smith Ferry Road","addr:housenumber":"48853","addr:postcode":"43920","addr:city":"Calcutta"}},
+{"lat":40.67632,"lon":-80.57694,"t":{"name":"Swearingen Dental","amenity":"dentist","addr:street":"Calcutta-Smith Ferry Road","addr:housenumber":"48959","addr:postcode":"43920","addr:city":"Calcutta"}},
+{"lat":40.88447,"lon":-80.64715,"t":{"name":"SRMC Surgery and Outpatient Pavilion","amenity":"clinic"}},
+{"lat":40.88581,"lon":-80.64974,"t":{"name":"Sapp Family Chiropractic","amenity":"doctors"}},
+{"lat":40.88618,"lon":-80.64982,"t":{"name":"Salem Regional Medical Center","amenity":"doctors"}},
+{"lat":40.88846,"lon":-80.69261,"t":{"name":"East Park Veterinary Clinic","amenity":"veterinary"}},
+{"lat":40.90124,"lon":-80.6989,"t":{"name":"Comprehensive Family Practice","amenity":"clinic","phone":"+1-330-482-0400"}},
+{"lat":40.98967,"lon":-80.63466,"t":{"name":"Paul J. Jackanich DDS Dentistry","amenity":"dentist"}},
+{"lat":40.99364,"lon":-80.66321,"t":{"name":"Regional Arthritis & Rheumatology Associates","amenity":"doctors","healthcare:speciality":"rheumatology","addr:street":"Market Street","addr:housenumber":"8440","addr:postcode":"44512","addr:city":"Boardman"}},
+{"lat":40.99389,"lon":-80.66335,"t":{"name":"Taylor Made Dental","amenity":"dentist","addr:street":"Market Street","addr:housenumber":"8430","addr:postcode":"44512","addr:city":"Boardman"}},
+{"lat":40.99493,"lon":-80.66166,"t":{"name":"Cancer Center","amenity":"doctors"}},
+{"lat":40.99861,"lon":-80.63422,"t":{"name":"Dr. James Armile, D.O. Dermatology","amenity":"doctors","healthcare:speciality":"dermatology"}},
+{"lat":40.99941,"lon":-80.63327,"t":{"name":"Meridian HealthCare - Boardman Campus","amenity":"clinic","healthcare:speciality":"mental_health_service","addr:street":"South Avenue","addr:housenumber":"8255","addr:postcode":"44512","addr:city":"Youngstown","phone":"+1-330-318-3830","website":"https://www.meridianhealthcare.net/","opening_hours":"Mo-Fr 09:00-16:00"}}
+]}

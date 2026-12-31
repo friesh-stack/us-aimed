@@ -1,0 +1,5 @@
+{"p":[
+{"lat":44.45022,"lon":-83.35307,"t":{"name":"Alcona Health Center","amenity":"clinic","addr:street":"North Skeel Avenue","addr:housenumber":"5671","addr:postcode":"48750","addr:city":"Oscoda","phone":"+1-989-739-2550","website":"https://www.alconahealthcenters.org/"}},
+{"lat":44.45282,"lon":-83.33048,"t":{"name":"Oscoda Health Park","amenity":"clinic","addr:street":"North Huron Road","addr:housenumber":"5939","addr:postcode":"48750","addr:city":"Oscoda","phone":"+1-989-739-1441","website":"https://sjhsys.org/","opening_hours":"Mo-Fr 08:00-17:00"}},
+{"lat":44.45284,"lon":-83.3305,"t":{"name":"Oscoda Health Park","amenity":"doctors"}}
+]}

@@ -1,0 +1,11 @@
+{"p":[
+{"lat":35.05325,"lon":-114.59343,"t":{"name":"Affordable Dentures & Implants","amenity":"dentist","addr:street":"AZ 95","addr:housenumber":"3699","addr:postcode":"86442","addr:city":"Bullhead City"}},
+{"lat":35.05476,"lon":-114.5909,"t":{"name":"Northwest Urgent Care","amenity":"clinic","addr:street":"AZ 95","addr:housenumber":"3699","addr:postcode":"86442","addr:city":"Bullhead City"}},
+{"lat":35.10448,"lon":-114.59759,"t":{"name":"Kindred Smiles","amenity":"dentist"}},
+{"lat":35.10832,"lon":-114.61351,"t":{"name":"Phoenix Cancer Institute","amenity":"doctors","healthcare:speciality":"oncology","addr:street":"Hancock Road","addr:housenumber":"967","addr:postcode":"86442","addr:city":"Bullhead City"}},
+{"lat":35.10833,"lon":-114.60442,"t":{"name":"WARMC Outpatient Imaging","amenity":"doctors","healthcare:speciality":"radiology","addr:street":"Hancock Road","addr:housenumber":"1245","addr:postcode":"86442","addr:city":"Bullhead City","phone":"+19287048889"}},
+{"lat":35.11017,"lon":-114.61255,"t":{"name":"Spirit Mountain Animal Hospital","amenity":"veterinary","addr:street":"Lakeside Drive","addr:housenumber":"1670","addr:postcode":"86442","addr:city":"Bullhead City","phone":"+1-928-758-3979"}},
+{"lat":35.11503,"lon":-114.59978,"t":{"name":"Dr. Mark White-Valley Dental Associates","amenity":"dentist","healthcare:speciality":"dentist","addr:street":"Ramar Road","addr:housenumber":"1360","addr:postcode":"86442","addr:city":"Bullhead City"}},
+{"lat":35.14052,"lon":-114.62173,"t":{"name":"Dr. Michael Reiner","amenity":"doctors","addr:street":"Needles Highway","addr:housenumber":"3100","addr:postcode":"89029","addr:city":"Laughlin"}},
+{"lat":35.1552,"lon":-114.57505,"t":{"name":"Affordable Dental at Laughlin","amenity":"dentist","addr:street":"South Casino Drive","addr:housenumber":"2311","addr:postcode":"89029","addr:city":"Laughlin"}}
+]}

@@ -1,0 +1,4 @@
+{"p":[
+{"lat":37.93307,"lon":-75.37901,"t":{"name":"Morrison Dental Group","amenity":"dentist","addr:street":"Main Street","addr:housenumber":"4009","addr:postcode":"23336","addr:city":"Chincoteague","phone":"+1-757-694-4711","website":"https://www.morrisondentalgroup.com/"}},
+{"lat":37.93385,"lon":-75.37796,"t":{"name":"Chincoteague Island Community Health Center","amenity":"doctors","addr:street":"Main Street","addr:housenumber":"4049","addr:postcode":"23336","addr:city":"Chincoteague","phone":"+1 757 336 3682","website":"http://www.esrh.org/location/chincoteague-island-community-health-center/","opening_hours":"Mo-Fr 08:00-17:00; Sa-Su off"}}
+]}

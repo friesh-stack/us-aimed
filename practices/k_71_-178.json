@@ -1,0 +1,22 @@
+{"p":[
+{"lat":35.55396,"lon":-88.80932,"t":{"name":"Complete Dental Care Jackson","amenity":"dentist"}},
+{"lat":35.55445,"lon":-88.80972,"t":{"name":"Fast Pace Health Urgent Care - Jackson, TN","amenity":"clinic"}},
+{"lat":35.55452,"lon":-88.81244,"t":{"name":"Bill Andrews, DDS","amenity":"dentist"}},
+{"lat":35.61605,"lon":-88.80977,"t":{"name":"East Jackson Health Department","amenity":"clinic"}},
+{"lat":35.61889,"lon":-88.80412,"t":{"name":"Christ Community Health Services","amenity":"doctors"}},
+{"lat":35.65099,"lon":-88.83427,"t":{"name":"Parkway Animal Hospital","amenity":"veterinary"}},
+{"lat":35.65835,"lon":-88.82744,"t":{"name":"Fast Pace Urgent Health Care","amenity":"clinic"}},
+{"lat":35.65958,"lon":-88.87014,"t":{"name":"Le Bonheur Childrens Outpatient Center","amenity":"clinic"}},
+{"lat":35.66633,"lon":-88.85936,"t":{"name":"Aspen Dental","amenity":"dentist"}},
+{"lat":35.67357,"lon":-88.85428,"t":{"name":"Ralph Nixon D.D.S., M.S. Pediatric & Adolescent Dentistry","amenity":"dentist","addr:street":"Stonebridge Blvd","addr:housenumber":"31","addr:postcode":"38305","addr:city":"Jackson","phone":"+1 731-668-0630","website":"http://ralphnixon.com"}},
+{"lat":35.67484,"lon":-88.85409,"t":{"name":"Regional Dental Associates","amenity":"dentist","addr:street":"Stonebridge Boulevard","addr:housenumber":"51","addr:postcode":"38305","addr:city":"Jackson","phone":"+1 731-215-2222","website":"http://regionaldentalassociates.com","opening_hours":"Mo-Th 08:00-17:00"}},
+{"lat":35.68572,"lon":-88.83059,"t":{"name":"Baptist Urgent Care","amenity":"clinic"}},
+{"lat":35.68573,"lon":-88.8309,"t":{"name":"Levy Dermatology","amenity":"doctors","healthcare:speciality":"dermatology"}},
+{"lat":35.69204,"lon":-88.83042,"t":{"name":"Bingham Nerve & Muscle","amenity":"doctors"}},
+{"lat":35.69314,"lon":-88.83042,"t":{"name":"Northside Dental Center","amenity":"dentist"}},
+{"lat":35.69841,"lon":-88.85634,"t":{"name":"Randy Staples, DDS - Mini Implants Jackson","amenity":"dentist","addr:street":"US Highway 45 Bypass","addr:housenumber":"3021","addr:postcode":"38305","addr:city":"Jackson"}},
+{"lat":35.80259,"lon":-88.78185,"t":{"name":"Renew Heathy Living","amenity":"clinic","healthcare:speciality":"weight_loss","addr:street":"West Church Avenue","addr:housenumber":"375","addr:postcode":"38355","addr:city":"Medina","phone":"+17314871579","website":"https://renewhealthyliving.com/","opening_hours":"Tu,Th 10:00-18:00; Fr-Sa 09:00-14:00"}},
+{"lat":35.84009,"lon":-88.91437,"t":{"name":"Fast Pace Urgent Care - Humboldt","amenity":"clinic"}},
+{"lat":35.87481,"lon":-88.74517,"t":{"name":"Physicians Quality Care","amenity":"clinic"}},
+{"lat":35.94098,"lon":-88.9407,"t":{"name":"Trenton Medical Center","amenity":"clinic","addr:street":"South College Street","addr:housenumber":"2017","addr:postcode":"38382","addr:city":"Trenton","website":"https://www.wth.org/locations/trenton-medical-center","opening_hours":"Mo-Fr 08:00-21:00; Sa 08:00-13:00"}}
+]}

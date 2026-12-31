@@ -1,0 +1,7 @@
+{"p":[
+{"lat":41.22259,"lon":-122.27653,"t":{"name":"Dunsmuir Dental Center","amenity":"dentist","addr:street":"Stagecoach Road","addr:housenumber":"4303","addr:postcode":"96025","addr:city":"Dunsmuir"}},
+{"lat":41.22266,"lon":-122.27681,"t":{"name":"Shasta Cascade Health Center","amenity":"clinic","addr:street":"Stagecoach Road","addr:housenumber":"4309","addr:postcode":"96025","addr:city":"Dunsmuir"}},
+{"lat":41.30476,"lon":-122.31058,"t":{"name":"Mount Shasta Health Center","amenity":"clinic","addr:street":"Old McCloud Road","addr:housenumber":"101","addr:postcode":"96067","addr:city":"Mount Shasta","phone":"+1-530-999-9040","website":"https://www.mountainvalleys.org/mt-shasta-health-center","opening_hours":"Mo-Fr 08:00-17:00"}},
+{"lat":41.32018,"lon":-122.32728,"t":{"name":"Doctors Park of Mt. Shasta","amenity":"doctors","healthcare:speciality":"orthopaedics","addr:street":"Lassen Lane","addr:housenumber":"635","addr:postcode":"96067","addr:city":"Mount Shasta","phone":"+1-530-926-5211","website":"https://www.doctors-park.net/","opening_hours":"Mo-Fr 08:00-17:00"}},
+{"lat":41.42679,"lon":-122.38488,"t":{"name":"Shasta Regional Medical Group","amenity":"doctors","addr:street":"Alamo Avenue","addr:housenumber":"50","addr:postcode":"96094","addr:city":"Weed","phone":"+1 530 938 3491","website":"https://www.shastaregionalmedicalgroup.com/"}}
+]}

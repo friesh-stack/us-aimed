@@ -1,0 +1,9 @@
+{"p":[
+{"lat":42.69936,"lon":-73.16521,"t":{"name":"SVHC Urgent Care","amenity":"clinic"}},
+{"lat":42.70025,"lon":-73.17144,"t":{"name":"Greylock Animal Hospital","amenity":"veterinary","addr:street":"State Road","addr:housenumber":"1028"}},
+{"lat":42.70038,"lon":-73.16757,"t":{"name":"Tri State Podiatry","amenity":"doctors","addr:street":"State Road","addr:housenumber":"900"}},
+{"lat":42.70204,"lon":-73.18297,"t":{"name":"Mark Pullano Family Dentistry","amenity":"dentist"}},
+{"lat":42.70255,"lon":-73.18629,"t":{"name":"Karen Lartin Family Dentistry","amenity":"dentist","addr:street":"Main Street","addr:housenumber":"279"}},
+{"lat":42.70413,"lon":-73.19043,"t":{"name":"Williamstown Medical Associates","amenity":"clinic","addr:street":"Adams Road","addr:housenumber":"197","addr:postcode":"01267","addr:city":"Williamstown","phone":"+1 413 458 8182","website":"https://www.berkshirehealthsystems.org/wma"}},
+{"lat":42.92625,"lon":-73.20983,"t":{"name":"West Mountain Animal Hospital","amenity":"veterinary","addr:street":"Harwood Hill Road","addr:housenumber":"1726","addr:postcode":"05201","addr:city":"Bennington"}}
+]}

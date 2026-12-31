@@ -1,0 +1,21 @@
+{"p":[
+{"lat":40.50025,"lon":-88.95184,"t":{"name":"The Dental Group of Bloomington","amenity":"dentist"}},
+{"lat":40.50144,"lon":-88.9897,"t":{"name":"Community Health Care Clinic","amenity":"clinic","addr:street":"Franklin Avenue","addr:housenumber":"900","addr:postcode":"61761","addr:city":"Normal","contact:phone":"+1 309 888 5531","contact:website":"https://chcchealth.org/"}},
+{"lat":40.50386,"lon":-88.97596,"t":{"name":"Carle Cancer Institute Normal","amenity":"clinic","healthcare:speciality":"oncology","addr:street":"East Vernon Avenue","addr:housenumber":"407","addr:postcode":"61761","addr:city":"Normal"}},
+{"lat":40.50612,"lon":-88.99609,"t":{"name":"T.M.J. & Apnea Center","amenity":"dentist"}},
+{"lat":40.50614,"lon":-88.99609,"t":{"name":"Orthodontic Associates","amenity":"dentist","healthcare:speciality":"orthodontics"}},
+{"lat":40.50704,"lon":-88.98294,"t":{"name":"Jeffrey Jones DDS","amenity":"dentist"}},
+{"lat":40.50708,"lon":-88.98294,"t":{"name":"Access Dental & Orthodontics","amenity":"dentist","healthcare:speciality":"orthodontics"}},
+{"lat":40.50897,"lon":-88.94866,"t":{"name":"OSF Medical Group - College Avenue","amenity":"clinic","addr:street":"East College Avenue","addr:housenumber":"1701","addr:postcode":"61704","addr:city":"Bloomington"}},
+{"lat":40.50993,"lon":-88.96122,"t":{"name":"Carle Normal on College","amenity":"clinic","healthcare:speciality":"general","addr:street":"East College Avenue","addr:housenumber":"1437","addr:postcode":"61761","addr:city":"Normal","contact:website":"https://carle.org/locations/carle-normal-on-college","opening_hours":"Mo-Fr 07:00-20:00; Sa-Su 08:00-17:00"}},
+{"lat":40.51202,"lon":-88.9546,"t":{"name":"Landmark Dental Group","amenity":"dentist"}},
+{"lat":40.51434,"lon":-88.95246,"t":{"name":"OSF OnCall","amenity":"clinic","healthcare:speciality":"general","addr:street":"Parkway Plaza Drive","addr:housenumber":"1700","addr:city":"Normal","opening_hours":"Mo-Su 08:00-20:00"}},
+{"lat":40.51748,"lon":-88.95628,"t":{"name":"SmartVet","amenity":"veterinary"}},
+{"lat":40.51776,"lon":-88.98306,"t":{"name":"Town & Country Animal Hospital","amenity":"veterinary","addr:street":"North Linden Street","addr:housenumber":"901","website":"https://tcah.net/"}},
+{"lat":40.53329,"lon":-88.99273,"t":{"name":"OSF OnCall","amenity":"clinic","healthcare:speciality":"general","opening_hours":"Mo-Su 08:00-20:00"}},
+{"lat":40.74432,"lon":-88.50089,"t":{"name":"Fairbury Veterinary Hospital","amenity":"veterinary","addr:street":"East Oak Street","addr:housenumber":"808","addr:postcode":"61739","addr:city":"Fairbury","phone":"+1-815-692-3112"}},
+{"lat":40.74771,"lon":-88.51507,"t":{"name":"Michaels Family Dentistry","amenity":"dentist","addr:street":"North 2nd Street","addr:housenumber":"110","addr:postcode":"61739","addr:city":"Fairbury","phone":"+1-815-692-2815","website":"https://www.michaelsdmd.com/","opening_hours":"Mo-Tu,Th 08:00-17:00; Fr 07:00-14:30"}},
+{"lat":40.877,"lon":-88.86229,"t":{"name":"Flanagan Clinic","amenity":"clinic","addr:city":"Flanagan"}},
+{"lat":40.88005,"lon":-88.63825,"t":{"name":"Fresenius Kidney Care","amenity":"clinic","healthcare:speciality":"nephrology"}},
+{"lat":40.88094,"lon":-88.60145,"t":{"name":"Animal Wellness Center of Pontiac","amenity":"veterinary","addr:street":"East Howard Street","addr:housenumber":"1800","addr:postcode":"61764-9400","addr:city":"Pontiac","phone":"+18158447180","website":"https://animalwellnesscenterpontiac.com/"}}
+]}

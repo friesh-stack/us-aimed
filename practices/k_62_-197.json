@@ -1,0 +1,9 @@
+{"p":[
+{"lat":31.05575,"lon":-98.17605,"t":{"name":"Sulphur Springs Dental","amenity":"dentist","addr:street":"Central Texas Expressway","addr:housenumber":"300","addr:postcode":"76550","addr:city":"Lampasas"}},
+{"lat":31.05896,"lon":-98.16668,"t":{"name":"Lampasas Dental Center","amenity":"dentist","addr:street":"Central Texas Expressway","addr:housenumber":"1206","addr:postcode":"76550","addr:city":"Lampasas"}},
+{"lat":31.05909,"lon":-98.16745,"t":{"name":"Fresenius Kidney Care","amenity":"clinic","healthcare:speciality":"nephrology","addr:street":"Central Texas Expressway","addr:housenumber":"1202","addr:postcode":"76550","addr:city":"Lampasas"}},
+{"lat":31.05978,"lon":-98.16842,"t":{"name":"Michael Corey Cricchio, APRN","amenity":"doctors","addr:street":"Central Texas Expressway","addr:housenumber":"1205","addr:postcode":"76550","addr:city":"Lampasas"}},
+{"lat":31.06448,"lon":-98.15648,"t":{"name":"Family Medicine Clinic","amenity":"doctors","addr:street":"Private Road 4060","addr:housenumber":"187","addr:postcode":"76550","addr:city":"Lampasas"}},
+{"lat":31.06484,"lon":-98.15557,"t":{"name":"Lampasas Veterinary Clinic","amenity":"veterinary","addr:street":"Central Texas Expressway","addr:housenumber":"1940","addr:postcode":"76550","addr:city":"Lampasas"}},
+{"lat":31.07155,"lon":-98.18722,"t":{"name":"FMC Science","amenity":"doctors","addr:street":"West Avenue E","addr:housenumber":"207","addr:postcode":"76550","addr:city":"Lampasas"}}
+]}

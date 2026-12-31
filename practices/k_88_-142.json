@@ -1,0 +1,6 @@
+{"p":[
+{"lat":44.01624,"lon":-70.97864,"t":{"name":"Fryeburg Dental Center","amenity":"dentist","addr:street":"Portland Street","addr:housenumber":"44","addr:postcode":"04037","addr:city":"Fryeburg"}},
+{"lat":44.01625,"lon":-70.97992,"t":{"name":"Fryeburg Family Dental","amenity":"dentist","addr:street":"Portland Street","addr:housenumber":"19","addr:postcode":"04037","addr:city":"Fryeburg"}},
+{"lat":44.19845,"lon":-70.52852,"t":{"name":"Norway Veterinary Hospital","amenity":"veterinary","addr:street":"Main Street","addr:housenumber":"10","addr:postcode":"04268","addr:city":"Norway","phone":"+1-207-743-6384","website":"https://norwayvet.com","opening_hours":"Mo-Fr 07:00-18:00; Sa 07:00-16:00"}},
+{"lat":44.22578,"lon":-70.51924,"t":{"name":"Oxford Hills Veterinary Hospital","amenity":"veterinary","addr:street":"Western Avenue","addr:housenumber":"136","addr:postcode":"04281","addr:city":"South Paris","phone":"+1-207-743-9271","website":"http://oxfordhillsvet.com","opening_hours":"Mo-Th 07:00-18:00; Fr 07:00-17:00; Sa 08:00-13:00"}}
+]}

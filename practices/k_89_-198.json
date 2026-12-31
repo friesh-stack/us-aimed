@@ -1,0 +1,4 @@
+{"p":[
+{"lat":44.51691,"lon":-98.98827,"t":{"name":"Midwest Vet Service","amenity":"veterinary","addr:street":"North Broadway Avenue","addr:housenumber":"132","addr:postcode":"57362","addr:city":"Miller","opening_hours":"Mo-Sa 08:00-17:00"}},
+{"lat":44.51842,"lon":-98.98922,"t":{"name":"Family Dentistry","amenity":"dentist","addr:street":"West 3rd Street","addr:housenumber":"111","addr:postcode":"57362","addr:city":"Miller"}}
+]}

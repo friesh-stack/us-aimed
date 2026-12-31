@@ -1,0 +1,5 @@
+{"p":[
+{"lat":38.74355,"lon":-108.04817,"t":{"name":"Delta Health - Family Medicine","amenity":"doctors","addr:street":"Stafford Lane","addr:housenumber":"296, Suite A","addr:postcode":"81416","phone":"+1-970-874-5777","website":"https://deltahealthco.org/delta-family-medicine/","opening_hours":"Mo-We 07:00-18:00; Th-Fr 08:00-17:00"}},
+{"lat":38.74522,"lon":-108.07035,"t":{"name":"Crested Oak Dentistry","amenity":"dentist"}},
+{"lat":38.76318,"lon":-108.0771,"t":{"name":"Grand Mesa Veterinary Hospital","amenity":"veterinary","addr:street":"US 50","addr:housenumber":"1535","addr:postcode":"81416","addr:city":"Delta","phone":"+1-970-874-8041","opening_hours":"Mo-Fr 08:00-17:30"}}
+]}

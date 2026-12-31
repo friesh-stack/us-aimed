@@ -1,0 +1,18 @@
+{"p":[
+{"lat":32.00451,"lon":-102.13478,"t":{"name":"F. Marie Hall Outpatient Center","amenity":"clinic","addr:street":"Andrews Highway","addr:housenumber":"4214","addr:postcode":"79703","addr:city":"Midland","website":"https://www.midlandhealth.org/main/locations/f-marie-hall-outpatient-center-2"}},
+{"lat":32.00559,"lon":-102.13881,"t":{"name":"Monarch Dental","amenity":"dentist"}},
+{"lat":32.00611,"lon":-102.1211,"t":{"name":"Fresenius Kidney Care","amenity":"clinic","healthcare:speciality":"nephrology"}},
+{"lat":32.01103,"lon":-102.15972,"t":{"name":"Neighbors Emergency Center","amenity":"clinic"}},
+{"lat":32.01363,"lon":-102.21072,"t":{"name":"A-Z Veterinary Clinic","amenity":"veterinary"}},
+{"lat":32.01479,"lon":-102.1599,"t":{"name":"Emergency Care Clinic","amenity":"clinic"}},
+{"lat":32.02915,"lon":-102.09169,"t":{"name":"Midland Spine Institute","amenity":"doctors","addr:street":"North A Street","addr:housenumber":"3300","addr:postcode":"79705","addr:city":"Midland","website":"https://www.midlandspine.com","opening_hours":"Mo-Th 07:30-16:00"}},
+{"lat":32.03059,"lon":-102.08339,"t":{"name":"Shannon Animal Hospital","amenity":"veterinary","addr:street":"North Big Spring Street","addr:housenumber":"3400","addr:postcode":"79705","addr:city":"Midland","phone":"+1-432-683-3001","website":"https://shannonanimalhospital.com/"}},
+{"lat":32.03216,"lon":-102.13756,"t":{"name":"Kauffman & Campagna","amenity":"dentist","addr:street":"West Loop 250 North","addr:housenumber":"3722","addr:postcode":"79707","addr:city":"Midland"}},
+{"lat":32.03329,"lon":-102.13345,"t":{"name":"Town and Country Veterinary Hospital","amenity":"veterinary","addr:street":"West Loop 250 North","addr:housenumber":"3408","addr:postcode":"79707","addr:city":"Midland","phone":"+1-432-520-4427","website":"https://townandcountryvet.net/","opening_hours":"Mo-Fr 08:30-12:00,14:00-18:00; Sa 08:30-12:00"}},
+{"lat":32.03553,"lon":-102.13215,"t":{"name":"Cheryl Vallie RN CFNP","amenity":"clinic"}},
+{"lat":32.03638,"lon":-102.08962,"t":{"name":"The Dental Studio of Midland","amenity":"dentist","healthcare:speciality":"implantology","addr:street":"Veterans Airpark Lane","addr:housenumber":"414","addr:postcode":"79705","addr:city":"Midland","phone":"+1-432-315-2739","website":"https://www.midlanddentalstudio.com/","opening_hours":"Mo-Th 07:00-15:00"}},
+{"lat":32.03995,"lon":-102.11219,"t":{"name":"Orthodontist","amenity":"dentist"}},
+{"lat":32.03999,"lon":-102.11201,"t":{"name":"Oral Surgeon","amenity":"dentist"}},
+{"lat":32.04047,"lon":-102.13045,"t":{"name":"Greenbelt Animal Hospital","amenity":"veterinary","addr:street":"North Midkiff Road","addr:housenumber":"5000","addr:postcode":"79705","addr:city":"Midland"}},
+{"lat":32.04184,"lon":-102.09894,"t":{"name":"Paradigm Physical Therapy","amenity":"doctors","addr:street":"West Loop 250 North","addr:housenumber":"1002","addr:postcode":"79705","addr:city":"Midland"}}
+]}

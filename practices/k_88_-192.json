@@ -1,0 +1,7 @@
+{"p":[
+{"lat":44.43769,"lon":-95.76829,"t":{"name":"Full Smile Dentistry","amenity":"dentist","addr:street":"Baseline Road","addr:housenumber":"811","addr:postcode":"56258","addr:city":"Marshall","phone":"+1-507-401-4811","website":"https://fullsmiledentistrymn.com/","opening_hours":"Mo-Th 08:00-16:30"}},
+{"lat":44.43829,"lon":-95.76645,"t":{"name":"Marshall Dental Excellence","amenity":"dentist","addr:street":"Nwakama Street","addr:housenumber":"1320","addr:postcode":"56258","addr:city":"Marshall","opening_hours":"Mo 08:00-17:00; Tu-Th 07:00-17:00"}},
+{"lat":44.44289,"lon":-95.76452,"t":{"name":"Evans Family Pet Care","amenity":"veterinary"}},
+{"lat":44.44523,"lon":-95.76271,"t":{"name":"Smile Designers","amenity":"dentist"}},
+{"lat":44.44999,"lon":-95.77538,"t":{"name":"Avera Therapy & Big Stone Therapies - College Dr","amenity":"clinic","healthcare:speciality":"physiatry","addr:street":"East College Drive","addr:housenumber":"1104","addr:postcode":"56258","addr:city":"Marshall","phone":"+1-507-537-9172","website":"https://locations.avera.org/avera-therapy-marshall-college-drive","opening_hours":"Mo-Th 07:00-16:00; Fr 07:00-15:30"}}
+]}

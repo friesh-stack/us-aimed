@@ -1,0 +1,16 @@
+{"p":[
+{"lat":41.00005,"lon":-76.45579,"t":{"name":"Joseph J Yatko DMD","amenity":"dentist"}},
+{"lat":41.00417,"lon":-76.45386,"t":{"name":"Willard H. Kile Jr., DMD","amenity":"dentist","addr:street":"East Main Street","addr:housenumber":"204","addr:postcode":"17815","addr:city":"Bloomsburg"}},
+{"lat":41.02204,"lon":-76.42343,"t":{"name":"Bloomsburg Veterinary Hospital, Inc","amenity":"veterinary","addr:street":"Audobon Court","addr:housenumber":"6","addr:postcode":"17815","addr:city":"Bloomsburg","opening_hours":"Mo-Fr 07:00-17:00"}},
+{"lat":41.02229,"lon":-76.42097,"t":{"name":"Associated Oral Surgeons","amenity":"clinic","healthcare:speciality":"dental_oral_maxillo_facial_surgery","addr:street":"Central Road","addr:housenumber":"812","addr:postcode":"17815","addr:city":"Bloomsburg","phone":"+1 570-784-4321","website":"https://www.associatedoralsurgeons.com/"}},
+{"lat":41.02385,"lon":-76.4254,"t":{"name":"Rachel E Reichard Orthodontics","amenity":"dentist","healthcare:speciality":"orthodontics","addr:street":"5th St Hollow Road","addr:housenumber":"2107","addr:postcode":"17815","addr:city":"Bloomsburg","phone":"+1 570-387-1243","website":"https://reichardorthodontics.com/","opening_hours":"Mo-Th 07:30-16:00"}},
+{"lat":41.02449,"lon":-76.42121,"t":{"name":"Geisinger Pediatrics Bloomsburg","amenity":"doctors","healthcare:speciality":"paediatrics;behavior;vaccination","addr:street":"Reichart Road","addr:housenumber":"2407","addr:postcode":"17815","addr:city":"Bloomsburg","phone":"+1 570-416-1816","website":"https://locations.geisinger.org/details.cfm?id=117","opening_hours":"Mo 08:00-19:00; Tu 08:00-17:30; We 08:00-17:30; Th 08:00-19:00; Fr 08:00-17:00"}},
+{"lat":41.0464,"lon":-76.27509,"t":{"name":"Geisinger Berwick","amenity":"clinic","addr:street":"West Front Street","addr:housenumber":"2200","addr:postcode":"18603","addr:city":"Berwick","phone":"+1 570-759-1228","website":"https://locations.geisinger.org/details.cfm?id=26"}},
+{"lat":41.04897,"lon":-76.27588,"t":{"name":"ConvienientCare Berwick","amenity":"clinic","addr:street":"Briar Creek Plaza","addr:housenumber":"65","addr:postcode":"18603","addr:city":"Berwick","phone":"+1-570-802-5590","website":"https://www.geisinger.org/patient-care/find-a-location/urgent-care-wait-times","opening_hours":"Mo-Fr 09:00-19:30, Sa-Su 08:00-17:30"}},
+{"lat":41.06157,"lon":-76.23985,"t":{"name":"Mark E. Rongone, DDS","amenity":"dentist"}},
+{"lat":41.06526,"lon":-76.24645,"t":{"name":"North Berwick Animal Hospital","amenity":"veterinary"}},
+{"lat":41.07016,"lon":-76.2321,"t":{"name":"Berwick Medical Professionals","amenity":"clinic"}},
+{"lat":41.15722,"lon":-76.37293,"t":{"name":"Fishing Creek Veterinary Clinic","amenity":"veterinary","addr:street":"State Route 487","addr:housenumber":"3692","addr:postcode":"17878","addr:city":"Stillwater"}},
+{"lat":41.1997,"lon":-76.38119,"t":{"name":"Cross Family Dentistry","amenity":"dentist","addr:street":"Main Street","addr:housenumber":"510","addr:postcode":"17814","addr:city":"Benton"}},
+{"lat":41.202,"lon":-76.00332,"t":{"name":"Nanticoke Animal Hospital","amenity":"veterinary","addr:street":"South Market Street","addr:housenumber":"226","addr:postcode":"18634","addr:city":"Nanticoke"}}
+]}

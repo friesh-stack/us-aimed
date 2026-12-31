@@ -1,0 +1,7 @@
+{"p":[
+{"lat":41.0155,"lon":-84.02828,"t":{"name":"Veterinary Office","amenity":"veterinary"}},
+{"lat":41.02005,"lon":-84.06997,"t":{"name":"Lammers Chiropractic Care","amenity":"doctors","healthcare:speciality":"chiropractic","addr:street":"Doctor Thatye Drive","addr:housenumber":"108","addr:postcode":"45848","addr:city":"Glandorf","phone":"+1-419-538-7500","website":"https://www.lammerschiropracticcare.com/"}},
+{"lat":41.02056,"lon":-84.06989,"t":{"name":"O-G Family & General Dentistry","amenity":"dentist","addr:street":"Doctor Thatye Drive","addr:housenumber":"112","addr:postcode":"45848","addr:city":"Glandorf","phone":"+1-419-538-7400","website":"https://www.ottawaglandorfdental.com/"}},
+{"lat":41.03313,"lon":-84.03781,"t":{"name":"Ottawa Eyecare","amenity":"doctors","healthcare:speciality":"ophthalmology","addr:street":"North Perry Street","addr:housenumber":"1518","addr:postcode":"45875-1167","addr:city":"Ottawa","phone":"+14195235670","website":"https://www.ottawaeyecare.net/"}},
+{"lat":41.03525,"lon":-84.03319,"t":{"name":"Putnam County Primary Care - Ottawa","amenity":"doctors","healthcare:speciality":"general","addr:street":"North Perry Street","addr:housenumber":"1740","addr:postcode":"45875-1173","addr:city":"Ottawa","phone":"+14195230012","website":"https://www.bvhealthsystem.org/locations/locations-details?practice=37"}}
+]}

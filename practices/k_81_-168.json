@@ -1,0 +1,13 @@
+{"p":[
+{"lat":40.64124,"lon":-83.60826,"t":{"name":"Kenton Community Health Center","amenity":"clinic"}},
+{"lat":40.64893,"lon":-83.6095,"t":{"name":"Kenton Dental Care","amenity":"dentist","addr:street":"North Detroit Street","addr:postcode":"43326","addr:city":"Kenton"}},
+{"lat":40.64934,"lon":-83.60481,"t":{"name":"Michael A Broseke, D.C.","amenity":"doctors","addr:street":"East Carrol Street","addr:housenumber":"317","addr:postcode":"43326","phone":"+1-419-673-1163","website":"http://www.broseke.com","opening_hours":"Mo,We 09:00-12:00,14:00-17:00; Tu,Fr 09:00-12:00,14:00-18:00; Sa 09:00-12:00"}},
+{"lat":40.71561,"lon":-83.92454,"t":{"name":"Harrod Veterinary Clinic","amenity":"veterinary","addr:street":"South Napoleon Road","addr:housenumber":"1815","addr:postcode":"45850","addr:city":"Harrod","phone":"+1 419-648-2901"}},
+{"lat":40.88614,"lon":-83.65179,"t":{"name":"Arlington Veterinary Clinic","amenity":"veterinary","addr:street":"South Main Street","addr:housenumber":"500","addr:city":"Arlington"}},
+{"lat":40.89152,"lon":-83.66137,"t":{"name":"Good Samaritan Society Arlington","amenity":"clinic"}},
+{"lat":40.89281,"lon":-83.87872,"t":{"name":"Bluffton Veterinary","amenity":"veterinary","phone":"+1-419-358-2916"}},
+{"lat":40.8938,"lon":-83.89109,"t":{"name":"Ellerbrock Spine and Soft Tissue","amenity":"doctors","healthcare:speciality":"chiropractic","addr:street":"North Main Street","addr:housenumber":"120 Ste A","addr:postcode":"45817","addr:city":"Bluffton","phone":"+1 419 358 2222","website":"https://www.ellerbrockspine.com/"}},
+{"lat":40.89455,"lon":-83.88981,"t":{"name":"Mercy Health Blufton Family Medicine","amenity":"doctors","healthcare:speciality":"general","addr:street":"North Main Street","addr:housenumber":"204","addr:postcode":"45817","addr:city":"Bluffton","phone":"+1 419 996 5002","website":"https://www.mercy.com/locations/primary-care-family-medicine/lima/mercy-health-bluffton-family-medicine","opening_hours":"Mo 08:00-20:00; Tu-Fr 08:00-16:30; Fr 08:00-12:00"}},
+{"lat":40.90894,"lon":-83.65135,"t":{"name":"Arlington Family Practice","amenity":"doctors"}},
+{"lat":40.94895,"lon":-83.96179,"t":{"name":"Putnam Family Dental","amenity":"dentist","addr:city":"Pandora"}}
+]}

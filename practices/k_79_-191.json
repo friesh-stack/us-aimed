@@ -1,0 +1,7 @@
+{"p":[
+{"lat":39.56227,"lon":-95.11933,"t":{"name":"Atchison Dental Associates","amenity":"dentist","addr:street":"North 5th Street","addr:housenumber":"111","addr:postcode":"66002","addr:city":"Atchison"}},
+{"lat":39.56376,"lon":-95.12157,"t":{"name":"Canary Dental","amenity":"dentist","addr:street":"North 7th Street","addr:housenumber":"222","addr:postcode":"66002","addr:city":"Atchison","website":"https://www.canarydentalcare.com/"}},
+{"lat":39.57536,"lon":-95.11552,"t":{"name":"Student Health Services","amenity":"clinic","addr:street":"North 2nd Street","addr:housenumber":"1201","addr:postcode":"66002","addr:city":"Atchison"}},
+{"lat":39.57906,"lon":-95.11486,"t":{"name":"Atchison Community Health Clinic","amenity":"clinic","addr:street":"North 2nd Street","addr:housenumber":"1412","addr:postcode":"66002","addr:city":"Atchison","website":"https://achc-ks.org/"}},
+{"lat":39.78688,"lon":-95.08946,"t":{"name":"Dennis T. Myers DDS PA","amenity":"dentist"}}
+]}

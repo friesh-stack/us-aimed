@@ -1,0 +1,7 @@
+{"p":[
+{"lat":39.55131,"lon":-79.35051,"t":{"name":"UPMC Urgent Care","amenity":"clinic"}},
+{"lat":39.69098,"lon":-79.15248,"t":{"name":"Grantsville Medical Center","amenity":"doctors"}},
+{"lat":39.69803,"lon":-79.15794,"t":{"name":"Grantsville Family Dentists","amenity":"dentist"}},
+{"lat":39.70036,"lon":-79.15554,"t":{"name":"Mountain Laurel Medical","amenity":"doctors"}},
+{"lat":39.75301,"lon":-79.08122,"t":{"name":"Mountain Dental","amenity":"dentist"}}
+]}

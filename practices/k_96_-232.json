@@ -1,0 +1,18 @@
+{"p":[
+{"lat":48.03161,"lon":-115.85744,"t":{"name":"Bull River Clinic","amenity":"doctors","addr:street":"MT 200","addr:housenumber":"1029","addr:postcode":"59853","addr:city":"Noxon","phone":"+1 406 847 2100","website":"https://bonnergeneral.org/bull-river-clinic/","opening_hours":"Mo,Tu,Th 09:00-17:00"}},
+{"lat":48.38791,"lon":-115.55389,"t":{"name":"Family Health and Wellness","amenity":"clinic"}},
+{"lat":48.39013,"lon":-115.55122,"t":{"name":"Kootenai Family Dentistry & Implant Center","amenity":"dentist"}},
+{"lat":48.39103,"lon":-115.54893,"t":{"name":"Medical Arts South","amenity":"clinic"}},
+{"lat":48.39158,"lon":-115.54802,"t":{"name":"Cabinet Peaks Family Medicine","amenity":"clinic"}},
+{"lat":48.39166,"lon":-115.55058,"t":{"name":"Family Dentistry","amenity":"dentist"}},
+{"lat":48.39192,"lon":-115.54911,"t":{"name":"Medical Arts West","amenity":"clinic"}},
+{"lat":48.39256,"lon":-115.54862,"t":{"name":"Center for Asbestos Related Disease","amenity":"clinic"}},
+{"lat":48.39291,"lon":-115.54826,"t":{"name":"Sterling Dental","amenity":"dentist"}},
+{"lat":48.39302,"lon":-115.54873,"t":{"name":"Libby Clinic","amenity":"clinic"}},
+{"lat":48.39315,"lon":-115.5466,"t":{"name":"Northwest Community Health Center","amenity":"clinic"}},
+{"lat":48.39412,"lon":-115.55206,"t":{"name":"Steve Davidson DDS","amenity":"dentist"}},
+{"lat":48.39673,"lon":-115.57214,"t":{"name":"Treasure Valley Veterinary Clinic","amenity":"veterinary","addr:street":"US 2","addr:housenumber":"31688","addr:postcode":"59923","addr:city":"Libby"}},
+{"lat":48.4087,"lon":-115.59644,"t":{"name":"Westgate Animal Clinic","amenity":"veterinary","addr:street":"Westgate Avenue","addr:housenumber":"368","addr:city":"Libby"}},
+{"lat":48.46253,"lon":-115.89066,"t":{"name":"Medicine Tree Primary Care","amenity":"doctors"}},
+{"lat":48.46747,"lon":-115.89728,"t":{"name":"Northwest Community Health Center","amenity":"doctors"}}
+]}

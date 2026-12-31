@@ -1,0 +1,12 @@
+{"p":[
+{"lat":33.11824,"lon":-95.63075,"t":{"name":"Sulphur Springs Vet Clinic","amenity":"veterinary","addr:street":"Shannon Road West","addr:housenumber":"1360","addr:postcode":"75482","addr:city":"Sulphur Springs"}},
+{"lat":33.12577,"lon":-95.59952,"t":{"name":"Hopkins Minor Emergency Center","amenity":"clinic","addr:street":"Hodge Street","addr:housenumber":"106","addr:postcode":"75482","addr:city":"Sulphur Springs","phone":"+1-903-885-2911","website":"https://minoremergencynow.com/"}},
+{"lat":33.13744,"lon":-95.60263,"t":{"name":"Sulphur Springs Children Dentistry","amenity":"dentist","healthcare:speciality":"paediatrics"}},
+{"lat":33.23273,"lon":-95.91113,"t":{"name":"Hunt Regional Emergency Medical Center at Commerce","amenity":"clinic","addr:street":"State Highway 24","addr:housenumber":"2800","addr:postcode":"75428","addr:city":"Commerce","phone":"+1 903 886 3161","website":"https://www.huntregional.org/locations/commerce/hunt_regional_emergency_medical_center_at_commerce.aspx","opening_hours":"24/7"}},
+{"lat":33.23551,"lon":-95.89176,"t":{"name":"Commerce Family Dental","amenity":"dentist","addr:street":"Culver Street","addr:housenumber":"715","addr:postcode":"75428","addr:city":"Commerce"}},
+{"lat":33.24681,"lon":-95.90241,"t":{"name":"Family Smiles of Commerce","amenity":"dentist","addr:street":"Live Oak Street","addr:housenumber":"1409","addr:postcode":"75428","addr:city":"Commerce"}},
+{"lat":33.2486,"lon":-95.91319,"t":{"name":"Sonria Dentista of Commerce","amenity":"dentist"}},
+{"lat":33.25167,"lon":-95.91312,"t":{"name":"Commerce Veterinary Clinic","amenity":"veterinary","addr:street":"West State Highway 224","addr:housenumber":"113","addr:postcode":"75428","addr:city":"Commerce"}},
+{"lat":33.27435,"lon":-95.89398,"t":{"name":"Sulphur River Veterinary Clinic","amenity":"veterinary","addr:street":"State Highway 24","addr:housenumber":"6713","addr:postcode":"75428","addr:city":"Commerce"}},
+{"lat":33.37795,"lon":-95.69984,"t":{"name":"Macy Inmon, D.D.S.","amenity":"dentist","addr:street":"State Highway 24 South","addr:housenumber":"35","addr:postcode":"75432","addr:city":"Cooper"}}
+]}

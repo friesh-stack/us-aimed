@@ -1,0 +1,7 @@
+{"p":[
+{"lat":43.17662,"lon":-90.07039,"t":{"name":"Village Family Dental","amenity":"dentist","addr:street":"West Jefferson Street","addr:housenumber":"240","addr:postcode":"53588","addr:city":"Spring Green","website":"https://www.villagefamilydental.com/"}},
+{"lat":43.17925,"lon":-90.06231,"t":{"name":"Spring Green Animal Hospital","amenity":"veterinary","addr:street":"Rainbow Road","addr:housenumber":"506","addr:postcode":"53588","addr:city":"Spring Green","phone":"+1-608-588-3535","website":"https://www.cooperativevetcare.com/index.pml"}},
+{"lat":43.19104,"lon":-90.44343,"t":{"name":"Gundersen","amenity":"clinic","opening_hours":"Mo,Tu,Th,Fr 07:30-16:30; We 06:45-18:00"}},
+{"lat":43.33355,"lon":-90.4001,"t":{"name":"Center Creek Professional Building","amenity":"clinic","addr:street":"West Seminary Street","addr:housenumber":"1313","addr:postcode":"53581","addr:city":"Richland Center","phone":"+1-608-647-6161","website":"https://www.richlandmedctr.com/index.php?option=com_content&view=article&id=14&Itemid=14"}},
+{"lat":43.33894,"lon":-90.38241,"t":{"name":"Richland Medical Center","amenity":"clinic","addr:street":"East 2nd Street","addr:housenumber":"301","addr:postcode":"53581","addr:city":"Richland Center","phone":"+1 608 647 6161","website":"https://www.richlandmedctr.com/index.php","opening_hours":"Mo-Fr 08:00-20:00; Sa,Su 09:00-12:00"}}
+]}

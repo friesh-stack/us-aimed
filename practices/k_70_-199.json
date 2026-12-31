@@ -1,0 +1,8 @@
+{"p":[
+{"lat":35.03907,"lon":-99.09876,"t":{"name":"Jackson Medical Clinic","amenity":"doctors","addr:street":"Forest Lane","addr:housenumber":"415","addr:postcode":"73651","addr:city":"Hobart"}},
+{"lat":35.03907,"lon":-99.09801,"t":{"name":"Elkview Doctors' Clinics","amenity":"doctors","addr:street":"Forest Lane","addr:housenumber":"413","addr:postcode":"73651","addr:city":"Hobart"}},
+{"lat":35.41198,"lon":-99.42705,"t":{"name":"Great Plains Regional Medical Center","amenity":"clinic"}},
+{"lat":35.41203,"lon":-99.42634,"t":{"name":"Great Plains Regional Medical Center","amenity":"clinic"}},
+{"lat":35.41208,"lon":-99.40949,"t":{"name":"Xpress Wellness","amenity":"clinic"}},
+{"lat":35.41538,"lon":-99.40451,"t":{"name":"Urology Associates Western Oklahoma","amenity":"clinic","addr:street":"North Main Street","addr:housenumber":"522"}}
+]}

@@ -1,0 +1,5 @@
+{"p":[
+{"lat":36.20021,"lon":-95.16487,"t":{"name":"Dental Arts of Locust Grove","amenity":"dentist","addr:street":"Harold Andrews Boulevard","addr:housenumber":"409","addr:postcode":"74352","addr:city":"Locust Grove","contact:phone":"+1 918 888 5055","contact:website":"https://www.dentalartsofok.com/dentist-locust-grove-ok","opening_hours":"Mo-Fr 08:00-17:00; We off"}},
+{"lat":36.30649,"lon":-95.31521,"t":{"name":"Rains Gore Rains","amenity":"dentist","addr:street":"South Rowe Street","addr:housenumber":"6","addr:postcode":"74361","addr:city":"Pryor Creek","phone":"+1-918-825-7411","website":"https://pryordentalgroup.com"}},
+{"lat":36.30651,"lon":-95.31357,"t":{"name":"Creoks Mental Health Services - Pryor","amenity":"doctors","addr:street":"South Coo-Y-Yah Street","addr:housenumber":"2","addr:postcode":"74361","addr:city":"Pryor"}}
+]}

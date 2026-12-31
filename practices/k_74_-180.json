@@ -1,0 +1,16 @@
+{"p":[
+{"lat":37.10436,"lon":-89.91145,"t":{"name":"Cross Trails Medical Center","amenity":"clinic"}},
+{"lat":37.21566,"lon":-89.53131,"t":{"name":"Scott City Animal Clinic","amenity":"veterinary"}},
+{"lat":37.28179,"lon":-89.56894,"t":{"name":"Southeast Primary Care","amenity":"doctors","addr:street":"South Mount Auburn Road","addr:housenumber":"817","addr:postcode":"63703","addr:city":"Cape Girardeau","website":"https://www.sehealth.org/locations/southeast-primary-care-cape/","opening_hours":"Mo-Th 07:00-19:00; Fr 08:00-16:30, Sa 08:00-12:00"}},
+{"lat":37.28241,"lon":-89.56934,"t":{"name":"Mercy Southeast Cancer Center","amenity":"doctors","addr:street":"South Mount Auburn Road","addr:housenumber":"789","addr:postcode":"63703","addr:city":"Cape Girardeau","phone":"+15735194800","website":"https://www.sehealth.org/locations/southeast-cancer-center/"}},
+{"lat":37.30235,"lon":-89.52529,"t":{"name":"Community Counseling Center","amenity":"clinic","healthcare:speciality":"behavior","website":"https://www.cccntr.com/"}},
+{"lat":37.30503,"lon":-89.52658,"t":{"name":"Charles Pewitt","amenity":"doctors","healthcare:speciality":"general","addr:street":"North Sprigg Street","addr:housenumber":"24","addr:postcode":"63701","addr:city":"Cape Girardeau","phone":"+15733327992"}},
+{"lat":37.30504,"lon":-89.96819,"t":{"name":"Marble Hill Medical Clinic","amenity":"clinic"}},
+{"lat":37.30601,"lon":-89.96229,"t":{"name":"Bollinger County Vetrinary Services","amenity":"veterinary","website":"https://www.bollingercountyvet.com/"}},
+{"lat":37.30658,"lon":-89.97785,"t":{"name":"Bollinger County Health Center","amenity":"clinic"}},
+{"lat":37.30701,"lon":-89.97879,"t":{"name":"Crosstrails Medical Center","amenity":"doctors"}},
+{"lat":37.31148,"lon":-89.54004,"t":{"name":"Southeast Medical Plaza","amenity":"doctors"}},
+{"lat":37.31189,"lon":-89.5401,"t":{"name":"Southeast Medical Plaza","amenity":"doctors","addr:street":"Broadway Street","addr:housenumber":"1723","addr:postcode":"63701","addr:city":"Cape Girardeau"}},
+{"lat":37.31311,"lon":-89.52926,"t":{"name":"Campus Health Clinic","amenity":"clinic"}},
+{"lat":37.33773,"lon":-89.56635,"t":{"name":"Autism Support Now","amenity":"clinic","addr:street":"Lexington Avenue","addr:housenumber":"3037","addr:postcode":"63701","addr:city":"Cape Girardeau","website":"https://www.cityofcapegirardeau.org/departments/fire/about_the_fire_department/fire_stations/fire_station_4"}}
+]}

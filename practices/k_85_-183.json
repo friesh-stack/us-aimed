@@ -1,0 +1,8 @@
+{"p":[
+{"lat":42.64405,"lon":-91.40936,"t":{"name":"Edgewood Clinic","amenity":"doctors","addr:street":"West Union Street","addr:housenumber":"702","addr:postcode":"52076","addr:city":"Edgewood","phone":"+1-563-928-7191","website":"https://www.regmedctr.org/services/family-practice/locations/edgewood/","opening_hours":"Mo,We,Th,Fr 08:00-12:00,13:00-17:00; Tu 08:00-12:00"}},
+{"lat":42.78588,"lon":-91.09923,"t":{"name":"Cornerstone Family Practice","amenity":"doctors","opening_hours":"Mo-Sa 08:00-19:00"}},
+{"lat":42.79052,"lon":-91.10532,"t":{"name":"Rivertown  Family Dentistry","amenity":"dentist","opening_hours":"Mo-Th 09:00-17:00"}},
+{"lat":42.85276,"lon":-91.40292,"t":{"name":"Elkader Eye Clinic","amenity":"doctors","healthcare:speciality":"optometry","addr:street":"South Main Street","addr:housenumber":"202","addr:postcode":"52043","addr:city":"Elkader","phone":"+1-563-245-2304","website":"http://www.elkadereye.com/","opening_hours":"Mo,Tu,We,Fr 07:45-17:00"}},
+{"lat":42.86011,"lon":-91.41545,"t":{"name":"Elkader Medical Associates Center","amenity":"doctors","addr:street":"Carter Street","addr:housenumber":"911","addr:postcode":"52043","addr:city":"Elkader","phone":"+1-563-245-1717","website":"https://www.mahealthcare.com/index.php?/medical-services/clinic-primary-specialty-care/family-medicine/family-care-regional-clinics/elkader-monona-clinics/"}},
+{"lat":42.86941,"lon":-91.23591,"t":{"name":"Cornerstone Family Practice","amenity":"doctors","addr:street":"East Watson Street","addr:housenumber":"101","addr:postcode":"52049","addr:city":"Garnavillo","phone":"+1-563-964-2608","website":"https://guttenberghospital.org/clinics/cornerstone-family-practice/","opening_hours":"Mo,We,Fr 08:00-12:00; Tu,Th 01:30-17:00"}}
+]}

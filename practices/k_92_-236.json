@@ -1,0 +1,5 @@
+{"p":[
+{"lat":46.31171,"lon":-117.96931,"t":{"name":"Columbia Family Clinic","amenity":"clinic"}},
+{"lat":46.31698,"lon":-117.98343,"t":{"name":"Dayton Veterinary Clinic","amenity":"veterinary","addr:street":"West Clay Street","addr:housenumber":"213","addr:postcode":"99328"}},
+{"lat":46.32107,"lon":-117.97945,"t":{"name":"Convenient Care Clinic","amenity":"clinic","healthcare:speciality":"family_medicine;internal;nurse_practitioner;urgent_care","addr:street":"North 2nd Street","addr:housenumber":"112","addr:postcode":"99328","addr:city":"Dayton","phone":"+1-509-382-4510","opening_hours":"Mo-Fr 08:00-17:00"}}
+]}

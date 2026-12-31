@@ -1,0 +1,5 @@
+{"p":[
+{"lat":42.71655,"lon":-102.46611,"t":{"name":"Rushville Clinic","amenity":"doctors","website":"https://www.gordonmemorial.org/rushville-clinic"}},
+{"lat":42.81249,"lon":-102.20011,"t":{"name":"Gordon Clinic","amenity":"doctors","addr:street":"North Ash Street","addr:housenumber":"807","addr:postcode":"69343","addr:city":"Gordon","phone":"+1 308 282 1442","website":"https://www.gordonmemorial.org/gordon-clinic","opening_hours":"Mo-Fr 09:00-12:00,13:00-16:30"}},
+{"lat":42.81255,"lon":-102.20007,"t":{"name":"Panhandle Surgical Clinic","amenity":"doctors"}}
+]}

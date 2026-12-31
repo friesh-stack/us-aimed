@@ -1,0 +1,13 @@
+{"p":[
+{"lat":42.0652,"lon":-85.13401,"t":{"name":"Lane Veterinary Services","amenity":"veterinary"}},
+{"lat":42.06927,"lon":-85.163,"t":{"name":"Union City Medical Center","amenity":"doctors","addr:street":"East Chicago Street","addr:housenumber":"274","addr:postcode":"49036","addr:city":"Coldwater","phone":"+1-517-279-5400","website":"https://www.chcbc.com/getpage.php?name=Union_City"}},
+{"lat":42.26177,"lon":-85.17362,"t":{"name":"Aspen Dental","amenity":"dentist"}},
+{"lat":42.26548,"lon":-85.19771,"t":{"name":"Brite Dental Partners","amenity":"dentist","healthcare:speciality":"dentist","addr:street":"Capital Avenue Southwest","addr:housenumber":"2545","addr:postcode":"49015","addr:city":"Battle Creek","website":"https://www.britedentalbc.com/","opening_hours":"Mo-Th 08:00-17:00"}},
+{"lat":42.29877,"lon":-85.19837,"t":{"name":"MedExpress Urgent Care","amenity":"clinic"}},
+{"lat":42.29883,"lon":-85.21224,"t":{"name":"Dickman Road Veterinary Clinic","amenity":"veterinary"}},
+{"lat":42.30045,"lon":-85.20022,"t":{"name":"Etheridge Dentistry","amenity":"dentist"}},
+{"lat":42.30095,"lon":-85.20068,"t":{"name":"Turcotte Dentistry","amenity":"dentist"}},
+{"lat":42.35206,"lon":-85.40286,"t":{"name":"Red Barn Cat Clinic","amenity":"veterinary","addr:street":"North 37th Street","addr:housenumber":"6291","addr:postcode":"49083","phone":"+1-269-457-0238","website":"http://www.redbarncatclinic.com"}},
+{"lat":42.37647,"lon":-85.17831,"t":{"name":"A Forever Recovery","amenity":"clinic"}},
+{"lat":42.44351,"lon":-85.3148,"t":{"name":"Hickory Ridge Veterinary Service","amenity":"veterinary","addr:street":"West Hickory Road","addr:housenumber":"1350","addr:postcode":"49046"}}
+]}

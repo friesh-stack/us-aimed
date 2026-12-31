@@ -1,0 +1,12 @@
+{"p":[
+{"lat":31.12085,"lon":-83.78389,"t":{"name":"Matthews Veterinary Hospital","amenity":"veterinary"}},
+{"lat":31.17924,"lon":-83.78907,"t":{"name":"DaVita Dialysis","amenity":"clinic","healthcare:speciality":"nephrology","addr:street":"South Main Street","addr:housenumber":"22","addr:postcode":"31768","addr:city":"Moultrie","website":"https://davita.com/locations/ga/moultrie/22-s-main-st--11942/"}},
+{"lat":31.18101,"lon":-83.58798,"t":{"name":"Ellenton Health Clinic","amenity":"clinic","addr:street":"North Baker Street","addr:housenumber":"185","addr:postcode":"31747","addr:city":"Ellenton"}},
+{"lat":31.46439,"lon":-83.50205,"t":{"name":"McGovern, Jason DMD Jr DDS PC","amenity":"dentist","addr:street":"14th Street East","addr:housenumber":"315","addr:postcode":"31794","addr:city":"Tifton","phone":"+1 229-382-0803"}},
+{"lat":31.46497,"lon":-83.50285,"t":{"name":"Open MRI","amenity":"clinic","healthcare:speciality":"radiology","addr:street":"Tift Avenue North","addr:housenumber":"1401","addr:postcode":"31794","addr:city":"Tifton"}},
+{"lat":31.46839,"lon":-83.53125,"t":{"name":"Doctors Office","amenity":"doctors"}},
+{"lat":31.47135,"lon":-83.50266,"t":{"name":"CareConnect Urgent Care","amenity":"clinic","healthcare:speciality":"general","addr:street":"Tift Avenue North","addr:housenumber":"1805","addr:postcode":"31794","addr:city":"Tifton","phone":"+1 229-382-5554","website":"https://ccthealth.org/careconnect-urgent-care-tifton/","opening_hours":"Mo-Su 09:00-20:00"}},
+{"lat":31.4733,"lon":-83.51862,"t":{"name":"Care Medical & Chiropractic Center","amenity":"clinic","healthcare:speciality":"chiropractic","addr:street":"West 20th Street","addr:housenumber":"917","addr:postcode":"31794","addr:city":"Tifton","phone":"+1 229-382-5857","website":"https://caremedicalcenter.com/"}},
+{"lat":31.47566,"lon":-83.51841,"t":{"name":"Allergy & Asthma Clinics of Georgia","amenity":"clinic","addr:street":"US Highway 41","addr:housenumber":"2201","addr:postcode":"31794","addr:city":"Tifton","phone":"+1 229-438-7100","website":"https://aacoga.com/"}},
+{"lat":31.4764,"lon":-83.51821,"t":{"name":"Southwell Health Park","amenity":"clinic","healthcare:speciality":"general","addr:street":"US Highway 41","addr:housenumber":"2225","addr:postcode":"31794","addr:city":"Tifton","website":"https://mysouthwell.com/healthpark/"}}
+]}

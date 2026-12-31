@@ -1,0 +1,9 @@
+{"p":[
+{"lat":45.45721,"lon":-98.10228,"t":{"name":"Avera Medical Group Groton","amenity":"doctors","addr:street":"East Highway 12","addr:housenumber":"8","addr:postcode":"57445","addr:city":"Groton","phone":"+1 605 397 4242","website":"https://www.avera.org/locations/profile/?id=520"}},
+{"lat":45.45794,"lon":-98.43399,"t":{"name":"Animal Health Clinic","amenity":"veterinary","addr:street":"South Melgaard Road","addr:housenumber":"704","addr:postcode":"57401"}},
+{"lat":45.45963,"lon":-98.44185,"t":{"name":"DaVita Dialysis","amenity":"clinic","healthcare:speciality":"nephrology","addr:street":"6th Avenue Southeast","addr:housenumber":"3313","addr:postcode":"57401","addr:city":"Aberdeen"}},
+{"lat":45.46029,"lon":-98.38883,"t":{"name":"Cooper Animial Clinic","amenity":"veterinary","addr:street":"133rd Street","addr:postcode":"57401","addr:city":"Aberdeen"}},
+{"lat":45.46087,"lon":-98.10265,"t":{"name":"Groton Vet Clinic","amenity":"veterinary","addr:street":"North Broadway","addr:housenumber":"1503","addr:postcode":"57445","phone":"+1-605-397-8145"}},
+{"lat":45.46316,"lon":-98.4451,"t":{"name":"Sanford Children's Clinic","amenity":"clinic","healthcare:speciality":"paediatrics","addr:street":"3rd Avenue Southeast","addr:housenumber":"3015","addr:postcode":"57401","addr:city":"Aberdeen","phone":"+1 605 226 5500","website":"https://www.sanfordhealth.org/locations/sanford-childrens-clinic-aberdeen","opening_hours":"Mo-Fr 08:00-17:00"}},
+{"lat":45.46379,"lon":-98.47874,"t":{"name":"Avera Family Medical Center","amenity":"clinic","healthcare:speciality":"general","addr:street":"South State Street","addr:housenumber":"105","addr:postcode":"57401","addr:city":"Aberdeen"}}
+]}

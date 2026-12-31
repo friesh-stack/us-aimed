@@ -1,0 +1,21 @@
+{"p":[
+{"lat":36.55048,"lon":-82.44297,"t":{"name":"Cherry Point Animal Hospital","amenity":"veterinary","addr:street":"Island Road","addr:housenumber":"101","addr:postcode":"37664","addr:city":"Kingsport","phone":"+1-423-279-9996","website":"https://www.cherrypointah.com/","opening_hours":"Mo-Fr 07:30-18:00; Sa 08:00-13:00; Su 17:00-18:00"}},
+{"lat":36.59541,"lon":-82.20624,"t":{"name":"Animal Medical Clinic","amenity":"veterinary","addr:street":"W State Street","addr:housenumber":"2012","addr:postcode":"37620","addr:city":"Bristol","phone":"+1 423-764-2428","website":"https://www.animalmedclinic.com","opening_hours":"Mo-Fr 07:30-18:00; Sa 09:00-13:00; Su 09:30-10:00"}},
+{"lat":36.5984,"lon":-82.18276,"t":{"name":"Bristol Health Clinic","amenity":"clinic","addr:street":"Piedmont Avenue","addr:housenumber":"205","addr:city":"Bristol"}},
+{"lat":36.59899,"lon":-82.20129,"t":{"name":"Mountain Empire Dental","amenity":"dentist","addr:street":"Euclid Avenue","addr:housenumber":"1740","addr:postcode":"24201","addr:city":"Bristol","phone":"+1 276-466-2028","website":"https://www.mountainempiredental.com/","opening_hours":"Mo-Th 08:00-17:00"}},
+{"lat":36.60712,"lon":-82.19352,"t":{"name":"Bristol Animal Clinic","amenity":"veterinary","addr:street":"Commonwealth Ave","addr:housenumber":"1008","addr:postcode":"24201","addr:city":"Bristol","phone":"+1-276-466-4113","website":"https://allvetnearme.com/bristol-animal-clinic/"}},
+{"lat":36.64619,"lon":-82.09512,"t":{"name":"Washington County Health Clinic","amenity":"clinic"}},
+{"lat":36.71959,"lon":-82.00964,"t":{"name":"Keywood Animal Clinic","amenity":"veterinary","addr:street":"Porterfield Highway","addr:housenumber":"16067","addr:postcode":"24210","addr:city":"Abingdon","phone":"+1-276-676-3401","website":"https://keywoodanimalclinic.com/","opening_hours":"Mo-Fr 08:00-17:00"}},
+{"lat":36.7301,"lon":-82.03315,"t":{"name":"Carla Keene D.D.S","amenity":"dentist"}},
+{"lat":36.89936,"lon":-82.06179,"t":{"name":"Ballad Health- Urgent Care","amenity":"clinic"}},
+{"lat":36.89936,"lon":-82.06179,"t":{"name":"Ballad Health- Urgent Care","amenity":"clinic"}},
+{"lat":36.89959,"lon":-82.06282,"t":{"name":"Southwest Virginia Veterinary Services","amenity":"veterinary"}},
+{"lat":36.89963,"lon":-82.06284,"t":{"name":"Southwest Virginia Veterinary Services","amenity":"veterinary"}},
+{"lat":36.90082,"lon":-82.07749,"t":{"name":"Fresenius Kidney Care","amenity":"clinic","healthcare:speciality":"dialysis","addr:street":"East Main Street","addr:housenumber":"150","addr:postcode":"24266","addr:city":"Lebanon","phone":"+18008815101","website":"https://www.freseniuskidneycare.com/dialysis-centers/virginia/2095","opening_hours":"Mo-Sa 05:00-17:30"}},
+{"lat":36.90249,"lon":-82.07207,"t":{"name":"C-Health","amenity":"clinic"}},
+{"lat":36.90375,"lon":-82.07676,"t":{"name":"Russel County Health Clinic","amenity":"clinic"}},
+{"lat":36.90619,"lon":-82.3171,"t":{"name":"C-Health of St Paul","amenity":"clinic","healthcare:speciality":"general","addr:street":"Half Avenue","addr:housenumber":"3029","addr:postcode":"24283","addr:city":"St. Paul","phone":"+1-276-738-1900","website":"https://www.holstonmedicalgroup.com/locations/c-health-st-paul","opening_hours":"Mo-Fr 08:00-17:00"}},
+{"lat":36.90674,"lon":-82.31559,"t":{"name":"Ballad Health Rural Health Clinic","amenity":"clinic","addr:street":"Wise Street","addr:housenumber":"16431","addr:postcode":"24283","addr:city":"St. Paul","phone":"+1-276-762-2300","opening_hours":"Mo-Fr 08:30-17:00"}},
+{"lat":36.94092,"lon":-82.48473,"t":{"name":"Thomas E. Renfro Community Clinic","amenity":"clinic","addr:street":"Front Street West","addr:housenumber":"515","addr:postcode":"24230","addr:city":"Coeburn","phone":"+1-276-395-2389","website":"https://www.balladhealth.org/locations/primary-care/coeburn-va-community","opening_hours":"Mo-Fr 08:00-17:00"}},
+{"lat":36.9442,"lon":-82.4654,"t":{"name":"St. Mary's Clinic","amenity":"clinic","addr:street":"Centre Avenue Northeast","addr:housenumber":"116","addr:postcode":"24230","addr:city":"Coeburn"}}
+]}

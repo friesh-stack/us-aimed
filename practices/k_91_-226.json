@@ -1,0 +1,8 @@
+{"p":[
+{"lat":45.97194,"lon":-112.50646,"t":{"name":"SCL Health Medical Group - Downtown","amenity":"clinic"}},
+{"lat":45.9755,"lon":-112.50969,"t":{"name":"Rocky Mountain Eye Center","amenity":"doctors","healthcare:speciality":"ophthalmology;optometry","addr:street":"Busch Street","addr:housenumber":"3417","addr:postcode":"59701","addr:city":"Butte","phone":"+1 406 494 3145","website":"https://www.rockymountaineye.com/locations/butte-clinic/"}},
+{"lat":45.97715,"lon":-112.50638,"t":{"name":"Animal Medical Clinic","amenity":"veterinary"}},
+{"lat":45.99171,"lon":-112.51082,"t":{"name":"Advanced Therapy Clinic","amenity":"clinic","addr:street":"Harrison Avenue","addr:housenumber":"2100","addr:postcode":"59701","addr:city":"Butte"}},
+{"lat":45.99839,"lon":-112.54006,"t":{"name":"Southwest Montana Community Health Center","amenity":"doctors","addr:street":"Centennial Avenue","addr:housenumber":"445","addr:postcode":"59701","addr:city":"Butte","phone":"+1 406 723 4075","website":"http://www.swmtchc.org/","opening_hours":"Mo-Fr 08:00-19:00; Sa-Su 08:00-17:00"}},
+{"lat":45.99867,"lon":-112.536,"t":{"name":"Butte Family Planning","amenity":"doctors","addr:street":"West Front Street","addr:housenumber":"25","addr:postcode":"59701","addr:city":"Butte","phone":"+1 406 497 5080","website":"https://www.co.silverbow.mt.us/145/Title-X-Family-Planning-Program"}}
+]}

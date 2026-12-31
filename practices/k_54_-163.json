@@ -1,0 +1,12 @@
+{"p":[
+{"lat":27.0801,"lon":-81.07644,"t":{"name":"Brighton Seminole Health Center","amenity":"clinic"}},
+{"lat":27.29699,"lon":-81.36352,"t":{"name":"The Foot Doctor","amenity":"doctors"}},
+{"lat":27.29737,"lon":-81.36273,"t":{"name":"Care Center of Lake Placid","amenity":"doctors"}},
+{"lat":27.2983,"lon":-81.36604,"t":{"name":"Kirk Snyder","amenity":"dentist"}},
+{"lat":27.47559,"lon":-81.47315,"t":{"name":"Lakeside Dermatology","amenity":"doctors","healthcare:speciality":"dermatology","addr:street":"US Highway 27 South","addr:housenumber":"727"}},
+{"lat":27.47673,"lon":-81.47487,"t":{"name":"Steven M. Guelff","amenity":"dentist","healthcare:speciality":"orthodontics","addr:street":"US Highway 27 South","addr:housenumber":"601","contact:website":"https://www.orthodonticsbydrguelff.com/"}},
+{"lat":27.4863,"lon":-81.47968,"t":{"name":"Heartland Periodontics","amenity":"dentist","addr:street":"Lakeview Drive","addr:housenumber":"4660","addr:postcode":"33870","addr:city":"Sebring"}},
+{"lat":27.49329,"lon":-81.43832,"t":{"name":"Sebring Medical Walk-In Clinic","amenity":"clinic","addr:street":"South Commerce Avenue","addr:housenumber":"343"}},
+{"lat":27.49436,"lon":-81.43874,"t":{"name":"Arthur S Patterson, Ph.D.","amenity":"doctors","healthcare:speciality":"psychiatry","addr:street":"South Pine Street","addr:housenumber":"431","phone":"+1 863 314 9493","opening_hours":"\"by appointment\""}},
+{"lat":27.49527,"lon":-81.44314,"t":{"name":"Doctor Joni Jones, Podiatrist","amenity":"doctors","addr:street":"West Center Avenue","addr:housenumber":"206","addr:postcode":"33870","addr:city":"Sebring"}}
+]}

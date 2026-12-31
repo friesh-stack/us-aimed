@@ -1,0 +1,16 @@
+{"p":[
+{"lat":47.50228,"lon":-94.89897,"t":{"name":"Joe Lueken Cancer Center","amenity":"clinic","healthcare:speciality":"oncology","website":"https://www.sanfordhealth.org/medical-services/medical-oncology"}},
+{"lat":47.5027,"lon":-94.91008,"t":{"name":"Friendly Vet Clinic","amenity":"veterinary"}},
+{"lat":47.50285,"lon":-94.89891,"t":{"name":"Main Clinic","amenity":"clinic","healthcare:speciality":"general;blood_check","addr:street":"34th Street Northwest","addr:housenumber":"1233"}},
+{"lat":47.50323,"lon":-94.93103,"t":{"name":"Bemidji Veterinary Hospital","amenity":"veterinary"}},
+{"lat":47.50335,"lon":-94.90206,"t":{"name":"Oral and Maxillofacial Surgery Associates","amenity":"dentist","healthcare:speciality":"dental_oral_maxillo_facial_surgery"}},
+{"lat":47.50415,"lon":-94.90074,"t":{"name":"Orthopedics & Sports Medicine Center","amenity":"clinic","healthcare:speciality":"orthopaedics","website":"https://www.sanfordhealth.org/locations/sanford-bemidji-orthopedics-and-sports-medicine-center"}},
+{"lat":47.50436,"lon":-94.93403,"t":{"name":"Great River Dentistry","amenity":"dentist","addr:street":"Moberg Drive Northwest","addr:housenumber":"3622","addr:postcode":"56601","addr:city":"Bemidji"}},
+{"lat":47.5047,"lon":-94.90218,"t":{"name":"Sanford Sleep Clinic","amenity":"clinic","healthcare:speciality":"sleep","addr:street":"Pine Ridge Avenue Northwest","addr:housenumber":"3717","addr:postcode":"56601","addr:city":"Bemidji","phone":"+1 218 333 5000","website":"https://www.sanfordhealth.org/locations/sanford-bemidji-sleep-center"}},
+{"lat":47.50559,"lon":-94.89016,"t":{"name":"Choice therapy","amenity":"clinic","addr:street":"Supreme Court Northwest","addr:housenumber":"3835","addr:postcode":"56601","addr:city":"Bemidji","phone":"+1 218 444 8280","website":"https://www.choicetherapy1.com"}},
+{"lat":47.5056,"lon":-94.90331,"t":{"name":"Sanford Health Walk-in and Pediatric Clinic","amenity":"clinic","healthcare:speciality":"paediatrics;general","addr:street":"34th Street","addr:housenumber":"1233","addr:postcode":"56601","addr:city":"Bemidji","phone":"+1 218 333 5000"}},
+{"lat":47.5057,"lon":-94.8998,"t":{"name":"Northern Dental Access Center","amenity":"dentist","healthcare:speciality":"stomatology"}},
+{"lat":47.5059,"lon":-94.90498,"t":{"name":"Medical Oncology","amenity":"clinic","healthcare:speciality":"oncology","website":"https://www.sanfordhealth.org/medical-services/medical-oncology"}},
+{"lat":47.55725,"lon":-94.88359,"t":{"name":"Northern Veterinary Clinic","amenity":"veterinary","addr:street":"Irvine Avenue Northwest;Irvine Ave NW","addr:housenumber":"9190","addr:postcode":"56601","addr:city":"Bemidji","opening_hours":"Mo-Fr 08:00-17:00"}},
+{"lat":47.60226,"lon":-94.75785,"t":{"name":"Turtle River Equine Veterinary","amenity":"veterinary"}}
+]}

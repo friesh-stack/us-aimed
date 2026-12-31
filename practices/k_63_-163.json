@@ -1,0 +1,8 @@
+{"p":[
+{"lat":31.93063,"lon":-81.29877,"t":{"name":"Root Health","amenity":"doctors"}},
+{"lat":31.98002,"lon":-81.14152,"t":{"name":"Urgent Pet Care","amenity":"veterinary"}},
+{"lat":31.98452,"lon":-81.22288,"t":{"name":"Cat Care Clinic","amenity":"clinic"}},
+{"lat":31.98509,"lon":-81.13285,"t":{"name":"Southside Vetenarian Clinic","amenity":"veterinary"}},
+{"lat":31.98712,"lon":-81.07451,"t":{"name":"Urgent Care of Sandfly","amenity":"clinic","addr:street":"Skidaway Road","addr:housenumber":"7360","addr:postcode":"31406","addr:city":"Savannah"}},
+{"lat":31.98785,"lon":-81.07428,"t":{"name":"Sandfly Family Dental","amenity":"dentist","addr:street":"Skidaway Road","addr:housenumber":"7360","addr:postcode":"31406","addr:city":"Savannah"}}
+]}

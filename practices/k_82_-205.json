@@ -1,0 +1,5 @@
+{"p":[
+{"lat":41.06426,"lon":-102.07541,"t":{"name":"Valley Medical Clinic Big Springs","amenity":"doctors","addr:street":"West 3rd Street","addr:housenumber":"100","addr:postcode":"69122","addr:city":"Big Springs","phone":"+1 308 889 3376","website":"https://www.schealth.org/bsvmc","opening_hours":"Mo,We 09:00-15:00; Th 10:00-12:00; Fr 09:00-13:00"}},
+{"lat":41.09611,"lon":-102.47205,"t":{"name":"Cams Medical Clinic","amenity":"clinic","addr:street":"Vincent Avenue","addr:housenumber":"562","addr:postcode":"69129","addr:city":"Chappell","phone":"+1 308 874 2255","website":"https://www.sidneyrmc.com/locations/srmc-satellite-clinic-cams-chappell","opening_hours":"Mo,Tu,Th,Fr 08:00-17:00"}},
+{"lat":41.41214,"lon":-102.3483,"t":{"name":"Regional West Garden County Clinic","amenity":"doctors","phone":"+1 308 772 3283","website":"https://gchealth.org/garden-county-rural-health-clinic/"}}
+]}

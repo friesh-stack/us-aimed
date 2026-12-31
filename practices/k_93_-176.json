@@ -1,0 +1,6 @@
+{"p":[
+{"lat":46.50485,"lon":-87.66202,"t":{"name":"Northern Veterinary Associates","amenity":"veterinary"}},
+{"lat":46.50743,"lon":-87.64987,"t":{"name":"Teal Lake Medical Center","amenity":"clinic","addr:street":"Malton Road","addr:housenumber":"100","addr:postcode":"49866","addr:city":"Negaunee","website":"https://www.bellhospital.org/?page_id=393"}},
+{"lat":46.50972,"lon":-87.61137,"t":{"name":"Negaunee Family Dentistry","amenity":"dentist"}},
+{"lat":46.52143,"lon":-87.58045,"t":{"name":"Negaunee Veterinary Clinic","amenity":"veterinary","addr:street":"US-41","addr:housenumber":"30","addr:postcode":"49866","addr:city":"Negaunee"}}
+]}

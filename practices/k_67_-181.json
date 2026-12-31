@@ -1,0 +1,8 @@
+{"p":[
+{"lat":33.51238,"lon":-90.20269,"t":{"name":"Greenwood Medical Complex","amenity":"clinic"}},
+{"lat":33.5127,"lon":-90.20438,"t":{"name":"Greenwood Animal Hospital","amenity":"veterinary"}},
+{"lat":33.51285,"lon":-90.20288,"t":{"name":"Leflore County Health Center","amenity":"clinic"}},
+{"lat":33.51586,"lon":-90.20438,"t":{"name":"Four Paws Animal Center","amenity":"veterinary","addr:street":"Leflore Avenue","addr:housenumber":"1909","addr:postcode":"38930","addr:city":"Greenwood"}},
+{"lat":33.51779,"lon":-90.20308,"t":{"name":"Regional Cancer Center","amenity":"clinic","healthcare:speciality":"oncology"}},
+{"lat":33.52902,"lon":-90.1995,"t":{"name":"Stuckey Family Dentistry","amenity":"dentist","addr:street":"Medallion Drive","addr:housenumber":"912","addr:postcode":"38930","addr:city":"Greenwood","phone":"+1 662-453-5143","website":"https://stuckeydmd.com/"}}
+]}

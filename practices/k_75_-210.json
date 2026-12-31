@@ -1,0 +1,5 @@
+{"p":[
+{"lat":37.60028,"lon":-104.83292,"t":{"name":"Fresenius Kidney Care Qualicenters Walsenburg","amenity":"clinic","healthcare:speciality":"nephrology","addr:street":"US 160","addr:housenumber":"23450","addr:postcode":"81089","addr:city":"Walsenburg","phone":"+1-719-738-4864","website":"https://www.freseniuskidneycare.com/dialysis-centers/colorado/walsenburg/23450-us-highway-160-81089/2110","opening_hours":"Mo-Fr 09:00-17:00"}},
+{"lat":37.62306,"lon":-104.78023,"t":{"name":"Iconic Dental","amenity":"dentist"}},
+{"lat":37.95314,"lon":-104.81594,"t":{"name":"Churan Thomas J DVM","amenity":"veterinary","healthcare:speciality":"dentist","addr:street":"State Highway 165","addr:housenumber":"6850","addr:postcode":"81019","addr:city":"Colorado City"}}
+]}

@@ -1,0 +1,5 @@
+{"p":[
+{"lat":38.95792,"lon":-111.85781,"t":{"name":"Salina Family Medicine","amenity":"clinic","addr:street":"East Main Street","addr:housenumber":"131","addr:postcode":"84654","addr:city":"Salina","phone":"+1 435 529 2215","opening_hours":"Mo 09:00-12:00, 13:30-18:00; Tu-Th 09:00-12:00, 13:30-17:00; Fr 09:00-13:00; Sa-Su off"}},
+{"lat":38.96009,"lon":-111.85963,"t":{"name":"Salina Creek Dental","amenity":"dentist"}},
+{"lat":38.96475,"lon":-111.86264,"t":{"name":"Intermountain North Sevier Clinic","amenity":"clinic","addr:street":"North 250 West","addr:housenumber":"530","addr:city":"Salina","opening_hours":"Mo-Th 08:00-12:00, 14:00-17:00; Fr 08:00-12:00"}}
+]}

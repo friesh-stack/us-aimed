@@ -1,0 +1,6 @@
+{"p":[
+{"lat":44.50568,"lon":-89.13058,"t":{"name":"Ascension","amenity":"clinic","addr:street":"South Main Street","addr:housenumber":"205","addr:postcode":"54945","addr:city":"Iola"}},
+{"lat":44.82715,"lon":-89.14682,"t":{"name":"Marshfield Clinic Wittenberg Center","amenity":"clinic","addr:street":"Liberty Drive","addr:housenumber":"201","addr:postcode":"54499","addr:city":"Wittenberg"}},
+{"lat":44.84085,"lon":-89.16928,"t":{"name":"Aspirus","amenity":"clinic"}},
+{"lat":44.93142,"lon":-89.20494,"t":{"name":"Birnamwood Veterinary Services","amenity":"veterinary","addr:street":"US 45","addr:housenumber":"405","addr:postcode":"54414","phone":"+1-715-449-2566","website":"https://www.birnamwoodveterinaryservices.com/"}}
+]}

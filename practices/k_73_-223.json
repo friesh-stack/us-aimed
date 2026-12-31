@@ -1,0 +1,6 @@
+{"p":[
+{"lat":36.91508,"lon":-111.46026,"t":{"name":"Page Dental Center","amenity":"dentist"}},
+{"lat":36.91786,"lon":-111.46202,"t":{"name":"Banner Health Clinic","amenity":"clinic","healthcare:speciality":"internal;paediatrics","addr:street":"North Navajo Drive","addr:housenumber":"601","addr:postcode":"86040","addr:city":"Page"}},
+{"lat":36.91831,"lon":-111.45723,"t":{"name":"Page Animal Hospital","amenity":"veterinary","addr:street":"S 7th Ave","addr:housenumber":"87","addr:postcode":"86040","addr:city":"Page","contact:website":"http://pageanimalhospital.com","opening_hours":"Mo-Fr 07:30-17:00"}},
+{"lat":36.91955,"lon":-111.45872,"t":{"name":"Department Of Veterans Affairs","amenity":"clinic"}}
+]}

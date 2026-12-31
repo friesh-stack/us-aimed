@@ -1,0 +1,6 @@
+{"p":[
+{"lat":36.31456,"lon":-92.40992,"t":{"name":"Action Emergency Medical Services","amenity":"doctors"}},
+{"lat":36.32658,"lon":-92.39341,"t":{"name":"Back","amenity":"doctors","addr:street":"West Wade Avenue","addr:housenumber":"416","addr:postcode":"72653","website":"https://mountainhomechiropractorandacupuncture.com/"}},
+{"lat":36.34117,"lon":-92.39494,"t":{"name":"Baxter Regional Outpatient Surgery Center","amenity":"clinic","healthcare:speciality":"orthopaedics"}},
+{"lat":36.34394,"lon":-92.39737,"t":{"name":"Highlands Oncology at Baxter Health","amenity":"doctors","healthcare:speciality":"oncology"}}
+]}

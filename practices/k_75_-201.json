@@ -1,0 +1,4 @@
+{"p":[
+{"lat":37.59856,"lon":-100.4432,"t":{"name":"Montezuma Medical Clinic","amenity":"doctors","healthcare:speciality":"family_medicine","addr:street":"North Aztec Street","addr:housenumber":"304","addr:postcode":"67867","addr:city":"Montezuma","phone":"+1-620-846-2251","website":"https://www.centura.org/locations/montezuma-medical-clinic","opening_hours":"Mo-Fr 08:00-17:00"}},
+{"lat":37.76864,"lon":-100.01579,"t":{"name":"Dodge City Medical Center","amenity":"clinic","addr:street":"Central Avenue","addr:housenumber":"2020","addr:postcode":"67801","addr:city":"Dodge City","phone":"+1-620-227-1371","website":"http://www.dodgemedical.com/","opening_hours":"Mo-Fr 08:00-17:00"}}
+]}

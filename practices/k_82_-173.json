@@ -1,0 +1,9 @@
+{"p":[
+{"lat":41.34332,"lon":-86.32931,"t":{"name":"Warsaw Orthodontics","amenity":"dentist","healthcare:speciality":"orthodontics"}},
+{"lat":41.3445,"lon":-86.29146,"t":{"name":"Plymouth Veterinary Clinic","amenity":"veterinary"}},
+{"lat":41.36305,"lon":-86.34897,"t":{"name":"DOT Stop","amenity":"clinic","addr:street":"Gary Drive","addr:housenumber":"2915","addr:postcode":"46563","addr:city":"Plymouth","phone":"+1-866-368-7867","website":"https://www.dotstopmed.com","opening_hours":"24/7"}},
+{"lat":41.44157,"lon":-86.00217,"t":{"name":"Nappanee Veterinary Clinic","amenity":"veterinary","addr:street":"West Lincoln Street","addr:housenumber":"151","addr:postcode":"46550","website":"http://www.nappaneeveterinaryhospital.vetsuite.com/Templates/boxedwhite.aspx"}},
+{"lat":41.44475,"lon":-86.00109,"t":{"name":"Hutsell chiropractic","amenity":"doctors"}},
+{"lat":41.45069,"lon":-86.00084,"t":{"name":"NorthWood Family Dentistry","amenity":"dentist","addr:street":"North Main Street #2","addr:housenumber":"1001","addr:postcode":"46550","addr:city":"Nappanee","phone":"+1-574-773-7979","opening_hours":"Mo-Th 08:00-17:00; Fr 08:00-12:00"}},
+{"lat":41.46556,"lon":-86.48525,"t":{"name":"Saint Joseph Family Medicine","amenity":"clinic","addr:street":"Michigan Street","addr:housenumber":"506","addr:postcode":"46574","addr:city":"Walkerton"}}
+]}

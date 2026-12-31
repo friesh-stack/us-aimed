@@ -1,0 +1,4 @@
+{"p":[
+{"lat":30.17822,"lon":-96.91436,"t":{"name":"Giddings Dental","amenity":"dentist","addr:street":"East Austin Street","addr:housenumber":"2446","addr:postcode":"78942","addr:city":"Giddings","phone":"+1-979-212-5086","website":"https://www.giddingsdentaltx.com/","opening_hours":"Mo-Fr 10:00-18:00"}},
+{"lat":30.18444,"lon":-96.97345,"t":{"name":"Texas Star Animal Hospital","amenity":"veterinary","addr:street":"County Road 205","addr:housenumber":"1005","addr:postcode":"78942","addr:city":"Giddings","phone":"+1-979-845-2351","website":"https://texasstaranimalhospital.com/","opening_hours":"Mo-Fr 08:00-17:00"}}
+]}

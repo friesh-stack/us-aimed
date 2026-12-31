@@ -1,0 +1,12 @@
+{"p":[
+{"lat":35.18427,"lon":-86.11027,"t":{"name":"Ballard Family Medical","amenity":"doctors","addr:street":"3rd Avenue Southeast","addr:housenumber":"100","addr:postcode":"37398","addr:city":"Winchester","phone":"+1-931-392-4749","website":"http://ballardfamilymed.com","opening_hours":"Mo-Th 07:00-17:00; Fr 07:00-12:00"}},
+{"lat":35.21788,"lon":-86.09948,"t":{"name":"Town & Country Veterinary Hospital","amenity":"veterinary"}},
+{"lat":35.3775,"lon":-86.22627,"t":{"name":"Aspen Dental","amenity":"dentist"}},
+{"lat":35.38248,"lon":-86.22867,"t":{"name":"Urgent Care","amenity":"clinic"}},
+{"lat":35.39255,"lon":-86.24204,"t":{"name":"ReVIDA Recovery","amenity":"clinic","healthcare:speciality":"mat_clinic;addiction_treatment;suboxone_treatment","addr:street":"Ledford Mill Road","addr:housenumber":"105","addr:postcode":"37388","addr:city":"Tullahoma","phone":"+1-931-222-4075","website":"https://www.revidarecovery.com/locations/tullahoma-tn/"}},
+{"lat":35.46928,"lon":-86.08368,"t":{"name":"Coffee County Health Department","amenity":"doctors","addr:street":"Parks Street","addr:housenumber":"800","addr:postcode":"37355","addr:city":"Manchester","phone":"+1 931 723 5134","website":"http://www.coffeecountytn.org/departments/public_safety/health_dept/","opening_hours":"Mo-Fr 08:00-16:30"}},
+{"lat":35.49688,"lon":-86.07632,"t":{"name":"US Renal Care Manchester","amenity":"clinic","addr:street":"Interstate Drive","addr:housenumber":"367","addr:postcode":"37355","phone":"+1 931-728-7733","website":"http://usrenalcare.com"}},
+{"lat":35.49876,"lon":-86.06562,"t":{"name":"All Creatures Veterinary Clinic","amenity":"veterinary","addr:street":"McMinnville Highway","addr:housenumber":"1793","addr:city":"Manchester","phone":"+1 931-723-0551","website":"https://allcreaturesvettn.com/manchester","opening_hours":"Mo-Fr 07:30-17:30; Sa 08:00-12:00; Su off"}},
+{"lat":35.49878,"lon":-86.07764,"t":{"name":"Ascension Saint Thomas Heart","amenity":"doctors","healthcare:speciality":"cardiology","addr:street":"Interstate Drive","addr:housenumber":"482","addr:city":"Manchester","phone":"+1 931-723-0731"}},
+{"lat":35.49902,"lon":-86.0774,"t":{"name":"Manchester Rural Health Clinic","amenity":"clinic","addr:street":"Interstate Drive","addr:housenumber":"482","addr:city":"Manchester"}}
+]}

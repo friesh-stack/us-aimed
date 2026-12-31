@@ -1,0 +1,4 @@
+{"p":[
+{"lat":40.71319,"lon":-122.92553,"t":{"name":"Trinity Animal Hospital","amenity":"veterinary"}},
+{"lat":40.73858,"lon":-122.92717,"t":{"name":"WeCare Dental","amenity":"dentist","healthcare:speciality":"dentist","addr:street":"CA-3","addr:housenumber":"31660","addr:postcode":"96093","addr:city":"Weaverville","phone":"+1-530-623-8888","website":"https://we-care.org/locations/wecare-at-weaverville-health-center","opening_hours":"Mo-Th 08:00-18:30"}}
+]}

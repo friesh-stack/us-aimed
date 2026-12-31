@@ -1,0 +1,5 @@
+{"p":[
+{"lat":32.54441,"lon":-93.49716,"t":{"name":"Minden Medical Clinic of Haughton","amenity":"clinic","addr:street":"Healthcare Plaza Drive","addr:housenumber":"170","addr:postcode":"71037","addr:city":"Haughton","opening_hours":"Mo-Fr 07:00-19:00"}},
+{"lat":32.62224,"lon":-93.26584,"t":{"name":"Buffington Veterinary Hospital","amenity":"veterinary","addr:street":"Homer Road","addr:housenumber":"805","addr:postcode":"71055","addr:city":"Minden"}},
+{"lat":32.62299,"lon":-93.2579,"t":{"name":"SouthStar Urgent Care","amenity":"clinic"}}
+]}

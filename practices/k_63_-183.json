@@ -1,0 +1,11 @@
+{"p":[
+{"lat":31.56409,"lon":-91.42157,"t":{"name":"Riverpark Ambulatory Surgical Center","amenity":"doctors","addr:street":"Front Street","addr:housenumber":"107","addr:postcode":"71373","addr:city":"Vidalia"}},
+{"lat":31.56412,"lon":-91.42149,"t":{"name":"Fairbanks Orthopedic","amenity":"doctors","addr:street":"Front Street","addr:housenumber":"107","addr:postcode":"71373","addr:city":"Vidalia"}},
+{"lat":31.56412,"lon":-91.42149,"t":{"name":"Tillman Medical Group","amenity":"doctors","addr:street":"Front Street","addr:housenumber":"107","addr:postcode":"71373","addr:city":"Vidalia"}},
+{"lat":31.56419,"lon":-91.42136,"t":{"name":"Riverpark Medical Center","amenity":"doctors","addr:street":"Front Street","addr:housenumber":"107","addr:postcode":"71373","addr:city":"Vidalia"}},
+{"lat":31.56419,"lon":-91.42136,"t":{"name":"Riverfront Urgent Care","amenity":"clinic","addr:street":"Front Street","addr:housenumber":"107","addr:postcode":"71373","addr:city":"Vidalia"}},
+{"lat":31.56419,"lon":-91.42136,"t":{"name":"The Head and Neck Clinic","amenity":"doctors","addr:street":"Front Street","addr:housenumber":"107","addr:postcode":"71373","addr:city":"Vidalia"}},
+{"lat":31.56419,"lon":-91.42136,"t":{"name":"Riverpark Physical Therapy","amenity":"clinic","addr:street":"Front Street","addr:housenumber":"107","addr:postcode":"71373","addr:city":"Vidalia"}},
+{"lat":31.56437,"lon":-91.4212,"t":{"name":"Riverpark Medical Center","amenity":"doctors","addr:street":"Front Street","addr:housenumber":"107","addr:postcode":"71373","addr:city":"Vidalia"}},
+{"lat":31.56437,"lon":-91.4212,"t":{"name":"Riverpark Imaging Center","amenity":"doctors","addr:street":"Front Street","addr:housenumber":"107","addr:postcode":"71373","addr:city":"Vidalia"}}
+]}

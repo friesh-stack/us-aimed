@@ -1,0 +1,5 @@
+{"p":[
+{"lat":37.04728,"lon":-81.7811,"t":{"name":"Clinch Valley Comprehensive Treatment Center","amenity":"clinic","website":"https://www.ctcprograms.com/location/clinch-valley-comprehensive-treatment-center/"}},
+{"lat":37.09473,"lon":-81.80548,"t":{"name":"Richlands Family Dentistry","amenity":"dentist","addr:street":"Tazewell Avenue","addr:housenumber":"107","addr:postcode":"24641","addr:city":"Richlands","phone":"+1-276-964-7418","website":"https://www.richlandsfamilydentistry.com/"}},
+{"lat":37.43763,"lon":-81.58916,"t":{"name":"Fresenius Medical Care Welch Dialysis","amenity":"clinic","healthcare:speciality":"nephrology","addr:street":"McDowell Street","addr:housenumber":"394","addr:postcode":"24801","addr:city":"Welch"}}
+]}

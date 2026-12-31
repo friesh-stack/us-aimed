@@ -1,0 +1,6 @@
+{"p":[
+{"lat":39.14067,"lon":-111.81935,"t":{"name":"Gunnison Valley Animal Clinic","amenity":"veterinary","addr:street":"Main Street","addr:housenumber":"630 S","addr:postcode":"84634","addr:city":"Gunnison"}},
+{"lat":39.26587,"lon":-111.6368,"t":{"name":"Oldroyd Orthodontics","amenity":"dentist","healthcare:speciality":"orthodontics","addr:street":"North Main Street","addr:housenumber":"36","addr:city":"Manti"}},
+{"lat":39.26597,"lon":-111.6368,"t":{"name":"Main Street Family Clinic","amenity":"clinic","addr:street":"North Main Street","addr:housenumber":"46","addr:city":"Manti","phone":"+1 435 835 7246","opening_hours":"Mo-Fr 09:00-13:00,14:00-18:00"}},
+{"lat":39.26771,"lon":-111.63751,"t":{"name":"Intermountain Manti Clinic","amenity":"clinic"}}
+]}

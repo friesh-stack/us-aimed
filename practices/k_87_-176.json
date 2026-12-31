@@ -1,0 +1,11 @@
+{"p":[
+{"lat":43.55743,"lon":-87.82172,"t":{"name":"Cedar Grove Vet Services","amenity":"veterinary","addr:street":"County Road RR","addr:housenumber":"23","addr:postcode":"53013","phone":"+1-920-668-6212"}},
+{"lat":43.74371,"lon":-87.96916,"t":{"name":"Aurora Surgery Center","amenity":"clinic","healthcare:speciality":"surgery","addr:street":"Reed Street","addr:housenumber":"901","addr:postcode":"53073","addr:city":"Plymouth","phone":"+1 920 893 1771","website":"https://www.aurorahealthcare.org/locations/hospital/aurora-surgery-center-plymouth","opening_hours":"Mo-Fr 05:30-17:00"}},
+{"lat":43.74584,"lon":-87.95188,"t":{"name":"Advanced Dental Care","amenity":"dentist","addr:street":"Pleasant View Road","addr:housenumber":"563","addr:postcode":"53073","addr:city":"Plymouth","phone":"+1 920-892-8466","website":"https://www.advanceddentalcareclinic.com"}},
+{"lat":43.74712,"lon":-87.97378,"t":{"name":"Columbia St. Mary's - Marsho Family Medical Group","amenity":"doctors"}},
+{"lat":43.7478,"lon":-87.94924,"t":{"name":"Aurora Health Care","amenity":"clinic","addr:street":"Eastern Avenue","addr:housenumber":"2636","addr:postcode":"53073","addr:city":"Plymouth"}},
+{"lat":43.75698,"lon":-87.73503,"t":{"name":"Planned Parenthood Sheboygan Health Center","amenity":"clinic","addr:street":"Kohler Memorial Drive","addr:housenumber":"2108","addr:postcode":"53081","addr:city":"Sheboygan"}},
+{"lat":43.75707,"lon":-87.73546,"t":{"name":"Advanced Pain Management","amenity":"doctors","healthcare:speciality":"pain_management","addr:street":"Kohler Memorial Drive"}},
+{"lat":43.75735,"lon":-87.73845,"t":{"name":"Aurora Sheboygan Clinic","amenity":"clinic","addr:street":"Kohler Memorial Drive"}},
+{"lat":43.79776,"lon":-87.99166,"t":{"name":"Medical Center","amenity":"clinic","healthcare:speciality":"emergency"}}
+]}

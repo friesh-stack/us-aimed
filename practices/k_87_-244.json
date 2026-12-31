@@ -1,0 +1,6 @@
+{"p":[
+{"lat":43.66666,"lon":-121.50624,"t":{"name":"La Pine Dental Center","amenity":"dentist"}},
+{"lat":43.67504,"lon":-121.50322,"t":{"name":"La Pine Community Health Center","amenity":"clinic","addr:street":"Huntington Rd","addr:housenumber":"51600","addr:postcode":"97739","addr:city":"La Pine"}},
+{"lat":43.67524,"lon":-121.50083,"t":{"name":"Northwest Dental","amenity":"dentist"}},
+{"lat":43.67802,"lon":-121.50443,"t":{"name":"La Pine Animal Hospital","amenity":"veterinary","addr:street":"Huntington Road","addr:postcode":"97739","addr:city":"La Pine"}}
+]}

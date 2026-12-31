@@ -1,0 +1,8 @@
+{"p":[
+{"lat":41.55955,"lon":-98.14573,"t":{"name":"Cedar Rapids Medical Clinic","amenity":"doctors","addr:street":"South 3rd Street","addr:housenumber":"106","addr:postcode":"68627","addr:city":"Cedar Rapids"}},
+{"lat":41.68279,"lon":-98.00607,"t":{"name":"Boone County Medical Clinic","amenity":"doctors","addr:street":"South 8th Street","addr:housenumber":"1019","addr:postcode":"68620","addr:city":"Albion","phone":"+1 402 395 5013","website":"https://www.boonecohealth.org/getpage.php?name=bcmc&sub=Clinics","opening_hours":"Mo,Fr 06:30-17:00; Tu,We 07:30-17:00; Th 07:30-19:30; Sa 08:00-12:00"}},
+{"lat":41.68761,"lon":-98.36213,"t":{"name":"Spalding Medical Clinic","amenity":"doctors","addr:street":"East Sullivan Street","addr:housenumber":"131","addr:postcode":"68665","addr:city":"Spalding","phone":"+1 308 497 2485","website":"https://www.boonecohealth.org/getpage.php?name=smc"}},
+{"lat":41.6895,"lon":-98.36464,"t":{"name":"Spalding Animal Clinic","amenity":"veterinary","addr:street":"North Chestnut Street","addr:housenumber":"151","addr:postcode":"68665","addr:city":"Spalding","phone":"+1-308-223-0036","website":"https://spaldinganimalclinic.com","opening_hours":"Mo-Fr 08:00-17:30; Sa 08:00-12:00"}},
+{"lat":41.69171,"lon":-98.00036,"t":{"name":"Eye Physicians","amenity":"doctors","healthcare:speciality":"ophthalmology;optometry","addr:street":"West Church Street","addr:housenumber":"313","addr:postcode":"68620","addr:city":"Albion","phone":"+1 402 395 2627","website":"https://www.eyephysicianspc.com/"}},
+{"lat":41.69172,"lon":-98.00011,"t":{"name":"Albion Dental Clinic","amenity":"dentist","addr:street":"West Church Street","addr:housenumber":"305","addr:postcode":"68620","addr:city":"Albion","phone":"+1 402 395 2211"}}
+]}

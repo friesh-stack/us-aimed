@@ -1,0 +1,5 @@
+{"p":[
+{"lat":37.17545,"lon":-113.29344,"t":{"name":"Zion Dental of Hurricane","amenity":"dentist","addr:street":"South 300 West","addr:housenumber":"75","addr:postcode":"84737","phone":"+1 435-635-4333","website":"https://ziondentalut.com/","opening_hours":"Mo-Th 07:00-19:00; Fr 07:00-15:00"}},
+{"lat":37.17635,"lon":-113.28571,"t":{"name":"Zion Veterinary Hospital","amenity":"veterinary","phone":"+1 435 635 4033"}},
+{"lat":37.17771,"lon":-113.33096,"t":{"name":"Hurricane Valley Clinic","amenity":"clinic","addr:street":"North 2260 West","addr:housenumber":"75","addr:postcode":"84737","addr:city":"Hurricane","phone":"+1 435 635 6400","website":"https://intermountainhealthcare.org/locations/hurricane-valley-clinic/"}}
+]}

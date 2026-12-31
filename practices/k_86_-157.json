@@ -1,0 +1,10 @@
+{"p":[
+{"lat":43.00555,"lon":-78.20693,"t":{"name":"Naik M.D.","amenity":"doctors","addr:street":"West Main Street Road","addr:housenumber":"4156","addr:postcode":"14020","addr:city":"Batavia"}},
+{"lat":43.00567,"lon":-78.17747,"t":{"name":"Lakeside ENT","amenity":"doctors","healthcare:speciality":"allergology","addr:street":"Summit Street","addr:housenumber":"215","addr:postcode":"14020","addr:city":"Batavia","phone":"+1 585-394-8800","opening_hours":"Mo-Th 08:30-17:00"}},
+{"lat":43.01344,"lon":-78.19785,"t":{"name":"VA Medical Center - Batavia","amenity":"clinic","addr:street":"Richmond Avenue","addr:housenumber":"222","addr:postcode":"14020","addr:city":"Batavia","website":"https://www.va.gov/western-new-york-health-care/locations/batavia-va-medical-center"}},
+{"lat":43.01696,"lon":-78.20484,"t":{"name":"WellNow Urgent Care","amenity":"clinic"}},
+{"lat":43.01701,"lon":-78.20323,"t":{"name":"Aspen Dental","amenity":"dentist"}},
+{"lat":43.02028,"lon":-78.19137,"t":{"name":"Rochester Regional Health Urgent Care","amenity":"clinic","healthcare:speciality":"urgent","addr:street":"Oak Orchard Road","addr:housenumber":"8103","addr:postcode":"14020","addr:city":"Batavia","phone":"+1 585-815-6715","website":"https://www.rochesterregional.org/locations/batavia-medical-campus/urgent-care","opening_hours":"Mo-Fr 09:00-21:00; Sa-Su 09:00-20:00"}},
+{"lat":43.24178,"lon":-78.19464,"t":{"name":"Care Net Center of Greater Orleans","amenity":"clinic","healthcare:speciality":"abortion","addr:street":"South Main Street","addr:housenumber":"168","addr:postcode":"14411","addr:city":"Albion","website":"https://www.carenetorleans.net"}},
+{"lat":43.24216,"lon":-78.16535,"t":{"name":"Orleans Community Health","amenity":"clinic","addr:street":"Route 31","addr:housenumber":"14789","addr:postcode":"14411","addr:city":"Albion"}}
+]}

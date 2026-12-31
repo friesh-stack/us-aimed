@@ -1,0 +1,8 @@
+{"p":[
+{"lat":43.11128,"lon":-94.67968,"t":{"name":"The Dental Loft","amenity":"dentist"}},
+{"lat":43.11222,"lon":-94.67983,"t":{"name":"Emmetsburg Eye Clinic","amenity":"doctors","healthcare:speciality":"optometry","addr:street":"Main Street","addr:housenumber":"2217","addr:postcode":"50536","addr:city":"Emmetsburg","phone":"+1-712-852-2979","website":"https://visionsource-emmetsburgeyeclinic.com/"}},
+{"lat":43.11247,"lon":-94.67859,"t":{"name":"Family Vision Care Center","amenity":"doctors","healthcare:speciality":"optometry"}},
+{"lat":43.23802,"lon":-94.75137,"t":{"name":"Graettinger Medical Clinic","amenity":"doctors","addr:street":"West Robins Avenue","addr:housenumber":"109","addr:postcode":"51342","addr:city":"Graettinger","phone":"+1-712-859-3131","website":"http://www.pachs.com/graettinger-729"}},
+{"lat":43.23802,"lon":-94.75082,"t":{"name":"Graettinger Dental Clinic","amenity":"dentist"}},
+{"lat":43.41006,"lon":-94.83366,"t":{"name":"Northwest Iowa Urologists Center","amenity":"doctors","healthcare:speciality":"urology","phone":"+1-712-362-2631","website":"http://www.nwiu.com/"}}
+]}

@@ -1,0 +1,4 @@
+{"p":[
+{"lat":33.16405,"lon":-105.81367,"t":{"name":"Four Directions Treatment and Recovery Center of Mescalero","amenity":"clinic","healthcare:speciality":"psychiatry","addr:street":"Sunset Loop","addr:housenumber":"107","addr:postcode":"88340","addr:city":"Mescalero"}},
+{"lat":33.32366,"lon":-105.62998,"t":{"name":"Ruidoso Animal Clinic","amenity":"veterinary","addr:street":"Sudderth Drive","addr:housenumber":"160","addr:postcode":"88345","phone":"+1-575-257-4027","website":"https://www.ruidosoanimalclinic.com/"}}
+]}

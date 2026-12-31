@@ -1,0 +1,7 @@
+{"p":[
+{"lat":44.28399,"lon":-68.32317,"t":{"name":"Southwest Harbor Medical Center","amenity":"doctors","addr:street":"Herrick Road","addr:housenumber":"45","addr:postcode":"04679","addr:city":"Southwest Harbor","phone":"+1-207-244-5513","website":"http://mcmhospital.org/Healthcare-Services/Family-Medicine/Southwest-Harbor-Medical-Center.aspx"}},
+{"lat":44.29133,"lon":-68.28763,"t":{"name":"Northeast Harbor Clinic","amenity":"doctors","addr:street":"Kimball Road","addr:postcode":"04662","addr:city":"Northeast Harbor","phone":"+1-207-276-3331","website":"https://www.mdihospital.org/health-centers/northeast-harbor-clinic/","opening_hours":"Jul-Aug Mo-Fr 08:00-12:30"}},
+{"lat":44.38897,"lon":-68.20862,"t":{"name":"High Street Health Center","amenity":"doctors"}},
+{"lat":44.38932,"lon":-68.20898,"t":{"name":"M.D.I. Dental Arts","amenity":"dentist","addr:street":"Cottage Street","addr:housenumber":"67","addr:postcode":"04609","addr:city":"Bar Harbor","phone":"+1-207-288-4794","website":"https://mdidental.com/"}},
+{"lat":44.48753,"lon":-68.36905,"t":{"name":"Trenton Health Center","amenity":"clinic","addr:street":"Bar Harbor Road","addr:housenumber":"394","addr:postcode":"04605","addr:city":"Ellsworth"}}
+]}

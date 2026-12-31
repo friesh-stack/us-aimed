@@ -1,0 +1,6 @@
+{"p":[
+{"lat":31.53415,"lon":-83.85542,"t":{"name":"Phoebe Family Medicine - Sylvester","amenity":"clinic","addr:street":"West Franklin Street","addr:housenumber":"1014","addr:postcode":"31791","addr:city":"Sylvester"}},
+{"lat":31.96332,"lon":-83.77847,"t":{"name":"Premier Orthopedics","amenity":"doctors","healthcare:speciality":"orthopaedics"}},
+{"lat":31.96342,"lon":-83.7701,"t":{"name":"CareConnect Health","amenity":"doctors","healthcare:speciality":"family","website":"https://ccthealth.org/careconnect-familypractice-cordele/"}},
+{"lat":31.96436,"lon":-83.76571,"t":{"name":"DaVita Dialysis","amenity":"clinic","healthcare:speciality":"nephrology"}}
+]}

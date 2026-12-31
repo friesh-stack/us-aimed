@@ -1,0 +1,7 @@
+{"p":[
+{"lat":35.93774,"lon":-75.61452,"t":{"name":"Outer Banks Health","amenity":"doctors","healthcare:speciality":"urology"}},
+{"lat":35.94339,"lon":-75.61768,"t":{"name":"Forefront Dermatology","amenity":"doctors","healthcare:speciality":"dermatology"}},
+{"lat":35.94499,"lon":-75.61873,"t":{"name":"Sound Veterinary Hospital","amenity":"veterinary"}},
+{"lat":35.98569,"lon":-75.64577,"t":{"name":"Pediatrics Plus","amenity":"doctors","healthcare:speciality":"paediatrics","addr:street":"South Croatan Highway","addr:housenumber":"2420","phone":"+1 252-715-1129"}},
+{"lat":35.98783,"lon":-75.64499,"t":{"name":"Outer Banks Dermatology","amenity":"doctors","healthcare:speciality":"dermatology"}}
+]}

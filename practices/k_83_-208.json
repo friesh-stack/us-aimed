@@ -1,0 +1,21 @@
+{"p":[
+{"lat":41.82118,"lon":-103.66624,"t":{"name":"Regional West Physicians Clinic - Gering","amenity":"doctors","addr:street":"Sage Street","addr:housenumber":"1275","addr:postcode":"69341","addr:city":"Gering"}},
+{"lat":41.84067,"lon":-103.66121,"t":{"name":"Sweet Dreams Sleep Services","amenity":"clinic"}},
+{"lat":41.84532,"lon":-103.66004,"t":{"name":"Midtown Animal Hospital","amenity":"veterinary","addr:street":"10th Street","addr:housenumber":"3390","addr:postcode":"69341","addr:city":"Gering","phone":"+1-308-632-6888","website":"https://www.midtownanimalhospital.net/"}},
+{"lat":41.85093,"lon":-103.62508,"t":{"name":"Pioneer Animal Clinic","amenity":"veterinary"}},
+{"lat":41.86729,"lon":-103.63811,"t":{"name":"Bluffs Animal Hospital","amenity":"veterinary","phone":"+1-308-562-2215"}},
+{"lat":41.87303,"lon":-103.65299,"t":{"name":"Michael C. Schaff D.D.S.","amenity":"dentist"}},
+{"lat":41.87423,"lon":-103.67289,"t":{"name":"Complete Care","amenity":"clinic","healthcare:speciality":"general"}},
+{"lat":41.87704,"lon":-103.66526,"t":{"name":"Regional West Physicians Clinic-Urgent Care","amenity":"clinic"}},
+{"lat":41.87851,"lon":-103.66633,"t":{"name":"QuickCare Medical Services","amenity":"clinic"}},
+{"lat":41.87869,"lon":-103.65731,"t":{"name":"Platte Valley Dental Group","amenity":"dentist"}},
+{"lat":41.88213,"lon":-103.66633,"t":{"name":"Scottsbluff Dentist","amenity":"dentist"}},
+{"lat":41.88332,"lon":-103.66669,"t":{"name":"Saint Mary Plaza","amenity":"clinic","addr:street":"Avenue D","addr:housenumber":"3700","addr:postcode":"69361","addr:city":"Scottsbluff"}},
+{"lat":41.88463,"lon":-103.66649,"t":{"name":"Medical Center Eye Clinic","amenity":"doctors","addr:street":"West 38th Street","addr:housenumber":"210","addr:postcode":"69361","addr:city":"Scottsbluff","phone":"+1 308 632 2039","website":"http://visionsource-medcentereye.com/"}},
+{"lat":41.8869,"lon":-103.66872,"t":{"name":"Oregon Trail Eye Center","amenity":"doctors","addr:street":"Avenue D","addr:housenumber":"329","addr:postcode":"69361","addr:city":"Scottsbluff"}},
+{"lat":41.88698,"lon":-103.66646,"t":{"name":"Western Hearing Clinic","amenity":"doctors","healthcare:speciality":"audiology","addr:street":"West 42nd Street","addr:housenumber":"2","addr:postcode":"69361","addr:city":"Scottsbluff","phone":"+1 308 635 0600","website":"https://www.westernhearingclinic.com/"}},
+{"lat":41.88767,"lon":-103.66973,"t":{"name":"Panhandle Health Group","amenity":"doctors","addr:street":"Avenue D","addr:housenumber":"4110","addr:postcode":"69361","addr:city":"Scottsbluff","phone":"+1 308 635 3171","website":"http://pmhc.net/"}},
+{"lat":41.88801,"lon":-103.66621,"t":{"name":"Scottsbluff Internal Medicine Clinic","amenity":"doctors"}},
+{"lat":41.94124,"lon":-103.7975,"t":{"name":"Mitchell Valley Animal Hospital","amenity":"veterinary"}},
+{"lat":41.94259,"lon":-103.81099,"t":{"name":"Western Trails Health and Wellness","amenity":"clinic"}}
+]}

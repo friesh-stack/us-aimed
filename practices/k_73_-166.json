@@ -1,0 +1,22 @@
+{"p":[
+{"lat":36.51496,"lon":-82.51808,"t":{"name":"Diminick Dentistry","amenity":"dentist","addr:street":"Fort Henry Drive","addr:housenumber":"2975","addr:postcode":"37664-4005","addr:city":"Kingsport","phone":"+14232479196","website":"https://www.diminickdentistry.com/"}},
+{"lat":36.53006,"lon":-82.5258,"t":{"name":"Fast Pace Health Urgent Care","amenity":"clinic","addr:street":"Fort Henry Drive","addr:housenumber":"1797","addr:postcode":"37664","addr:city":"Kingsport"}},
+{"lat":36.5359,"lon":-82.5321,"t":{"name":"Martin Dentistry","amenity":"dentist","healthcare:speciality":"dentistry"}},
+{"lat":36.55143,"lon":-82.51573,"t":{"name":"Pediatrics of Kingsport","amenity":"clinic","healthcare:speciality":"paediatrics","addr:street":"Brookside Drive","addr:housenumber":"2002","addr:postcode":"37660","addr:city":"Kingsport","opening_hours":"Mo-Fr 08:00-18:30; Sa 09:00-12:30"}},
+{"lat":36.5515,"lon":-82.51548,"t":{"name":"SoFHA OB/GYN Specialists","amenity":"clinic","healthcare:speciality":"gynaecology","addr:street":"Brookside Drive","addr:housenumber":"2002","addr:postcode":"37660","addr:city":"Kingsport"}},
+{"lat":36.55381,"lon":-82.5148,"t":{"name":"MSMG Family Medicine, Internal Medicine & Pediatrics","amenity":"clinic","healthcare:speciality":"paediatrics;internal","addr:street":"Pavilion Drive","addr:housenumber":"2204","addr:postcode":"37660","addr:city":"Kingsport","phone":"+1-423-224-3900"}},
+{"lat":36.55617,"lon":-82.59567,"t":{"name":"Dermatology Associates","amenity":"doctors","healthcare:speciality":"dermatology","addr:street":"West Stone Drive","addr:housenumber":"2300","addr:postcode":"37660","addr:city":"Kingsport","website":"https://tricitiesderm.com/","opening_hours":"Mo-Fr 08:00-17:00"}},
+{"lat":36.55777,"lon":-82.55177,"t":{"name":"Ballad Heath Outpatient Rehabilitation","amenity":"clinic","healthcare:speciality":"physiatry","addr:street":"West Stone Drive","addr:housenumber":"103","addr:postcode":"37660","addr:city":"Kingsport","website":"https://www.balladhealth.org/locations/outpatient-rehab/kingsport-west-stone"}},
+{"lat":36.55783,"lon":-82.55324,"t":{"name":"HMG Medical Office","amenity":"doctors"}},
+{"lat":36.55851,"lon":-82.55135,"t":{"name":"Urgent Care Clinic – Kingsport","amenity":"clinic","addr:street":"West Stone Drive","addr:housenumber":"111","addr:postcode":"37660","addr:city":"Kingsport","website":"https://www.balladhealth.org/locations/urgent-care/kingsport"}},
+{"lat":36.63865,"lon":-82.57718,"t":{"name":"Broadwater Veterinary Hospital","amenity":"veterinary"}},
+{"lat":36.63974,"lon":-82.5726,"t":{"name":"Scott County Health Clinic","amenity":"clinic"}},
+{"lat":36.85873,"lon":-82.75338,"t":{"name":"Powell Valley Animal Hospital","amenity":"veterinary","addr:street":"Aerial Way","addr:housenumber":"4501","addr:postcode":"24219","addr:city":"Big Stone Gap","phone":"+1-276-524-1214","website":"https://powellvalleyanimalhospital.com/","opening_hours":"Mo-Fr 08:00-17:00"}},
+{"lat":36.86828,"lon":-82.77491,"t":{"name":"Lance C. Dozier, MD, FACS","amenity":"doctors","healthcare:speciality":"surgery","addr:street":"East 5th Street North","addr:housenumber":"21","addr:postcode":"24219","addr:city":"Big Stone Gap"}},
+{"lat":36.95502,"lon":-82.60344,"t":{"name":"In Home Care","amenity":"clinic","addr:street":"Commonwealth Drive Northeast","addr:housenumber":"712","addr:city":"Norton"}},
+{"lat":36.95515,"lon":-82.60303,"t":{"name":"Designing Smiles Cosmetic Dental Center","amenity":"dentist","addr:street":"Commonwealth Drive Northeast","addr:housenumber":"728","addr:city":"Norton"}},
+{"lat":36.97757,"lon":-82.56974,"t":{"name":"Wise County Animal Hospital","amenity":"veterinary","addr:street":"Hurricane Road","addr:housenumber":"404","addr:city":"Wise"}},
+{"lat":36.98066,"lon":-82.58461,"t":{"name":"Wellmont Medical Associates","amenity":"doctors","addr:street":"West Main Street","addr:housenumber":"417","addr:postcode":"24293","addr:city":"Wise"}},
+{"lat":36.98082,"lon":-82.58568,"t":{"name":"Vitality Wellness","amenity":"clinic","addr:street":"West Main Street","addr:housenumber":"428","addr:postcode":"24293","addr:city":"Wise","opening_hours":"Mo-Fr 09:30-15:00"}},
+{"lat":36.98326,"lon":-82.58908,"t":{"name":"Wise County Health Clinic","amenity":"clinic"}}
+]}

@@ -1,0 +1,10 @@
+{"p":[
+{"lat":42.09444,"lon":-90.15702,"t":{"name":"Riverside Dental","amenity":"dentist","addr:street":"Main Street","addr:housenumber":"401","addr:postcode":"61074","addr:city":"Savanna","website":"https://riversidedentalpc.com/"}},
+{"lat":42.25592,"lon":-90.42219,"t":{"name":"Bellevue Family Dentistry","amenity":"dentist"}},
+{"lat":42.25686,"lon":-90.4378,"t":{"name":"Medical Associates Clinic - Bellevue","amenity":"clinic","addr:street":"North 12th Street","addr:housenumber":"208","addr:postcode":"52031","addr:city":"Bellevue","phone":"+1 563 872 4008","website":"https://www.mahealthcare.com/medical-services/clinic-primary-specialty-care/family-medicine/family-care-regional-clinics/bellevue-clinic/","opening_hours":"Mo-Fr 08:00-17:00"}},
+{"lat":42.26856,"lon":-90.42834,"t":{"name":"Bellevue Veterinary Clinic","amenity":"veterinary","addr:street":"Motte North Street","addr:housenumber":"100","addr:postcode":"52031","addr:city":"Bellevue"}},
+{"lat":42.35806,"lon":-90.00104,"t":{"name":"Stockton Blackhawk Veterinary Clinic","amenity":"veterinary","addr:street":"North Simmons Street","addr:housenumber":"635","addr:postcode":"61085","addr:city":"Stockton"}},
+{"lat":42.42312,"lon":-90.4407,"t":{"name":"Galena Square Veterinary Clinic","amenity":"veterinary","addr:street":"James Street","addr:housenumber":"984","addr:postcode":"61036","phone":"+1 815 777 2592"}},
+{"lat":42.42321,"lon":-90.44147,"t":{"name":"Integrated Health Solutions","amenity":"clinic","addr:street":"Galena Square Drive","addr:housenumber":"993","addr:postcode":"61036","addr:city":"Galena","phone":"+18157771123"}},
+{"lat":42.4326,"lon":-90.44655,"t":{"name":"Medical Associates Clinic - Galena","amenity":"doctors","healthcare:speciality":"general","addr:street":"Bartell Blvd","addr:housenumber":"10988","addr:postcode":"61036","addr:city":"Galena","website":"https://www.mahealthcare.com/locations/locations-profile/medical-associates-clinic-galena/","opening_hours":"Mo-Fr 07:30-17:00"}}
+]}

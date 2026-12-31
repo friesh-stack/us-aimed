@@ -1,0 +1,8 @@
+{"p":[
+{"lat":44.50141,"lon":-103.85876,"t":{"name":"Meyer Dana Orthodontics","amenity":"dentist","healthcare:speciality":"orthodontics","addr:street":"Ryan Road","addr:housenumber":"220","addr:postcode":"57783","addr:city":"Spearfish","phone":"+1-605-702-2453","website":"https://meyerdanabraces.com/","opening_hours":"Mo-Fr 08:00-17:00"}},
+{"lat":44.64992,"lon":-103.84387,"t":{"name":"Belle Fourche Regional Medical Clinic","amenity":"clinic","addr:street":"13th Avenue","addr:housenumber":"2200","addr:postcode":"57717","addr:city":"Belle Fourche","phone":"+1 605 723 8970","website":"https://regionalhealth.org/location/regional-health-medical-clinic-13th-avenue"}},
+{"lat":44.65433,"lon":-103.85527,"t":{"name":"Belle Fourche Veterinary Clinic","amenity":"veterinary"}},
+{"lat":44.66139,"lon":-103.85423,"t":{"name":"Belle Fourche Physical Therapy","amenity":"clinic"}},
+{"lat":44.66145,"lon":-103.85422,"t":{"name":"Tri-State Chiropractic","amenity":"clinic"}},
+{"lat":44.66713,"lon":-103.85305,"t":{"name":"Jackson Dental Clinic","amenity":"dentist","addr:street":"Jackson Street","addr:housenumber":"503","addr:postcode":"57717","addr:city":"Belle Fourche"}}
+]}

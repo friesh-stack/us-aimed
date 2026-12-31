@@ -1,0 +1,7 @@
+{"p":[
+{"lat":33.44504,"lon":-79.12129,"t":{"name":"Pawleys Pediatrics & Adult Medicine","amenity":"doctors","healthcare:speciality":"internal;paediatrics","addr:street":"Business Center Drive","addr:housenumber":"64","addr:postcode":"29585","addr:city":"Pawleys Island","phone":"+1 843 314 1314","website":"https://pawleyspeds.com/","opening_hours":"Mo-Fr 08:00-17:00; Sa 09:00-11:00"}},
+{"lat":33.47896,"lon":-79.10099,"t":{"name":"Waccamaw Dental Care","amenity":"dentist","addr:street":"Providence Drive","addr:housenumber":"39","addr:postcode":"29585","addr:city":"Pawleys Island"}},
+{"lat":33.48822,"lon":-79.0921,"t":{"name":"Wynah Surgical Associates","amenity":"doctors","addr:street":"Ocean Highway","addr:housenumber":"14490","addr:postcode":"29585","addr:city":"Pawley"}},
+{"lat":33.49224,"lon":-79.08879,"t":{"name":"Young Veterinary Hospital","amenity":"veterinary"}},
+{"lat":33.49304,"lon":-79.08811,"t":{"name":"Palmetto Care Physicians","amenity":"doctors","addr:street":"Ocean Highway","addr:housenumber":"14866","addr:postcode":"29585","addr:city":"Pawleys Island"}}
+]}

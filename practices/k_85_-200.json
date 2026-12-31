@@ -1,0 +1,5 @@
+{"p":[
+{"lat":42.54449,"lon":-99.84971,"t":{"name":"Ainsworth Family Clinic","amenity":"doctors","addr:street":"East Zero Street","addr:housenumber":"913","addr:postcode":"69210","addr:city":"Ainsworth","phone":"+1 402 387 1900","website":"http://www.browncountyhospital.org/ainsworth-family-clinic/"}},
+{"lat":42.57545,"lon":-99.53628,"t":{"name":"Bassett Dental Clinic","amenity":"dentist"}},
+{"lat":42.57552,"lon":-99.53626,"t":{"name":"Rock County Clinic","amenity":"doctors","addr:street":"South State Street","addr:housenumber":"801","addr:postcode":"68714","addr:city":"Bassett","phone":"+1 402 684 2906","website":"https://rockcountyhospital.com/clinic.htm"}}
+]}

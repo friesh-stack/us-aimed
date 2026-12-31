@@ -1,0 +1,4 @@
+{"p":[
+{"lat":45.33076,"lon":-121.66434,"t":{"name":"Providence Hood River Memorial Hospital Mountain Clinic","amenity":"doctors","healthcare:speciality":"emergency","addr:street":"Mount Hood Meadows Dr.","addr:postcode":"97041","addr:city":"Parkdale","phone":"+1 503 337 2292","website":"https://oregon.providence.org/location-directory/p/providence-hood-river-memorial-hospital-mountain-clinic/","opening_hours":"Mo-Sa 09:00-20:00"}},
+{"lat":45.34612,"lon":-121.96276,"t":{"name":"McKenzie Dental","amenity":"dentist","addr:street":"East Welches Road","addr:housenumber":"24540","addr:postcode":"97067","addr:city":"Welches"}}
+]}

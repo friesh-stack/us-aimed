@@ -1,0 +1,10 @@
+{"p":[
+{"lat":45.08293,"lon":-95.04079,"t":{"name":"South 71 Vet","amenity":"veterinary","addr:street":"Abbott Drive","addr:housenumber":"4223","addr:postcode":"56201","addr:city":"Willmar","website":"https://www.south71vet.com/","opening_hours":"Mo-Fr 08:00-17:00; Sa 08:00-12:00"}},
+{"lat":45.09873,"lon":-95.03801,"t":{"name":"Kandi Dental Center","amenity":"dentist","addr:street":"24th Avenue Southeast","addr:housenumber":"400","addr:postcode":"56201","addr:city":"Willmar","opening_hours":"Mo-Tu,Th 08:00-17:00; Fr 07:00-13:00"}},
+{"lat":45.10256,"lon":-95.06705,"t":{"name":"Family Surgery Center","amenity":"doctors","healthcare:speciality":"surgery"}},
+{"lat":45.10549,"lon":-95.04407,"t":{"name":"Nelson Clinic and Rehabilitation Care","amenity":"clinic","healthcare:speciality":"chiropractic;physiatry;physiotherapy","addr:street":"1st Street South","addr:housenumber":"1604","addr:postcode":"56201","addr:city":"Willmar","phone":"+1-320-235-2720","website":"https://nelsonchiro.net/","opening_hours":"Mo-We 07:45-17:00; Fr 07:45-17:00; Th 07:45-15:00"}},
+{"lat":45.10566,"lon":-95.047,"t":{"name":"Glacial Lakes Dental","amenity":"dentist","addr:street":"16th Avenue Southwest","addr:housenumber":"509","addr:postcode":"56201","addr:city":"Willmar","phone":"+1-320-235-7742","website":"https://glaciallakesdental.com/","opening_hours":"Mo-Fr 07:30-17:00"}},
+{"lat":45.10964,"lon":-95.0238,"t":{"name":"Hope Pregnancy Center","amenity":"clinic"}},
+{"lat":45.11509,"lon":-95.07088,"t":{"name":"Willmar Pet Hospital","amenity":"veterinary","addr:street":"Industrial Drive Southwest","addr:housenumber":"705","addr:postcode":"56201","addr:city":"Willmar"}},
+{"lat":45.11916,"lon":-95.04546,"t":{"name":"Carris Health - Lakeland Clinic","amenity":"doctors"}}
+]}

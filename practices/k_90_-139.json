@@ -1,0 +1,5 @@
+{"p":[
+{"lat":45.15389,"lon":-69.23655,"t":{"name":"Foxcroft Vetinary Services","amenity":"veterinary","addr:street":"Dexter Road","addr:housenumber":"1441","addr:postcode":"04426","addr:city":"Dover-Foxcroft"}},
+{"lat":45.18315,"lon":-69.25658,"t":{"name":"Andwell Health Partners","amenity":"clinic","addr:street":"West Main Street","addr:housenumber":"1073","addr:postcode":"04426","addr:city":"Dover-Foxcroft"}},
+{"lat":45.3036,"lon":-69.03413,"t":{"name":"Katahdin Valley Health Center","amenity":"clinic"}}
+]}

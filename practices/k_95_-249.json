@@ -1,0 +1,6 @@
+{"p":[
+{"lat":47.94435,"lon":-124.39002,"t":{"name":"Forks Family Dental","amenity":"dentist","addr:street":"G Street","addr:housenumber":"421","addr:postcode":"98331","phone":"+1 360-374-2288","website":"https://www.forksfamilydental.com/","opening_hours":"Mo-Tu 08:00-18:00; We 08:00-16:00"}},
+{"lat":47.9469,"lon":-124.3943,"t":{"name":"Bogachiel Medical Clinic","amenity":"doctors","addr:street":"Founders Way","addr:housenumber":"390","addr:postcode":"98331","addr:city":"Forks","phone":"+1-360-374-6998","website":"http://www.forkshospital.org/clinics-and-medical-offices/","opening_hours":"Mo-Fr 08:00-17:30"}},
+{"lat":47.94916,"lon":-124.38589,"t":{"name":"Dr. Pat’s Pet Care","amenity":"veterinary","addr:street":"Bogachiel Way","addr:housenumber":"41","addr:postcode":"98331","addr:city":"Forks"}},
+{"lat":47.95125,"lon":-124.38397,"t":{"name":"Forks Vision Clinic","amenity":"clinic","healthcare:speciality":"ophthalmology","addr:street":"Spartan Avenue","addr:housenumber":"71","addr:postcode":"98331","addr:city":"Forks"}}
+]}

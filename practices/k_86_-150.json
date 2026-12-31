@@ -1,0 +1,6 @@
+{"p":[
+{"lat":43.02507,"lon":-74.98753,"t":{"name":"Primary Urgent Care","amenity":"clinic","addr:street":"West Albany Street","addr:housenumber":"130","addr:postcode":"13350","addr:city":"Herkimer"}},
+{"lat":43.0255,"lon":-74.99936,"t":{"name":"Valley Health Services","amenity":"clinic","addr:street":"West German Street","addr:housenumber":"690","addr:postcode":"13350","addr:city":"Herkimer","phone":"+1 315 866 3330","website":"http://www.valleyhealthservices.org/"}},
+{"lat":43.02734,"lon":-74.98245,"t":{"name":"Bassett Healthcare Clinic","amenity":"clinic","addr:street":"East Albany Street","addr:housenumber":"321","addr:postcode":"13350","addr:city":"Herkimer","phone":"+1 315 867 2700","website":"https://www.bassett.org/medical/locations/regional-health-centers/herkimer/"}},
+{"lat":43.0435,"lon":-74.85951,"t":{"name":"MVHS Medical Group - Little Falls Office","amenity":"doctors","addr:street":"East Main Street","addr:housenumber":"500","addr:postcode":"13365","phone":"+13158231113","website":"https://www.mvhealthsystem.org/location/little-falls/","opening_hours":"Mo-Fr 08:00-16:30"}}
+]}

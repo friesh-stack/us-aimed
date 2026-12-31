@@ -1,0 +1,6 @@
+{"p":[
+{"lat":34.728,"lon":-76.6399,"t":{"name":"Live Oak Veterinary Hospital","amenity":"veterinary","addr:street":"Campen Road","addr:housenumber":"210","addr:postcode":"28516","addr:city":"Beaufort","phone":"+12525042097"}},
+{"lat":34.72845,"lon":-76.75801,"t":{"name":"Carteret Surgery Center","amenity":"clinic"}},
+{"lat":34.73773,"lon":-76.63491,"t":{"name":"Austin Veterinary Animal Hospital","amenity":"veterinary","addr:street":"Professional Park Drive","addr:housenumber":"102","addr:postcode":"28516","addr:city":"Beaufort","phone":"+12528389028"}},
+{"lat":34.89481,"lon":-76.90837,"t":{"name":"Naval Health Clinic Cherry Point","amenity":"clinic","addr:postcode":"28533","addr:city":"Cherry Point","phone":"+1 252 466 0266","website":"https://www.med.navy.mil/sites/cpoint/"}}
+]}

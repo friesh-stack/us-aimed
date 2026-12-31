@@ -1,0 +1,12 @@
+{"p":[
+{"lat":34.00047,"lon":-96.40922,"t":{"name":"The Skin Clinic","amenity":"doctors","healthcare:speciality":"dermatology"}},
+{"lat":34.00443,"lon":-96.40342,"t":{"name":"The Heart and Medical Center","amenity":"clinic","addr:housenumber":"2701"}},
+{"lat":34.00526,"lon":-96.4257,"t":{"name":"Bullard Dental","amenity":"dentist","phone":"+1 580 931 3366"}},
+{"lat":34.00581,"lon":-96.39296,"t":{"name":"AllianceHealth Medical Group","amenity":"doctors"}},
+{"lat":34.00628,"lon":-96.39235,"t":{"name":"Angels Care Home Health","amenity":"clinic"}},
+{"lat":34.00643,"lon":-96.39235,"t":{"name":"River Stone Home Health","amenity":"doctors","healthcare:speciality":"community"}},
+{"lat":34.00651,"lon":-96.39235,"t":{"name":"Conley Care Clinic","amenity":"clinic","healthcare:speciality":"general"}},
+{"lat":34.00714,"lon":-96.39532,"t":{"name":"Durant Medical Complex","amenity":"clinic"}},
+{"lat":34.00902,"lon":-96.39252,"t":{"name":"Bryan County Health Department","amenity":"doctors","addr:street":"Chuckwa Drive","addr:housenumber":"1524","addr:postcode":"74701","addr:city":"Durant"}},
+{"lat":34.01698,"lon":-96.39502,"t":{"name":"Family Care Center Of Durant","amenity":"clinic"}}
+]}

@@ -1,0 +1,6 @@
+{"p":[
+{"lat":40.74833,"lon":-85.1697,"t":{"name":"Hott Family Dentistry","amenity":"dentist"}},
+{"lat":40.76336,"lon":-85.16482,"t":{"name":"Riverstone Dental","amenity":"dentist","opening_hours":"Mo 08:00-17:00; Tu 08:00-18:00; We 08:00-17:00; Th 07:00-13:00"}},
+{"lat":40.88867,"lon":-85.16538,"t":{"name":"Ossian Dental","amenity":"dentist","addr:street":"Dehner Drive","addr:housenumber":"1010","addr:postcode":"46777","addr:city":"Ossian"}},
+{"lat":40.95699,"lon":-85.37295,"t":{"name":"Patterson Family Dentistry, P.C","amenity":"dentist","addr:street":"Geiger Drive","addr:housenumber":"578","addr:postcode":"46783","addr:city":"Roanoke"}}
+]}

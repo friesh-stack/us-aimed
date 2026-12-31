@@ -1,0 +1,7 @@
+{"p":[
+{"lat":44.21677,"lon":-74.46237,"t":{"name":"Tupper Lake Health Center","amenity":"doctors","healthcare:speciality":"primary_care","addr:street":"Stetson Road","addr:housenumber":"7","addr:postcode":"12986","addr:city":"Tupper Lake","phone":"+1 518 359 7000","website":"https://www.adirondackhealth.org/locations/tupper-lake-health-center/","opening_hours":"Mo-Fr 08:30-17:00"}},
+{"lat":44.29464,"lon":-74.00993,"t":{"name":"Lake Placid Oral Surgery","amenity":"dentist","addr:street":"Saranac Avenue","addr:housenumber":"1936","addr:postcode":"12946","addr:city":"Lake Placid"}},
+{"lat":44.30049,"lon":-74.0826,"t":{"name":"High Peak Animal Hospital","amenity":"veterinary","addr:street":"NYS Route 86","addr:housenumber":"1087","addr:postcode":"12983","addr:city":"Saranac Lake"}},
+{"lat":44.32369,"lon":-74.1212,"t":{"name":"Adirondack Park Pet Hospital","amenity":"veterinary","addr:street":"Brandy Brook Drive","addr:housenumber":"41","addr:postcode":"12983","addr:city":"Saranac Lake"}},
+{"lat":44.33667,"lon":-74.1394,"t":{"name":"Mountain Medical Urgent Care","amenity":"clinic","addr:street":"Old Lake Colby Road","addr:housenumber":"31","addr:postcode":"12983","addr:city":"Saranac Lake"}}
+]}

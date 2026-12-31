@@ -1,0 +1,9 @@
+{"p":[
+{"lat":40.45844,"lon":-90.66029,"t":{"name":"Advanced Dentistry","amenity":"dentist"}},
+{"lat":40.45864,"lon":-90.67627,"t":{"name":"TR Fitzgerald, DDS","amenity":"dentist"}},
+{"lat":40.45888,"lon":-90.66041,"t":{"name":"Ladner Orthodontics","amenity":"dentist"}},
+{"lat":40.4592,"lon":-90.68216,"t":{"name":"All Pets Veterinary Clinic","amenity":"veterinary"}},
+{"lat":40.45921,"lon":-90.68786,"t":{"name":"Macomb Dental Center","amenity":"dentist"}},
+{"lat":40.45931,"lon":-90.65041,"t":{"name":"Dr. Matthew McClure, DMD","amenity":"dentist"}},
+{"lat":40.46667,"lon":-90.68717,"t":{"name":"Beu Health Center","amenity":"clinic","addr:street":"West Murray Street","addr:housenumber":"1096","addr:postcode":"61455","addr:city":"Macomb"}}
+]}

@@ -1,0 +1,4 @@
+{"p":[
+{"lat":33.01069,"lon":-93.44517,"t":{"name":"Doctors Clinic","amenity":"doctors","addr:street":"11th Street Northeast","addr:housenumber":"401","addr:postcode":"71075","addr:city":"Springhill","phone":"+1 318 539 1701","website":"https://www.smccare.com/page7.html"}},
+{"lat":33.41165,"lon":-93.07003,"t":{"name":"Stephens Community Clinic","amenity":"doctors","healthcare:speciality":"family_medicine","addr:street":"West Ruby Street","addr:housenumber":"113","addr:postcode":"71764","addr:city":"Stephens","phone":"+1 870 786 9114","website":"https://www.ouachitamedcenter.com/stephens-community-clinic","opening_hours":"Mo 08:00-16:00; Tu,Th 08:30-17:00; We 08:30-19:00; Fr 08:30-15:00"}}
+]}

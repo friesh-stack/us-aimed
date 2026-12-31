@@ -1,0 +1,5 @@
+{"p":[
+{"lat":42.20511,"lon":-98.7477,"t":{"name":"Chambers Clinic","amenity":"doctors"}},
+{"lat":42.45792,"lon":-98.6483,"t":{"name":"North Central District Health Department","amenity":"clinic","healthcare:speciality":"Public_Health","addr:street":"East Douglas Street","addr:housenumber":"422","addr:postcode":"68763","addr:city":"O'Neill","phone":"+1-402-366-2406","website":"https://ncdhd.ne.gov/"}},
+{"lat":42.46074,"lon":-98.65063,"t":{"name":"Avera Acute Care - O’Neill","amenity":"clinic","addr:street":"North 2nd Street","addr:housenumber":"300","addr:postcode":"68763","addr:city":"O'Neill","phone":"+1 402 336 2900","website":"https://www.avera.org/locations/profile/?id=90"}}
+]}

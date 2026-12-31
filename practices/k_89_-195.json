@@ -1,0 +1,15 @@
+{"p":[
+{"lat":44.58069,"lon":-97.20996,"t":{"name":"Sanford Health Lake Norden Clinic","amenity":"clinic","addr:street":"Main Avenue","addr:housenumber":"512","addr:postcode":"57248","addr:city":"Lake Norden","phone":"+1 605 902 7180","website":"https://www.sanfordhealth.org/","opening_hours":"Mo 07:00-16:00; Tu 08:00-17:00; Th 08:00-15:30; Fr 08:00-16:00"}},
+{"lat":44.88689,"lon":-97.06345,"t":{"name":"Prairie Lakes","amenity":"clinic"}},
+{"lat":44.88947,"lon":-97.07787,"t":{"name":"Embrace","amenity":"dentist"}},
+{"lat":44.8897,"lon":-97.09728,"t":{"name":"Glacial Lakes Veterinary Clinic","amenity":"veterinary","addr:street":"9th Avenue Southeast","addr:housenumber":"1200","addr:postcode":"57201","addr:city":"Watertown","phone":"+1-605-753-0876","website":"https://www.glaciallakesvet.com/","opening_hours":"Mo-Fr 08:00-17:30, Sa 08:00-12:00"}},
+{"lat":44.89081,"lon":-97.07144,"t":{"name":"Dynamic Dental","amenity":"dentist"}},
+{"lat":44.89109,"lon":-97.0617,"t":{"name":"Infinity","amenity":"dentist"}},
+{"lat":44.89497,"lon":-97.08546,"t":{"name":"VA Outpatient Clinic","amenity":"clinic"}},
+{"lat":44.89729,"lon":-97.1066,"t":{"name":"Brown Clinic Main","amenity":"clinic"}},
+{"lat":44.90953,"lon":-97.13269,"t":{"name":"Midwest","amenity":"veterinary"}},
+{"lat":44.91061,"lon":-97.12122,"t":{"name":"Sanford Health Watertown Clinic & Breast Health Institute","amenity":"doctors","addr:street":"4th Street Northwest","addr:housenumber":"901","addr:postcode":"57201","addr:city":"Watertown","phone":"+1 605 886 1587","website":"https://www.sanfordhealth.org/locations/edith-sanford-breast-health","opening_hours":"Mo-Fr 07:00-17:00"}},
+{"lat":44.91158,"lon":-97.11912,"t":{"name":"Prairie Lakes Cancer Center","amenity":"clinic","healthcare:speciality":"oncology","addr:street":"9th Avenue Northwest","addr:housenumber":"401","addr:postcode":"57201","website":"https://www.prairielakes.com/medical-services/cancer-treatment/cancer-center.html"}},
+{"lat":44.9144,"lon":-97.13592,"t":{"name":"Howard Veterinary Clinic","amenity":"veterinary"}},
+{"lat":44.91988,"lon":-97.10446,"t":{"name":"Northridge Clinic","amenity":"clinic"}}
+]}

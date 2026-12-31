@@ -1,0 +1,6 @@
+{"p":[
+{"lat":31.16621,"lon":-88.91992,"t":{"name":"Beaumont Family Health Center","amenity":"clinic","addr:street":"Bradlay Avenue","addr:housenumber":"1411","addr:postcode":"30423","addr:city":"Beaumont","phone":"+1 601-784-3922","website":"https://www.semrhi.com/clinic/beaumont-family-health-center/","contact:website":"https://www.semrhi.com/clinic/beaumont-family-health-center/","opening_hours":"Mo-We 08:00-17:30; Th 08:00-12:00; Fr 08:00-17:30"}},
+{"lat":31.34515,"lon":-88.93582,"t":{"name":"Pace Medical Clinic","amenity":"doctors","addr:street":"South Front Street","addr:housenumber":"406","addr:postcode":"39476","addr:city":"Richton","phone":"+1-601-788-6381"}},
+{"lat":31.34547,"lon":-88.93587,"t":{"name":"Richton Dental Care","amenity":"dentist","addr:street":"South Front Street","addr:postcode":"39476","addr:city":"Richton","phone":"+1-601-788-6238","website":"http://www.richtondentist.com/","contact:website":"http://www.richtondentist.com/"}},
+{"lat":31.35152,"lon":-88.93608,"t":{"name":"Mississippi HomeCare of Richton","amenity":"doctors","addr:street":"North Front Street","addr:housenumber":"308","addr:postcode":"39476","addr:city":"Richton","phone":"+1-601-788-2912","website":"https://lhcgroup.com/locations/mississippi-homecare-of-richton/"}}
+]}

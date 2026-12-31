@@ -1,0 +1,14 @@
+{"p":[
+{"lat":46.39628,"lon":-117.02026,"t":{"name":"Valley Medical Center","amenity":"clinic","addr:street":"8th Street","addr:housenumber":"2315","addr:postcode":"83501","addr:city":"Lewiston","phone":"+1 208 746 1383","website":"http://www.valleymedicalcenter.com/","opening_hours":"Mo-Sa 07:30-19:00; Su 12:00-17:00"}},
+{"lat":46.40205,"lon":-117.05407,"t":{"name":"Orthopedic Clinic","amenity":"doctors","healthcare:speciality":"orthopaedics"}},
+{"lat":46.40232,"lon":-117.04392,"t":{"name":"Dermatology & Skin Cancer Center","amenity":"doctors","healthcare:speciality":"dermatology"}},
+{"lat":46.40243,"lon":-117.0569,"t":{"name":"Minor Care Center","amenity":"doctors"}},
+{"lat":46.40245,"lon":-117.05507,"t":{"name":"Emergency Services","amenity":"doctors"}},
+{"lat":46.40246,"lon":-117.05439,"t":{"name":"Day Surgery GI & Infusions","amenity":"doctors"}},
+{"lat":46.40254,"lon":-117.05574,"t":{"name":"Imaging Center","amenity":"doctors"}},
+{"lat":46.40325,"lon":-117.05489,"t":{"name":"Dialysis Center","amenity":"clinic","healthcare:speciality":"nephrology"}},
+{"lat":46.40338,"lon":-117.05718,"t":{"name":"Behavioral Health & Pulmonology","amenity":"doctors"}},
+{"lat":46.40379,"lon":-117.05613,"t":{"name":"Wellness","amenity":"doctors"}},
+{"lat":46.40408,"lon":-117.04482,"t":{"name":"Meyers-Folsom","amenity":"dentist"}},
+{"lat":46.41284,"lon":-117.04596,"t":{"name":"Lewis and Clark Dental Clinic","amenity":"dentist","addr:street":"6th Street","addr:housenumber":"844","addr:city":"Clarkston"}}
+]}

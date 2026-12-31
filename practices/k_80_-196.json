@@ -1,0 +1,9 @@
+{"p":[
+{"lat":40.01039,"lon":-97.6198,"t":{"name":"Chester Medical Clinic","amenity":"doctors","phone":"+1 402 324 7101"}},
+{"lat":40.14147,"lon":-97.72309,"t":{"name":"Deshler Medical Clinic","amenity":"doctors","phone":"+1 402 365 7604"}},
+{"lat":40.16062,"lon":-97.59382,"t":{"name":"Hebron Medical Clinic","amenity":"doctors"}},
+{"lat":40.16695,"lon":-97.58921,"t":{"name":"Mid-America Vision Center","amenity":"doctors","addr:street":"Lincoln Avenue","addr:housenumber":"436","addr:postcode":"68370","addr:city":"Hebron","phone":"+1 402 768 6651","website":"http://www.midamericavision.net/"}},
+{"lat":40.3131,"lon":-97.81211,"t":{"name":"Davenport Medical Clinic","amenity":"doctors","phone":"+1 402 364 2105"}},
+{"lat":40.33596,"lon":-97.56544,"t":{"name":"Bruning Medical Clinic","amenity":"doctors","phone":"+1 402 353 2055","website":"https://thayercountyhealth.com/"}},
+{"lat":40.37165,"lon":-97.97028,"t":{"name":"Edgar Medical Clinic","amenity":"doctors","addr:street":"North C Street","addr:housenumber":"315","addr:postcode":"68935","addr:city":"Edgar","phone":"+1 402 224 3344","website":"https://marylanning.org/medical-clinics/edgar-medical-clinic/"}}
+]}

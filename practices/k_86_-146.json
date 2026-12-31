@@ -1,0 +1,8 @@
+{"p":[
+{"lat":43.11373,"lon":-72.90882,"t":{"name":"Carlos Otis Clinic","amenity":"doctors","phone":"+1 802 297 2300","website":"https://www.carlosotisclinic.org/"}},
+{"lat":43.23608,"lon":-72.84936,"t":{"name":"Mountain Valley Medical Clinic","amenity":"doctors","addr:street":"Vermont Route 11","addr:housenumber":"38","addr:postcode":"05148","addr:city":"Londonderry","phone":"+1 802 824 6901","website":"https://www.ourclinic.org/"}},
+{"lat":43.26669,"lon":-72.60911,"t":{"name":"chester dental center","amenity":"dentist","addr:street":"Vermont Route 11 West","addr:housenumber":"55","addr:postcode":"05143","addr:city":"Chester","phone":"+1 802 875 2878","website":"https://www.northstarfqhc.org/chester-dental-center/","opening_hours":"Mo-Th 08:00-18:00"}},
+{"lat":43.31873,"lon":-72.50521,"t":{"name":"Springfield Animal Hospital","amenity":"veterinary","addr:street":"River Street","addr:housenumber":"346","addr:postcode":"05150","addr:city":"North Springfield","website":"https://springfieldanimalhospitalvt.com/"}},
+{"lat":43.3956,"lon":-72.69638,"t":{"name":"Ludlow Health Center","amenity":"clinic","addr:street":"Elm Street","addr:housenumber":"1","addr:postcode":"05149","addr:city":"Ludlow","phone":"+1 802 228 8867","website":"https://springfieldmed.org/ludlow-health-center/","opening_hours":"Mo-Fr 08:00-17:30; Dec-Mar Sa,Su 09:00-17:30; Apr-Nov Sa,Su 09:00-14:30"}},
+{"lat":43.3962,"lon":-72.70127,"t":{"name":"Riverside Veterinary Care","amenity":"veterinary","addr:street":"Main Street","addr:housenumber":"185","addr:postcode":"05149","addr:city":"Ludlow","phone":"+1-802-228-5700","website":"https://riversidevetcare.com"}}
+]}

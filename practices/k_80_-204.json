@@ -1,0 +1,5 @@
+{"p":[
+{"lat":40.02424,"lon":-101.54468,"t":{"name":"Twin Forks Clinic","amenity":"veterinary","addr:street":"Highway 61","addr:housenumber":"70342","addr:postcode":"69021","addr:city":"Benkelman","phone":"+1 308 423 2895","website":"http://tfcvet.com/","opening_hours":"Mo-Fr 08:00-17:00; Sa 08:00-13:00"}},
+{"lat":40.04999,"lon":-101.53322,"t":{"name":"My Family Vision Clinic","amenity":"doctors"}},
+{"lat":40.05637,"lon":-101.53747,"t":{"name":"Dundy County Quality Healthcare Medical Clinic","amenity":"doctors","addr:street":"North Cheyene Street","addr:housenumber":"1313","addr:postcode":"69021","addr:city":"Benkelman","phone":"+1 308 423 2151","website":"https://www.bwtelcom.net/dch/"}}
+]}

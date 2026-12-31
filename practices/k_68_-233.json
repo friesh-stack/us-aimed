@@ -1,0 +1,7 @@
+{"p":[
+{"lat":34.12221,"lon":-116.41649,"t":{"name":"VCA Yucca Valley Animal Hospital","amenity":"veterinary","addr:street":"29 Palms Highway","addr:housenumber":"57185","addr:postcode":"92284","addr:city":"Yucca Valley","phone":"+1-760-365-0641","website":"https://vcahospitals.com/yucca-valley","opening_hours":"Mo-Fr 08:00-20:00; Sa 08:00-18:00; Su off"}},
+{"lat":34.12441,"lon":-116.41295,"t":{"name":"Elliot Romero MD","amenity":"doctors"}},
+{"lat":34.1255,"lon":-116.40394,"t":{"name":"Dr. Salhotra & Associates","amenity":"doctors","healthcare:speciality":"general;internal","addr:street":"29 Palms Highway","addr:housenumber":"57725","addr:postcode":"92284","addr:city":"Yucca Valley","phone":"+1-760-228-1929","website":"https://www.salhotramd.com/","opening_hours":"Mo-Fr 08:00-17:00; Sa-Su off"}},
+{"lat":34.14,"lon":-116.0538,"t":{"name":"Back to the Basics Health and Wellness","amenity":"clinic","healthcare:speciality":"physiatry","addr:street":"Adobe Road","addr:housenumber":"6259","addr:postcode":"92277","addr:city":"Twentynine Palms","phone":"+1-760-819-3533","opening_hours":"Mo-Fr 09:00-17:00"}},
+{"lat":34.22701,"lon":-116.04894,"t":{"name":"Robert E Bush Naval Hospital","amenity":"doctors","addr:street":"Sturgis Road","addr:housenumber":"1145","addr:postcode":"92278","addr:city":"Twentynine Palms"}}
+]}

@@ -1,0 +1,6 @@
+{"p":[
+{"lat":45.64396,"lon":-118.68646,"t":{"name":"DaVita Dialysis","amenity":"clinic","healthcare:speciality":"nephrology","addr:street":"Coyote Road","addr:housenumber":"72556","addr:postcode":"97801","addr:city":"Pendleton"}},
+{"lat":45.64839,"lon":-118.81315,"t":{"name":"CHI Saint Anthony Hospital Family Clinic","amenity":"clinic","addr:street":"Saint Anthony Way","addr:housenumber":"3001","addr:postcode":"97801","addr:city":"Pendelton","phone":"+1 541 966 0535","website":"https://www.sahpendleton.org/services/family-clinic/","opening_hours":"Mo-Th 08:00-19:00; Fr 08:00-18:00; Sa,Su 10:00-18:00"}},
+{"lat":45.66903,"lon":-118.79272,"t":{"name":"Pendleton Veterinary Clinic","amenity":"veterinary","addr:street":"Southwest Emigrant Avenue","addr:housenumber":"625","addr:postcode":"97801","addr:city":"Pendelton"}},
+{"lat":45.67274,"lon":-118.78397,"t":{"name":"Pregnancy Care Services","amenity":"doctors"}}
+]}

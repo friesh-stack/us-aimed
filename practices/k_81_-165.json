@@ -1,0 +1,10 @@
+{"p":[
+{"lat":40.63546,"lon":-82.23438,"t":{"name":"Pomerene Family Care","amenity":"doctors"}},
+{"lat":40.76011,"lon":-82.4912,"t":{"name":"Grants Dr Richland Soil & Wtr","amenity":"doctors","addr:street":"Madison Road","addr:housenumber":"70","addr:postcode":"44905","addr:city":"Mansfield","phone":"+1-419-589-2712"}},
+{"lat":40.77721,"lon":-82.47683,"t":{"name":"UH Samaritan Richland Health Center Urgent Care","amenity":"clinic","addr:street":"Ashland Road","addr:housenumber":"1033","addr:postcode":"44905","addr:city":"Mansfield"}},
+{"lat":40.8464,"lon":-82.29598,"t":{"name":"Daisy Hill Animal Hospital","amenity":"veterinary","addr:street":"Center Street","addr:housenumber":"2215","addr:postcode":"44805","addr:city":"Ashland","phone":"+1-419-289-8387","website":"https://www.daisyhillvets.com"}},
+{"lat":40.85421,"lon":-82.33545,"t":{"name":"Alpha Dental","amenity":"dentist"}},
+{"lat":40.8557,"lon":-82.33146,"t":{"name":"Ashland Dental Arts","amenity":"dentist","healthcare:speciality":"cosmetic_dentistry;endodontics","addr:street":"Katherine Avenue","addr:housenumber":"926","addr:postcode":"44805","addr:city":"Ashland","opening_hours":"Mo,Tu,Th 08:00-15:00; Fr 08:00-16:00"}},
+{"lat":40.85757,"lon":-82.27989,"t":{"name":"Akron Children's Hospital Pediatrics - Ashland","amenity":"clinic","addr:street":"George Road","addr:housenumber":"1120","addr:postcode":"44805","addr:city":"Ashland","phone":"+1-419-281-3077","website":"https://www.akronchildrens.org"}},
+{"lat":40.86158,"lon":-82.28344,"t":{"name":"Walk-In Urgent Care","amenity":"doctors"}}
+]}

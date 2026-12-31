@@ -1,0 +1,6 @@
+{"p":[
+{"lat":45.86174,"lon":-95.38029,"t":{"name":"Gentle Dentistry","amenity":"dentist","healthcare:speciality":"general;cosmetic_dentistry;implantology","addr:street":"State Highway 29","addr:housenumber":"3015","addr:postcode":"56308","addr:city":"Alexandria","phone":"+1-320-763-5052","opening_hours":"Mo-Th 07:00-17:00; Fr 07:00-16:00"}},
+{"lat":45.86234,"lon":-95.38619,"t":{"name":"Alexandria Clinic","amenity":"clinic","addr:street":"30th Avenue West","addr:housenumber":"610","addr:postcode":"56308","addr:city":"Alexandria","website":"https://alomerehealth.com/about-us/locations/alexandria-clinic"}},
+{"lat":45.87479,"lon":-95.37713,"t":{"name":"Sanford Clinic","amenity":"clinic"}},
+{"lat":45.8756,"lon":-95.37721,"t":{"name":"Gess Eye Clinic","amenity":"clinic"}}
+]}

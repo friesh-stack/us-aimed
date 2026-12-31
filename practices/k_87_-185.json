@@ -1,0 +1,12 @@
+{"p":[
+{"lat":43.56537,"lon":-92.01325,"t":{"name":"Harmony Veterinary Clinic","amenity":"veterinary"}},
+{"lat":43.66892,"lon":-92.0816,"t":{"name":"Root River Veterinary Center","amenity":"veterinary"}},
+{"lat":43.84994,"lon":-92.48897,"t":{"name":"Root River Dental","amenity":"dentist","addr:street":"South Main Street","addr:housenumber":"501","addr:postcode":"55976","addr:city":"Stewartville"}},
+{"lat":43.85464,"lon":-92.48877,"t":{"name":"Stewartville Animal Clinic","amenity":"veterinary","addr:street":"South Main Street","addr:housenumber":"205","addr:postcode":"55976","addr:city":"Stewartville"}},
+{"lat":43.85642,"lon":-92.48729,"t":{"name":"Stewartville Clinic","amenity":"clinic","addr:street":"Centertown Plaza","addr:housenumber":"208","addr:postcode":"55976","addr:city":"Stewartville","phone":"+1-507-533-4727","website":"https://www.olmmed.org/locations/locations-profile/?id=22","opening_hours":"Mo-Fr 08:00-17:00; Sa-Su closed"}},
+{"lat":43.95991,"lon":-92.46034,"t":{"name":"Minnesota Lakes Dental","amenity":"dentist","addr:street":"Maine Avenue SE","addr:housenumber":"4270","addr:postcode":"55904","addr:city":"Rochester"}},
+{"lat":43.97023,"lon":-92.46573,"t":{"name":"VA Clinic","amenity":"clinic"}},
+{"lat":43.99127,"lon":-92.22986,"t":{"name":"Eyota Veterinary Clinic","amenity":"veterinary","addr:street":"Center Avenue North","addr:housenumber":"95","addr:postcode":"55934","addr:city":"Eyota","phone":"+1-507-545-2828","website":"https://www.eyotavet.com/","opening_hours":"Mo-Fr 07:30-18:00,Sa 08:00-12:00"}},
+{"lat":43.99396,"lon":-92.4624,"t":{"name":"Broadway Veterinary Hospital","amenity":"veterinary","addr:street":"South Broadway Avenue","addr:housenumber":"1910","addr:postcode":"55904","addr:city":"Rochester","website":"http://www.broadwayvets.com/"}},
+{"lat":43.99786,"lon":-92.46432,"t":{"name":"GLK Orthodontics","amenity":"dentist","addr:street":"South Broadway Avenue","addr:housenumber":"1705","addr:postcode":"55904","addr:city":"Rochester"}}
+]}

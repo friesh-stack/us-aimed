@@ -1,0 +1,11 @@
+{"p":[
+{"lat":40.02267,"lon":-78.42095,"t":{"name":"Veterinary Medical Center","amenity":"veterinary","addr:street":"Hospital Drive","addr:housenumber":"609","addr:postcode":"15537","addr:city":"Everett","website":"https://www.vmceverett.com/","opening_hours":"Mo-Th 07:30-16:30; Fr 07:30-12:00, 14:00-16:30; Sa 07:30-14:30"}},
+{"lat":40.20081,"lon":-78.13386,"t":{"name":"Broad Top Area Medical Center","amenity":"clinic","addr:street":"Medical Center Drive","addr:housenumber":"4133","addr:postcode":"16621","addr:city":"Broad Top City","phone":"+1 814 635 2916","website":"https://www.broadtopmedical.com/","opening_hours":"Mo,Tu,Th,Fr 08:00-17:00; We 08:00-19:00"}},
+{"lat":40.43362,"lon":-78.4131,"t":{"name":"Dr Eric Batiste Optometry","amenity":"doctors","healthcare:speciality":"optometry"}},
+{"lat":40.43608,"lon":-78.39171,"t":{"name":"Servello Orthodontist","amenity":"dentist","healthcare:speciality":"orthodontics"}},
+{"lat":40.43715,"lon":-78.43344,"t":{"name":"Dr. Andrew McLaughlin","amenity":"doctors","healthcare:speciality":"ophthalmology","addr:street":"Vision Drive","addr:housenumber":"176","addr:postcode":"16635","addr:city":"Duncansville"}},
+{"lat":40.46046,"lon":-78.20407,"t":{"name":"Williamsburg Family Practice","amenity":"doctors"}},
+{"lat":40.48101,"lon":-78.40278,"t":{"name":"UPMC GoHealth Urgent care","amenity":"clinic","addr:street":"East Plank Road","addr:housenumber":"300","addr:postcode":"16602","addr:city":"Altoona","phone":"+1-814-900-4388","website":"https://www.gohealthuc.com/upmc/locations/altoona"}},
+{"lat":40.48161,"lon":-78.01441,"t":{"name":"Fresenius Kidney Care","amenity":"clinic","healthcare:speciality":"nephrology"}},
+{"lat":40.48586,"lon":-78.0282,"t":{"name":"Faithful Friends Veterinary Care, Inc.","amenity":"veterinary"}}
+]}

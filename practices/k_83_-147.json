@@ -1,0 +1,20 @@
+{"p":[
+{"lat":41.50135,"lon":-73.05092,"t":{"name":"Primary Care of Naugatuck","amenity":"doctors","addr:street":"Bridge Street","addr:housenumber":"131","addr:postcode":"06770","addr:city":"Naugatuck","phone":"+1-203-729-0755","website":"http://www.griffinfacultyphysicians.org/Primary-Care/Naugatuck"}},
+{"lat":41.50573,"lon":-73.21015,"t":{"name":"Westerman Dental","amenity":"dentist","addr:street":"Main Street North","addr:housenumber":"1063","addr:postcode":"06488","addr:city":"Southbury"}},
+{"lat":41.52715,"lon":-73.2049,"t":{"name":"Clauss Orthodontics","amenity":"dentist","healthcare:speciality":"orthodontics","addr:street":"Main Street South","addr:housenumber":"690","addr:postcode":"06798","addr:city":"Woodbury"}},
+{"lat":41.5381,"lon":-73.09013,"t":{"name":"Tribury Dental","amenity":"dentist"}},
+{"lat":41.54428,"lon":-73.00868,"t":{"name":"Saint Mary's Medical Center","amenity":"clinic","addr:street":"East Main Street","addr:housenumber":"1981","addr:postcode":"06705","addr:city":"Waterbury"}},
+{"lat":41.55501,"lon":-73.20499,"t":{"name":"Davis Companion Animal Hospital","amenity":"veterinary","addr:street":"Main Street North #G","addr:housenumber":"127","addr:postcode":"06798","addr:city":"Woodbury"}},
+{"lat":41.55558,"lon":-73.41649,"t":{"name":"DOCS Urgent Care","amenity":"clinic","addr:street":"Danbury Road","addr:housenumber":"141a","addr:postcode":"06776","addr:city":"New Milford","phone":"+1-860-717-0392","opening_hours":"Mo-Fr 08:00-20:00"}},
+{"lat":41.56069,"lon":-73.30987,"t":{"name":"Stephen P. Herman","amenity":"doctors"}},
+{"lat":41.58156,"lon":-73.03094,"t":{"name":"Aspen Dental","amenity":"dentist"}},
+{"lat":41.71822,"lon":-73.47329,"t":{"name":"Kent Dentistry & Implants","amenity":"dentist","healthcare:speciality":"dentistry","addr:street":"Maple Street","addr:housenumber":"70","addr:postcode":"06757","addr:city":"Kent","phone":"+1-860-927-3577","website":"https://www.kentdentistryct.com","opening_hours":"Mo-Tu 09:00-18:00; We-Th 09:00-17:00; Fr 09:00-14:00"}},
+{"lat":41.72485,"lon":-73.47557,"t":{"name":"Western Connecticut Medical Group","amenity":"clinic"}},
+{"lat":41.75723,"lon":-73.18208,"t":{"name":"Dr. Avery Jenkins / Center for Alternative Medicine","amenity":"doctors","addr:street":"Torrington Road","addr:housenumber":"286","addr:postcode":"06759","addr:city":"Litchfield","phone":"+1-860-567-5727","website":"http://www.docaltmed.com","opening_hours":"Mo-Fr 08:30-20:00"}},
+{"lat":41.75769,"lon":-73.18263,"t":{"name":"Litchfield Veterinary Hospital","amenity":"veterinary","addr:street":"Torrington Road","addr:housenumber":"289","addr:postcode":"06759","website":"https://litchfieldvet.com"}},
+{"lat":41.76928,"lon":-73.07508,"t":{"name":"Litchfield Hills Veterinary Hospital","amenity":"veterinary","addr:street":"Litchfield Road","addr:housenumber":"172","addr:postcode":"06791","addr:city":"Harwinton","website":"https://lhvh.net/"}},
+{"lat":41.79893,"lon":-73.11845,"t":{"name":"ICare Dental","amenity":"dentist"}},
+{"lat":41.81536,"lon":-73.12411,"t":{"name":"Horizon Dental","amenity":"dentist"}},
+{"lat":41.87841,"lon":-73.48088,"t":{"name":"Medical Arts Building","amenity":"doctors"}},
+{"lat":41.92401,"lon":-73.06028,"t":{"name":"Northwestern Dental","amenity":"dentist","addr:street":"North Main Street","addr:housenumber":"101","addr:postcode":"06098","addr:city":"Winsted","phone":"+1-860-379-6807","website":"https://www.northwesterndentalct.com/","opening_hours":"Mo-Fr 08:00-17:00; Sa 09:00-14:00"}}
+]}

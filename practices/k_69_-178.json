@@ -1,0 +1,7 @@
+{"p":[
+{"lat":34.50018,"lon":-88.64217,"t":{"name":"Baldwyn Medical Clinic","amenity":"doctors","addr:street":"South 4th Street","addr:housenumber":"745","addr:postcode":"38824","addr:city":"Baldwyn","phone":"+1 662 365 4100","website":"https://www.nmhs.net/baldwyn_clinic.php","opening_hours":"Mo-Fr 08:00-17:00"}},
+{"lat":34.93164,"lon":-88.56255,"t":{"name":"Magnolia Women's Center","amenity":"clinic"}},
+{"lat":34.93165,"lon":-88.56174,"t":{"name":"Magnolia Specialty Clinic","amenity":"clinic"}},
+{"lat":34.93376,"lon":-88.56021,"t":{"name":"Cancer Center & West Clinic","amenity":"clinic"}},
+{"lat":34.93387,"lon":-88.55944,"t":{"name":"Magnolia Surgery Center","amenity":"clinic"}}
+]}

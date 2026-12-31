@@ -1,0 +1,8 @@
+{"p":[
+{"lat":34.84282,"lon":-95.54764,"t":{"name":"Caring Hands Healthcare Centers","amenity":"clinic","phone":"+1 918 297 2403"}},
+{"lat":34.92836,"lon":-95.75222,"t":{"name":"Helton Clinic","amenity":"clinic"}},
+{"lat":34.92881,"lon":-95.76609,"t":{"name":"Caring Hands Healthcare Centers","amenity":"clinic","addr:street":"South 3rd Street","addr:housenumber":"200","addr:postcode":"74501","addr:city":"Mcalester"}},
+{"lat":34.93134,"lon":-95.7607,"t":{"name":"McAlester Direct Primary Care","amenity":"clinic","addr:street":"East Carl Albert Parkway","addr:housenumber":"601","addr:postcode":"74501","addr:city":"McAlester","phone":"+1 918 233 6522","website":"https://mcalester.health/"}},
+{"lat":34.93603,"lon":-95.7466,"t":{"name":"Warren Clinic","amenity":"doctors"}},
+{"lat":34.93645,"lon":-95.74845,"t":{"name":"Cancer Center","amenity":"doctors"}}
+]}

@@ -1,0 +1,15 @@
+{"p":[
+{"lat":43.51502,"lon":-71.49087,"t":{"name":"ClearChoiceMD Urgent Care","amenity":"clinic","website":"https://ccmdcenters.com/belmont-nh.html"}},
+{"lat":43.52768,"lon":-71.4695,"t":{"name":"Lakes Region Mental Health Center","amenity":"clinic","healthcare:speciality":"mental_health","addr:street":"Beacon Street East","addr:housenumber":"40","addr:postcode":"03246","addr:city":"Laconia"}},
+{"lat":43.52839,"lon":-71.44771,"t":{"name":"Children's Dentistry of the Lakes Region","amenity":"dentist","addr:street":"Hounsell Avenue","addr:housenumber":"369","addr:postcode":"03249","addr:city":"Gilford","phone":"+16035242020","website":"https://www.childrensdentistnh.com/"}},
+{"lat":43.52841,"lon":-71.44761,"t":{"name":"Lakes Region Dental Implant & Oral Surgery Center","amenity":"dentist","addr:street":"Hounsell Avenue","addr:housenumber":"369","addr:postcode":"03249","addr:city":"Gilford","phone":"+16035278057","website":"https://www.lakesregionoralsurgery.com/"}},
+{"lat":43.52843,"lon":-71.44744,"t":{"name":"NH Endodontics","amenity":"dentist","addr:street":"Hounsell Avenue","addr:housenumber":"369","addr:postcode":"03249","addr:city":"Gilford","phone":"+16032245553","website":"https://www.nhendodontics.com/"}},
+{"lat":43.52844,"lon":-71.44732,"t":{"name":"Laconia Cardiology","amenity":"doctors","healthcare:speciality":"cardiology","addr:street":"Hounsell Avenue","addr:housenumber":"369","addr:postcode":"03249","addr:city":"Gilford","phone":"+16035288555"}},
+{"lat":43.53033,"lon":-71.47212,"t":{"name":"Laconia Clinic","amenity":"clinic","website":"https://www.laconiaclinic.com/"}},
+{"lat":43.53478,"lon":-71.43613,"t":{"name":"VCA Laconia Animal Hospital","amenity":"veterinary","addr:street":"Maple Street","addr:housenumber":"3","addr:postcode":"03249","addr:city":"Gilford","phone":"+16035240404","website":"https://vcahospitals.com/laconia"}},
+{"lat":43.55348,"lon":-71.03112,"t":{"name":"Wakefield Family Medicine","amenity":"doctors","addr:street":"Meadow Street","addr:housenumber":"131","addr:postcode":"03872-4329","addr:city":"Sanbornville","phone":"+1-603-871-8227","opening_hours":"Mo-Fr 08:30-13:00,14:00-16:00"}},
+{"lat":43.5608,"lon":-71.45332,"t":{"name":"VCA Lakes Region Veterinary Hospital","amenity":"veterinary"}},
+{"lat":43.56694,"lon":-71.42675,"t":{"name":"Birch Bark Veterinary Clinic","amenity":"veterinary","addr:street":"Gilford East Drive","addr:housenumber":"43","addr:postcode":"03249","addr:city":"Gilford"}},
+{"lat":43.71014,"lon":-71.46133,"t":{"name":"Interlakes Family Dental","amenity":"dentist"}},
+{"lat":43.97852,"lon":-71.11799,"t":{"name":"Saco River Medical Group","amenity":"doctors","addr:street":"Greenwood Avenue","addr:housenumber":"7","addr:postcode":"03818","addr:city":"Conway","website":"https://www.sacodocs.com/"}}
+]}

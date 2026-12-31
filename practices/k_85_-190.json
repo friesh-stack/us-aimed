@@ -1,0 +1,7 @@
+{"p":[
+{"lat":42.52998,"lon":-94.53275,"t":{"name":"UnityPoint Clinic Family Medicine","amenity":"clinic","addr:street":"11th Avenue","addr:housenumber":"1303","addr:postcode":"50563","addr:city":"Manson","phone":"+1-712-469-3307"}},
+{"lat":42.5805,"lon":-94.84637,"t":{"name":"UnityPoint Clinic Family Medicine – Fonda","amenity":"doctors","addr:street":"Main Street","addr:housenumber":"101","addr:postcode":"50540","addr:city":"Fonda","phone":"+1-712-288-4426","website":"https://www.unitypoint.org/fortdodge/clinic.aspx?id=234","opening_hours":"Tu 08:00-17:00; Fr 08:00-12:00"}},
+{"lat":42.7363,"lon":-94.6686,"t":{"name":"Sinek Vision Clinic","amenity":"doctors"}},
+{"lat":42.73649,"lon":-94.67828,"t":{"name":"Pocahontas Dental Associates","amenity":"dentist","addr:street":"Northwest 7th Street","addr:housenumber":"310","addr:postcode":"50574","addr:city":"Pocahontas"}},
+{"lat":42.84309,"lon":-94.85252,"t":{"name":"UnityPoint Clinic Family Medicine – Laurens","amenity":"doctors","addr:street":"IA 10","addr:housenumber":"307","addr:postcode":"50554","addr:city":"Laurens","phone":"+1-712-841-4516","website":"https://www.unitypoint.org/fortdodge/clinic.aspx?id=236","opening_hours":"Mo,Tu,We,Fr 08:15-17:00; Fr 08:00-17:00"}}
+]}

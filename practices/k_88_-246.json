@@ -1,0 +1,17 @@
+{"p":[
+{"lat":44.04524,"lon":-122.93709,"t":{"name":"VCA Mckenzie Animal Hospital","amenity":"veterinary"}},
+{"lat":44.0453,"lon":-122.92698,"t":{"name":"BestMed Urgent Care","amenity":"clinic","addr:street":"Main Street","addr:housenumber":"5781","addr:postcode":"97478","addr:city":"Springfield","phone":"+15416540282","website":"https://www.bestmedclinics.com/oregon/find-a-clinic/springfield/","opening_hours":"Mo-Su 08:00-20:00+"}},
+{"lat":44.04538,"lon":-122.92441,"t":{"name":"McKenzie Dental Center","amenity":"dentist","addr:street":"South 59th Street","addr:housenumber":"110","addr:postcode":"97478","addr:city":"Springfield","phone":"+1-541-747-8030","website":"https://mckenziedentalcenter.com/"}},
+{"lat":44.04549,"lon":-122.95022,"t":{"name":"Nathan M. Anderson DMD of Springfield","amenity":"dentist","healthcare:speciality":"dentist","addr:street":"Main Street","addr:housenumber":"4777","addr:postcode":"97478","addr:city":"Springfield"}},
+{"lat":44.04596,"lon":-122.92502,"t":{"name":"Thurston Family Dental","amenity":"dentist","addr:street":"Main Street","addr:housenumber":"5880","addr:postcode":"97478","addr:city":"Springfield"}},
+{"lat":44.04625,"lon":-122.9295,"t":{"name":"McKenzie Dental Center","amenity":"dentist"}},
+{"lat":44.05575,"lon":-122.99914,"t":{"name":"Smile Alive","amenity":"dentist","addr:street":"Centennial Boulevard","addr:housenumber":"1717","addr:postcode":"97477","addr:city":"Springfield","phone":"+1 541 746 9552","website":"https://www.smilealive.com/","opening_hours":"Mo-Fr 08:00-17:00"}},
+{"lat":44.05638,"lon":-122.99774,"t":{"name":"Springfield Family Physicians","amenity":"clinic","addr:street":"Centennial Boulevard","addr:housenumber":"1800","addr:postcode":"97477","addr:city":"Springfield","opening_hours":"Mo-Fr 08:00-18:00"}},
+{"lat":44.05733,"lon":-122.99796,"t":{"name":"Hiro Chiropractic","amenity":"clinic"}},
+{"lat":44.05816,"lon":-122.99783,"t":{"name":"Dow Dental","amenity":"dentist","addr:street":"18th Street","addr:housenumber":"1455","addr:postcode":"97477","addr:city":"Springfield"}},
+{"lat":44.05938,"lon":-122.99465,"t":{"name":"RiverStone Clinic","amenity":"clinic"}},
+{"lat":44.06477,"lon":-122.99256,"t":{"name":"Volunteers in Medicine","amenity":"clinic","addr:street":"Marcola Road","addr:housenumber":"2260","addr:postcode":"97477","addr:city":"Springfield"}},
+{"lat":44.06489,"lon":-122.99705,"t":{"name":"Valley Children’s Clinic","amenity":"clinic","addr:street":"N. 19th Street","addr:housenumber":"2000","addr:postcode":"97477"}},
+{"lat":44.06555,"lon":-122.99276,"t":{"name":"Springfield Family Physicians","amenity":"clinic","addr:street":"Marcola Road","addr:housenumber":"2280","addr:postcode":"97477","addr:city":"Springfield","website":"https://www.springfieldfamilyphysicians.com/","opening_hours":"Mo-Fr 07:00-20:00; Sa 09:00-17:00"}},
+{"lat":44.40607,"lon":-122.67742,"t":{"name":"Sweet Home Medical Center","amenity":"clinic","addr:street":"49th Avenue","addr:housenumber":"1289","addr:postcode":"97386","addr:city":"Sweet Home"}}
+]}

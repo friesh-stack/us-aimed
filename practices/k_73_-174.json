@@ -1,0 +1,13 @@
+{"p":[
+{"lat":36.69788,"lon":-86.57109,"t":{"name":"Fast Pace Urgent Care Clinic","amenity":"clinic","addr:street":"Nashville Road","addr:housenumber":"1475","addr:postcode":"42134","addr:city":"Franklin"}},
+{"lat":36.69956,"lon":-86.574,"t":{"name":"Towe Dentistry & Aesthetic Center","amenity":"dentist"}},
+{"lat":36.70043,"lon":-86.57443,"t":{"name":"Bluegrass Oral Health Pediatric Dentistry","amenity":"dentist","healthcare:speciality":"paediatrics"}},
+{"lat":36.70364,"lon":-86.57472,"t":{"name":"Crocker Animal Hospital","amenity":"veterinary","addr:street":"South Main Street","addr:housenumber":"1010","addr:postcode":"42134","addr:city":"Franklin"}},
+{"lat":36.70697,"lon":-86.57139,"t":{"name":"Crocker Animal Hospital Large Anml","amenity":"veterinary","addr:street":"Commerce Street","addr:housenumber":"215","addr:postcode":"42134","addr:city":"Franklin"}},
+{"lat":36.71198,"lon":-86.57592,"t":{"name":"Speech Language Pathologist-Tammy Harvey, MS CCC-SLP","amenity":"doctors","healthcare:speciality":"pathology","addr:street":"South Main Street","addr:housenumber":"613","addr:postcode":"42134","addr:city":"Franklin"}},
+{"lat":36.71737,"lon":-86.57866,"t":{"name":"Drobocky Orthodontics: Franklin","amenity":"dentist","healthcare:speciality":"orthodontics","addr:street":"S Main St","addr:housenumber":"324","addr:postcode":"42134","addr:city":"Franklin","phone":"+1-270-586-7444","website":"https://bracesbythebest.com","opening_hours":"We 08:30-16:30"}},
+{"lat":36.72813,"lon":-86.57721,"t":{"name":"Simpson County Animal Hospital","amenity":"veterinary"}},
+{"lat":36.73167,"lon":-86.57955,"t":{"name":"Franklin Family Dentistry","amenity":"dentist","addr:street":"Morgantown Road","addr:housenumber":"112","addr:postcode":"42134","addr:city":"Franklin"}},
+{"lat":36.82222,"lon":-86.8852,"t":{"name":"Dr. Kamal Singh's Office","amenity":"doctors"}},
+{"lat":36.82448,"lon":-86.88657,"t":{"name":"Nashville Road Animal Clinic","amenity":"veterinary"}}
+]}

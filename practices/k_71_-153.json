@@ -1,0 +1,6 @@
+{"p":[
+{"lat":35.50794,"lon":-76.02396,"t":{"name":"Engelhard Medical Center","amenity":"clinic","addr:street":"United States Highway 264","addr:housenumber":"33270","addr:postcode":"27824","addr:city":"Englehard","website":"https://engelhardmedicalcenter.org/"}},
+{"lat":35.87855,"lon":-76.40681,"t":{"name":"Creswell Primary Care","amenity":"clinic","addr:street":"NC Highway 94 North","addr:housenumber":"9500","addr:postcode":"27928","addr:city":"Creswell"}},
+{"lat":35.91864,"lon":-76.23113,"t":{"name":"Tyrell County Dental Clinic","amenity":"dentist","addr:street":"US 64","addr:housenumber":"1208","addr:postcode":"27925","addr:city":"Columbia"}},
+{"lat":35.9191,"lon":-76.25242,"t":{"name":"Columbia Medical Center","amenity":"doctors","addr:street":"North Broad Street","addr:housenumber":"208","addr:postcode":"27925","addr:city":"Columbia"}}
+]}

@@ -1,0 +1,12 @@
+{"p":[
+{"lat":34.52723,"lon":-78.17088,"t":{"name":"Black River Health Center","amenity":"clinic","addr:street":"West Church Street","addr:housenumber":"109","addr:postcode":"28421","addr:city":"Atkinson"}},
+{"lat":34.65314,"lon":-78.49178,"t":{"name":"Bladen Medical Associates","amenity":"clinic","addr:street":"White Lake Drive","addr:housenumber":"273","addr:city":"White Lake"}},
+{"lat":34.7256,"lon":-78.19412,"t":{"name":"CommWell Health","amenity":"clinic","addr:street":"Tomahawk Highway","addr:housenumber":"194","addr:postcode":"28444","addr:city":"Harrells"}},
+{"lat":34.78311,"lon":-78.39396,"t":{"name":"Goshen Medical Center - Garland","amenity":"doctors","addr:street":"South Lisbon Avenue","addr:housenumber":"105","addr:postcode":"28441","addr:city":"Garland","website":"https://www.goshenmedical.org/garland.html"}},
+{"lat":34.81562,"lon":-78.02013,"t":{"name":"Rose Hill Medical Center","amenity":"clinic","addr:street":"South Sycamore Street","addr:housenumber":"600","addr:postcode":"28458","addr:city":"Rose Hill","phone":"+1-910-289-3027"}},
+{"lat":34.98186,"lon":-78.30487,"t":{"name":"Fresenius Kidney Care","amenity":"clinic","healthcare:speciality":"dialysis","addr:street":"Southeast Boulevard","addr:housenumber":"1740","addr:postcode":"28328","addr:city":"Clinton","phone":"+18008815101"}},
+{"lat":34.99246,"lon":-78.05563,"t":{"name":"Warsaw Animal Hospital","amenity":"veterinary","addr:street":"NC-24","addr:housenumber":"1472","addr:postcode":"28398","addr:city":"Warsaw","phone":"+1-910-293-3348"}},
+{"lat":34.99886,"lon":-78.09026,"t":{"name":"Goshen Medical Center - Warsaw Wellness Center","amenity":"clinic","addr:street":"South Pine Street","addr:housenumber":"113","addr:postcode":"28398","addr:city":"Warsaw"}},
+{"lat":34.99923,"lon":-78.32367,"t":{"name":"Potts Orthodontics","amenity":"dentist","healthcare:speciality":"orthodontics","addr:street":"Sampson Street","addr:housenumber":"202","addr:postcode":"28328","addr:city":"Clinton","phone":"+19105928901"}},
+{"lat":34.99934,"lon":-78.32383,"t":{"name":"Raynor Abigail","amenity":"dentist","addr:street":"Sampson Street","addr:housenumber":"204","addr:postcode":"28328","addr:city":"Clinton","phone":"+19105921883"}}
+]}

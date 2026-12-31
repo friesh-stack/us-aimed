@@ -1,0 +1,9 @@
+{"p":[
+{"lat":41.13568,"lon":-84.60105,"t":{"name":"Animal Clinic of Paulding","amenity":"veterinary","addr:street":"West Wayne Street","addr:housenumber":"1030","addr:postcode":"45879","addr:city":"Paulding","phone":"+1 419 399 2871","website":"http://www.pauldingpetvet.com/"}},
+{"lat":41.17452,"lon":-84.73556,"t":{"name":"Antwerp Regional Health Center","amenity":"doctors","healthcare:speciality":"general","addr:street":"Erie Street","addr:housenumber":"608","addr:postcode":"45813","addr:city":"Antwerp"}},
+{"lat":41.17955,"lon":-84.74018,"t":{"name":"Sarah Mowery Dentistry","amenity":"dentist","healthcare:speciality":"dentistry","addr:street":"S Main Street","addr:housenumber":"301","addr:postcode":"45813","addr:city":"Antwerp","phone":"+1-419-258-6511","opening_hours":"Mo-Th 08:00-17:00"}},
+{"lat":41.20996,"lon":-84.97451,"t":{"name":"Grabill Family Dentistry","amenity":"dentist","addr:street":"Witmer Road","addr:housenumber":"13307","addr:postcode":"46741","website":"https://grabilldentistry.com/","opening_hours":"Mo-Fr 08:00-17:00"}},
+{"lat":41.43041,"lon":-84.87055,"t":{"name":"Butler Dental Group","amenity":"dentist"}},
+{"lat":41.44865,"lon":-84.75319,"t":{"name":"Community Memorial Hospital","amenity":"doctors","healthcare:speciality":"general","addr:street":"South West Street","addr:housenumber":"104","addr:postcode":"43517","addr:city":"Edgerton"}},
+{"lat":41.47501,"lon":-84.55683,"t":{"name":"Parkview Physicians Group","amenity":"doctors","addr:street":"West High Street","addr:housenumber":"442","addr:postcode":"43506","addr:city":"Bryan","phone":"+1-419-636-4517"}}
+]}

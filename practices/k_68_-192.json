@@ -1,0 +1,5 @@
+{"p":[
+{"lat":34.01062,"lon":-95.51119,"t":{"name":"Kiamichi Family Medical Center, Inc","amenity":"clinic","addr:street":"East Jackson Street","addr:housenumber":"204","addr:postcode":"74743","addr:city":"Hugo","website":"https://www.kiamichimed.org/"}},
+{"lat":34.01689,"lon":-95.53328,"t":{"name":"Choctaw Veterinary Clinic","amenity":"veterinary","addr:street":"Old Highway 70","addr:housenumber":"1808","addr:postcode":"74743","addr:city":"Hugo"}},
+{"lat":34.04492,"lon":-95.9213,"t":{"name":"Boswell Animal Kare","amenity":"veterinary"}}
+]}

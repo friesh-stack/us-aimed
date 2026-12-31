@@ -1,0 +1,5 @@
+{"p":[
+{"lat":36.0138,"lon":-75.67762,"t":{"name":"First Flight Dental","amenity":"dentist","addr:street":"Colington Road","addr:housenumber":"1024","addr:postcode":"27948","addr:city":"Kill Devil Hills","website":"https://firstflightdental.com/","opening_hours":"Mo-Th 08:00-16:00"}},
+{"lat":36.34866,"lon":-75.95607,"t":{"name":"Dental Transformations","amenity":"dentist"}},
+{"lat":36.37916,"lon":-75.83207,"t":{"name":"Corolla Medical Center","amenity":"clinic","addr:street":"Corolla Village Road","addr:housenumber":"1129"}}
+]}

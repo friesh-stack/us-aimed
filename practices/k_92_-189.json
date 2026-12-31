@@ -1,0 +1,7 @@
+{"p":[
+{"lat":46.09331,"lon":-94.35017,"t":{"name":"Camp Ripley Training Medical Center (TMC)","amenity":"clinic"}},
+{"lat":46.33839,"lon":-94.25581,"t":{"name":"Essentia Health","amenity":"clinic","addr:street":"Isle Drive","addr:housenumber":"13060","addr:postcode":"56425","addr:city":"Baxter","opening_hours":"Mo-Fr 09:00-16:30"}},
+{"lat":46.34018,"lon":-94.25496,"t":{"name":"Sagent Behavioral Health - Baxter South","amenity":"clinic","healthcare:speciality":"psychiatry;child_psychiatry","addr:street":"Falcon Dr","addr:housenumber":"13045","addr:postcode":"56425","addr:city":"Baxter"}},
+{"lat":46.34031,"lon":-94.2535,"t":{"name":"McDermott Orthodontics","amenity":"dentist","healthcare:speciality":"orthodontics","addr:street":"Falcon Dr","addr:housenumber":"13406","addr:postcode":"56425","addr:city":"Baxter","website":"https://www.mcdermottortho.com"}},
+{"lat":46.34079,"lon":-94.25282,"t":{"name":"Cuyuna Regional Medical Center - Baxter Clinic","amenity":"clinic","healthcare:speciality":"cardiology;radiology;general","addr:street":"Isle Drive","addr:housenumber":"13205","addr:postcode":"56425","addr:city":"Baxter"}}
+]}

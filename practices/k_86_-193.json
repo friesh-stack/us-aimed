@@ -1,0 +1,19 @@
+{"p":[
+{"lat":43.06407,"lon":-96.17489,"t":{"name":"Sioux Center Dental","amenity":"dentist","addr:street":"South Main Avenue","addr:housenumber":"1320","website":"https://siouxcenterdental.com/"}},
+{"lat":43.07625,"lon":-96.17496,"t":{"name":"Children’s Dental Centre","amenity":"dentist","phone":"+1-712-722-5565","website":"https://childrensdentalcentresc.com/"}},
+{"lat":43.07639,"lon":-96.17586,"t":{"name":"Wagner, Kuntz & Grabouski Orthodontics","amenity":"dentist","healthcare:speciality":"orthodontics"}},
+{"lat":43.07641,"lon":-96.17582,"t":{"name":"Van Es Family Dentistry","amenity":"dentist"}},
+{"lat":43.07643,"lon":-96.17579,"t":{"name":"Bylsma-Mulder Family Dentistry","amenity":"dentist"}},
+{"lat":43.07648,"lon":-96.17589,"t":{"name":"Dental Clinic","amenity":"dentist","addr:city":"Sioux Center"}},
+{"lat":43.08071,"lon":-96.17604,"t":{"name":"Avenue Veterinary Clinic","amenity":"veterinary"}},
+{"lat":43.1861,"lon":-96.14572,"t":{"name":"Hull Veterinary Clinic","amenity":"veterinary","addr:street":"Black Forest Road","addr:housenumber":"213","addr:postcode":"51239-7408","addr:city":"Hull","phone":"+17124392003","website":"https://www.mooncreekhullvet.com/"}},
+{"lat":43.18668,"lon":-96.13419,"t":{"name":"Hurst Family Dentistry","amenity":"dentist","addr:street":"Main Street","addr:housenumber":"807 Suite B","addr:postcode":"51239","addr:city":"Hull"}},
+{"lat":43.1868,"lon":-96.13437,"t":{"name":"Hull Physicians Building","amenity":"clinic"}},
+{"lat":43.18691,"lon":-96.1342,"t":{"name":"Hull Medical Clinic","amenity":"doctors","addr:street":"Main Street","addr:housenumber":"807","addr:postcode":"51239","addr:city":"Hull"}},
+{"lat":43.20182,"lon":-96.28358,"t":{"name":"Hegg Medical Clinic","amenity":"doctors","addr:street":"Hegg Drive","addr:housenumber":"2121","addr:postcode":"51247","addr:city":"Rock Valley","phone":"+1-712-476-8100","website":"https://www.avera.org/locations/profile/?id=184"}},
+{"lat":43.30671,"lon":-96.42687,"t":{"name":"Sanford Health Inwood Clinic","amenity":"clinic","addr:street":"East Jefferson Street","addr:housenumber":"303","addr:postcode":"51240","addr:city":"Inwood","phone":"+1-712-753-4401","website":"https://www.sanfordhealth.org/locations/sanford-health-inwood-clinic","opening_hours":"Tu,Th 08:00-12:00"}},
+{"lat":43.34499,"lon":-96.00208,"t":{"name":"Sanford Rock Rapids George Clinic","amenity":"doctors","addr:street":"North Main Street","addr:housenumber":"101","addr:postcode":"51237","addr:city":"George","phone":"+1-712-475-3393","website":"https://www.sanfordhealth.org/locations/sanford-rock-rapids-george-clinic","opening_hours":"Mo 09:00-12:00,13:00-16:00; Tu 09:00-12:00"}},
+{"lat":43.45263,"lon":-96.43538,"t":{"name":"Avera Medical Group Larchwood","amenity":"clinic","addr:street":"Holder Street","addr:housenumber":"916","addr:postcode":"51241","addr:city":"Larchwood","phone":"+1-712-477-2185","website":"https://locations.avera.org/avera-medical-group-larchwood"}},
+{"lat":43.45397,"lon":-96.4347,"t":{"name":"Denture Clinic","amenity":"clinic"}},
+{"lat":43.45399,"lon":-96.43481,"t":{"name":"Larchwood Chiropractic Clinic","amenity":"clinic"}}
+]}

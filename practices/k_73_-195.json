@@ -1,0 +1,6 @@
+{"p":[
+{"lat":36.60069,"lon":-97.08182,"t":{"name":"White Eagle Clinic","amenity":"clinic"}},
+{"lat":36.60103,"lon":-97.0817,"t":{"name":"White Eagle Diabetes Center","amenity":"clinic"}},
+{"lat":36.7211,"lon":-97.0781,"t":{"name":"Edwin Fair Community Health Clinic","amenity":"clinic","addr:street":"North 6th Street","addr:housenumber":"1500","addr:postcode":"74601","addr:city":"Ponca City"}},
+{"lat":36.88256,"lon":-97.02911,"t":{"name":"Kanza Health Clinic","amenity":"clinic","addr:street":"East River Road","addr:housenumber":"3151","addr:postcode":"74647","addr:city":"Newkirk","phone":"+1-580-362-1039"}}
+]}

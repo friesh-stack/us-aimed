@@ -1,0 +1,8 @@
+{"p":[
+{"lat":33.56342,"lon":-88.05152,"t":{"name":"FMC Medical Clinic","amenity":"clinic"}},
+{"lat":33.62576,"lon":-88.45358,"t":{"name":"14th Medical Group","amenity":"clinic","addr:street":"Independence Drive","addr:housenumber":"201","addr:postcode":"39710-5300","addr:city":"Columbus","phone":"+1 662 434 2273","website":"https://columbus.tricare.mil"}},
+{"lat":33.74946,"lon":-88.11774,"t":{"name":"Vernon Health Center","amenity":"doctors","addr:street":"Hospital Drive","addr:housenumber":"230","addr:postcode":"35592","addr:city":"Vernon","phone":"+1 205 695 0450","website":"https://www.whatleyhealth.org/content.asp?id=341217","opening_hours":"Mo-Fr 08:00-17:00"}},
+{"lat":33.97738,"lon":-88.478,"t":{"name":"Physicians & Surgeons Clinic OB/GYN","amenity":"clinic","addr:street":"Earl Frye Boulevard","addr:housenumber":"900","addr:postcode":"38821","addr:city":"Amory","phone":"+1 662 256 9331","website":"https://www.pandsclinic.com/","opening_hours":"Mo-Fr 08:00-17:00"}},
+{"lat":33.97961,"lon":-88.47592,"t":{"name":"Amory Urgent Care","amenity":"clinic"}},
+{"lat":33.99287,"lon":-88.49154,"t":{"name":"Tubb Family Dental","amenity":"dentist","addr:street":"North Main Street","addr:housenumber":"805","addr:postcode":"38821","addr:city":"Amory"}}
+]}

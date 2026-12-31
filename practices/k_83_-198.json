@@ -1,0 +1,6 @@
+{"p":[
+{"lat":41.5474,"lon":-98.53187,"t":{"name":"Greeley Medical Clinic","amenity":"doctors","addr:street":"West O'Connor Avenue","addr:housenumber":"109","addr:postcode":"68842","addr:city":"Greeley","phone":"+1 308 428 3018","website":"https://hcmc.us.com/whatwedo/clinics/greeley.html","opening_hours":"Th 09:00-16:00"}},
+{"lat":41.60145,"lon":-98.93274,"t":{"name":"Stevens Medical Clinic","amenity":"doctors","addr:street":"N Street","addr:housenumber":"1820","addr:postcode":"68862","addr:city":"Ord","phone":"+1-308-728-9916"}},
+{"lat":41.60221,"lon":-98.9428,"t":{"name":"Valley County Health System Medical Clinic","amenity":"clinic","addr:street":"L Street","addr:housenumber":"2707","addr:postcode":"68862","addr:city":"Ord","phone":"+1-308-728-4202","website":"https://www.valleycountyhealthsystem.org/medical-services/medical-clinics/ord-family-health-center","opening_hours":"Mo-Fr 07:00-18:00; Sa 09:00-12:00"}},
+{"lat":41.61098,"lon":-98.94411,"t":{"name":"Ord Veterinary Clinic","amenity":"veterinary","addr:street":"North 25th Street","addr:housenumber":"815","addr:postcode":"68862","addr:city":"Ord"}}
+]}

@@ -1,0 +1,6 @@
+{"p":[
+{"lat":31.79768,"lon":-85.16639,"t":{"name":"Kline Veterinary Clinic","amenity":"veterinary"}},
+{"lat":31.84672,"lon":-85.16699,"t":{"name":"Eufaula Animal Hospital","amenity":"veterinary"}},
+{"lat":31.87956,"lon":-85.14838,"t":{"name":"MainStreet Family Care","amenity":"clinic","addr:street":"South Eufaula Avenue","addr:housenumber":"1026","addr:postcode":"36027","addr:city":"Eufaula","phone":"+1-334-689-4025","website":"https://www.mainstreetfamilycare.com/locations/eufaula/","opening_hours":"Mo-Fr 08:00-20:00; Sa 09:00-16:00; Su 09:00-16:00"}},
+{"lat":31.89093,"lon":-85.14455,"t":{"name":"DCi","amenity":"clinic","healthcare:speciality":"nephrology","addr:street":"East Barbour Street","addr:housenumber":"123","phone":"+1 334-687-7071","website":"https://www.dciinc.org/clinics/eufaula/","opening_hours":"Mo-Sa 06:00-16:30; Su off"}}
+]}

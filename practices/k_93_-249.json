@@ -1,0 +1,5 @@
+{"p":[
+{"lat":46.72097,"lon":-124.01499,"t":{"name":"Shoalwater Bay Medical Clinic","amenity":"clinic","addr:street":"Old Tokeland Road","addr:housenumber":"2372","addr:postcode":"98590","addr:city":"Tokeland","phone":"+1-360-267-0119","website":"https://www.shoalwaterbay-nsn.gov/home/shoalwater-services/wellness-center/medical-clinic/","opening_hours":"Mo-Fr 08:30-12:00,13:00-16:30"}},
+{"lat":46.80148,"lon":-124.09142,"t":{"name":"Willapa Veterinary Service","amenity":"veterinary"}},
+{"lat":46.89375,"lon":-124.10468,"t":{"name":"HRH Family Medicine Westport","amenity":"doctors","healthcare:speciality":"general;diabetology;paediatrics","addr:street":"Montesano Street","addr:housenumber":"801","addr:postcode":"98595","addr:city":"Westport","phone":"+1-866-537-2778","website":"https://www.ghcares.org/family-medicine-in-westport#gsc.tab=0","opening_hours":"We-Th 09:00-17:00; \"Appointments Only\""}}
+]}

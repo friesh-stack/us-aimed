@@ -1,0 +1,20 @@
+{"p":[
+{"lat":36.12922,"lon":-85.4794,"t":{"name":"Affordable Dentures","amenity":"dentist"}},
+{"lat":36.14241,"lon":-85.45544,"t":{"name":"Boyd Veterinary Clinic","amenity":"veterinary"}},
+{"lat":36.14291,"lon":-85.49181,"t":{"name":"Plateau Oral & Facial Surgery","amenity":"dentist","healthcare:speciality":"dental_oral_maxillo_facial_surgery","addr:street":"East Veterans Drive","addr:housenumber":"765","addr:postcode":"38501","addr:city":"Cookeville","phone":"+1-931-525-6059"}},
+{"lat":36.14348,"lon":-85.49221,"t":{"name":"Quirk and Wheeler Orthodontics","amenity":"dentist","healthcare:speciality":"orthodontics","addr:street":"East Veterans Drive","addr:housenumber":"755","addr:postcode":"38501","addr:city":"Cookeville","phone":"+1-931-526-1146","website":"https://www.qwortho.com/"}},
+{"lat":36.14603,"lon":-85.48124,"t":{"name":"Wheeler Orthodontics","amenity":"dentist"}},
+{"lat":36.1465,"lon":-85.48198,"t":{"name":"Whiteaker Dermatology","amenity":"doctors","healthcare:speciality":"dermatology"}},
+{"lat":36.15394,"lon":-85.47908,"t":{"name":"Koen Orthodontics","amenity":"dentist"}},
+{"lat":36.1551,"lon":-85.49896,"t":{"name":"Convenient Care Clinic","amenity":"clinic"}},
+{"lat":36.1608,"lon":-85.49964,"t":{"name":"Johns Family and Implant Dentistry","amenity":"dentist"}},
+{"lat":36.16085,"lon":-85.49068,"t":{"name":"Robinson Dentalcare","amenity":"dentist"}},
+{"lat":36.166,"lon":-85.49912,"t":{"name":"Maple Leaf Dentistry","amenity":"dentist"}},
+{"lat":36.17525,"lon":-85.48758,"t":{"name":"Copeland Veterinary Hospital","amenity":"veterinary","addr:street":"East 10th Street","addr:housenumber":"821","addr:postcode":"38501","addr:city":"Cookeville","phone":"+1-931-528-1111"}},
+{"lat":36.17579,"lon":-85.4916,"t":{"name":"Hayes Family Dentistry","amenity":"dentist","addr:street":"East 10th Street","addr:housenumber":"620","addr:postcode":"38501","addr:city":"Cookeville"}},
+{"lat":36.18172,"lon":-85.45962,"t":{"name":"Algood Medical Clinic","amenity":"doctors"}},
+{"lat":36.18429,"lon":-85.45658,"t":{"name":"Fast Pace Urgent Care Clinic","amenity":"doctors"}},
+{"lat":36.18468,"lon":-85.45665,"t":{"name":"Upper Cumberland Family Dentistry","amenity":"dentist"}},
+{"lat":36.19367,"lon":-85.45083,"t":{"name":"Algood Family Dentistry","amenity":"dentist"}},
+{"lat":36.29622,"lon":-85.36935,"t":{"name":"VCA Animal Hospital","amenity":"veterinary"}}
+]}

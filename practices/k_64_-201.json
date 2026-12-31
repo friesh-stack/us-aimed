@@ -1,0 +1,6 @@
+{"p":[
+{"lat":32.48144,"lon":-100.01116,"t":{"name":"Merkel Veterinary Clinic","amenity":"veterinary","addr:street":"FM 126","addr:housenumber":"1226","addr:postcode":"79536","addr:city":"Merkel"}},
+{"lat":32.48171,"lon":-100.3848,"t":{"name":"East Ridge Veterinary Hospital","amenity":"veterinary","addr:street":"East Broadway Street","addr:housenumber":"2110","addr:postcode":"79556","addr:city":"Sweetwater"}},
+{"lat":32.48274,"lon":-100.38226,"t":{"name":"Sweetwater Veterinary Hospital","amenity":"veterinary","addr:street":"East Broadway Street","addr:housenumber":"2303","addr:postcode":"79556","addr:city":"Sweetwater"}},
+{"lat":32.48341,"lon":-100.40063,"t":{"name":"Wilkinson Cody","amenity":"doctors","addr:street":"Hailey Street","addr:housenumber":"1406","addr:postcode":"79556","addr:city":"Sweetwater"}}
+]}

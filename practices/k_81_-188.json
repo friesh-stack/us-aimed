@@ -1,0 +1,6 @@
+{"p":[
+{"lat":40.58066,"lon":-93.52486,"t":{"name":"Lineville Medical Clinic","amenity":"doctors","addr:street":"Main Street","addr:housenumber":"101","addr:postcode":"50147","addr:city":"Lineville","phone":"+1-641-876-2070","website":"https://www.waynecountyhospital.org/clinics/lineville/","opening_hours":"Mo,Tu,We,Fr 08:30-16:30"}},
+{"lat":40.61972,"lon":-93.92315,"t":{"name":"Community Health Centers of Southern Iowa","amenity":"doctors","addr:street":"East Ackerly Street","addr:housenumber":"802","addr:postcode":"50140","addr:city":"Lamoni","phone":"+1-641-784-7911","website":"https://chcsi.org/Locations/Lamoni.aspx"}},
+{"lat":40.62399,"lon":-93.92405,"t":{"name":"Lamoni Veternary Clinic","amenity":"veterinary"}},
+{"lat":40.75084,"lon":-93.74376,"t":{"name":"Community Health Centers of Southern Iowa","amenity":"clinic","addr:street":"Northeast 14th Street","addr:housenumber":"302","addr:postcode":"50144","addr:city":"Leon","phone":"+1 641 446 2383","website":"https://chcsi.org/Locations/Leon.aspx"}}
+]}

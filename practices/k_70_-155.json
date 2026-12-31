@@ -1,0 +1,21 @@
+{"p":[
+{"lat":35.05724,"lon":-77.01943,"t":{"name":"Lance","amenity":"dentist"}},
+{"lat":35.06835,"lon":-77.36604,"t":{"name":"Fresenius Kidney Care","amenity":"clinic","healthcare:speciality":"nephrology","addr:street":"Industrial Park Drive","addr:housenumber":"110","addr:postcode":"28585","addr:city":"Trenton","phone":"+1-252-448-4575","website":"https://www.freseniuskidneycare.com/dialysis-centers/north-carolina/3145"}},
+{"lat":35.08702,"lon":-77.06919,"t":{"name":"Carolina Endodontic Associates","amenity":"dentist","healthcare:speciality":"endodontics","addr:street":"Village Way","addr:housenumber":"2801","addr:postcode":"28562","addr:city":"Trent Woods"}},
+{"lat":35.09347,"lon":-77.13057,"t":{"name":"Animal Care Center Veterinary Hospital","amenity":"veterinary","addr:street":"US Hwy 17 South","addr:housenumber":"4385","addr:postcode":"28562","addr:city":"New Bern","phone":"+12526365040"}},
+{"lat":35.09523,"lon":-77.08403,"t":{"name":"CCHC Neurology","amenity":"doctors"}},
+{"lat":35.1015,"lon":-77.09879,"t":{"name":"Eye Care Center","amenity":"doctors","addr:street":"South Glenburnie Road","addr:housenumber":"2001","addr:postcode":"28562","addr:city":"New Bern"}},
+{"lat":35.10553,"lon":-77.09367,"t":{"name":"CCHC Urgent Care","amenity":"doctors"}},
+{"lat":35.10703,"lon":-77.08203,"t":{"name":"CarolinaEast","amenity":"clinic","addr:street":"M L King Jr Boulevard","addr:housenumber":"2636","addr:postcode":"28562","addr:city":"New Bern"}},
+{"lat":35.10788,"lon":-77.09368,"t":{"name":"CCHC Southern Gastroenterology Associates","amenity":"doctors","healthcare:speciality":"gastroenterology"}},
+{"lat":35.11133,"lon":-77.06887,"t":{"name":"Merci Free Clinic","amenity":"clinic","addr:street":"Tatum Drive","addr:housenumber":"1315","addr:postcode":"28560","addr:city":"New Bern"}},
+{"lat":35.1117,"lon":-77.06778,"t":{"name":"CarolinaEast","amenity":"clinic","addr:street":"Neuse Boulevard","addr:housenumber":"2000","addr:postcode":"28560","addr:city":"New Bern"}},
+{"lat":35.11241,"lon":-77.06532,"t":{"name":"Two Rivers Healthcare Center Trent Campus","amenity":"doctors"}},
+{"lat":35.11359,"lon":-77.07031,"t":{"name":"Dermatology Associates","amenity":"clinic","addr:street":"Neuse Boulevard","addr:housenumber":"2115","addr:postcode":"28560","addr:city":"New Bern"}},
+{"lat":35.11465,"lon":-77.06682,"t":{"name":"Two Rivers Healthcare Center Neuse Campus","amenity":"doctors"}},
+{"lat":35.115,"lon":-77.09401,"t":{"name":"Complete Dental Care","amenity":"dentist","addr:street":"South Glenburnie Road","addr:housenumber":"1505","addr:postcode":"28560","addr:city":"New Bern"}},
+{"lat":35.12272,"lon":-77.08444,"t":{"name":"Neuse Veterinary Clinic","amenity":"veterinary"}},
+{"lat":35.30196,"lon":-77.15031,"t":{"name":"Carolina East Internal Medicine","amenity":"clinic","healthcare:speciality":"internal","addr:street":"Farmlife Avenue","addr:housenumber":"620","addr:postcode":"28586","addr:city":"Vanceboro"}},
+{"lat":35.31043,"lon":-77.15898,"t":{"name":"Vanceboro Internal Medicine","amenity":"clinic","healthcare:speciality":"internal","addr:street":"NC-43","addr:housenumber":"260","addr:postcode":"28586","addr:city":"Vanceboro"}},
+{"lat":35.45803,"lon":-77.46926,"t":{"name":"Welcome Waggin' Animal Hospital","amenity":"veterinary","addr:street":"Old Snow Hill","addr:housenumber":"949","addr:postcode":"28513","addr:city":"Ayden","phone":"+12527461503","website":"https://www.welcomewagginvet.com/","opening_hours":"Mo-Fr 07:30-17:00"}}
+]}

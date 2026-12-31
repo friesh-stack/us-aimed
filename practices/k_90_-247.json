@@ -1,0 +1,15 @@
+{"p":[
+{"lat":45.00697,"lon":-123.00092,"t":{"name":"Aspen Dental","amenity":"dentist"}},
+{"lat":45.01139,"lon":-123.021,"t":{"name":"Creekside Veterinary","amenity":"veterinary"}},
+{"lat":45.19183,"lon":-123.21054,"t":{"name":"Hometown Dental","amenity":"dentist","addr:street":"Southwest Booth Bend Road","addr:housenumber":"1160","addr:postcode":"97128","addr:city":"McMinnville","phone":"+1-503-474-1007","website":"http://www.hometowndentalmac.com/","opening_hours":"Mo-Th 08:00-17:00; Fr 07:00-14:00"}},
+{"lat":45.20127,"lon":-123.17105,"t":{"name":"Yamhill Valley Endoscopy","amenity":"doctors","addr:street":"Northeast Cumulus Avenue","addr:housenumber":"2375","addr:postcode":"97128","addr:city":"McMinnville"}},
+{"lat":45.20158,"lon":-123.16099,"t":{"name":"Virginia Garcia Clinic","amenity":"doctors","addr:street":"Northeast May Lane","addr:housenumber":"115","addr:postcode":"97128","addr:city":"McMinnville"}},
+{"lat":45.20165,"lon":-123.17017,"t":{"name":"Physician's Medical Center","amenity":"doctors","addr:street":"Northeast Cumulus Avenue","addr:housenumber":"2435","addr:postcode":"97128","addr:city":"McMinnville","phone":"+1-503-472-6161","website":"https://www.pmcmac.com/"}},
+{"lat":45.20824,"lon":-123.22956,"t":{"name":"Companion Pet Clinic","amenity":"veterinary"}},
+{"lat":45.20843,"lon":-123.22904,"t":{"name":"Willamette Valley Periodontics","amenity":"dentist","addr:street":"Northwest 2nd Street","addr:housenumber":"2260","addr:postcode":"97128","addr:city":"McMinnville","website":"https://willamettevalleyperiodontics.com/mcminnville-or/","opening_hours":"Tu-Fr 08:00-16:00"}},
+{"lat":45.20868,"lon":-123.22907,"t":{"name":"Braces by Dr. Joe","amenity":"dentist","healthcare:speciality":"orthodontics"}},
+{"lat":45.22475,"lon":-123.19225,"t":{"name":"All About Smiles Family Dentistry","amenity":"dentist","addr:street":"Northeast Highway 99 West","addr:housenumber":"641","addr:postcode":"97128","addr:city":"McMinnville","phone":"+1-503-472-9435","website":"https://www.allaboutsmiles.us/","opening_hours":"Mo-Th 08:00-17:00"}},
+{"lat":45.22797,"lon":-123.17385,"t":{"name":"Aspen Dental","amenity":"dentist","addr:postcode":"97128","addr:city":"McMinnville"}},
+{"lat":45.22903,"lon":-123.17535,"t":{"name":"Gentle Dental","amenity":"dentist"}},
+{"lat":45.27879,"lon":-123.01067,"t":{"name":"Dundee Family Dentistry","amenity":"dentist","addr:street":"Southwest 7th Street","addr:housenumber":"120","addr:postcode":"97115","addr:city":"Dundee","website":"https://www.dundeedentistry.com/"}}
+]}

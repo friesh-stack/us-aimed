@@ -1,0 +1,6 @@
+{"p":[
+{"lat":41.11992,"lon":-100.7665,"t":{"name":"Gosnell Family Medicine","amenity":"clinic","healthcare:speciality":"family_medicine"}},
+{"lat":41.12035,"lon":-100.7647,"t":{"name":"Great Plains Health Sports & Therapy Center","amenity":"clinic","healthcare:speciality":"physiatry","addr:street":"West Leota Street","addr:housenumber":"120","addr:postcode":"69101","addr:city":"North Platte"}},
+{"lat":41.12201,"lon":-100.76122,"t":{"name":"Pediatric Dental Specialists","amenity":"dentist","addr:street":"East Francis Street","addr:housenumber":"302","addr:postcode":"69101","addr:city":"North Platte"}},
+{"lat":41.1347,"lon":-100.78523,"t":{"name":"Westfield Small Animal Clinic","amenity":"veterinary"}}
+]}

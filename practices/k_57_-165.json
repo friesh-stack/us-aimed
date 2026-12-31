@@ -1,0 +1,10 @@
+{"p":[
+{"lat":28.52171,"lon":-82.22848,"t":{"name":"River Ridge Animal Clinic","amenity":"veterinary","addr:street":"Cortez Blvd","addr:housenumber":"31174","addr:postcode":"34602","addr:city":"Brooksville","phone":"+1-352-631-5252","website":"https://riverridgeanimal.com/","opening_hours":"Mo-Fr 07:30-17:30; Sa 08:00-12:00; Su off"}},
+{"lat":28.7503,"lon":-82.29654,"t":{"name":"Floral City Veterinary Hospital","amenity":"veterinary"}},
+{"lat":28.75207,"lon":-82.29739,"t":{"name":"West Florida Medical","amenity":"clinic","healthcare:speciality":"general","addr:street":"S Florida Ave","addr:housenumber":"7648","addr:postcode":"34436","addr:city":"Floral City","opening_hours":"Mo-Fr 08:00-16:30"}},
+{"lat":28.83318,"lon":-82.33167,"t":{"name":"Cardiovascular Services LLC & Vein Center","amenity":"doctors","healthcare:speciality":"cardiology;vein_treatment;diagnostic_testing","addr:street":"South Pine Avenue","addr:housenumber":"212","addr:postcode":"34452","addr:city":"Inverness","phone":"+1-352-419-6537","website":"https://www.citrusarteriesandveins.com","opening_hours":"Mo-We 08:00-16:00"}},
+{"lat":28.90979,"lon":-82.44216,"t":{"name":"HCA Florida Citrus Primary Care","amenity":"clinic","addr:street":"West Roosevelt Boulevard","addr:housenumber":"450","addr:postcode":"34465","addr:city":"Beverly Hills","phone":"+1 352 527 6646","website":"https://www.hcafloridaphysicians.com/locations/citrus-primary-care"}},
+{"lat":28.92514,"lon":-82.00163,"t":{"name":"Hometown Dentistry","amenity":"dentist","addr:street":"Laurel Manor Drive","addr:housenumber":"1950","addr:postcode":"32162","addr:city":"The Villages","phone":"+1-352-565-5265"}},
+{"lat":28.92682,"lon":-82.03191,"t":{"name":"Passport Health The Villages Travel Clinic","amenity":"clinic","healthcare:speciality":"travel_clinic;vaccination","addr:street":"County Road 466","addr:housenumber":"4313","addr:postcode":"34484","addr:city":"Oxford"}},
+{"lat":28.92795,"lon":-82.02315,"t":{"name":"Aspen Dental","amenity":"dentist"}}
+]}

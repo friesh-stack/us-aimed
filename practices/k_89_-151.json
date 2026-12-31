@@ -1,0 +1,8 @@
+{"p":[
+{"lat":44.59488,"lon":-75.17106,"t":{"name":"Planned Parenthood","amenity":"clinic","addr:street":"Miner Street","addr:housenumber":"9","addr:postcode":"13617","addr:city":"Canton","phone":"+1-315-386-8821"}},
+{"lat":44.59592,"lon":-75.15281,"t":{"name":"St. Lawrence Health Urgent Care","amenity":"clinic","healthcare:speciality":"urgent","addr:street":"East Main Street","addr:housenumber":"80","addr:postcode":"13617","addr:city":"Canton","phone":"+1 315-386-3300","website":"https://www.stlawrencehealthsystem.org/locations/ej-noble/urgent-care"}},
+{"lat":44.63532,"lon":-75.08015,"t":{"name":"Hospice of St. Lawrence County","amenity":"doctors"}},
+{"lat":44.63731,"lon":-75.07144,"t":{"name":"Potsdam Animal Hospital","amenity":"veterinary"}},
+{"lat":44.64248,"lon":-75.06369,"t":{"name":"North Country Medical","amenity":"doctors"}},
+{"lat":44.69716,"lon":-75.49473,"t":{"name":"Community Health Center of the North Country","amenity":"clinic","phone":"+13157139350","website":"https://chcnorthcountry.org/"}}
+]}

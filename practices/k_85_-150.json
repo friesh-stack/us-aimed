@@ -1,0 +1,6 @@
+{"p":[
+{"lat":42.63473,"lon":-74.56204,"t":{"name":"Richmondville Family Dental Practice","amenity":"dentist","healthcare:speciality":"dentistry","addr:street":"East Main Street","addr:housenumber":"303","addr:postcode":"12149","addr:city":"Richmondville","phone":"+1-518-294-6015","website":"https://www.richmondvillefamilydental.com/","opening_hours":"Mo-Th 08:30-17:00, Fr 08:30-15:00"}},
+{"lat":42.67141,"lon":-74.50047,"t":{"name":"Beard Wellness Center","amenity":"clinic","addr:street":"Albany Avenue","addr:housenumber":"130","addr:postcode":"12043","addr:city":"Cobleskill","phone":"+1 518 255 5225","website":"https://www.cobleskill.edu/campus-life/wellness-center/"}},
+{"lat":42.93125,"lon":-74.62133,"t":{"name":"Dr. John Crary DDS","amenity":"dentist"}},
+{"lat":42.93255,"lon":-74.61959,"t":{"name":"Fort Plain Animal Hospital","amenity":"veterinary","addr:street":"River Street","addr:housenumber":"13","addr:postcode":"13339","addr:city":"Fort Plain"}}
+]}

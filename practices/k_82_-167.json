@@ -1,0 +1,13 @@
+{"p":[
+{"lat":41.10865,"lon":-83.21947,"t":{"name":"Urgent Care","amenity":"clinic"}},
+{"lat":41.11177,"lon":-83.19962,"t":{"name":"Mercy Cancer Center","amenity":"clinic"}},
+{"lat":41.11402,"lon":-83.18117,"t":{"name":"Oak Lane Dental","amenity":"dentist","addr:street":"West Market Street","addr:housenumber":"19","addr:city":"Tiffin","phone":"+1-419-447-9541","website":"https://oaklanedental.com/"}},
+{"lat":41.11411,"lon":-83.19748,"t":{"name":"Cuadra Pediatric Dentistry","amenity":"dentist","addr:street":"West Perry Street","addr:housenumber":"486","addr:city":"Tiffin"}},
+{"lat":41.11694,"lon":-83.17665,"t":{"name":"Vicek Orthodontics","amenity":"dentist","addr:street":"Riverside Drive","addr:housenumber":"10","addr:postcode":"44883","phone":"+1-419-447-9242","website":"https://www.vicekorthodonticstiffin.com/"}},
+{"lat":41.13158,"lon":-83.16164,"t":{"name":"Tiffin Development Center","amenity":"clinic"}},
+{"lat":41.17832,"lon":-83.42637,"t":{"name":"TriCounty Veterinary Clinic","amenity":"veterinary"}},
+{"lat":41.3792,"lon":-83.11765,"t":{"name":"Fremont Animal Hospital","amenity":"veterinary","addr:street":"Sean Street","addr:housenumber":"2357","addr:postcode":"43420","addr:city":"Fremont","phone":"+1-419-332-2659","website":"https://www.fremontah.com","opening_hours":"Mo-Tu 08:00-18:00, We 08:00-17:00, Th 08:00-19:00, Fr 08:00-17:00, Sa 09:00-12:00"}},
+{"lat":41.37987,"lon":-83.11604,"t":{"name":"Promedica","amenity":"doctors"}},
+{"lat":41.47072,"lon":-83.29917,"t":{"name":"Elmore Medical Associates","amenity":"doctors"}},
+{"lat":41.49594,"lon":-83.14575,"t":{"name":"Oak Harbor Veterinanlane Hospital Inc.","amenity":"veterinary"}}
+]}

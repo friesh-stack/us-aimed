@@ -1,0 +1,16 @@
+{"p":[
+{"lat":37.58374,"lon":-81.53851,"t":{"name":"Braces Brace Brace","amenity":"dentist"}},
+{"lat":37.58379,"lon":-81.53852,"t":{"name":"Eckley Orthodonics","amenity":"dentist"}},
+{"lat":37.58869,"lon":-81.53529,"t":{"name":"Tug River Health Association Catterson Clinic","amenity":"clinic"}},
+{"lat":37.61209,"lon":-81.88148,"t":{"name":"Cole Dentistry","amenity":"dentist"}},
+{"lat":37.69169,"lon":-81.63129,"t":{"name":"Fresenius Medical Care","amenity":"clinic","healthcare:speciality":"dialysis"}},
+{"lat":37.6919,"lon":-81.62566,"t":{"name":"Franklin P. Short Jr., DDS","amenity":"doctors"}},
+{"lat":37.69223,"lon":-81.62511,"t":{"name":"Marden Rehabilition Associates of West Virginia, Inc.","amenity":"clinic"}},
+{"lat":37.69224,"lon":-81.62491,"t":{"name":"Wyoming Foot and Ankle Clinic","amenity":"clinic"}},
+{"lat":37.69278,"lon":-81.62686,"t":{"name":"Family Healthcare and Associates","amenity":"clinic"}},
+{"lat":37.73337,"lon":-81.8749,"t":{"name":"Man Clinic","amenity":"doctors","healthcare:speciality":"general","addr:street":"East McDonald Avenue","addr:housenumber":"600","addr:postcode":"25635","addr:city":"Man","website":"https://swvhs.org/location/swvhs-man/","opening_hours":"Mo,Tu,Fr 08:00-17:00; We,Th 08:00-18:00; 12:00-12:30 off"}},
+{"lat":37.84825,"lon":-81.99951,"t":{"name":"MedExpress","amenity":"clinic"}},
+{"lat":37.84996,"lon":-81.99859,"t":{"name":"Logan Foot Clinic","amenity":"clinic"}},
+{"lat":37.89664,"lon":-81.67158,"t":{"name":"Wharton Medical Clinic","amenity":"clinic"}},
+{"lat":37.9839,"lon":-81.53973,"t":{"name":"Raleigh Boone Medical Center","amenity":"clinic","addr:street":"Coal River Road","addr:housenumber":"37456","phone":"+13048541321"}}
+]}

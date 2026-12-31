@@ -1,0 +1,7 @@
+{"p":[
+{"lat":48.70478,"lon":-119.44074,"t":{"name":"Wahl Dental Co.","amenity":"dentist","healthcare:speciality":"dentist","addr:street":"West 4th Street","addr:housenumber":"19","addr:postcode":"98855","addr:city":"Tonasket","phone":"+1-509-486-8001"}},
+{"lat":48.70621,"lon":-119.43858,"t":{"name":"Dr. Robert N. Nau, DDS","amenity":"dentist","addr:street":"Whitcomb Avenue","addr:housenumber":"202","addr:postcode":"98855","addr:city":"Tonasket","opening_hours":"Mo-Tu 08:00-17:00"}},
+{"lat":48.70703,"lon":-119.43803,"t":{"name":"Family Health Centers Medical Clinic","amenity":"clinic","addr:street":"South Whitcomb Avenue","addr:housenumber":"106","addr:postcode":"98855","addr:city":"Tonasket","opening_hours":"Mo-Fr 08:00-17:00"}},
+{"lat":48.70784,"lon":-119.43818,"t":{"name":"Confluence Health Clinic","amenity":"clinic","healthcare:speciality":"general","addr:street":"South Western Avenue","addr:housenumber":"17","addr:postcode":"98855","addr:city":"Tonasket"}},
+{"lat":48.7261,"lon":-119.4272,"t":{"name":"Tonasket Veterinary Service","amenity":"veterinary","phone":"+1-509-486-2166"}}
+]}

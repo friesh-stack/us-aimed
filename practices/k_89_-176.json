@@ -1,0 +1,8 @@
+{"p":[
+{"lat":44.52375,"lon":-87.94441,"t":{"name":"Milo C. Huempfner Department of Veterans Affairs Outpatient Clinic","amenity":"clinic","addr:street":"University Avenue","addr:housenumber":"2851","addr:postcode":"54311","addr:city":"Green Bay","website":"https://www.va.gov/milwaukee-health-care/locations/milo-c-huempfner-department-of-veterans-affairs-outpatient-clinic/"}},
+{"lat":44.5575,"lon":-87.61878,"t":{"name":"Dairyland Veterinary Service","amenity":"veterinary","addr:street":"Main Street","addr:housenumber":"310","addr:postcode":"54205","addr:city":"Casco","phone":"+1 920-837-7766","website":"https://dairylandvet.net"}},
+{"lat":44.5732,"lon":-87.55289,"t":{"name":"Meade Manor Pet Clinic","amenity":"veterinary","addr:street":"State Highway 54","addr:housenumber":"N6785","addr:postcode":"54201"}},
+{"lat":44.87848,"lon":-87.88961,"t":{"name":"Pervaea","amenity":"clinic"}},
+{"lat":44.87964,"lon":-87.88854,"t":{"name":"Aurora","amenity":"clinic"}},
+{"lat":44.89689,"lon":-87.89519,"t":{"name":"Oconto Veterinary Clinic LLC","amenity":"veterinary","addr:street":"Van Hecke Avenue","addr:housenumber":"6220","addr:postcode":"54153","phone":"+1-920-834-5858"}}
+]}

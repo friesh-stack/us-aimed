@@ -1,0 +1,9 @@
+{"p":[
+{"lat":35.26613,"lon":-88.99911,"t":{"name":"DaVita Dialysis","amenity":"clinic","healthcare:speciality":"nephrology"}},
+{"lat":35.43814,"lon":-88.64163,"t":{"name":"Anew Family Medical","amenity":"doctors"}},
+{"lat":35.4457,"lon":-88.6173,"t":{"name":"Quinco Mental Health Center","amenity":"doctors","healthcare:speciality":"psychiatry","addr:street":"East Main Street","addr:housenumber":"925","addr:postcode":"38340","addr:city":"Henderson","phone":"+1 731 989 3401","website":"http://quincocmhc.com/"}},
+{"lat":35.44657,"lon":-88.61722,"t":{"name":"Chester County Health Department","amenity":"clinic","healthcare:speciality":"community"}},
+{"lat":35.45898,"lon":-88.66709,"t":{"name":"Hardeman County Community Health Center","amenity":"doctors","addr:street":"North Avenue","addr:housenumber":"208","addr:postcode":"38340","addr:city":"Henderson","phone":"+1 731 658 3388","website":"https://hardemanhealth.org/"}},
+{"lat":35.45898,"lon":-88.66707,"t":{"name":"Candice Jones","amenity":"doctors"}},
+{"lat":35.46041,"lon":-88.67319,"t":{"name":"Magee Dental Clinic","amenity":"dentist"}}
+]}

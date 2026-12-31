@@ -1,0 +1,8 @@
+{"p":[
+{"lat":37.04291,"lon":-85.07292,"t":{"name":"Tooth Booth","amenity":"dentist"}},
+{"lat":37.05716,"lon":-85.06878,"t":{"name":"Russell County Primary Care","amenity":"doctors"}},
+{"lat":37.07722,"lon":-85.33814,"t":{"name":"First Choice Immediate Care","amenity":"doctors","addr:street":"Will Walker Road","addr:housenumber":"197","addr:city":"Columbia"}},
+{"lat":37.09385,"lon":-85.29856,"t":{"name":"Brashear Family Dentistry","amenity":"dentist","addr:street":"Russell Road","addr:housenumber":"906","addr:postcode":"42728","addr:city":"Columbia"}},
+{"lat":37.09437,"lon":-85.30336,"t":{"name":"TJ Primary Care Clinic","amenity":"clinic","addr:street":"Jamestown Street","addr:housenumber":"810","addr:postcode":"42728","addr:city":"Columbia","opening_hours":"Mo-Fr 07:30-17:00"}},
+{"lat":37.12793,"lon":-85.29536,"t":{"name":"Adair County Animal Hospital","amenity":"veterinary","addr:street":"2004 Camobellsvile rd","addr:city":"Columbia"}}
+]}

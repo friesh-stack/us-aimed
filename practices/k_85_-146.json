@@ -1,0 +1,7 @@
+{"p":[
+{"lat":42.57598,"lon":-72.6235,"t":{"name":"VA Greenfield Clinic","amenity":"clinic","addr:street":"Munson Street","addr:housenumber":"143","addr:postcode":"01301","addr:city":"Greenfield"}},
+{"lat":42.60689,"lon":-72.5955,"t":{"name":"BGH Dental","amenity":"dentist","opening_hours":"Mo-Fr 08:00-17:00"}},
+{"lat":42.61487,"lon":-72.74133,"t":{"name":"Shelburne Falls Veterinary Hospital","amenity":"veterinary","addr:street":"Mohawk Trail","addr:housenumber":"3","addr:postcode":"01370","website":"https://shelburnefallsvet.com/"}},
+{"lat":42.61488,"lon":-72.74132,"t":{"name":"Shelburne Falls Veterinary Hospital","amenity":"veterinary"}},
+{"lat":42.85909,"lon":-72.85172,"t":{"name":"Southwestern Vermont Medical Center Deerfield Valley Campus","amenity":"doctors","addr:street":"Vermont Route 100 South","addr:housenumber":"30","addr:postcode":"05363","addr:city":"Wilmington","phone":"+1 802 464 5311","website":"https://svhealthcare.org/locations/deerfield-valley-campus/","opening_hours":"Mo-Fr 08:00-17:00"}}
+]}

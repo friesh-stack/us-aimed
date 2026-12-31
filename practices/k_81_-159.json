@@ -1,0 +1,9 @@
+{"p":[
+{"lat":40.60881,"lon":-79.17851,"t":{"name":"Aspen Dental","amenity":"dentist"}},
+{"lat":40.62277,"lon":-79.15037,"t":{"name":"Medical Officies","amenity":"doctors","opening_hours":"Mo-Th 10:00-22:00; Fr,Sa 10:00-24:00; Su 00:00-20:00"}},
+{"lat":40.65486,"lon":-79.29979,"t":{"name":"Keystone Veterinary","amenity":"veterinary","addr:street":"2nd Street","addr:housenumber":"68","addr:postcode":"15744","addr:city":"Shelocta","phone":"+1 724 3545200","website":"https://www.keystonevets.net/","opening_hours":"Mo-Th 08:30-18:00; Fr 08:30-16:00"}},
+{"lat":40.76779,"lon":-79.05016,"t":{"name":"Mahoning Medical Center","amenity":"clinic","addr:street":"Neal Avenue","addr:housenumber":"100","addr:postcode":"15759","addr:city":"Marion Center","phone":"+1 724-397-2995","opening_hours":"Mo-Fr 07:00-15:00"}},
+{"lat":40.8067,"lon":-79.49351,"t":{"name":"Armstrong Dental Care","amenity":"dentist","addr:street":"US-422","addr:housenumber":"13607","addr:postcode":"16201","addr:city":"Kittanning","phone":"+1-724-548-4111"}},
+{"lat":40.81665,"lon":-79.4896,"t":{"name":"Nemec Pazman Dental","amenity":"dentist"}},
+{"lat":40.84267,"lon":-79.17771,"t":{"name":"Countryside Animal Health","amenity":"veterinary"}}
+]}

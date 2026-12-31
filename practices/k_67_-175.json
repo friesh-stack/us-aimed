@@ -1,0 +1,6 @@
+{"p":[
+{"lat":33.83319,"lon":-87.27353,"t":{"name":"After Hours Clinic","amenity":"doctors","addr:street":"Birmingham Avenue","addr:housenumber":"1800","addr:postcode":"35501","addr:city":"Jasper","phone":"+1 205 384 4585","website":"https://www.afterhoursclinics.biz/","opening_hours":"Mo-Fr 08:00-22:00; Sa,Su 10:00-22:00; PH \"Call for hours\""}},
+{"lat":33.84075,"lon":-87.28346,"t":{"name":"Northwest Alabama Mental Health Center","amenity":"clinic","healthcare:speciality":"psychiatry","addr:street":"7th Avenue","addr:housenumber":"1100","addr:postcode":"35501","addr:city":"Jasper","phone":"+1 205 387 0541","website":"https://www.nwamhc.com/"}},
+{"lat":33.84234,"lon":-87.25117,"t":{"name":"Walker County Health Department","amenity":"doctors","addr:street":"20th Avenue East","addr:housenumber":"705","addr:postcode":"35501","addr:city":"Jasper","phone":"+1 800 252 1818","website":"https://www.alabamapublichealth.gov/walker/index.html","opening_hours":"Mo-Fr 08:00-17:00"}},
+{"lat":33.84351,"lon":-87.24413,"t":{"name":"ExperCARE Urgent Care & Family Medicine","amenity":"clinic","addr:street":"Hwy 78 E","addr:housenumber":"2708","addr:postcode":"35501","phone":"+1-205-387-2253","website":"https://expercarehealth.com/","opening_hours":"Mo-Fr 08:30-19:00; Sa 09:00-19:00; Su 13:00-19:00"}}
+]}

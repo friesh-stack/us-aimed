@@ -1,0 +1,16 @@
+{"p":[
+{"lat":42.66991,"lon":-91.91041,"t":{"name":"Oelwein Dental Associates","amenity":"dentist","addr:street":"7th Street Southeast","addr:housenumber":"135","addr:postcode":"50662","addr:city":"Oelwein","phone":"+1-319-283-4222","website":"https://oelweindentalassociates.com/oelwein-office/"}},
+{"lat":42.67366,"lon":-91.91156,"t":{"name":"Preventative Family Dentistry","amenity":"dentist","addr:street":"1st Avenue Southeast","addr:housenumber":"305","addr:postcode":"50662","addr:city":"Oelwein"}},
+{"lat":42.67508,"lon":-91.90295,"t":{"name":"Hallberg Family Practice Clinic","amenity":"doctors"}},
+{"lat":42.67582,"lon":-91.90211,"t":{"name":"MercyOne Oelwein Family Medicine","amenity":"doctors","addr:street":"8th Avenue Southeast","addr:housenumber":"129","addr:postcode":"50662","addr:city":"Oelwein","phone":"+1-319-283-6153","website":"https://www.wheatoniowa.org/locations/covenant-clinic/clinic-locations/oelwein.aspx","opening_hours":"Mo,Tu,Th 08:00-20:00; We 08:00-19:00; Fr 08:00-17:00"}},
+{"lat":42.67604,"lon":-91.91252,"t":{"name":"UnityPoint Clinic Family Medicine – Oelwein","amenity":"clinic","addr:street":"1st Avenue Southeast","addr:housenumber":"124","addr:postcode":"50662","addr:city":"Oelwein","phone":"+1 319 283 2651","website":"https://www.unitypoint.org/waterloo/clinic.aspx?id=48"}},
+{"lat":42.67898,"lon":-91.91164,"t":{"name":"Oelwein Family Eyecare Center","amenity":"doctors"}},
+{"lat":42.68358,"lon":-91.53344,"t":{"name":"Strawberry Point","amenity":"doctors","addr:street":"East Mission Street","addr:housenumber":"111","addr:postcode":"52076","addr:city":"Strawberry Point","phone":"+1-563-933-6277","website":"https://www.regmedctr.org/services/family-practice/locations/strawberry-point/","opening_hours":"Mo,Fr 08:00-12:00,13:00-17:00; Tu,Th 07:00-12:00,13:00-17:00; We 07:30-12:00,13:00-17:00"}},
+{"lat":42.7497,"lon":-91.67221,"t":{"name":"MercyOne - Arlington Family Medicine","amenity":"clinic","addr:street":"Main Street","addr:housenumber":"751","addr:postcode":"50606","addr:city":"Arlington","phone":"+1 563 633 6965","website":"https://www.mercyone.org/northeastiowa/location/mercyone-arlington-family-medicine"}},
+{"lat":42.80261,"lon":-91.54085,"t":{"name":"Volga City Veterinary Clinic","amenity":"veterinary","addr:street":"Washington Street","addr:housenumber":"507","addr:city":"Volga","phone":"+1-563-767-4141"}},
+{"lat":42.84339,"lon":-91.80364,"t":{"name":"Fayette Clinic","amenity":"doctors","addr:street":"King Street","addr:housenumber":"110","addr:postcode":"52142","addr:city":"Fayette","phone":"+1-563-425-3381","website":"https://www.gundersenhealth.org/palmer/clinic-locations/fayette/"}},
+{"lat":42.84352,"lon":-91.80183,"t":{"name":"Fayette Dental Clinic","amenity":"dentist"}},
+{"lat":42.96171,"lon":-91.80622,"t":{"name":"West Union Dental Clinic","amenity":"dentist"}},
+{"lat":42.9638,"lon":-91.8071,"t":{"name":"West Union Dental Associates","amenity":"dentist","website":"https://www.oelweindentalassociates.com/"}},
+{"lat":42.96801,"lon":-91.80934,"t":{"name":"Gundersen West Union Clinic","amenity":"clinic","phone":"+1-563-422-3817","website":"https://www.gundersenhealth.org/palmer/clinic-locations/west-union/","opening_hours":"Mo-Fr 07:30-17:00"}}
+]}

@@ -1,0 +1,8 @@
+{"p":[
+{"lat":32.86541,"lon":-81.10746,"t":{"name":"Hampton Medical Center","amenity":"clinic","addr:street":"Elm Street East","addr:housenumber":"200","addr:postcode":"29924","addr:city":"Hampton","phone":"+1-803-943-2233","website":"https://www.bjhchs.org/"}},
+{"lat":32.86633,"lon":-81.1062,"t":{"name":"Drs. Crews & Mills Dental Assoc. PA","amenity":"dentist","addr:street":"3rd Street East","addr:housenumber":"202","addr:postcode":"29924","addr:city":"Hampton","phone":"+1-803-943-2191"}},
+{"lat":32.86761,"lon":-81.11236,"t":{"name":"Hampton County Emergency Medical Services","amenity":"doctors"}},
+{"lat":32.86941,"lon":-81.10964,"t":{"name":"Palmetto Primary Care Physicians","amenity":"clinic","addr:street":"Maple Street West","addr:housenumber":"300","addr:postcode":"29924","addr:city":"Hampton","phone":"+1-803-943-3813","website":"https://www.palmettoprimarycare.com/"}},
+{"lat":32.87868,"lon":-81.12233,"t":{"name":"Hampton Animal Hospital","amenity":"veterinary","addr:street":"Elm Street West","addr:housenumber":"1147","addr:postcode":"29924","addr:city":"Hampton"}},
+{"lat":32.96568,"lon":-81.24523,"t":{"name":"DaVita Dialysis","amenity":"clinic","healthcare:speciality":"nephrology"}}
+]}

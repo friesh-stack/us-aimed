@@ -1,0 +1,6 @@
+{"p":[
+{"lat":32.66372,"lon":-114.40951,"t":{"name":"Up 2 Par Medical Clinic","amenity":"clinic","addr:street":"South Foothills Boulevard","addr:housenumber":"11463","addr:postcode":"85367","addr:city":"Yuma","phone":"+1-928-955-0189","website":"https://up2parmc.com/"}},
+{"lat":32.66819,"lon":-114.49459,"t":{"name":"Family dental","amenity":"dentist","addr:postcode":"85365","addr:city":"Yuma"}},
+{"lat":32.66838,"lon":-114.49514,"t":{"name":"Pet Clinic","amenity":"veterinary","addr:postcode":"85365","addr:city":"Yuma"}},
+{"lat":32.86005,"lon":-114.43816,"t":{"name":"Yuma Proving Ground Health Clinic","amenity":"clinic","addr:street":"C Street","addr:housenumber":"301","addr:postcode":"85365","addr:city":"Yuma","phone":"+1 866 957 9224","website":"http://www.irwin.amedd.army.mil/pages/ypg.html","opening_hours":"Mo-Th 08:00-16:00; Fr 08:00-12:00; PH off"}}
+]}

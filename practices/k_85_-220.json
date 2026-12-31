@@ -1,0 +1,6 @@
+{"p":[
+{"lat":42.86716,"lon":-109.8894,"t":{"name":"Animal Clinic of Pinedale","amenity":"veterinary","addr:street":"West Pine Street","addr:housenumber":"1805","addr:postcode":"82941","addr:city":"Pinedale","phone":"+1-307-367-4752","website":"https://pinedaleanimalhospital.com","opening_hours":"Su off, Mo-Fr 07:30-17:00, Sa off"}},
+{"lat":42.86726,"lon":-109.85452,"t":{"name":"Pinedale Dental","amenity":"dentist","addr:street":"Fremont Lake Road","addr:housenumber":"33","addr:postcode":"82941","addr:city":"Pinedale","phone":"+1 307 367 3700","website":"https://www.pinedaledental.com/","opening_hours":"Su off; Mo-Th 09:00-15:00; Fr-Sa off"}},
+{"lat":42.86897,"lon":-109.86023,"t":{"name":"Wind River Dental","amenity":"dentist","addr:street":"East North Street","addr:housenumber":"51","addr:postcode":"82941","addr:city":"Pinedale","phone":"+1 307 367 2214","website":"https://windriverdental.com/","opening_hours":"Mo \"by appointment\"; Tu-Fr 08:00-17:00; Sa-Su off"}},
+{"lat":42.87043,"lon":-109.85258,"t":{"name":"Pinedale Medical Clinic","amenity":"clinic","healthcare:speciality":"general","addr:street":"East Hennick Street","addr:housenumber":"625","addr:postcode":"82941","addr:city":"Pinedale","phone":"+1 307 367 4133"}}
+]}

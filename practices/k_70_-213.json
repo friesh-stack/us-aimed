@@ -1,0 +1,18 @@
+{"p":[
+{"lat":35.04818,"lon":-106.16093,"t":{"name":"Western Trails Veterinary Hospital PC","amenity":"veterinary"}},
+{"lat":35.06637,"lon":-106.20146,"t":{"name":"Vista Larga Animal Hospital","amenity":"veterinary","addr:street":"Linnie Court","addr:housenumber":"4","addr:postcode":"87015","addr:city":"Edgewood"}},
+{"lat":35.06718,"lon":-106.20492,"t":{"name":"Steven S Wrege, DPM","amenity":"clinic","addr:street":"US Rte 66","addr:housenumber":"1851","addr:postcode":"87015","addr:city":"Edgewood"}},
+{"lat":35.06867,"lon":-106.17417,"t":{"name":"TriCore","amenity":"doctors"}},
+{"lat":35.07531,"lon":-106.4963,"t":{"name":"Optum Tramway","amenity":"clinic","addr:street":"Encantado Road Northeast","addr:housenumber":"13701","addr:postcode":"87123","addr:city":"Albuquerque","phone":"+1-505-232-1000","opening_hours":"Mo-Fr 08:00-17:00"}},
+{"lat":35.07788,"lon":-106.38725,"t":{"name":"Canyon Crossroads Veterinary","amenity":"veterinary","addr:city":"Tijeras"}},
+{"lat":35.09264,"lon":-106.19314,"t":{"name":"Edgewood Medical and Dental Center","amenity":"clinic","healthcare:speciality":"general;public_health;wic","addr:street":"Municipal Way","addr:housenumber":"7","addr:postcode":"87015","addr:city":"Edgewood"}},
+{"lat":35.11774,"lon":-106.37246,"t":{"name":"Pineridge","amenity":"clinic"}},
+{"lat":35.11863,"lon":-106.37255,"t":{"name":"Duke City Primary Care","amenity":"doctors","healthcare:speciality":"general"}},
+{"lat":35.1317,"lon":-106.49647,"t":{"name":"ABQ Modern Dental Group","amenity":"dentist"}},
+{"lat":35.15274,"lon":-106.49997,"t":{"name":"Sandia Heights Dental Care","amenity":"dentist","opening_hours":"Mo-Th 08:00-17:00"}},
+{"lat":35.15274,"lon":-106.49982,"t":{"name":"High Desert Dermatology","amenity":"doctors","healthcare:speciality":"dermatology"}},
+{"lat":35.38377,"lon":-106.46998,"t":{"name":"Roadrunner Emergency Vet","amenity":"veterinary","addr:street":"Camino Karsten","addr:housenumber":"5","addr:postcode":"87001","addr:city":"Algodones"}},
+{"lat":35.43484,"lon":-106.1215,"t":{"name":"PMS/Ortiz Mountain Health Clinic","amenity":"doctors","addr:street":"Main Street","addr:housenumber":"6B","addr:postcode":"87010","addr:city":"Los Cerrillos","phone":"+1 505 471-6266","website":"https://www.pmsnm.org/locations/ortiz-mountain-health-center/"}},
+{"lat":35.48032,"lon":-106.31301,"t":{"name":"Kewa Pueblo Health","amenity":"clinic","addr:street":"NM 22","addr:housenumber":"85","addr:city":"Kewa Pueblo","phone":"+1-505-465-3060","website":"https://www.kp-hc.org/"}},
+{"lat":35.49486,"lon":-106.07726,"t":{"name":"Thal Equine","amenity":"veterinary","addr:street":"Bonanza Creek Road","addr:housenumber":"69","addr:postcode":"87508-8041","addr:city":"Santa Fe","phone":"+1-505-438-6590","website":"https://thalequine.com/","opening_hours":"Mo-Fr 09:00-12:00,13:00-16:00; Sa 09:00-12:00"}}
+]}

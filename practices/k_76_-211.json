@@ -1,0 +1,11 @@
+{"p":[
+{"lat":38.13322,"lon":-105.43783,"t":{"name":"High Peaks Animal Hospital","amenity":"veterinary","addr:street":"Broadway Street","addr:housenumber":"1200"}},
+{"lat":38.13529,"lon":-105.45413,"t":{"name":"Custer County Public Health Agency","amenity":"doctors","addr:street":"Hermit Lane","addr:housenumber":"10","addr:postcode":"81252","addr:city":"Silver Cliff","contact:phone":"+1 719 7833369","contact:website":"https://www.custercounty-co.gov/publichealth","opening_hours":"Mo-Fr 09:00-16:00"}},
+{"lat":38.13539,"lon":-105.4683,"t":{"name":"New Outlook Dental","amenity":"dentist","addr:street":"South 2nd Street","addr:housenumber":"103","addr:postcode":"81252","addr:city":"Westcliffe","contact:phone":"+1 719 5446788","contact:website":"https://www.newoutlookdental.com/","opening_hours":"\"on appointment\""}},
+{"lat":38.13541,"lon":-105.45415,"t":{"name":"The Cliffes Veterinary Clinic","amenity":"veterinary"}},
+{"lat":38.42658,"lon":-105.23115,"t":{"name":"Kenline Veterinary Clinic","amenity":"veterinary"}},
+{"lat":38.44079,"lon":-105.23857,"t":{"name":"Regenerative & Wellness Medicine","amenity":"doctors","healthcare:speciality":"internal","website":"https://www.regen-well-med.com"}},
+{"lat":38.44123,"lon":-105.23851,"t":{"name":"Jared M. Smith Dentistry","amenity":"dentist"}},
+{"lat":38.45685,"lon":-105.2317,"t":{"name":"Dermatology Clinic","amenity":"clinic"}},
+{"lat":38.46192,"lon":-105.23912,"t":{"name":"Eskridge Vet Clinic","amenity":"veterinary"}}
+]}

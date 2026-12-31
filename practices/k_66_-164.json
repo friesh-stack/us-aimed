@@ -1,0 +1,8 @@
+{"p":[
+{"lat":33.47449,"lon":-81.99237,"t":{"name":"Servy Institute for Reproductive Endocrinology ( S.I.R.E )","amenity":"clinic","healthcare:speciality":"fertility;IVF;Andrology;Infertility;Fertility_Clinic;IVF_Doctor;Reproductive_Medicine;Obstetrician-gynecologist","addr:street":"Chafee Avenue","addr:housenumber":"812","addr:postcode":"30904","addr:city":"Augusta","phone":"+1 706-724-0228","website":"https://www.ivfdoctors.net/ivfgeorgiacarolina","opening_hours":"Mo-Th 08:00-16:00, Fr 08:00-12:00"}},
+{"lat":33.47593,"lon":-81.99991,"t":{"name":"Dromsky Dentistry","amenity":"dentist"}},
+{"lat":33.49195,"lon":-81.97128,"t":{"name":"Piedmont PromptCare","amenity":"clinic"}},
+{"lat":33.49378,"lon":-81.9556,"t":{"name":"The Dental Center of North Augusta","amenity":"dentist"}},
+{"lat":33.49642,"lon":-81.96274,"t":{"name":"Center Well Senior Primary Care","amenity":"doctors","healthcare:speciality":"general"}},
+{"lat":33.49935,"lon":-81.70205,"t":{"name":"Priority Pet","amenity":"veterinary","addr:street":"Whiskey Road","addr:housenumber":"2934","addr:postcode":"29803","addr:city":"Aiken","website":"https://prioritypetaiken.com/"}}
+]}

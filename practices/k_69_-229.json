@@ -1,0 +1,6 @@
+{"p":[
+{"lat":34.50483,"lon":-114.35123,"t":{"name":"Havasu Primary Care & Pediatrics","amenity":"doctors","healthcare:speciality":"general;paediatrics","addr:street":"Kiowa Avenue","addr:housenumber":"1799","addr:postcode":"86403","addr:city":"Lake Havasu City","phone":"+1-928-505-1030","website":"https://www.havasumedicalgroup.com/havasu-primary-care-pediatrics","opening_hours":"Mo-Th 08:00-17:00; Fr 08:00-12:00"}},
+{"lat":34.56743,"lon":-114.36692,"t":{"name":"River Rock Oral Surgery","amenity":"dentist","healthcare:speciality":"dental_oral_maxillo_facial_surgery","addr:housenumber":"5501"}},
+{"lat":34.56776,"lon":-114.36748,"t":{"name":"Convergence Health Surgical Center","amenity":"doctors","healthcare:speciality":"surgery","addr:street":"Highway 95 North","addr:housenumber":"5601","addr:postcode":"86404","addr:city":"Lake Havasu City"}},
+{"lat":34.57041,"lon":-114.36653,"t":{"name":"Kids Little Smiles","amenity":"dentist","addr:street":"Highway 95 North","addr:housenumber":"5601","addr:postcode":"86404","addr:city":"Lake Havasu City"}}
+]}

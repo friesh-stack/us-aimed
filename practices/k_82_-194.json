@@ -1,0 +1,7 @@
+{"p":[
+{"lat":41.18925,"lon":-96.62157,"t":{"name":"Green Acre Animal Clinic","amenity":"veterinary","addr:street":"County Road 17","addr:housenumber":"1276","addr:postcode":"68066","addr:city":"Wahoo","phone":"+1-402-443-3289","website":"greenanimalclinic.com","opening_hours":"Mo-Sa 08:00-12:00, 13:00-17:00"}},
+{"lat":41.19321,"lon":-96.63609,"t":{"name":"Saunders Medical Center: Emergency Room","amenity":"doctors","addr:street":"County Road J","addr:housenumber":"1760","addr:postcode":"68066","addr:city":"Wahoo"}},
+{"lat":41.19344,"lon":-96.63537,"t":{"name":"Saunders Medical Center Clinic","amenity":"doctors","addr:street":"County Road J","addr:housenumber":"1760","addr:postcode":"68066","addr:city":"Wahoo","website":"https://saundersmedicalcenter.com/clinic/","opening_hours":"Mo,We 07:30-18:30; Tu,Th,Fr 07:30-17:00; Sa 08:00-12:00"}},
+{"lat":41.43093,"lon":-96.58399,"t":{"name":"Scott Health","amenity":"doctors"}},
+{"lat":41.46323,"lon":-96.78047,"t":{"name":"North Bend Dental Clinic","amenity":"dentist","addr:street":"Main Street","addr:housenumber":"740","addr:postcode":"68649","addr:city":"North Bend","phone":"+1 402 652 3670","website":"https://chadwelldentistry.com/"}}
+]}

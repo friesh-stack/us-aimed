@@ -1,0 +1,6 @@
+{"p":[
+{"lat":37.55806,"lon":-90.29473,"t":{"name":"Fredericktown Vision Center","amenity":"clinic","healthcare:speciality":"ophthalmology"}},
+{"lat":37.55918,"lon":-90.29468,"t":{"name":"Irritable Bowel Syndrome","amenity":"doctors"}},
+{"lat":37.78796,"lon":-90.43691,"t":{"name":"BJC Behavioral Health–Southeast","amenity":"clinic","addr:street":"1085 Maple St","addr:postcode":"63640","phone":"+1-573-756-5353","website":"http://www.bjcbehavioralhealth.org/?utm_source=google&utm_medium=organic&utm_campaign=yext&utm_content=gmb","opening_hours":"Mo-Fr 08:00-16:00"}},
+{"lat":37.84206,"lon":-90.49448,"t":{"name":"Park Hills Vet","amenity":"veterinary","addr:street":"Strauss Drive","addr:housenumber":"107","addr:postcode":"63601"}}
+]}

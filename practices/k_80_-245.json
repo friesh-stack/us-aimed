@@ -1,0 +1,7 @@
+{"p":[
+{"lat":40.14917,"lon":-122.21801,"t":{"name":"Rolling Hills Clinic","amenity":"doctors","addr:street":"Sister Mary Columba Drive","addr:housenumber":"2540","addr:postcode":"96080","addr:city":"Red Bluff","phone":"+1-530-690-2778","website":"https://www.rhclinic.org/"}},
+{"lat":40.1604,"lon":-122.232,"t":{"name":"Red Bluff Healthcare Center","amenity":"doctors","phone":"+1-530-527-6232","website":"http://rbhc.biz/"}},
+{"lat":40.16054,"lon":-122.22877,"t":{"name":"Red Bluff Veterinary Clinic","amenity":"veterinary","addr:housenumber":"445","phone":"+1-530-527-1886","website":"https://redbluffveterinaryclinic.com/"}},
+{"lat":40.45064,"lon":-122.29669,"t":{"name":"Shasta Regional Medical Group – Anderson","amenity":"clinic","addr:street":"East Street","addr:housenumber":"2830","addr:postcode":"96007","addr:city":"Anderson","website":"https://shastaregionalmedicalgroup.com/"}},
+{"lat":40.49648,"lon":-122.36594,"t":{"name":"Haven Humane Society","amenity":"veterinary","addr:street":"Eastside Road","addr:housenumber":"7449","addr:postcode":"96007","addr:city":"Redding","website":"https://www.havenhumane.org/","opening_hours":"Mo-Fr 07:30-13:00,14:00-17:00"}}
+]}

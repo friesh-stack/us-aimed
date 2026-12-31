@@ -1,0 +1,5 @@
+{"p":[
+{"lat":45.19982,"lon":-96.00853,"t":{"name":"Appleton Dental Care","amenity":"dentist","addr:street":"South Behl Street","addr:housenumber":"32","addr:postcode":"56208","addr:city":"Appleton","phone":"+1 320 289 2241","website":"https://www.appletondentalmn.com/","opening_hours":"Mo-Th 08:00-17:00"}},
+{"lat":45.20945,"lon":-96.02182,"t":{"name":"Appleton Veterinary Clinic","amenity":"veterinary","addr:street":"North Munsterman Street","addr:housenumber":"849","addr:postcode":"56208","addr:city":"Appleton","phone":"+1-320-289-2484","opening_hours":"Mo-Fr 08:00-17:00; Sa 08:00-12:00"}},
+{"lat":45.30702,"lon":-96.44621,"t":{"name":"Ophthamology Associates","amenity":"doctors","healthcare:speciality":"ophthalmology"}}
+]}

@@ -1,0 +1,7 @@
+{"p":[
+{"lat":36.68958,"lon":-77.52823,"t":{"name":"VA Clinic","amenity":"clinic","addr:street":"East Atlantic Street","addr:housenumber":"1746","addr:postcode":"23847","addr:city":"Emporia","opening_hours":"Mo-Fr 07:00-21:00"}},
+{"lat":36.69552,"lon":-77.53691,"t":{"name":"Southern Dominion Health","amenity":"clinic"}},
+{"lat":36.69951,"lon":-77.54095,"t":{"name":"Meherrin Dialysis Center","amenity":"doctors"}},
+{"lat":36.70593,"lon":-77.54649,"t":{"name":"Hospitality Health Quick Care","amenity":"clinic","addr:street":"Market Drive","addr:housenumber":"301","addr:postcode":"23847","addr:city":"Emporia","phone":"+1-434-230-9080","website":"https://www.hospitalityhealth.net/","opening_hours":"Mo-Sa 08:00-20:00; Su off"}},
+{"lat":36.76474,"lon":-77.83832,"t":{"name":"Brunswick Health Clinic","amenity":"clinic","addr:street":"Lawrenceville Plank Road","addr:housenumber":"1632","addr:postcode":"23868","addr:city":"Lawrenceville","phone":"+1-434-848-2525","website":"https://www.vdh.virginia.gov/southside/clinic-schedule/","opening_hours":"Mo-Fr 08:00-16:30"}}
+]}

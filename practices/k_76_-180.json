@@ -1,0 +1,7 @@
+{"p":[
+{"lat":38.20952,"lon":-89.99429,"t":{"name":"Tina R. Stulce, DDS","amenity":"dentist","addr:street":"Main Street","addr:housenumber":"307","addr:postcode":"62278","addr:city":"Red Bud"}},
+{"lat":38.21048,"lon":-89.99387,"t":{"name":"Trost Dental","amenity":"dentist"}},
+{"lat":38.43312,"lon":-89.90961,"t":{"name":"Freeburg Dentist - Advanced Dental Care & Orthodontics","amenity":"dentist","healthcare:speciality":"dentist;orthodontics","addr:street":"Marketplace Dr","addr:housenumber":"321","addr:postcode":"62243","addr:city":"Freeburg","phone":"+1-618-539-5300","website":"https://www.advanced-smiles.com/","opening_hours":"Mo-Fr 09:00-18:00"}},
+{"lat":38.49021,"lon":-89.79591,"t":{"name":"Taube Family Dental","amenity":"dentist","addr:street":"East Main Street","addr:housenumber":"104","addr:postcode":"62258","addr:city":"Mascoutah","opening_hours":"Mo 08:00-16:00; Tu-We 10:00-19:00; Th 09:00-16:00; Fr 08:00-15:00"}},
+{"lat":38.49798,"lon":-89.79375,"t":{"name":"Rural Family Medicine Associates","amenity":"doctors","healthcare:speciality":"general","addr:street":"North Jefferson Street","addr:housenumber":"739","addr:postcode":"62258","addr:city":"Mascoutah","opening_hours":"Mo-Fr 08:00-17:00"}}
+]}

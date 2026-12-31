@@ -1,0 +1,10 @@
+{"p":[
+{"lat":40.14089,"lon":-120.95063,"t":{"name":"Greenville Rancheria Medical and Dental Clinic","amenity":"clinic"}},
+{"lat":40.40588,"lon":-120.62513,"t":{"name":"Diamond View VA Clinic","amenity":"clinic"}},
+{"lat":40.40811,"lon":-120.63343,"t":{"name":"Vixie Dental","amenity":"dentist","addr:street":"Johnstonville Road","addr:housenumber":"3020","addr:postcode":"96130","addr:city":"Susanville"}},
+{"lat":40.41695,"lon":-120.64785,"t":{"name":"Susanville Dental Specialities","amenity":"dentist"}},
+{"lat":40.42106,"lon":-120.64628,"t":{"name":"Dr. George Barakat, MD","amenity":"doctors"}},
+{"lat":40.42334,"lon":-120.64601,"t":{"name":"Susanville Dental Care","amenity":"dentist"}},
+{"lat":40.42656,"lon":-120.65674,"t":{"name":"Lassen Indian Health Center","amenity":"doctors"}},
+{"lat":40.43765,"lon":-120.62597,"t":{"name":"Northeastern Health Center","amenity":"clinic","addr:street":"Spring Ridge Drive","addr:housenumber":"1850","addr:postcode":"96130","addr:city":"Susanville","phone":"+1-530-251-5000","website":"https://northeasternhealth.org/","opening_hours":"Mo-Fr 09:00-17:00"}}
+]}

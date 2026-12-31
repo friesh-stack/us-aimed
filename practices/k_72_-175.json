@@ -1,0 +1,7 @@
+{"p":[
+{"lat":36.251,"lon":-87.0351,"t":{"name":"Fast Pace Urgent Care Clinic","amenity":"clinic","addr:street":"Hutton Place","addr:housenumber":"150","addr:postcode":"37015","addr:city":"Ashland City","phone":"+1-615-792-2223","website":"https://fastpacehealth.com/location/ashland-city/","opening_hours":"Mo-Fr 08:00-20:00; Sa 08:00-18:00; Su 01:00-17:00"}},
+{"lat":36.26736,"lon":-87.05944,"t":{"name":"Ray and Schneider Family Dentistry","amenity":"dentist","healthcare:speciality":"dentistry","addr:street":"South Main Street","addr:housenumber":"776","addr:postcode":"37015","addr:city":"Ashland City","phone":"+1-615-792-4238","website":"https://www.familydentistrytn.com/","opening_hours":"Mo-Fr 08:00-17:00"}},
+{"lat":36.27743,"lon":-87.06664,"t":{"name":"Shoemaker M.D. Family Medicine","amenity":"doctors","healthcare:speciality":"general","addr:street":"North Main Street","addr:housenumber":"302","addr:postcode":"37015","addr:city":"Ashland City","phone":"+1-615-792-2280","website":"https://www.benshoemakermd.com/","opening_hours":"Mo-Th 06:30-15:30; Fr 06:30-12:00"}},
+{"lat":36.29861,"lon":-87.04741,"t":{"name":"Cheatham County Animal Clinic","amenity":"veterinary","addr:street":"Frey Street","addr:housenumber":"358","addr:postcode":"37015","addr:city":"Ashland City","phone":"+1-615-792-4829","website":"https://www.cheathamcountyanimalclinictn.com/","opening_hours":"Mo-Fr 07:30-17:30; Sa 07:30-13:00"}},
+{"lat":36.39929,"lon":-87.03139,"t":{"name":"Tri-Star Pediatrics Dentistry","amenity":"dentist"}}
+]}

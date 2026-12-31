@@ -1,0 +1,6 @@
+{"p":[
+{"lat":32.71172,"lon":-102.61342,"t":{"name":"Seminole Veternary Clinic","amenity":"veterinary"}},
+{"lat":32.71912,"lon":-102.65309,"t":{"name":"Seminole Dental","amenity":"dentist","addr:street":"Hobbs Highway","addr:housenumber":"705","addr:postcode":"79360","addr:city":"Seminole","phone":"+14327583229"}},
+{"lat":32.72064,"lon":-102.65583,"t":{"name":"Dr. Kerry B. Williams, DDS","amenity":"dentist","addr:street":"Hobbs Highway","addr:housenumber":"1006","addr:postcode":"79360","addr:city":"Seminole"}},
+{"lat":32.94233,"lon":-102.5634,"t":{"name":"Clifton D. Smith Mpas","amenity":"doctors","addr:street":"Main Street","addr:housenumber":"302","addr:postcode":"79359","addr:city":"Seagraves"}}
+]}

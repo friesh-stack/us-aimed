@@ -1,0 +1,9 @@
+{"p":[
+{"lat":32.54225,"lon":-95.86239,"t":{"name":"Sensible Dentistry","amenity":"dentist","addr:street":"South Trade Days Boulevard","addr:housenumber":"1350","addr:postcode":"75103","addr:city":"Canton"}},
+{"lat":32.54459,"lon":-95.86662,"t":{"name":"Legacy Dental Group","amenity":"dentist","addr:street":"East Veterans Memorial Parkway","addr:housenumber":"240","addr:postcode":"75103","addr:city":"Canton"}},
+{"lat":32.54606,"lon":-95.8594,"t":{"name":"U.S Renal Care","amenity":"clinic"}},
+{"lat":32.56024,"lon":-95.87301,"t":{"name":"Ingram Health Care","amenity":"clinic","addr:street":"West Dallas Street","addr:housenumber":"921","addr:postcode":"75103","addr:city":"Canton"}},
+{"lat":32.58803,"lon":-95.87424,"t":{"name":"Canton HealthPark","amenity":"clinic","addr:street":"I-20 Frontage Road","addr:housenumber":"18780","addr:postcode":"75103","addr:city":"Canton"}},
+{"lat":32.68321,"lon":-95.50194,"t":{"name":"Lake Country Animal Clinic","amenity":"veterinary","addr:street":"West Loop 564","addr:housenumber":"1124","addr:postcode":"75773","addr:city":"Mineola"}},
+{"lat":32.81932,"lon":-95.88854,"t":{"name":"Nurse Station","amenity":"clinic"}}
+]}

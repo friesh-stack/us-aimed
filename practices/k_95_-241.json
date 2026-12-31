@@ -1,0 +1,7 @@
+{"p":[
+{"lat":47.52173,"lon":-120.46497,"t":{"name":"Confluence Health | Cashmere Clinic","amenity":"clinic","addr:street":"Cottage Avenue","addr:housenumber":"303","addr:postcode":"98815","addr:city":"Cashmere"}},
+{"lat":47.52181,"lon":-120.46601,"t":{"name":"Cashmere Veterinary Clinic","amenity":"veterinary","addr:street":"Cottage Avenue","addr:housenumber":"227","addr:postcode":"98815","addr:city":"Cashmere"}},
+{"lat":47.64672,"lon":-120.07119,"t":{"name":"Waterville Clinic","amenity":"doctors","addr:street":"South Chelan Avenue","addr:housenumber":"117","addr:postcode":"98858","addr:city":"Waterville","phone":"+1-509-745-8461","website":"https://www.confluencehealth.org/locations/waterville-clinic/","opening_hours":"Mo-Fr 08:00-17:00"}},
+{"lat":47.84095,"lon":-120.01547,"t":{"name":"Lake Chelan Community Hospital Clinics","amenity":"clinic"}},
+{"lat":47.84196,"lon":-120.01874,"t":{"name":"Whitener Dental","amenity":"dentist"}}
+]}

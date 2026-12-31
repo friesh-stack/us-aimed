@@ -1,0 +1,22 @@
+{"p":[
+{"lat":44.35845,"lon":-89.8164,"t":{"name":"First Choice Pregnancy Resource Center","amenity":"clinic","healthcare:speciality":"abortion","addr:street":"8th Street South","addr:housenumber":"4011","addr:postcode":"54494","addr:city":"Wisconsin Rapids","website":"https://www.firstchoiceprc.org"}},
+{"lat":44.36908,"lon":-89.80514,"t":{"name":"Woodland Veterinary Clinic","amenity":"veterinary"}},
+{"lat":44.37241,"lon":-89.81153,"t":{"name":"Progressive Veterinary Services","amenity":"veterinary","addr:street":"Huntington Avenue","addr:housenumber":"1211","addr:postcode":"54494","addr:city":"Wisconsin Rapids","phone":"+1-715-424-4440","website":"https://progressivevet-wi.com/"}},
+{"lat":44.37513,"lon":-89.81594,"t":{"name":"Eye Clinic of Wisconsin","amenity":"clinic","addr:street":"Goodnow Avenue","addr:housenumber":"841","addr:postcode":"54494","addr:city":"Wisconsin Rapids"}},
+{"lat":44.37733,"lon":-89.81147,"t":{"name":"animal Medical and Surgical Clinic","amenity":"veterinary","addr:street":"Parkwood Drive","addr:housenumber":"1221","addr:postcode":"54494"}},
+{"lat":44.37981,"lon":-89.81608,"t":{"name":"Planned Parenthood","amenity":"clinic","addr:street":"8th Street South","addr:housenumber":"1355","addr:postcode":"54494","addr:city":"Wisconsin Rapids"}},
+{"lat":44.38009,"lon":-89.83023,"t":{"name":"Riverhill Dental Associates","amenity":"dentist","addr:street":"Daly Avenue","addr:housenumber":"406","addr:postcode":"54494","addr:city":"Wisconsin Rapids"}},
+{"lat":44.38164,"lon":-89.81687,"t":{"name":"Hughes Family Dental","amenity":"dentist","addr:street":"8th Street South","addr:housenumber":"1111","addr:postcode":"54494","addr:city":"Wisconsin Rapids"}},
+{"lat":44.38353,"lon":-89.82493,"t":{"name":"O'Leary Orthodontics","amenity":"dentist"}},
+{"lat":44.38533,"lon":-89.79888,"t":{"name":"Midwest Dental","amenity":"dentist"}},
+{"lat":44.38682,"lon":-89.79867,"t":{"name":"Marshfield Clinic Wisconsin Rapids Center","amenity":"clinic","addr:street":"24th Street","addr:housenumber":"220","addr:postcode":"54494","addr:city":"Wisconsin Rapids"}},
+{"lat":44.38822,"lon":-89.80118,"t":{"name":"Aspirus Doctors Clinic","amenity":"clinic","addr:street":"Peach Street","addr:housenumber":"2031","addr:postcode":"54494","addr:city":"Wisconsin Rapids"}},
+{"lat":44.39417,"lon":-89.83179,"t":{"name":"VA Clinic","amenity":"clinic"}},
+{"lat":44.44382,"lon":-89.54342,"t":{"name":"Woodhaven Animal Health","amenity":"veterinary"}},
+{"lat":44.45284,"lon":-89.52417,"t":{"name":"Quirt Family Dentral","amenity":"dentist"}},
+{"lat":44.45457,"lon":-89.5309,"t":{"name":"Oakview Veterinary Medical Center","amenity":"veterinary"}},
+{"lat":44.49676,"lon":-89.51584,"t":{"name":"Aspen Dental","amenity":"dentist","opening_hours":"\"by appointment\""}},
+{"lat":44.49685,"lon":-89.5305,"t":{"name":"First Impressions S.C.","amenity":"dentist","healthcare:speciality":"orthodontics;paediatric_dentistry","addr:postcode":"54467","addr:city":"Plover","website":"https://fidkids.com/locations/stevens-point-dental-office/"}},
+{"lat":44.49793,"lon":-89.52952,"t":{"name":"Aspirus Stevens Point Clinic","amenity":"clinic","addr:street":"Hoover Road","website":"https://www.aspirus.org/"}},
+{"lat":44.49859,"lon":-89.51652,"t":{"name":"Aspirus Plover Clinic - Vern Holmes Drive","amenity":"clinic","addr:street":"Vern Holmes Drive","addr:housenumber":"5409","addr:postcode":"54482","addr:city":"Stevens Point"}}
+]}

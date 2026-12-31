@@ -1,0 +1,5 @@
+{"p":[
+{"lat":46.26666,"lon":-106.677,"t":{"name":"Eastern Montana Mental Health","amenity":"clinic","addr:street":"Main Street","addr:housenumber":"1093","addr:postcode":"59327","addr:city":"Forsyth","website":"https://www.rehab.com/montana/forsyth"}},
+{"lat":46.26683,"lon":-106.67666,"t":{"name":"Rosebud County Child and Family Services","amenity":"clinic","addr:street":"North 11th Avenue","addr:housenumber":"121","addr:postcode":"59327","addr:city":"Forsyth"}},
+{"lat":46.27147,"lon":-106.67024,"t":{"name":"Rosebud Health Care Center Clinic","amenity":"doctors","phone":"+1 406 346 2916","website":"http://www.rosebudhcc.org/category/clinic-services/"}}
+]}

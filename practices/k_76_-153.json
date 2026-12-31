@@ -1,0 +1,5 @@
+{"p":[
+{"lat":38.27194,"lon":-76.44561,"t":{"name":"Naval Health Clinic Patuxent River","amenity":"clinic","addr:street":"Buse Road","addr:housenumber":"47149","addr:postcode":"20670","addr:city":"Patuxent River","phone":"+1 301 342 1419","website":"https://www.med.navy.mil/sites/paxriver/"}},
+{"lat":38.33294,"lon":-76.46532,"t":{"name":"Solomons Medical Center","amenity":"clinic","addr:street":"Hg Trueman Road","addr:housenumber":"14090","addr:postcode":"20688","addr:city":"Solomons","phone":"+1 410 394 2800"}},
+{"lat":38.37453,"lon":-76.43339,"t":{"name":"Lusby Dental","amenity":"dentist","addr:street":"Town Square Drive","addr:housenumber":"252"}}
+]}

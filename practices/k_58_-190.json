@@ -1,0 +1,17 @@
+{"p":[
+{"lat":29.25205,"lon":-94.86699,"t":{"name":"Campeche Cove All Animal Hospital","amenity":"veterinary","addr:street":"Stewart Road","addr:housenumber":"10015","addr:postcode":"77554","addr:city":"Galveston"}},
+{"lat":29.25616,"lon":-94.84888,"t":{"name":"Barbara Pickering DDS","amenity":"dentist"}},
+{"lat":29.26695,"lon":-94.83266,"t":{"name":"Moody Neurorehabilitation Institute","amenity":"clinic","healthcare:speciality":"neurology","addr:street":"Central City Boulevard","addr:housenumber":"6444","addr:postcode":"77551","addr:city":"Galveston","phone":"+1-409-741-3266","website":"https://moodyneuro.org/location/tideway/"}},
+{"lat":29.26726,"lon":-94.826,"t":{"name":"Gulfside Dental & Orthodontics","amenity":"dentist"}},
+{"lat":29.27081,"lon":-94.82791,"t":{"name":"Affinity Urgent Care","amenity":"clinic","opening_hours":"Mo-Fr 08:00-20:00; Sa,Su 10:00-18:00"}},
+{"lat":29.30715,"lon":-94.78465,"t":{"name":"Moody Neurorehabilitation Institute","amenity":"clinic","healthcare:speciality":"neurology","addr:street":"Postoffice Street","addr:housenumber":"1528","addr:postcode":"77550","addr:city":"Galveston","phone":"+1-409-762-6661","website":"https://moodyneuro.org/location/galveston/"}},
+{"lat":29.3094,"lon":-94.78797,"t":{"name":"University of Texas Medical Branch Strand Building","amenity":"doctors"}},
+{"lat":29.31092,"lon":-94.778,"t":{"name":"Clinical Sciences Building","amenity":"clinic","addr:street":"9th Street","addr:housenumber":"208","addr:postcode":"77555","addr:city":"Galveston"}},
+{"lat":29.31147,"lon":-94.77843,"t":{"name":"UTMB Health Clinics","amenity":"clinic","addr:street":"Texas Avenue","addr:housenumber":"902","addr:postcode":"77555","addr:city":"Galveston"}},
+{"lat":29.31487,"lon":-94.7747,"t":{"name":"Primary Care Pavilion","amenity":"clinic","addr:street":"Harborside Drive","addr:housenumber":"400","addr:postcode":"77555","addr:city":"Galveston"}},
+{"lat":29.33059,"lon":-94.94009,"t":{"name":"Bayou Vista Dental","amenity":"dentist","addr:street":"Highway 6","addr:housenumber":"3139","addr:city":"Hitchcock"}},
+{"lat":29.36804,"lon":-94.97929,"t":{"name":"Cedar Lake Dental","amenity":"dentist","addr:street":"Lake Road","addr:housenumber":"1205","addr:postcode":"77568","addr:city":"La Marque"}},
+{"lat":29.37607,"lon":-94.96875,"t":{"name":"Neighborhood Veterinary Centers","amenity":"veterinary","addr:street":"1st Street","addr:housenumber":"1100","addr:postcode":"77568","addr:city":"La Marque","phone":"+1 409-240-0927","website":"https://gonvc.com/locations/la-marque","opening_hours":"Mo-Fr 07:00-17:30; Sa 08:00-12:00"}},
+{"lat":29.39458,"lon":-94.93102,"t":{"name":"Mainland Dental Center","amenity":"dentist","addr:street":"2501 Palmer Highway","addr:postcode":"77590","addr:city":"Texas City","phone":"+1 409-945-0644","website":"https://mainland-dental.com","opening_hours":"Mo,We 09:00-13:00; Tu,Th 09:00-18:00"}},
+{"lat":29.39618,"lon":-94.94461,"t":{"name":"HCA Houston ER 24/7 - Texas City","amenity":"clinic"}}
+]}

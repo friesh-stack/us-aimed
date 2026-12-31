@@ -1,0 +1,9 @@
+{"p":[
+{"lat":38.53123,"lon":-89.159,"t":{"name":"St Marys SSM Health Center","amenity":"clinic"}},
+{"lat":38.87656,"lon":-89.395,"t":{"name":"Greenville Familly Dentistry","amenity":"dentist","phone":"+1-618-664-1483"}},
+{"lat":38.88789,"lon":-89.39507,"t":{"name":"Southern Obstetrics and Gynecologics Associates","amenity":"doctors","healthcare:speciality":"gynaecology","addr:street":"South Dewey Street","addr:housenumber":"700","addr:postcode":"62246","addr:city":"Greenville"}},
+{"lat":38.89259,"lon":-89.41391,"t":{"name":"Greenville Family Practice","amenity":"doctors","addr:street":"West College Avenue","addr:housenumber":"308","addr:postcode":"62246","addr:city":"Greenville"}},
+{"lat":38.89293,"lon":-89.41499,"t":{"name":"Jon L. Logullo DMD,PC \"The Gentle Dentist\"","amenity":"dentist","addr:street":"West College Avenue","addr:housenumber":"413","addr:postcode":"62246","addr:city":"Greenville","phone":"+1-618-664-2236"}},
+{"lat":38.89425,"lon":-89.40748,"t":{"name":"Kaufmann Student Health Center","amenity":"clinic","addr:street":"Durley Street","addr:housenumber":"404","addr:postcode":"62246","addr:city":"Greenville","phone":"+1-618-690-3595","opening_hours":"Mo-Fr 09:00-16:30"}},
+{"lat":38.89425,"lon":-89.40747,"t":{"name":"Kaufmann Student Health Center","amenity":"clinic","addr:street":"Durley Street","addr:housenumber":"404","addr:postcode":"62246","addr:city":"Greenville","phone":"+1 618-690-3595","opening_hours":"Mo-Fr 09:00-16:30"}}
+]}

@@ -1,0 +1,7 @@
+{"p":[
+{"lat":32.86366,"lon":-105.96919,"t":{"name":"Ben Archer Health Center","amenity":"clinic"}},
+{"lat":32.90363,"lon":-105.94309,"t":{"name":"Southern New Mexico Wellness Alliance Doctor's Office","amenity":"clinic","addr:street":"Aspen Drive","addr:housenumber":"1410"}},
+{"lat":32.91478,"lon":-105.93799,"t":{"name":"Leslie Animal Clinic","amenity":"veterinary","addr:street":"Indian Wells Road","addr:housenumber":"1930","phone":"+15754374190","website":"https://www.leslieanimal.com/"}},
+{"lat":32.92964,"lon":-105.93771,"t":{"name":"Alamogordo Internal Medicine, P.C.","amenity":"doctors","healthcare:speciality":"internal_medicine","addr:street":"North Scenic Drive","addr:housenumber":"2751","addr:postcode":"88310","addr:city":"Alamogordo","website":"http://www.alamogordointernalmedicine.com"}},
+{"lat":32.93802,"lon":-105.96468,"t":{"name":"Martin Hayes DVM","amenity":"veterinary"}}
+]}

@@ -1,0 +1,8 @@
+{"p":[
+{"lat":34.01162,"lon":-78.05302,"t":{"name":"Boiling Lakes Family Medicine","amenity":"clinic"}},
+{"lat":34.06683,"lon":-78.14956,"t":{"name":"Bolivia Medical Center Inc","amenity":"clinic"}},
+{"lat":34.19868,"lon":-78.04664,"t":{"name":"Wilmington Health Brunswick Forest","amenity":"clinic","addr:street":"S. Dickinson Drive","addr:housenumber":"1333","addr:postcode":"28451"}},
+{"lat":34.20117,"lon":-78.04904,"t":{"name":"Emerge Ortho","amenity":"clinic","addr:street":"East Cutlar Crossing","addr:housenumber":"1168","addr:postcode":"28451","addr:city":"Leland"}},
+{"lat":34.21644,"lon":-78.02017,"t":{"name":"Novant Health","amenity":"clinic"}},
+{"lat":34.32045,"lon":-78.40727,"t":{"name":"Goshen Medical Center - Bolton","amenity":"doctors","addr:street":"9th Street","addr:housenumber":"213","addr:postcode":"28423","addr:city":"Bolton"}}
+]}

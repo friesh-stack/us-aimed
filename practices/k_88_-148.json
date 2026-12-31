@@ -1,0 +1,6 @@
+{"p":[
+{"lat":44.07781,"lon":-73.51424,"t":{"name":"Moriah Health Center","amenity":"clinic","addr:street":"Tom Phelps Lane","addr:housenumber":"33","addr:postcode":"12956","addr:city":"Mineville","website":"https://www.hhhn.org/locations/moriah-health-center/"}},
+{"lat":44.26573,"lon":-73.98447,"t":{"name":"Lake Placid Health and Medical Fitness Center","amenity":"clinic","addr:street":"Old Military Road","addr:housenumber":"203","addr:city":"Lake Placid","website":"https://www.adirondackhealth.org/location/lake-placid-health-and-medical-fitness-center"}},
+{"lat":44.29174,"lon":-73.98713,"t":{"name":"Lake Placid Family Dental","amenity":"dentist","addr:street":"Saranac Avenue","addr:housenumber":"2358","addr:postcode":"12946","addr:city":"Lake Placid"}},
+{"lat":44.29287,"lon":-73.99025,"t":{"name":"With Woman Wellness","amenity":"doctors","healthcare:speciality":"gynaecology"}}
+]}

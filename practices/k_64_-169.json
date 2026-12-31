@@ -1,0 +1,5 @@
+{"p":[
+{"lat":32.03313,"lon":-84.39414,"t":{"name":"Veterinary Services - Doctor Frank E. Pierce","amenity":"veterinary","addr:street":"West Main Street","addr:housenumber":"105","phone":"+1 229 824 5796"}},
+{"lat":32.03848,"lon":-84.3908,"t":{"name":"Lillian Carter Health and Rehabilitation Center","amenity":"clinic","addr:street":"Hospital Street","addr:housenumber":"225","phone":"+1-229-824-7796","website":"http://lilliangcarterhealth.org"}},
+{"lat":32.07199,"lon":-84.21908,"t":{"name":"Americus Veterinary Hospital","amenity":"veterinary","addr:street":"Fetner Drive","addr:housenumber":"1037","addr:postcode":"31709","phone":"+1-229-924-6146","website":"http://americusveterinaryhospital.com/","opening_hours":"Mo-Fr 07:30-17:30"}}
+]}

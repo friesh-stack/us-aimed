@@ -1,0 +1,6 @@
+{"p":[
+{"lat":33.03198,"lon":-85.05934,"t":{"name":"Enoch Callaway Cancer Clinic","amenity":"clinic","healthcare:speciality":"oncology","addr:street":"Medical Drive","addr:housenumber":"111","addr:postcode":"30240","addr:city":"LaGrange","phone":"+1 706 812 2191","website":"https://www.wghealth.org/locations/enoch-callaway-cancer-clinic-1"}},
+{"lat":33.0363,"lon":-85.01108,"t":{"name":"Rad Orthodontics of LaGrange","amenity":"dentist","healthcare:speciality":"dentist","addr:street":"Old Mill Road","addr:housenumber":"104","addr:postcode":"30241","addr:city":"LaGrange"}},
+{"lat":33.0414,"lon":-85.03257,"t":{"name":"Church Street Dental Care & Implant Center","amenity":"dentist","healthcare:speciality":"dentistry","addr:street":"Church Street","addr:housenumber":"307","addr:postcode":"30240","addr:city":"LaGrange","phone":"+1 706-884-3263","website":"https://www.refreshmedentalcenter.com/","opening_hours":"Mo-Th 09:00-16:00"}},
+{"lat":33.3729,"lon":-85.39606,"t":{"name":"Travis P. Phillips DMD","amenity":"dentist","addr:street":"County Road 64","addr:housenumber":"76","addr:city":"Woodland","phone":"+1 256-449-2448","website":"https://drphillipsdentistry.com/locations/woodland/","opening_hours":"Tu,Th 08:00-16:00"}}
+]}

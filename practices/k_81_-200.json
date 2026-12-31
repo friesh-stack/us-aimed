@@ -1,0 +1,9 @@
+{"p":[
+{"lat":40.59112,"lon":-99.86173,"t":{"name":"Elwood Clinic","amenity":"doctors","addr:street":"Smith Avenue","addr:housenumber":"202","addr:postcode":"68937","addr:city":"Elwood","phone":"+1 308 324 8308","website":"https://lexingtonregional.org/getpage.php?name=elwood&sub=Health+Services","opening_hours":"Tu,Th 08:00-12:00"}},
+{"lat":40.60197,"lon":-99.85879,"t":{"name":"B & B Veterinary Services","amenity":"veterinary","addr:street":"Highway 283","addr:housenumber":"42651","addr:postcode":"68937","addr:city":"Elwood","phone":"+1-308-785-2722"}},
+{"lat":40.78519,"lon":-99.75909,"t":{"name":"Plum Creek Medical Group","amenity":"doctors","addr:street":"Buffalo Bend","addr:housenumber":"1103","addr:postcode":"68850","addr:city":"Lexington","phone":"+1 308 324 6386","website":"https://www.plumcreekmedicalgroup.com/lexington/","opening_hours":"Mo-Fr 07:30-17:30; Sa 08:30-11:30"}},
+{"lat":40.85862,"lon":-99.98568,"t":{"name":"Cozad Vision Clinic","amenity":"doctors"}},
+{"lat":40.85997,"lon":-99.98285,"t":{"name":"Cozad Dental Clinic","amenity":"dentist","addr:street":"Avenue E","addr:housenumber":"810","addr:postcode":"69130","addr:city":"Cozad","phone":"+1 308 784 2828","website":"https://www.hecoxdentistry.com/"}},
+{"lat":40.86187,"lon":-99.98569,"t":{"name":"Ide Family Dental","amenity":"dentist","addr:street":"Meridian Avenue","addr:housenumber":"1002","addr:postcode":"69130","addr:city":"Cozad","phone":"+1 308 784 3377","website":"http://www.cozaddentist.com/"}},
+{"lat":40.86906,"lon":-99.9907,"t":{"name":"Cozad Community Medical Clinic","amenity":"doctors","addr:street":"Papio Lane","addr:housenumber":"1803","addr:postcode":"69130","addr:city":"Cozad","phone":"+1 308 784 3535","website":"https://www.cozadhealthcare.com/"}}
+]}

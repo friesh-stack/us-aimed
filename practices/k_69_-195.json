@@ -1,0 +1,6 @@
+{"p":[
+{"lat":34.50576,"lon":-97.00481,"t":{"name":"Sulphur Dentistry & Braces","amenity":"dentist","addr:street":"West Broadway Avenue","addr:housenumber":"2611","addr:postcode":"73086","addr:city":"Sulphur","website":"https://sulphurdentistry.com/"}},
+{"lat":34.50683,"lon":-97.00725,"t":{"name":"Arbuckle Veterinary Clinic","amenity":"veterinary","addr:street":"West Broadway Avenue","addr:housenumber":"2800","addr:postcode":"73086","addr:city":"Sulphur","website":"https://arbucklevetclinic.com/"}},
+{"lat":34.50729,"lon":-97.16786,"t":{"name":"Washita Medical Center","amenity":"clinic"}},
+{"lat":34.73856,"lon":-97.25397,"t":{"name":"DaVita Dialysis","amenity":"clinic","healthcare:speciality":"nephrology","addr:street":"West Grant Avenue","addr:housenumber":"2410","addr:postcode":"73075","addr:city":"Pauls Valley"}}
+]}

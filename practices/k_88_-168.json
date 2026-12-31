@@ -1,0 +1,8 @@
+{"p":[
+{"lat":44.04722,"lon":-83.69306,"t":{"name":"Au Gres Care Clinic","amenity":"clinic"}},
+{"lat":44.19298,"lon":-83.93075,"t":{"name":"Prescott Clinic","amenity":"doctors","addr:street":"Washington Street","addr:housenumber":"125","addr:postcode":"48756","addr:city":"Prescott","phone":"+1-989-873-3352","website":"http://www.prescottclinic.com/"}},
+{"lat":44.2675,"lon":-83.51806,"t":{"name":"Tawas Bay Family Practice Clinic","amenity":"doctors"}},
+{"lat":44.27607,"lon":-83.50908,"t":{"name":"Huron Family Medicine","amenity":"clinic","addr:street":"East German Street","addr:housenumber":"700","addr:postcode":"48763","addr:city":"Tawas City","phone":"+1-989-362-4170","website":"https://sjhsys.org/"}},
+{"lat":44.36951,"lon":-83.80668,"t":{"name":"Northridge Family Practice","amenity":"doctors","addr:street":"Northridge Drive","addr:housenumber":"3190","addr:postcode":"48739","addr:city":"Hale","phone":"+1-989-728-6000","website":"http://northridgefamilypractice.com/"}},
+{"lat":44.37664,"lon":-83.8066,"t":{"name":"Hale Saint Joseph Medical Clinic","amenity":"clinic","addr:street":"Church Street","addr:housenumber":"116","addr:postcode":"48739","addr:city":"Hale","phone":"+1-989-728-4211","website":"https://sjhsys.org/"}}
+]}

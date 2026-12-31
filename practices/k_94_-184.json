@@ -1,0 +1,4 @@
+{"p":[
+{"lat":47.02921,"lon":-91.66637,"t":{"name":"Lakeview Medical Clinic","amenity":"clinic","addr:street":"4th Street","addr:housenumber":"1010","addr:postcode":"55616","addr:city":"Two Harbors","phone":"+1-218-834-7300","website":"https://www.slhduluth.com/Find-a-Location/Lake-View-Hospital.aspx"}},
+{"lat":47.03783,"lon":-91.6684,"t":{"name":"Lake Superior Dental Two Harbors","amenity":"dentist","addr:street":"Highway 2","addr:housenumber":"1453","addr:postcode":"55616","addr:city":"Two Harbors","phone":"+1 218 834 5616","website":"https://lakesuperiordental.com/locations/two-harbors/","opening_hours":"Mo,We,Th 08:00-16:00; Tu 08:00-17:00; Fr 08:00-14:00"}}
+]}

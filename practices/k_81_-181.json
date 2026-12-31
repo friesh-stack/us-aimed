@@ -1,0 +1,19 @@
+{"p":[
+{"lat":40.55377,"lon":-90.03595,"t":{"name":"Graham Medical Group","amenity":"clinic","healthcare:speciality":"general;radiology;blood_check;physiatry;cardiology;pulmonology","addr:street":"South Main Street","addr:housenumber":"180","addr:postcode":"61520","addr:city":"Canton","phone":"+1 309 647 0201","website":"https://www.grahamhealthsystem.org/patient-visitor-resources/maps-directions/graham-medical-group---canton","opening_hours":"Mo-Fr 07:00-17:30"}},
+{"lat":40.558,"lon":-90.02771,"t":{"name":"Stinauer Family Dentistry","amenity":"dentist","addr:street":"North 5th Avenue","addr:housenumber":"148","addr:postcode":"61520","addr:city":"Canton","phone":"+1 309-226-4717","website":"https://www.stinauerfamilydentistry.com/"}},
+{"lat":40.59626,"lon":-90.03302,"t":{"name":"Oakdale Veterinary Center","amenity":"veterinary"}},
+{"lat":40.59952,"lon":-90.03367,"t":{"name":"Spoon River Animal Clinic","amenity":"veterinary","website":"https://www.spoonriveranimalclinic.com/"}},
+{"lat":40.9459,"lon":-90.32922,"t":{"name":"Soderstrom Skin Institute","amenity":"clinic"}},
+{"lat":40.95356,"lon":-90.36486,"t":{"name":"Graham Family Medicine & Specialty Care Clinic","amenity":"clinic"}},
+{"lat":40.95521,"lon":-90.36575,"t":{"name":"OSF Promptcare","amenity":"clinic","phone":"+1-309-343-1000","opening_hours":"Mo-Su 07:00-19:00"}},
+{"lat":40.95599,"lon":-90.36409,"t":{"name":"Fresenius Kidney Care","amenity":"clinic","healthcare:speciality":"nephrology"}},
+{"lat":40.9619,"lon":-90.36476,"t":{"name":"Graham Medical Group - Convenient Care","amenity":"clinic"}},
+{"lat":40.96273,"lon":-90.39304,"t":{"name":"Sweetbriar Family Dentistry","amenity":"dentist","addr:street":"Sweetbriar Place","addr:housenumber":"1237","addr:postcode":"61401","addr:city":"Galesburg","phone":"+1 309 342 7112"}},
+{"lat":40.96294,"lon":-90.39248,"t":{"name":"Knox County Health Deptartment","amenity":"clinic","addr:street":"West Fremont Street","addr:housenumber":"1361","addr:postcode":"61401","addr:city":"Galesburg"}},
+{"lat":40.97112,"lon":-90.38791,"t":{"name":"Lane A. Evans VA Outpatient Clinic","amenity":"clinic","addr:street":"West Carl Sandburg Drive","addr:housenumber":"1090","addr:postcode":"61401","addr:city":"Galesburg","phone":"+1 309 343 0311","website":"https://www.va.gov/iowa-city-health-care/locations/lane-a-evans-va-community-based-outpatient-clinic/","opening_hours":"Mo-Fr 08:00-16:30; PH off"}},
+{"lat":40.97293,"lon":-90.36521,"t":{"name":"Graham Medical Group Center for Ambulatory Care and Imaging Center","amenity":"clinic","addr:street":"North Seminary Street","addr:housenumber":"2028","addr:postcode":"61401","addr:city":"Galesburg"}},
+{"lat":40.97422,"lon":-90.37717,"t":{"name":"Illinois CancerCare","amenity":"clinic","healthcare:speciality":"oncology","addr:street":"Home Boulevard","addr:housenumber":"336","addr:postcode":"61401","addr:city":"Galesburg","phone":"+1 309 341 3000","website":"https://illinoiscancercare.com/locations/galesburg/","opening_hours":"Mo-Fr 07:30-17:00"}},
+{"lat":40.97731,"lon":-90.35986,"t":{"name":"OSF OnCall Urgent Care","amenity":"clinic","healthcare:speciality":"urgent","addr:street":"Veterans Drive","addr:postcode":"61401","addr:city":"Galesburg"}},
+{"lat":40.97764,"lon":-90.36326,"t":{"name":"Aspen Dental","amenity":"dentist","addr:street":"Volunteer Drive","addr:housenumber":"2506","addr:postcode":"61401","addr:city":"Galesburg","phone":"+1-309-341-4630"}},
+{"lat":40.97865,"lon":-90.36199,"t":{"name":"Knox Family Smiles","amenity":"dentist","addr:street":"Knox Square Drive","addr:housenumber":"506","addr:postcode":"61401","addr:city":"Galesburg","phone":"+1-309-565-8374","website":"https://knoxfamilysmiles.com/","opening_hours":"Mo-Tu,Th 08:00-16:00; We 09:00-17:00; Sa 08:00-12:00; PH closed"}}
+]}

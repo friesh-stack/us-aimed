@@ -1,0 +1,7 @@
+{"p":[
+{"lat":37.20377,"lon":-88.06122,"t":{"name":"Caldwell Medical Associates","amenity":"clinic","addr:street":"Cassidy Avenue","addr:housenumber":"700","addr:postcode":"42411","addr:city":"Fredonia"}},
+{"lat":37.21717,"lon":-88.06216,"t":{"name":"Fredonia Family Care","amenity":"doctors","addr:street":"Marion Road","addr:housenumber":"21234","addr:postcode":"42411","addr:city":"Fredonia"}},
+{"lat":37.4196,"lon":-88.34458,"t":{"name":"Hardin Co Dental Clinic","amenity":"dentist","addr:street":"Main Street","addr:housenumber":"230","addr:postcode":"62982","addr:city":"Rosiclare","phone":"+1-618-285-3930","opening_hours":"Mo-Sa 09:00-17:00"}},
+{"lat":37.42301,"lon":-88.35128,"t":{"name":"Hardin Co Clinic","amenity":"clinic"}},
+{"lat":37.45709,"lon":-88.35141,"t":{"name":"Southern 7 Health Department","amenity":"clinic","addr:street":"Il 146","addr:postcode":"62931","addr:city":"Elizabethtown","phone":"+1-618-285-6215","opening_hours":"We 13:00-17:00"}}
+]}

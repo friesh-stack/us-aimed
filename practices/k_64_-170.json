@@ -1,0 +1,15 @@
+{"p":[
+{"lat":32.41368,"lon":-84.89466,"t":{"name":"Winder Health Clinic","amenity":"clinic"}},
+{"lat":32.41394,"lon":-84.89416,"t":{"name":"Winder Health Clinic","amenity":"clinic"}},
+{"lat":32.41751,"lon":-84.94236,"t":{"name":"DaVita Dialysis","amenity":"clinic","healthcare:speciality":"dialysis"}},
+{"lat":32.48018,"lon":-84.98505,"t":{"name":"Columbus Clinic","amenity":"clinic"}},
+{"lat":32.48051,"lon":-84.98285,"t":{"name":"Padmont, family, medicine, center.","amenity":"doctors","addr:street":"10th St","addr:housenumber":"1800","addr:postcode":"31909"}},
+{"lat":32.48128,"lon":-84.98677,"t":{"name":"John B. Amos Cancer Center","amenity":"clinic","healthcare:speciality":"oncology","addr:street":"5th Avenue","addr:housenumber":"1831","addr:postcode":"31904","addr:city":"Columbus","phone":"+1-706-320-8700","website":"https://www.care.piedmont.org/locations/location-details/practice/1379"}},
+{"lat":32.48144,"lon":-84.94456,"t":{"name":"MainStreet Family Care","amenity":"clinic","addr:street":"Macon Road","addr:housenumber":"3201","addr:postcode":"31906","addr:city":"Columbus","contact:phone":"+1-706-225-8773","contact:website":"https://www.mainstreetfamilycare.com/locations/columbus/","opening_hours":"Mo-Fr 08:00-20:00; Sa-Su 09:00-21:00"}},
+{"lat":32.48338,"lon":-84.96903,"t":{"name":"Rivertown Psychiatry","amenity":"clinic","addr:postcode":"31901","opening_hours":"Mo-Fr 08:00-16:00"}},
+{"lat":32.48345,"lon":-84.98269,"t":{"name":"Veritas Spine and Joint","amenity":"doctors","addr:street":"20th Street","addr:housenumber":"717"}},
+{"lat":32.48358,"lon":-84.97875,"t":{"name":"Columbus Health Department","amenity":"doctors","addr:street":"Comer Avenue","addr:housenumber":"2100","addr:postcode":"31904","addr:city":"Columbus","phone":"+1 706 321 6300","website":"https://westcentralhealthdistrict.com/counties/columbus/"}},
+{"lat":32.48485,"lon":-84.97707,"t":{"name":"Camilo Gabiana, MD","amenity":"doctors","addr:street":"Talbotton Road","addr:housenumber":"1130","addr:postcode":"31904","addr:city":"Columbus","phone":"+1-706-641-6908","website":"https://www.gdicolumbus.com/","opening_hours":"Mo-Fr 08:00-18:00"}},
+{"lat":32.48485,"lon":-84.93817,"t":{"name":"Midtown Acute Care","amenity":"clinic"}},
+{"lat":32.49281,"lon":-84.91312,"t":{"name":"Macon Road Veterinay Clinic","amenity":"veterinary"}}
+]}

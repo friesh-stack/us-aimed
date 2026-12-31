@@ -1,0 +1,17 @@
+{"p":[
+{"lat":35.19163,"lon":-114.01841,"t":{"name":"Ridge View Dental","amenity":"dentist"}},
+{"lat":35.19239,"lon":-114.06169,"t":{"name":"Charles J. Lucero, DDS","amenity":"dentist","addr:street":"Grandview Avenue","addr:housenumber":"411","addr:postcode":"86401","addr:city":"Kingman"}},
+{"lat":35.2182,"lon":-114.03966,"t":{"name":"Cerbat Dental Group","amenity":"dentist","addr:street":"Beverly Avenue","addr:housenumber":"1720","addr:postcode":"86409","addr:city":"Kingman"}},
+{"lat":35.21821,"lon":-114.03926,"t":{"name":"KRMC Urgent Care","amenity":"clinic","healthcare:speciality":"emergency","addr:street":"Beverly Avenue","addr:housenumber":"1726","addr:city":"Kingman"}},
+{"lat":35.22201,"lon":-114.04271,"t":{"name":"Tyler T. Tatton, DDS","amenity":"dentist","healthcare:speciality":"general","addr:street":"Sycamore Avenue","addr:housenumber":"988","addr:postcode":"86409","addr:city":"Kingman"}},
+{"lat":35.22221,"lon":-114.20009,"t":{"name":"Golden Valley Medical Center","amenity":"clinic","addr:street":"West Highway 68","addr:housenumber":"4995","addr:postcode":"86413","addr:city":"Golden Valley","opening_hours":"Mo-Fr 07:00-17:00"}},
+{"lat":35.22257,"lon":-114.04061,"t":{"name":"KRMC Imaging Center","amenity":"doctors","healthcare:speciality":"radiology","addr:street":"Sycamore Avenue","addr:housenumber":"1033","addr:postcode":"86409","addr:city":"Kingman"}},
+{"lat":35.22518,"lon":-114.02696,"t":{"name":"Desert Family Eye Center PC","amenity":"doctors","addr:street":"Airway Avenue","addr:housenumber":"2187","addr:postcode":"86409","addr:city":"Kingman"}},
+{"lat":35.22522,"lon":-114.02993,"t":{"name":"Absolute Smiles Dentistry","amenity":"dentist","addr:street":"Airway Avenue","addr:housenumber":"2065","addr:postcode":"86409","addr:city":"Kingman","phone":"+1-928-718-0002","website":"https://www.absolutesmiles.com/","opening_hours":"Mo-Th 08:00-17:00"}},
+{"lat":35.22535,"lon":-114.03306,"t":{"name":"AZ Cancer Center","amenity":"doctors","healthcare:speciality":"oncology","addr:street":"Airway Avenue","addr:housenumber":"1755","addr:postcode":"86401","addr:city":"Kingman"}},
+{"lat":35.2254,"lon":-114.03338,"t":{"name":"Lakeside Heart & Vascular Center","amenity":"doctors","healthcare:speciality":"cardiology","addr:street":"Airway Avenue","addr:housenumber":"1753","addr:postcode":"86401","addr:city":"Kingman","phone":"+1-928-453-2727","website":"https://www.lakesideheart.com/"}},
+{"lat":35.22548,"lon":-114.03169,"t":{"name":"Let's C U Smile Dentistry","amenity":"dentist","addr:street":"Airway Avenue","addr:housenumber":"1795"}},
+{"lat":35.22567,"lon":-114.03337,"t":{"name":"Heart Insitute of Northern Arizona","amenity":"doctors","healthcare:speciality":"cardiology","addr:street":"Airway Avenue","addr:housenumber":"1753","addr:postcode":"86401","addr:city":"Kingman","phone":"+1-928-692-6200"}},
+{"lat":35.23371,"lon":-114.03776,"t":{"name":"Aspen Dental","amenity":"dentist","addr:street":"Stockton Hill Road","addr:housenumber":"3795","addr:postcode":"86401","addr:city":"Kingman"}},
+{"lat":35.24947,"lon":-114.04,"t":{"name":"Stockton Hill Animal Hospital","amenity":"veterinary","addr:street":"Stockton Hill Road","addr:housenumber":"4335","addr:postcode":"86409","addr:city":"Kingman","phone":"+1-928-757-7979","website":"https://www.kingmanveterinarian.com/"}}
+]}

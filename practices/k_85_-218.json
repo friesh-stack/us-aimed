@@ -1,0 +1,4 @@
+{"p":[
+{"lat":42.82427,"lon":-108.72981,"t":{"name":"Lander Valley Family Practice","amenity":"doctors","addr:street":"Buena Vista Drive","addr:housenumber":"950","addr:postcode":"82520","addr:city":"Lander","phone":"+1-307-332-3050","website":"http://www.landervalleyfamilypractice.com/"}},
+{"lat":42.82484,"lon":-108.73112,"t":{"name":"Lander Medical Clinic","amenity":"doctors","addr:street":"Buena Vista Drive","addr:housenumber":"745","addr:postcode":"82520","addr:city":"Lander","phone":"+1-307-332-2941","website":"https://landermedicalclinic.com/","opening_hours":"Mo-Fr 07:00-17:00; Sa 09:00-13:00"}}
+]}

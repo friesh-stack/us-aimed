@@ -1,0 +1,12 @@
+{"p":[
+{"lat":46.87886,"lon":-102.79141,"t":{"name":"Custom Endodontics","amenity":"dentist","addr:street":"West Villard Street","addr:housenumber":"401","addr:postcode":"58601","addr:city":"Dickinson"}},
+{"lat":46.87929,"lon":-102.78294,"t":{"name":"Chatter Pediatric Therapy","amenity":"doctors","healthcare:speciality":"paediatrics"}},
+{"lat":46.88561,"lon":-102.81152,"t":{"name":"Connect Medical Clinic","amenity":"clinic"}},
+{"lat":46.88636,"lon":-102.82349,"t":{"name":"Sanford Health","amenity":"clinic","addr:street":"Fairway Street","addr:housenumber":"2615","addr:postcode":"58601","addr:city":"Dickinson"}},
+{"lat":46.88835,"lon":-102.78518,"t":{"name":"Great Plains Clinic, P.C.","amenity":"doctors","addr:street":"9th Street West","addr:housenumber":"33","addr:postcode":"58601","addr:city":"Dickinson","phone":"+1 701 483 6017","website":"https://www.greatplainsclinic.com/","opening_hours":"Mo-Fr 07:30-17:00"}},
+{"lat":46.89334,"lon":-102.83432,"t":{"name":"Dickinson VA Clinic","amenity":"clinic","website":"https://www.va.gov/fargo-health-care/locations/dickinson-va-clinic/"}},
+{"lat":46.89733,"lon":-102.78773,"t":{"name":"Sticka Dental Clinic","amenity":"dentist","addr:street":"14th Street West","addr:housenumber":"239","addr:postcode":"58601","addr:city":"Dickinson","phone":"+1 701-483-3462","website":"https://www.stickadental.com/"}},
+{"lat":46.89944,"lon":-102.78738,"t":{"name":"Selle Family Dental","amenity":"dentist","addr:street":"Western Drive","addr:housenumber":"1560","addr:postcode":"58601","addr:city":"Dickinson","website":"https://www.sellefamilydental.com/"}},
+{"lat":46.90003,"lon":-102.79798,"t":{"name":"Robinson Family Dental","amenity":"dentist","addr:street":"Prairie Avenue","addr:housenumber":"1524"}},
+{"lat":46.90654,"lon":-102.81362,"t":{"name":"State Ave Veterinarian Clinic","amenity":"veterinary","addr:street":"21st Street West","addr:housenumber":"1920","opening_hours":"Mo-Th 07:30-17:00"}}
+]}

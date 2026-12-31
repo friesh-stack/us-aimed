@@ -1,0 +1,6 @@
+{"p":[
+{"lat":45.5214,"lon":-109.43893,"t":{"name":"Absarokee Family Medicine","amenity":"doctors","addr:street":"North Montana Avenue","addr:housenumber":"55","addr:postcode":"59001","addr:city":"Absarokee","phone":"+1 406-328-4497","website":"http://www.svh-mt.org/services-and-departments/primary-care/clinics/absarokee-medical-clinic/"}},
+{"lat":45.52145,"lon":-109.43893,"t":{"name":"Absarokee Medical Clinic","amenity":"clinic","addr:street":"North Montana Avenue","addr:housenumber":"55","addr:postcode":"59001","addr:city":"Absarokee","opening_hours":"Mo-Th 08:00-17:00"}},
+{"lat":45.53102,"lon":-109.43876,"t":{"name":"Stillwater Veterinary Clinic","amenity":"veterinary"}},
+{"lat":45.64301,"lon":-109.25942,"t":{"name":"Community Health Services","amenity":"doctors","addr:street":"North A Street","addr:housenumber":"407","addr:postcode":"59019","addr:city":"Columbus"}}
+]}

@@ -1,0 +1,7 @@
+{"p":[
+{"lat":39.39747,"lon":-79.39413,"t":{"name":"Garrett Family Medicine","amenity":"doctors","healthcare:speciality":"general","addr:street":"Wolf Acres Drive","addr:housenumber":"69"}},
+{"lat":39.39802,"lon":-79.3965,"t":{"name":"Countryside Animal Hospital","amenity":"veterinary","addr:street":"Weber Road","addr:housenumber":"50"}},
+{"lat":39.40514,"lon":-79.40069,"t":{"name":"Wellspring Family Medicine","amenity":"doctors","healthcare:speciality":"general","addr:street":"East Oak Street","addr:housenumber":"736"}},
+{"lat":39.41413,"lon":-79.00083,"t":{"name":"DaVita Dialysis","amenity":"clinic","healthcare:speciality":"nephrology"}},
+{"lat":39.42,"lon":-79.40074,"t":{"name":"Headwaters Restoration Therapy","amenity":"doctors","healthcare:speciality":"general","addr:street":"Thayer Center","addr:housenumber":"4000","addr:postcode":"21550","addr:city":"Oakland","phone":"+1 301-859-7178","opening_hours":"Mo-Fr 08:00-16:30"}}
+]}

@@ -1,0 +1,16 @@
+{"p":[
+{"lat":46.71489,"lon":-117.18001,"t":{"name":"Palouse Pediatric Dentistry","amenity":"dentist","addr:street":"Southeast Bishop Boulevard","addr:housenumber":"275","addr:postcode":"99163","addr:city":"Pullman"}},
+{"lat":46.716,"lon":-117.17944,"t":{"name":"Planned Parenthood","amenity":"clinic"}},
+{"lat":46.72038,"lon":-117.13684,"t":{"name":"Alpine Animal Hospital","amenity":"veterinary","addr:street":"SR 270","addr:housenumber":"4853","addr:postcode":"99163","addr:city":"Pullman","website":"http://alpineanimalhospital.com/"}},
+{"lat":46.72169,"lon":-117.00084,"t":{"name":"Bearable Dentistry","amenity":"dentist","addr:street":"South Main Street","addr:housenumber":"1410","addr:postcode":"83843","addr:city":"Moscow","phone":"+1-208-882-3214"}},
+{"lat":46.72724,"lon":-117.00922,"t":{"name":"Student Health Center","amenity":"clinic"}},
+{"lat":46.72731,"lon":-117.16612,"t":{"name":"WSU Health & Wellness Services","amenity":"clinic","addr:street":"Southeast Washington Street","addr:housenumber":"1125"}},
+{"lat":46.72849,"lon":-117.00173,"t":{"name":"Latah Community Health","amenity":"doctors","addr:street":"South Main Street","addr:housenumber":"719","addr:postcode":"83843","addr:city":"Moscow","phone":"+1-208-848-8300"}},
+{"lat":46.73601,"lon":-117.03623,"t":{"name":"QuickCARE","amenity":"doctors","addr:street":"West A Street","addr:housenumber":"2500","addr:postcode":"83843","addr:city":"Moscow","phone":"+1-208-882-0540","website":"https://gritman.org/services-care-areas/family-internal-medicine/moscow-family-medicine/","opening_hours":"Mo-Fr 08:00-19:30; Sa 08:00-16:30; Su 11:00-16:30"}},
+{"lat":46.73603,"lon":-117.03632,"t":{"name":"Moscow Family Medicine Westside","amenity":"doctors","addr:street":"West A Street","addr:housenumber":"2500","addr:postcode":"83843","addr:city":"Moscow","phone":"+1-208-882-2011","website":"https://gritman.org/services-care-areas/family-internal-medicine/moscow-family-medicine/","opening_hours":"Mo-Fr 08:00-17:00"}},
+{"lat":46.73819,"lon":-117.16738,"t":{"name":"Pullman Family Medicine","amenity":"doctors"}},
+{"lat":46.73877,"lon":-117.00107,"t":{"name":"Palouse Animal Welness & Surgery","amenity":"veterinary","addr:street":"North Main Street","addr:housenumber":"504","addr:postcode":"83843","addr:city":"Moscow","phone":"+1-208-883-9663","website":"https://www.pawsvet.com/"}},
+{"lat":46.86887,"lon":-117.37624,"t":{"name":"Whitman Medical Group","amenity":"doctors","addr:street":"West Fairview Street","addr:housenumber":"1210","addr:postcode":"99111","addr:city":"Colfax","phone":"+1-509-397-4717","website":"https://www.whitmanmedicalgroup.net/"}},
+{"lat":46.87969,"lon":-117.36513,"t":{"name":"Mint Condition Dental- Colfax","amenity":"dentist","healthcare:speciality":"dentistry","addr:street":"South Main Street","addr:housenumber":"204","addr:postcode":"99111","addr:city":"Colfax","website":"https://www.mintyteeth.com/locations/colfax-dental-care/","opening_hours":"Mo-Fr 08:00-15:00; Tu,Th 08:00-17:00"}},
+{"lat":46.88833,"lon":-117.36465,"t":{"name":"Bunchgrass Veterinary","amenity":"veterinary"}}
+]}

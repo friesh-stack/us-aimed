@@ -1,0 +1,9 @@
+{"p":[
+{"lat":39.59792,"lon":-110.81991,"t":{"name":"Price VA Clinic","amenity":"clinic","healthcare:speciality":"general;internal","addr:street":"South 600 West","addr:housenumber":"189","addr:postcode":"84501-2833","addr:city":"Price","phone":"+1 435-613-0342","website":"https://www.va.gov/salt-lake-city-health-care/locations/price-va-clinic/","opening_hours":"Mo-Fr 08:00-16:30; Sa,Su off"}},
+{"lat":39.59922,"lon":-110.77775,"t":{"name":"Castle Country Veterinary","amenity":"veterinary","addr:street":"East Airport Road","addr:housenumber":"1989","addr:postcode":"84501","addr:city":"Price","phone":"+1 435 637 5797","website":"https://www.castlecountryvet.net/","opening_hours":"Mo-Fr 08:00-12:00,13:00-17:00"}},
+{"lat":39.59924,"lon":-110.79836,"t":{"name":"Four Corners Community Behavioral Health Admin. and Community Clinic","amenity":"clinic","healthcare:speciality":"psychiatry","addr:street":"East Main Street","addr:housenumber":"690","addr:postcode":"84501","addr:city":"Price","website":"www.FourCorners.ws","opening_hours":"Mo-Fr 08:00-17:00"}},
+{"lat":39.59937,"lon":-110.80944,"t":{"name":"Four Corners Community Behavioral Health","amenity":"clinic","addr:street":"South 100 East","addr:housenumber":"23","addr:postcode":"84501","addr:city":"Price"}},
+{"lat":39.60265,"lon":-110.83428,"t":{"name":"Castleview Hospital Surgery Center","amenity":"clinic","healthcare:speciality":"surgery","addr:street":"North Fairgrounds Road","addr:housenumber":"200","addr:postcode":"84501","addr:city":"Price"}},
+{"lat":39.6043,"lon":-110.83424,"t":{"name":"Stilson Family Dental","amenity":"dentist","addr:street":"North Fairgrounds Road","addr:housenumber":"250","addr:postcode":"84501","addr:city":"Price","phone":"+1-435-637-0424"}},
+{"lat":39.68484,"lon":-110.85442,"t":{"name":"Helper Clinic","amenity":"clinic"}}
+]}

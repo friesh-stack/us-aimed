@@ -1,0 +1,16 @@
+{"p":[
+{"lat":39.16162,"lon":-75.51458,"t":{"name":"Delaware Hospice","amenity":"clinic","addr:street":"East Loockerman Street","addr:housenumber":"555","addr:postcode":"19901","phone":"+1-302-678-4444","website":"https://www.delawarehospice.org/","opening_hours":"Mo-Fr 09:00-17:00"}},
+{"lat":39.1841,"lon":-75.54477,"t":{"name":"Student Health Center","amenity":"clinic"}},
+{"lat":39.18994,"lon":-75.52661,"t":{"name":"Fan Care Center","amenity":"clinic"}},
+{"lat":39.29288,"lon":-75.6222,"t":{"name":"Bayhealth Emergency Center, Smyrna","amenity":"clinic","addr:street":"North Carter Road","addr:housenumber":"401","addr:postcode":"19977","addr:city":"Smyrna","phone":"+1 302 659 2190","website":"https://www.bayhealth.org/smyrna-emergency-center/bayhealth-emergency-center-smyrna","opening_hours":"24/7"}},
+{"lat":39.29983,"lon":-75.60445,"t":{"name":"Smyrna Health & Wellness Center","amenity":"clinic","addr:street":"South Main Street","addr:housenumber":"100","addr:postcode":"19977","addr:city":"Smyrna","phone":"+1 302-659-4444","website":"https://www.christianacare.org/smyrna"}},
+{"lat":39.40014,"lon":-75.87128,"t":{"name":"Cecil-Kent Medical Center","amenity":"doctors","addr:street":"South Bohemia Avenue","addr:housenumber":"251","addr:postcode":"21913","addr:city":"Cecilton"}},
+{"lat":39.42362,"lon":-75.76499,"t":{"name":"Middletown Vet Pet Resort","amenity":"veterinary"}},
+{"lat":39.42405,"lon":-75.765,"t":{"name":"Middletown Vetinary Hospital","amenity":"veterinary"}},
+{"lat":39.43579,"lon":-75.72161,"t":{"name":"Cardiology Physicians","amenity":"doctors","addr:street":"Industrial Drive","addr:housenumber":"1050","addr:postcode":"19702"}},
+{"lat":39.43911,"lon":-75.74541,"t":{"name":"Premier Comprehensive Dental","amenity":"dentist","addr:street":"Celebration Court","addr:housenumber":"212","addr:postcode":"19709","addr:city":"Middletown","phone":"+1 302-378-3131","website":"https://www.premiercdental.com/"}},
+{"lat":39.44981,"lon":-75.70401,"t":{"name":"Main Street Veterinary Clinic","amenity":"veterinary","addr:street":"East Main Street","addr:housenumber":"370","addr:postcode":"19709","addr:city":"Middletown","phone":"+1 302-376-1400","website":"https://msvmiddletown.com/","opening_hours":"\"by appointment\""}},
+{"lat":39.44983,"lon":-75.70384,"t":{"name":"Limestone Open MRI & Imaging Center","amenity":"doctors","healthcare:speciality":"radiology","addr:street":"East Main Street","addr:housenumber":"374","addr:postcode":"19709","addr:city":"Middletown","phone":"+1 302-246-2001","website":"https://www.delawaremriandimaging.com/"}},
+{"lat":39.45018,"lon":-75.71098,"t":{"name":"Bayhealth Outpatient Center","amenity":"doctors","healthcare:speciality":"radiology","addr:street":"East Main Street","addr:housenumber":"209","addr:postcode":"19709","addr:city":"Middletown","phone":"+1 302-378-1199","website":"https://www.bayhealth.org/locations/outpatient-center-middletown","opening_hours":"Mo-Fr 07:00-16:30"}},
+{"lat":39.45052,"lon":-75.72272,"t":{"name":"Willow Grace Veterinary Hospital","amenity":"veterinary","addr:street":"West Main Street","addr:housenumber":"311","addr:postcode":"19709","addr:city":"Middletown","opening_hours":"Mo-Sa 08:00-19:00"}}
+]}

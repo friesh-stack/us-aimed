@@ -1,0 +1,7 @@
+{"p":[
+{"lat":33.05356,"lon":-110.91504,"t":{"name":"Dr. Jeff Crawford","amenity":"clinic"}},
+{"lat":33.06017,"lon":-110.90641,"t":{"name":"Chiropractor","amenity":"clinic"}},
+{"lat":33.39375,"lon":-110.77528,"t":{"name":"Doctor Office","amenity":"doctors"}},
+{"lat":33.39559,"lon":-110.78788,"t":{"name":"Diamond M Dental","amenity":"dentist","addr:street":"West Oak Street","addr:housenumber":"198","addr:postcode":"85501","addr:city":"Globe"}},
+{"lat":33.3957,"lon":-110.78725,"t":{"name":"Pal Verde Family Medical Care","amenity":"doctors","addr:street":"South Broad Street","addr:housenumber":"108","addr:postcode":"85501","addr:city":"Globe"}}
+]}

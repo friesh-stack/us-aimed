@@ -1,0 +1,8 @@
+{"p":[
+{"lat":30.17938,"lon":-82.67834,"t":{"name":"Mercy Medical","amenity":"clinic"}},
+{"lat":30.17962,"lon":-82.66716,"t":{"name":"Aspen Dental","amenity":"dentist","addr:street":"West US Highway 90","addr:housenumber":"2141","addr:postcode":"32055","addr:city":"Lake City"}},
+{"lat":30.1797,"lon":-82.68103,"t":{"name":"Complete Dental of Lake City","amenity":"dentist","addr:street":"West US Highway 90","addr:housenumber":"2970","addr:postcode":"32055","addr:city":"Lake City"}},
+{"lat":30.18248,"lon":-82.65822,"t":{"name":"Caring Hands Animal Hospital","amenity":"veterinary","addr:street":"West US Highway 90","addr:housenumber":"1541","addr:postcode":"32055","addr:city":"Lake City","opening_hours":"Mo,Tu 07:45-17:30; We 07:45-17:00; Th,Fr 07:45-17:30; Sa 07:45-12:00"}},
+{"lat":30.18287,"lon":-82.70705,"t":{"name":"Dynamic Health Center","amenity":"clinic"}},
+{"lat":30.31176,"lon":-82.97426,"t":{"name":"Family Focus Eye Care","amenity":"clinic","healthcare:speciality":"ophthalmology","website":"https://columbiaeyeassociates.com/locations/live-oak-fl/","opening_hours":"Mo-Fr 08:30-17:00"}}
+]}

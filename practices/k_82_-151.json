@@ -1,0 +1,21 @@
+{"p":[
+{"lat":41.00035,"lon":-75.27148,"t":{"name":"Bartonsville Family Dental","amenity":"dentist"}},
+{"lat":41.00146,"lon":-75.19766,"t":{"name":"Lifetime Dental of Stroudsburg","amenity":"dentist"}},
+{"lat":41.00389,"lon":-75.157,"t":{"name":"Advanced Dental Associates","amenity":"dentist","addr:street":"Independence Road","addr:housenumber":"528","addr:postcode":"18301","addr:city":"East Stroudsburg"}},
+{"lat":41.0198,"lon":-75.17921,"t":{"name":"Eberhardt Dental","amenity":"dentist"}},
+{"lat":41.02028,"lon":-75.17968,"t":{"name":"DaVita Dialysis","amenity":"clinic","healthcare:speciality":"nephrology","addr:street":"Eagles Glen Plaza","addr:housenumber":"166","addr:postcode":"18301","addr:city":"East Stroudsburg"}},
+{"lat":41.02966,"lon":-75.15746,"t":{"name":"Smithfield Animal Hospital","amenity":"veterinary","addr:street":"Milford Road","addr:housenumber":"2230","addr:postcode":"18301","addr:city":"East Stroudsburg"}},
+{"lat":41.0502,"lon":-75.11213,"t":{"name":"Pocono Urgent Care","amenity":"doctors","addr:street":"Milford Road","addr:housenumber":"4545","addr:postcode":"18302","addr:city":"East Stroudsburg"}},
+{"lat":41.06519,"lon":-75.05898,"t":{"name":"Sibbering & Mielnicki Associates","amenity":"doctors","addr:street":"Milford Road","addr:housenumber":"5221","addr:postcode":"18302","addr:city":"East Stroudsburg"}},
+{"lat":41.10653,"lon":-75.09045,"t":{"name":"Bear Lodge","amenity":"clinic"}},
+{"lat":41.10824,"lon":-75.48779,"t":{"name":"Pocono Lake Animal Hospital","amenity":"veterinary"}},
+{"lat":41.10896,"lon":-75.40439,"t":{"name":"Dr. Michael P. Olinits","amenity":"dentist"}},
+{"lat":41.10969,"lon":-75.40622,"t":{"name":"Summit Smiles","amenity":"dentist","addr:street":"Route 940","addr:housenumber":"2633","addr:postcode":"18346","addr:city":"Pocono Summit"}},
+{"lat":41.11159,"lon":-75.38386,"t":{"name":"St Luke's Health Center - Pocono Summit","amenity":"doctors"}},
+{"lat":41.12116,"lon":-75.42444,"t":{"name":"Health Lodge","amenity":"clinic"}},
+{"lat":41.12368,"lon":-75.3725,"t":{"name":"Aspen Dental","amenity":"dentist","addr:street":"PA 940","addr:housenumber":"3257","addr:postcode":"18344","addr:city":"Mount Pocono"}},
+{"lat":41.12822,"lon":-75.35982,"t":{"name":"Mount Pocono Dental Care","amenity":"dentist","addr:street":"Sterling Road","addr:housenumber":"33","addr:postcode":"18344","addr:city":"Mount Pocono"}},
+{"lat":41.20115,"lon":-75.24533,"t":{"name":"Canadensis Veterinary Clinic","amenity":"veterinary","addr:street":"Route 390","addr:housenumber":"2560","addr:postcode":"18325","addr:city":"Canadensis"}},
+{"lat":41.3435,"lon":-75.03461,"t":{"name":"Pike County Family Health Center","amenity":"clinic","addr:street":"PA-739","addr:housenumber":"750","addr:postcode":"18428","addr:city":"Lords Valley"}},
+{"lat":41.35166,"lon":-75.05017,"t":{"name":"Lords Valley Dental Care","amenity":"dentist","addr:street":"PA-739","addr:housenumber":"642","addr:postcode":"18428","addr:city":"Lords Valley"}}
+]}

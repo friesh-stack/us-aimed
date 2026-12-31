@@ -1,0 +1,15 @@
+{"p":[
+{"lat":37.11069,"lon":-82.80183,"t":{"name":"Mountain Instant Care","amenity":"doctors","phone":"+1 606 6337000"}},
+{"lat":37.11732,"lon":-82.82436,"t":{"name":"David Narramore","amenity":"dentist","phone":"+1 606 6334854"}},
+{"lat":37.11998,"lon":-82.59919,"t":{"name":"Tru-Care Clinic","amenity":"clinic"}},
+{"lat":37.12389,"lon":-82.60455,"t":{"name":"Pound Comprehensive Clinic","amenity":"clinic","addr:street":"Main Street","addr:housenumber":"8350","addr:postcode":"24279","addr:city":"Pound"}},
+{"lat":37.39195,"lon":-82.53435,"t":{"name":"Valley Veterinary Clinic","amenity":"veterinary","addr:street":"Compton Drive","addr:housenumber":"65","addr:postcode":"41501","addr:city":"Pikeville"}},
+{"lat":37.46322,"lon":-82.52641,"t":{"name":"Pediatric Associates of Pikeville","amenity":"doctors","phone":"+1 606 432 3221","website":"https://islandcreekclinic.com/"}},
+{"lat":37.46329,"lon":-82.52646,"t":{"name":"Asthma & Allergy Center","amenity":"doctors","phone":"+1 606 432 0174","website":"https://aacenter.com/"}},
+{"lat":37.47229,"lon":-82.53067,"t":{"name":"PMC Physicians Clinic","amenity":"doctors"}},
+{"lat":37.4726,"lon":-82.52615,"t":{"name":"PMC Paint Management & Outpatient Pharmacy","amenity":"clinic","addr:street":"Hibbard Street","addr:housenumber":"231","addr:postcode":"41501","addr:city":"Pikeville","phone":"+1-606-218-2217","website":"https://www.pikevillehospital.org"}},
+{"lat":37.47333,"lon":-82.52301,"t":{"name":"PMC Employee Health","amenity":"doctors"}},
+{"lat":37.47349,"lon":-82.52328,"t":{"name":"Pikeville Medical Diagnostic Center & Employee Health","amenity":"clinic","addr:street":"South Bypass Road","addr:housenumber":"972","addr:postcode":"41501","addr:city":"Pikeville"}},
+{"lat":37.47359,"lon":-82.52341,"t":{"name":"PMC Medical Diagnostics","amenity":"clinic"}},
+{"lat":37.48494,"lon":-82.50946,"t":{"name":"Big Sandy Dental Center","amenity":"dentist","addr:street":"Town Mountain Road","addr:housenumber":"180","addr:postcode":"41501","addr:city":"Pikeville"}}
+]}

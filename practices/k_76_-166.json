@@ -1,0 +1,21 @@
+{"p":[
+{"lat":38.32959,"lon":-82.93271,"t":{"name":"Bluegrass Animal Clinic","amenity":"veterinary","addr:street":"East Main Street","addr:housenumber":"703","addr:postcode":"41143","addr:city":"Grayson","contact:phone":"+16064745872","opening_hours":"Mo-Fr 08:00-17:00; Sa 08:00-12:00"}},
+{"lat":38.33152,"lon":-82.94238,"t":{"name":"All Creatures Veterinary Care","amenity":"veterinary"}},
+{"lat":38.34627,"lon":-82.94487,"t":{"name":"Grayson Health Park","amenity":"clinic","addr:street":"KY 1947","addr:housenumber":"300","addr:postcode":"41143","addr:city":"Grayson"}},
+{"lat":38.34664,"lon":-82.94434,"t":{"name":"Fresenius Kidney Care","amenity":"clinic","healthcare:speciality":"nephrology"}},
+{"lat":38.34692,"lon":-82.94206,"t":{"name":"King's Daughters - Carter County & Henry Adkins Primary Care","amenity":"doctors","addr:street":"KY-1947","addr:housenumber":"105","addr:postcode":"41143","addr:city":"Grayson","opening_hours":"Mo-Fr 08:00-16:00"}},
+{"lat":38.38986,"lon":-82.71242,"t":{"name":"King's Daughters Urgent Care Center","amenity":"clinic","addr:street":"US-60","addr:housenumber":"12470","addr:postcode":"41102","addr:city":"Ashland","opening_hours":"Su-Sa 09:00-21:00"}},
+{"lat":38.39667,"lon":-82.55803,"t":{"name":"Ceredo-Kenova Animal Clinic","amenity":"veterinary"}},
+{"lat":38.39691,"lon":-82.56051,"t":{"name":"Animal ER","amenity":"veterinary"}},
+{"lat":38.39706,"lon":-82.56087,"t":{"name":"Bowen Family Dentistry","amenity":"dentist"}},
+{"lat":38.39709,"lon":-82.55258,"t":{"name":"Jarrell Family Medicine","amenity":"doctors"}},
+{"lat":38.3974,"lon":-82.5628,"t":{"name":"OnCall Health & Aesthetic Care","amenity":"clinic"}},
+{"lat":38.39785,"lon":-82.56758,"t":{"name":"Family Medical Center","amenity":"clinic"}},
+{"lat":38.39939,"lon":-82.57812,"t":{"name":"Diversified Assessment & Therapy Services","amenity":"clinic"}},
+{"lat":38.40211,"lon":-82.5815,"t":{"name":"Thomas L. Tyree D.D.S. Family Dentistry","amenity":"dentist"}},
+{"lat":38.40648,"lon":-82.50116,"t":{"name":"Valley Health Westmoreland","amenity":"clinic"}},
+{"lat":38.4119,"lon":-82.53748,"t":{"name":"Necco","amenity":"clinic"}},
+{"lat":38.42026,"lon":-82.5062,"t":{"name":"DaVita Dialysis","amenity":"clinic","healthcare:speciality":"dialysis"}},
+{"lat":38.45971,"lon":-82.64067,"t":{"name":"Ashland-Boyd County Health Department","amenity":"clinic","addr:street":"Holt Street","addr:housenumber":"2924","addr:postcode":"41101","addr:city":"Ashland","website":"https://www.abchdkentucky.com/"}},
+{"lat":38.48449,"lon":-82.6542,"t":{"name":"Aspen Dental","amenity":"dentist"}}
+]}

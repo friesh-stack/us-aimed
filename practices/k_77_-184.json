@@ -1,0 +1,5 @@
+{"p":[
+{"lat":38.84585,"lon":-91.97251,"t":{"name":"JCMG Fulton","amenity":"clinic","healthcare:speciality":"general;express_care","addr:street":"Country Meadows","addr:housenumber":"350","addr:postcode":"65251","addr:city":"Fulton","phone":"+1-573-634-4878","website":"https://www.jcmg.org/location/jcmg-fulton/","opening_hours":"Mo-Fr 07:00-17:00, Sa-Su 09:00-14:00"}},
+{"lat":38.85018,"lon":-91.94127,"t":{"name":"Health Clinic","amenity":"clinic"}},
+{"lat":38.87533,"lon":-91.94319,"t":{"name":"St. George Family Dental","amenity":"dentist","healthcare:speciality":"dentist;cosmetic_dentists;general_dentistry;dental_clinic;orthodontist;dental_implants;periodontisit","addr:street":"North Bluff Street","addr:housenumber":"2424","addr:postcode":"65251","addr:city":"Fulton","phone":"+1-573-642-6904","website":"https://stgeorgefamilydental.com/","opening_hours":"Mo-Th 08:00-13:00,14:00-17:00"}}
+]}

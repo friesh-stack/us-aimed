@@ -1,0 +1,23 @@
+{"p":[
+{"lat":48.01106,"lon":-122.52374,"t":{"name":"Pediatric Associates of Whidbey Island","amenity":"doctors","healthcare:speciality":"paediatrics","addr:street":"Layton Road","addr:housenumber":"1690","addr:postcode":"98249","addr:city":"Freeland","phone":"+1-360-331-1314","website":"https://www.pediatricsofwhidbey.com/","opening_hours":"Mo-Fr 08:00-17:00"}},
+{"lat":48.01123,"lon":-122.52489,"t":{"name":"Freeland Clinic","amenity":"doctors"}},
+{"lat":48.02457,"lon":-122.99668,"t":{"name":"Dental Clinic","amenity":"dentist"}},
+{"lat":48.0408,"lon":-122.78624,"t":{"name":"Olympic Smilecare","amenity":"dentist","addr:street":"Rhody Drive","addr:housenumber":"11524","addr:postcode":"98339","addr:city":"Port Hadlock","website":"https://sequimdentist.com/port-hadlock/"}},
+{"lat":48.10512,"lon":-122.79112,"t":{"name":"Express Clinic","amenity":"clinic","healthcare:speciality":"urology;general","addr:street":"7th Street","addr:housenumber":"1274","addr:postcode":"98368","addr:city":"Port Townsend"}},
+{"lat":48.10675,"lon":-122.79066,"t":{"name":"Sheridan Clinic","amenity":"clinic","healthcare:speciality":"internal;paediatrics;family_medicine;dentistry","addr:street":"Sheridan Street","addr:housenumber":"915","addr:postcode":"98368","addr:city":"Port Townsend"}},
+{"lat":48.10694,"lon":-122.78975,"t":{"name":"Townsend Building","amenity":"clinic","healthcare:speciality":"general;gynaecology","addr:street":"Sheridan Street","addr:housenumber":"934","addr:postcode":"98368","addr:city":"Port Townsend"}},
+{"lat":48.10741,"lon":-122.7898,"t":{"name":"Watership Building","amenity":"clinic","healthcare:speciality":"surgery","addr:street":"Sheridan Street","addr:housenumber":"1010","addr:postcode":"98368","addr:city":"Port Townsend"}},
+{"lat":48.11574,"lon":-122.75739,"t":{"name":"Cunnington Dental","amenity":"dentist"}},
+{"lat":48.12129,"lon":-122.77771,"t":{"name":"Pet Townsend Veterinary Clinic","amenity":"veterinary","addr:street":"F Street","addr:housenumber":"1445","addr:postcode":"98368","addr:city":"Port Townsend","phone":"+1-360-379-1133","website":"https://pettownsendvet.com/","opening_hours":"Mo-Fr 08:00-17:00"}},
+{"lat":48.21272,"lon":-122.68508,"t":{"name":"WhidbeyHealth Women's Care","amenity":"clinic","addr:street":"Northeast Birch Street","addr:housenumber":"109","addr:postcode":"98239","addr:city":"Coupeville","phone":"+1-360-678-0831","opening_hours":"Mo-Fr 08:00-17:00"}},
+{"lat":48.29287,"lon":-122.64239,"t":{"name":"Joel Gardner Orthodontics","amenity":"dentist"}},
+{"lat":48.2947,"lon":-122.64239,"t":{"name":"Puget Sound Kidney Centers Whidbey Island","amenity":"clinic","healthcare:speciality":"nephrology"}},
+{"lat":48.30312,"lon":-122.64633,"t":{"name":"DaVita Dialysis","amenity":"clinic","healthcare:speciality":"nephrology"}},
+{"lat":48.31059,"lon":-122.63966,"t":{"name":"Best Friend's Veterinary Center","amenity":"veterinary","addr:street":"State Route 20","addr:housenumber":"33285"}},
+{"lat":48.39326,"lon":-122.5009,"t":{"name":"Swinomish Dental Clinic","amenity":"dentist","addr:street":"Reservation Road","addr:housenumber":"17395","addr:city":"La Conner","phone":"+1-360-466-7301","website":"https://swinomish-nsn.gov/resources/health-wellness/dental.aspx","opening_hours":"Mo-We 08:00-18:00; Th 08:00-17:30"}},
+{"lat":48.39328,"lon":-122.50196,"t":{"name":"Swinomish Medical Clinic","amenity":"clinic","healthcare:speciality":"general","addr:street":"Reservation Road","addr:housenumber":"17400","addr:postcode":"98257","addr:city":"La Conner","opening_hours":"Mo-Th 08:00-12:00,13:00-18:00, Fr 08:00-12:00,13:00-17:30"}},
+{"lat":48.49534,"lon":-122.61242,"t":{"name":"Fidalgo Animal Medical Center","amenity":"veterinary","addr:street":"Commercial Avenue","addr:housenumber":"3303","addr:postcode":"98221","addr:city":"Anacortes","phone":"+1-360-293-2186","website":"https://www.fidalgovets.com/"}},
+{"lat":48.49686,"lon":-122.61312,"t":{"name":"Restorative Dentistry","amenity":"dentist","addr:street":"Commercial Avenue","addr:housenumber":"3110","addr:postcode":"98221","addr:city":"Anacortes","phone":"+1-360-293-3931","website":"https://www.hannakwondds.com/"}},
+{"lat":48.49782,"lon":-122.61248,"t":{"name":"Bayside Dental","amenity":"dentist","addr:street":"Commercial Avenue","addr:housenumber":"3001","addr:city":"Anacortes","phone":"+1-360-588-9216","website":"https://www.baysidedentalwa.com/","opening_hours":"Tu-Fr 08:00-16:00; Su-Mo Closed"}},
+{"lat":48.49912,"lon":-122.61708,"t":{"name":"Sound Health Center","amenity":"dentist","addr:street":"29th Street","addr:housenumber":"1218","addr:postcode":"98221","addr:city":"Anacortes"}}
+]}

@@ -1,0 +1,6 @@
+{"p":[
+{"lat":41.0087,"lon":-78.44931,"t":{"name":"Clearfield Veterinary Hospital","amenity":"veterinary"}},
+{"lat":41.02497,"lon":-78.4427,"t":{"name":"Susquehanna Veterinary Clinic","amenity":"veterinary"}},
+{"lat":41.03106,"lon":-78.4488,"t":{"name":"Penn Highlands Professional Building","amenity":"clinic","addr:street":"Hannah Street","addr:housenumber":"531","addr:postcode":"16830","addr:city":"Clearfield","website":"https://www.phhealthcare.org/location/community-medical-building/penn-highlands-professional-building-24"}},
+{"lat":41.03215,"lon":-78.44864,"t":{"name":"Nathaniel D. Yingling, MD Cancer Center","amenity":"clinic","healthcare:speciality":"oncology","addr:street":"Doctors Drive","addr:housenumber":"815","addr:postcode":"16830","addr:city":"Clearfield","phone":"+1 814 768 2131","website":"https://www.phhealthcare.org/location/community-medical-building/nathaniel-d-yingling-md-cancer-center-23"}}
+]}

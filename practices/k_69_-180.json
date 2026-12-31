@@ -1,0 +1,17 @@
+{"p":[
+{"lat":34.59192,"lon":-89.96529,"t":{"name":"Sluder Medical Clinic","amenity":"clinic","addr:street":"US 51","addr:housenumber":"2778","addr:postcode":"38668","addr:city":"Senatobia","phone":"+1 662-429-4988","website":"https://sludermedical.com","opening_hours":"Mo-Fr 07:00-17:00"}},
+{"lat":34.61595,"lon":-89.93491,"t":{"name":"Senatobia Animal Hospital","amenity":"veterinary"}},
+{"lat":34.62761,"lon":-89.96559,"t":{"name":"RedMed Urgent Clinic of Senatobia","amenity":"clinic","addr:street":"Quality Lane","addr:housenumber":"105 A","addr:postcode":"38668","addr:city":"Senatobia","website":"https://www.redmedclinic.com/senatobia/"}},
+{"lat":34.6296,"lon":-89.96793,"t":{"name":"Senatobia Dental Care","amenity":"dentist"}},
+{"lat":34.68048,"lon":-89.97748,"t":{"name":"Coldwater Animal Hospital","amenity":"veterinary"}},
+{"lat":34.8713,"lon":-89.68763,"t":{"name":"Northeast Mississippi Health Care","amenity":"clinic"}},
+{"lat":34.87159,"lon":-89.68762,"t":{"name":"Byhalia Dental Clinic","amenity":"dentist"}},
+{"lat":34.94514,"lon":-89.93563,"t":{"name":"Zenith Fibroid Center","amenity":"doctors","healthcare:speciality":"Fibroids","addr:street":"Getwell Road","addr:housenumber":"5740","addr:postcode":"38672","addr:city":"Southaven","phone":"+1-662-655-1090","website":"https://zenithmemphis.com"}},
+{"lat":34.95898,"lon":-89.74147,"t":{"name":"Equine Vetinetary Associates","amenity":"veterinary","addr:street":"Center Hill Road","addr:housenumber":"6740","addr:postcode":"38654","addr:city":"Olive Branch","phone":"+1 662 893 2546","website":"http://www.equinevetob.com/","opening_hours":"Mo-Fr 08:00-17:00"}},
+{"lat":34.9614,"lon":-89.92887,"t":{"name":"Desoto Dental Services, Inc.","amenity":"dentist","addr:street":"Goodman Rd E","addr:housenumber":"3451","addr:postcode":"38672","addr:city":"Southaven","phone":"+1-662-892-8535","website":"http://desotodentalservices.com"}},
+{"lat":34.96299,"lon":-89.87197,"t":{"name":"RedMed Urgent Care","amenity":"clinic","addr:street":"Goodman Road","addr:housenumber":"6674","addr:postcode":"38654","addr:city":"Olive Branch"}},
+{"lat":34.96414,"lon":-89.84539,"t":{"name":"Aspen Dental","amenity":"dentist","healthcare:speciality":"general;dental_oral_maxillo_facial_surgery","addr:street":"McGregor Crossing","addr:housenumber":"8179","addr:postcode":"38654","addr:city":"Olive Branch","phone":"+1-662-408-3352"}},
+{"lat":34.9652,"lon":-89.93722,"t":{"name":"Advanced Dental Implant and TMJ Center","amenity":"dentist","healthcare:speciality":"periodontics","addr:street":"Getwell Road","addr:housenumber":"7135","addr:postcode":"38672","addr:city":"Southaven","contact:phone":"+1-662-655-4868","contact:website":"https://www.advanceddentaltmj.com/","opening_hours":"Mo-Fr 08:00-17:00"}},
+{"lat":34.99036,"lon":-89.83001,"t":{"name":"Southern VIP & Foot Rescue Surgery Center, Olive Branch, MS","amenity":"clinic","healthcare:speciality":"pain_management;peripheral_artery_disease;foot_rescue_surgery_center","addr:street":"Germantown Road","addr:housenumber":"8990","addr:postcode":"38654","addr:city":"Olive Branch","phone":"+1-662-775-0189","website":"https://southernvip.com","opening_hours":"We-Fr 08:00-17:00"}},
+{"lat":34.99836,"lon":-89.98906,"t":{"name":"Fresenius Kidney Care","amenity":"clinic","healthcare:speciality":"nephrology"}}
+]}

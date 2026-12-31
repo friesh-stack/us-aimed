@@ -1,0 +1,10 @@
+{"p":[
+{"lat":45.88593,"lon":-89.72104,"t":{"name":"Northwoods Veterinary Hospital","amenity":"veterinary","addr:street":"Blumenstein Road","addr:housenumber":"8687","addr:postcode":"54548","addr:city":"Minocqua","phone":"+1 715 356 3269","opening_hours":"Mo-Fr 08:00-17:00; Sa 08:00-12:00"}},
+{"lat":45.88656,"lon":-89.7222,"t":{"name":"Marshfield Clinic Minocqua Alcohol and Drug Recovery Center","amenity":"clinic","healthcare:speciality":"rehabilitation","addr:street":"WI 70","addr:housenumber":"9792","addr:postcode":"54548","addr:city":"Mincoqua"}},
+{"lat":45.89014,"lon":-89.70838,"t":{"name":"Marshfield Clinic-Minocqua Center","amenity":"clinic","addr:street":"Townline Road","addr:housenumber":"9601","addr:postcode":"54548","addr:city":"Minocqua","phone":"+1 715 358 1000","website":"https://www.marshfieldclinic.org/locations/minocqua-center"}},
+{"lat":45.89332,"lon":-89.70295,"t":{"name":"Aspirus Woodruff Clinic - Maple Street","amenity":"clinic","addr:street":"Maple Street","addr:housenumber":"240","addr:postcode":"54568","addr:city":"Woodruff"}},
+{"lat":45.89487,"lon":-89.68526,"t":{"name":"Marshfield Clinic Woodruff Center","amenity":"clinic","addr:street":"State Highway 47","addr:housenumber":"1446","addr:postcode":"54568","addr:city":"Woodruff"}},
+{"lat":45.89576,"lon":-89.69012,"t":{"name":"Aspirus Woodruff Clinic","amenity":"clinic","addr:street":"Veterans Parkway","addr:housenumber":"611","addr:postcode":"54568","addr:city":"Woodruff"}},
+{"lat":45.89833,"lon":-89.69723,"t":{"name":"Achilles Foot & Ankle Clinic, S.C.","amenity":"clinic"}},
+{"lat":45.97505,"lon":-89.88297,"t":{"name":"Peter Christensen Health Center","amenity":"clinic","addr:street":"Old Abe Road","addr:housenumber":"129","addr:postcode":"54538","addr:city":"Lac du Flambeau","phone":"+1 715 588 3371","website":"https://www.pchclinic.com/"}}
+]}

@@ -1,0 +1,4 @@
+{"p":[
+{"lat":34.98397,"lon":-80.45165,"t":{"name":"Wingate Dental Care","amenity":"dentist","addr:street":"West Wilson Street","addr:housenumber":"207","addr:postcode":"28174","addr:city":"Wingate"}},
+{"lat":34.98568,"lon":-80.36797,"t":{"name":"Marshville Family Dentistry","amenity":"dentist","addr:street":"East Marshville Boulevard","addr:housenumber":"7260","addr:postcode":"28103","addr:city":"Marshville","phone":"+1 704-624-6300","website":"https://www.marshvilledentist.com/","opening_hours":"Tu-Fr 08:00-17:00"}}
+]}

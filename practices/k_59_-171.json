@@ -1,0 +1,7 @@
+{"p":[
+{"lat":29.79432,"lon":-85.28624,"t":{"name":"Gulf County Health Department","amenity":"doctors"}},
+{"lat":29.81175,"lon":-85.30398,"t":{"name":"Shoreline Medical Group","amenity":"doctors"}},
+{"lat":29.81269,"lon":-85.29884,"t":{"name":"The Eye Center","amenity":"doctors"}},
+{"lat":29.81358,"lon":-85.30198,"t":{"name":"Frank D. May Dentist Office","amenity":"dentist","addr:street":"Williams Avenue","addr:housenumber":"319","addr:postcode":"32456","addr:city":"Port Saint Joe"}},
+{"lat":29.81444,"lon":-85.30197,"t":{"name":"Animal Hospital of Port St. Joe","amenity":"veterinary"}}
+]}

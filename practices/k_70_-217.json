@@ -1,0 +1,4 @@
+{"p":[
+{"lat":35.40538,"lon":-108.21888,"t":{"name":"Thoreau Health Station","amenity":"clinic","addr:street":"East Navarre Boulevard","addr:housenumber":"3","addr:postcode":"87323","addr:city":"Thoreau","opening_hours":"Mo-Fr 09:00-16:00"}},
+{"lat":35.40659,"lon":-108.2198,"t":{"name":"Thoreau Family Health Center","amenity":"clinic","addr:street":"East Navarre Boulevard","addr:housenumber":"15","addr:postcode":"87323","addr:city":"Thoreau"}}
+]}

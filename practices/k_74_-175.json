@@ -1,0 +1,9 @@
+{"p":[
+{"lat":37.22789,"lon":-87.1595,"t":{"name":"Baptist Health Urgent Care - Powderly","amenity":"clinic","addr:street":"Medical Center Drive","addr:housenumber":"1010","addr:postcode":"42367","addr:city":"Powderly","phone":"+1 270 377 1621","website":"https://www.baptisthealth.com/madisonville/pages/services/express-and-urgent-care-clinics/baptist-health-urgent-care-powderly.aspx","opening_hours":"Mo-Fr 08:00-20:00; Sa 09:00-17:00; Su 12:00-17:00"}},
+{"lat":37.23972,"lon":-87.15123,"t":{"name":"Owensboro Health Muhlenberg Healthplex","amenity":"clinic","addr:street":"West Everly Brothers Boulevard","addr:housenumber":"2025","addr:postcode":"42367","addr:city":"Powderly","phone":"+1 270 377 2600","website":"https://www.owensborohealth.org/locations/profile/muhlenberg-healthplex/","opening_hours":"Mo-Fr 07:00-19:00; Sa 08:00-17:00; Su 13:00-17:00"}},
+{"lat":37.2931,"lon":-87.12334,"t":{"name":"Pennyroyal Center","amenity":"clinic","addr:street":"South 2nd Street","addr:housenumber":"109","addr:city":"Central City"}},
+{"lat":37.30117,"lon":-87.13279,"t":{"name":"Fresenius Medical Care","amenity":"clinic","healthcare:speciality":"nephrology","addr:street":"Whitmer Street","addr:housenumber":"401","addr:postcode":"42330","addr:city":"Central City","website":"https://www.freseniuskidneycare.com/dialysis-centers/kentucky/3132"}},
+{"lat":37.34766,"lon":-87.49773,"t":{"name":"Fast Pace Health","amenity":"clinic","addr:street":"North Main Street","addr:housenumber":"1350","addr:postcode":"42431","addr:city":"Madisonville","phone":"+1-270-245-2689","website":"https://fastpacehealth.com/location/madisonville-first-care/"}},
+{"lat":37.35062,"lon":-87.48367,"t":{"name":"Fresenius Kidney Care","amenity":"clinic","healthcare:speciality":"nephrology"}},
+{"lat":37.48775,"lon":-87.1351,"t":{"name":"McLean County Clinic","amenity":"clinic"}}
+]}

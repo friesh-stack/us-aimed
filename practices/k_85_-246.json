@@ -1,0 +1,6 @@
+{"p":[
+{"lat":42.51107,"lon":-122.8132,"t":{"name":"Rogue Equine Veterinarian","amenity":"veterinary"}},
+{"lat":42.52268,"lon":-122.81315,"t":{"name":"All Creatures Animal Hospital","amenity":"veterinary","addr:street":"Crater Lake Highway","addr:housenumber":"14790","addr:postcode":"97524","addr:city":"Eagle Point","contact:phone":"+1-541-830-5613","contact:website":"http://allcreatureseaglepoint.com/","opening_hours":"Mo-Fr 07:00-17:30; Sa 07:00-14:00"}},
+{"lat":42.61024,"lon":-122.81287,"t":{"name":"Family Dentistry","amenity":"dentist"}},
+{"lat":42.61737,"lon":-122.8103,"t":{"name":"Shady Cove Medical Center","amenity":"doctors"}}
+]}

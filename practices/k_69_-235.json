@@ -1,0 +1,21 @@
+{"p":[
+{"lat":34.50506,"lon":-117.3262,"t":{"name":"Kaiser Permanente","amenity":"clinic","addr:street":"Park Avenue","addr:housenumber":"13993","addr:postcode":"92392","addr:city":"Victorville"}},
+{"lat":34.50664,"lon":-117.32386,"t":{"name":"Planned Parenthood","amenity":"clinic","addr:street":"Park Avenue East","addr:housenumber":"15403","addr:postcode":"92392","addr:city":"Victorville"}},
+{"lat":34.50736,"lon":-117.39258,"t":{"name":"Shiloh Medical Center","amenity":"clinic","addr:street":"Palmdale Road","addr:housenumber":"203","addr:postcode":"92392","addr:city":"Victorville","contact:phone":"+1-760-843-5866","contact:website":"https://shilohmedical.health/","opening_hours":"Mo-Th 08:00-12:00,13:00-17:00; Fr 07:00-12:00,12:30-15:30"}},
+{"lat":34.50736,"lon":-117.39246,"t":{"name":"Palmdale Family Dental & Orthodontics","amenity":"dentist","healthcare:speciality":"orthodontics","addr:street":"Palmdale Road","addr:housenumber":"12384","addr:postcode":"92392","addr:city":"Victorville","contact:phone":"+1-760-843-5400","contact:website":"https://palmdalefamilydental.com/"}},
+{"lat":34.50879,"lon":-117.32116,"t":{"name":"Smile Dental","amenity":"dentist","addr:street":"Valley Center Drive","addr:housenumber":"14238","addr:postcode":"92395","addr:city":"Victorville"}},
+{"lat":34.50901,"lon":-117.32099,"t":{"name":"SB Medical Evaluation","amenity":"clinic","addr:street":"Valley Center Drive","addr:housenumber":"14238","addr:postcode":"92395","addr:city":"Victorville","contact:website":"https://sbmedi.com/"}},
+{"lat":34.51118,"lon":-117.31727,"t":{"name":"High Desert Medical Office","amenity":"clinic","addr:street":"Saint Andrew's Drive","addr:housenumber":"14298","addr:postcode":"92395","addr:city":"Victorville","contact:website":"https://www.highdesertmedicaloffice.com/"}},
+{"lat":34.51416,"lon":-117.31483,"t":{"name":"Victorville Family Dentistry","amenity":"dentist","addr:street":"7th Street","addr:housenumber":"14495","addr:postcode":"92395","addr:city":"Victorville","website":"https://www.smilebettervictorville.com/"}},
+{"lat":34.51776,"lon":-117.31208,"t":{"name":"Western Dental & Orthodontics","amenity":"dentist","healthcare:speciality":"orthodontics","addr:street":"7th Street","addr:housenumber":"14678","addr:postcode":"92395","addr:city":"Victorville"}},
+{"lat":34.5271,"lon":-117.21988,"t":{"name":"Samaritan Animal Hospital","amenity":"veterinary"}},
+{"lat":34.54083,"lon":-117.27134,"t":{"name":"Kids 1st Pediatric","amenity":"doctors","healthcare:speciality":"paediatrics","addr:street":"Happy Trails Highway","addr:housenumber":"18002","addr:postcode":"92307","addr:city":"Apple Valley"}},
+{"lat":34.54087,"lon":-117.27114,"t":{"name":"High Desert Pulmonary Associates","amenity":"clinic","addr:street":"Happy Trails Highway","addr:housenumber":"18012","addr:postcode":"92307","addr:city":"Apple Valley"}},
+{"lat":34.54125,"lon":-117.2712,"t":{"name":"Cardiology - Syed Raza M.D.","amenity":"doctors","addr:street":"Quantico Road","addr:housenumber":"15962","addr:postcode":"92307","addr:city":"Apple Valley"}},
+{"lat":34.54221,"lon":-117.27273,"t":{"name":"Southern California Bone & Joint Clinic","amenity":"clinic","addr:street":"Kamana Road","addr:housenumber":"16008","addr:postcode":"92307","addr:city":"Apple Valley"}},
+{"lat":34.54252,"lon":-117.27231,"t":{"name":"Premiere Healthcare","amenity":"doctors","addr:street":"Kamana Road","addr:housenumber":"16024","addr:postcode":"92307","addr:city":"Apple Valley"}},
+{"lat":34.54268,"lon":-117.27218,"t":{"name":"High Desert Eye Surgery Center","amenity":"doctors","addr:street":"Kamana Road","addr:housenumber":"16030","addr:postcode":"92307","addr:city":"Apple Valley"}},
+{"lat":34.89825,"lon":-117.01884,"t":{"name":"Dr. Mike's Walk In Clinic","amenity":"clinic"}},
+{"lat":34.89853,"lon":-117.01741,"t":{"name":"Isa Companion Animal Clinic","amenity":"veterinary"}},
+{"lat":34.89887,"lon":-117.0146,"t":{"name":"Barstow Dental","amenity":"dentist","addr:street":"East Main Street","addr:housenumber":"919","addr:postcode":"92311","addr:city":"Barstow"}}
+]}

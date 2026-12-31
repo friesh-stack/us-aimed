@@ -1,0 +1,13 @@
+{"p":[
+{"lat":35.68522,"lon":-84.86587,"t":{"name":"Yager Family Practice","amenity":"doctors"}},
+{"lat":35.87414,"lon":-84.51985,"t":{"name":"Sisco Family Dentistry","amenity":"dentist","addr:street":"W Cumberland St","addr:housenumber":"513","addr:postcode":"37763","addr:city":"Kingston","phone":"+1-865-248-8361","website":"https://siscodds.com/","opening_hours":"We-Fr 08:00-17:00"}},
+{"lat":35.8821,"lon":-84.65854,"t":{"name":"Rockwood Urgent Care","amenity":"clinic"}},
+{"lat":35.88926,"lon":-84.63559,"t":{"name":"Borum Family Dentistry","amenity":"dentist"}},
+{"lat":35.89324,"lon":-84.62012,"t":{"name":"Animal Medical Center","amenity":"veterinary"}},
+{"lat":35.89394,"lon":-84.6175,"t":{"name":"Roane Medical Plaza","amenity":"doctors"}},
+{"lat":35.89414,"lon":-84.62309,"t":{"name":"VA Harriman Outpaitent Clinic","amenity":"clinic"}},
+{"lat":35.8944,"lon":-84.62304,"t":{"name":"Crossroads Treatment Center ofHarriman","amenity":"clinic"}},
+{"lat":35.89457,"lon":-84.61474,"t":{"name":"Kidzcare Pediatrics","amenity":"doctors","healthcare:speciality":"paediatrics"}},
+{"lat":35.89503,"lon":-84.61357,"t":{"name":"Kidzcare Pediatrics","amenity":"doctors","healthcare:speciality":"paediatrics"}},
+{"lat":35.91583,"lon":-84.57729,"t":{"name":"Brook Schwepfinger, DDS","amenity":"dentist"}}
+]}

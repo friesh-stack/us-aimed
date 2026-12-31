@@ -1,0 +1,5 @@
+{"p":[
+{"lat":41.695,"lon":-69.96323,"t":{"name":"Stony Hill Animal Clinic","amenity":"veterinary","phone":"+1-508-945-0151","website":"http://stonyhillvet.com/"}},
+{"lat":41.78191,"lon":-69.99703,"t":{"name":"Nauset Chiropractic","amenity":"doctors"}},
+{"lat":41.79355,"lon":-69.98539,"t":{"name":"Orleans Medical Building","amenity":"clinic","healthcare:speciality":"emergency","addr:street":"Route 6A","addr:housenumber":"42","addr:city":"Orleans","opening_hours":"24/7"}}
+]}

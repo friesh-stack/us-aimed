@@ -1,0 +1,10 @@
+{"p":[
+{"lat":40.08826,"lon":-98.51956,"t":{"name":"Main Street Clinic","amenity":"doctors","addr:street":"North Webster Street","addr:housenumber":"313","addr:postcode":"68970","addr:city":"Red Cloud","phone":"+1 402 746 2282","website":"https://www.fcmh.com/FCMH-Medical-Clinics.html"}},
+{"lat":40.08893,"lon":-98.51966,"t":{"name":"Landgren Dental","amenity":"dentist","addr:street":"West 4th Avenue","addr:housenumber":"109","addr:postcode":"68970","addr:city":"Red Cloud","phone":"+1 402 746 3131","opening_hours":"We,Fr 08:00-16:00"}},
+{"lat":40.0914,"lon":-98.52812,"t":{"name":"Webster County Clinic","amenity":"doctors","addr:street":"West 6th Avenue","addr:housenumber":"721","addr:postcode":"68970","addr:city":"Red Cloud","phone":"+1 402 746 5614","website":"https://www.websterhospital.org/getpage.php?name=webstercc"}},
+{"lat":40.0943,"lon":-98.95398,"t":{"name":"Franklin Dental Clinic","amenity":"dentist"}},
+{"lat":40.29236,"lon":-98.73099,"t":{"name":"Franklin County Memorial Hospital Campbell Medical Clinic","amenity":"doctors","addr:street":"Taylor Street","addr:housenumber":"148","addr:postcode":"68932","addr:city":"Campbell","phone":"+1 402 756 8080","website":"https://www.fcmh.com/FCMH-Medical-Clinics.html"}},
+{"lat":40.49499,"lon":-98.9514,"t":{"name":"Minden Vision Clinic","amenity":"doctors","addr:street":"East Hawthorne Street","addr:housenumber":"110","addr:postcode":"68959","addr:city":"Minden","phone":"+1 308 832 0144","website":"https://www.primaryecp.com/mindenvisionclinic/","opening_hours":"Mo,Tu,We,Fr 08:00-17:00; Th 08:00-18:00"}},
+{"lat":40.49508,"lon":-98.95156,"t":{"name":"Minden Dental Clinic","amenity":"dentist","phone":"+1 308 832 2582","website":"http://www.mindendentalclinic.com/","opening_hours":"Mo-Fr 08:00-17:00"}},
+{"lat":40.49555,"lon":-98.94284,"t":{"name":"Minden Medical Clinic","amenity":"doctors","phone":"+1 308 832 3400","website":"https://kchs.org/Facilities/MindenMedicalClinic.aspx"}}
+]}

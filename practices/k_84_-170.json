@@ -1,0 +1,10 @@
+{"p":[
+{"lat":42.05031,"lon":-84.75821,"t":{"name":"Litchfield Family Health Clinic","amenity":"doctors"}},
+{"lat":42.2432,"lon":-84.75435,"t":{"name":"South Michigan Ophthalmology","amenity":"doctors","addr:street":"W Erie St","addr:housenumber":"114","addr:postcode":"49224"}},
+{"lat":42.24375,"lon":-84.75276,"t":{"name":"Judy Warren, DDS","amenity":"dentist","addr:street":"S Superior St","addr:housenumber":"225","addr:postcode":"49224"}},
+{"lat":42.24749,"lon":-84.7362,"t":{"name":"Stahl Family Dentistry","amenity":"dentist"}},
+{"lat":42.24814,"lon":-84.73316,"t":{"name":"Five Points Animal Hospital","amenity":"veterinary"}},
+{"lat":42.26314,"lon":-84.7526,"t":{"name":"Oaklawn Physical Rehabilitation","amenity":"doctors"}},
+{"lat":42.26659,"lon":-84.75755,"t":{"name":"Allegiance Family Medicine","amenity":"doctors","addr:street":"C Drive North","addr:housenumber":"27931"}},
+{"lat":42.27127,"lon":-84.95837,"t":{"name":"Dr. David Heidenreich DDS","amenity":"dentist"}}
+]}

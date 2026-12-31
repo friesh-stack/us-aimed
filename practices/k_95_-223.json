@@ -1,0 +1,18 @@
+{"p":[
+{"lat":47.50125,"lon":-111.30599,"t":{"name":"Bruch Orthodontics","amenity":"dentist","healthcare:speciality":"orthodontics"}},
+{"lat":47.50257,"lon":-111.29175,"t":{"name":"Planned Parenthood","amenity":"clinic"}},
+{"lat":47.50341,"lon":-111.28548,"t":{"name":"Great Falls Caring Dentistry","amenity":"dentist"}},
+{"lat":47.5041,"lon":-111.3062,"t":{"name":"Epiphany Dermatology","amenity":"doctors","addr:street":"Park Drive South","addr:housenumber":"100","addr:postcode":"59401","website":"https://www.epiphanydermatology.com/location/great-falls-mt/"}},
+{"lat":47.50682,"lon":-111.24304,"t":{"name":"Great Falls Veterinary Services","amenity":"veterinary"}},
+{"lat":47.50744,"lon":-111.2334,"t":{"name":"Associated Veterinary Services","amenity":"veterinary"}},
+{"lat":47.50745,"lon":-111.33721,"t":{"name":"K-Heart Veterinary Clinic","amenity":"veterinary"}},
+{"lat":47.50782,"lon":-111.28714,"t":{"name":"Safetrac Solutions Inc","amenity":"clinic"}},
+{"lat":47.5156,"lon":-111.31263,"t":{"name":"Westside Animal Clinic","amenity":"veterinary"}},
+{"lat":47.51648,"lon":-111.19531,"t":{"name":"Malmstrom Air Force Base Clinic","amenity":"clinic","addr:street":"North Perimeter Road","addr:housenumber":"7300","addr:postcode":"59403","addr:city":"Malmstrom Air Force Base","phone":"+1 406 731 4633","website":"https://www.airforcemedicine.af.mil/MTF/Malmstrom/","opening_hours":"Mo-Fr 07:30-16:30"}},
+{"lat":47.51691,"lon":-111.32709,"t":{"name":"Westside Family Dental","amenity":"dentist"}},
+{"lat":47.51789,"lon":-111.27434,"t":{"name":"Rivers Edge Dental","amenity":"dentist","addr:street":"River Drive North","addr:housenumber":"1900","addr:postcode":"59401","addr:city":"Great Falls","phone":"+1-406-452-6894","website":"https://riversedgedental.net","opening_hours":"Mo-Th 08:00-17:00"}},
+{"lat":47.51929,"lon":-111.31197,"t":{"name":"Benefis Northwest","amenity":"clinic"}},
+{"lat":47.52113,"lon":-111.31122,"t":{"name":"Russell R. Herring, DNP","amenity":"clinic"}},
+{"lat":47.52503,"lon":-111.30363,"t":{"name":"Best Friend Animal Hospital","amenity":"veterinary"}},
+{"lat":47.5256,"lon":-111.3066,"t":{"name":"First Impressions Denture Clinic","amenity":"dentist","healthcare:speciality":"orthodontics"}}
+]}

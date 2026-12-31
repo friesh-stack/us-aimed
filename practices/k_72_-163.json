@@ -1,0 +1,14 @@
+{"p":[
+{"lat":36.13911,"lon":-81.19016,"t":{"name":"Southern Dental Associates of Wilkesboro","amenity":"dentist","addr:street":"River Road","addr:housenumber":"1690","addr:postcode":"28697","addr:city":"Wilkesboro","phone":"+1-336-838-9400"}},
+{"lat":36.13944,"lon":-81.19181,"t":{"name":"M L P Church MD Family Practice Inc","amenity":"doctors","addr:street":"Industrial Drive","addr:housenumber":"1707","addr:postcode":"28697","addr:city":"Wilkesboro","phone":"+1-336-667-6363"}},
+{"lat":36.14888,"lon":-81.32313,"t":{"name":"West Wilkes Medical Center","amenity":"doctors","healthcare:speciality":"family_medicine","addr:street":"West Wilkes Medical Center Road","addr:housenumber":"171","addr:postcode":"28624","addr:city":"Ferguson"}},
+{"lat":36.1568,"lon":-81.12481,"t":{"name":"New River Mental Health Center","amenity":"doctors"}},
+{"lat":36.16105,"lon":-81.16738,"t":{"name":"Foothills Center For Women","amenity":"doctors","addr:street":"Boone Trail","addr:housenumber":"112","addr:postcode":"28659","addr:city":"North Wilkesboro","phone":"+1 336 667 8241","website":"http://www.foothillscenterforwomen.com/"}},
+{"lat":36.16573,"lon":-81.12515,"t":{"name":"Riverview Animal Hospital","amenity":"veterinary"}},
+{"lat":36.17086,"lon":-81.14176,"t":{"name":"Wilkes Veterinary Hospital","amenity":"veterinary","addr:street":"2nd Street","addr:housenumber":"1007","addr:postcode":"28659","addr:city":"North Wilkesboro","phone":"+13366671109","website":"https://wilkesvet.com/","opening_hours":"Mo-Fr 07:30-17:30; We 07:30-13:00; Sa 08:00-12:00"}},
+{"lat":36.21047,"lon":-81.05687,"t":{"name":"Family Medicine - Rock Creek | Wake Forest Baptist Health","amenity":"clinic","addr:street":"Riddle Road","addr:housenumber":"111","addr:postcode":"28659","addr:city":"North Wilksboro","phone":"+1-336-921-1362"}},
+{"lat":36.24929,"lon":-81.11414,"t":{"name":"Hugh Chatham Family Medicine- Hays","amenity":"doctors","addr:street":"Rock Creek Road","addr:housenumber":"5229","addr:postcode":"28635","addr:city":"Hays","phone":"+13366962711"}},
+{"lat":36.39855,"lon":-81.4905,"t":{"name":"West Jefferson Medical Assocs","amenity":"clinic","addr:street":"South Jefferson Avenue","addr:housenumber":"405","addr:postcode":"28694","addr:city":"West Jefferson","phone":"+1-336-846-6100"}},
+{"lat":36.41705,"lon":-81.4787,"t":{"name":"Ashe County Health Department","amenity":"clinic","addr:street":"McConnell Street","addr:housenumber":"413","addr:postcode":"28640","addr:city":"Jefferson","phone":"+13362469449"}},
+{"lat":36.42136,"lon":-81.46428,"t":{"name":"Ashe Animal Clinic","amenity":"veterinary","addr:street":"East Main Street","addr:housenumber":"605","addr:postcode":"28640","addr:city":"Jefferson","phone":"+13362462341"}}
+]}

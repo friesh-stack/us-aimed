@@ -1,0 +1,9 @@
+{"p":[
+{"lat":46.62838,"lon":-68.39142,"t":{"name":"Katahdin Valley Health Center","amenity":"clinic","website":"https://www.kvhc.org/"}},
+{"lat":46.68108,"lon":-68.01497,"t":{"name":"Nu-Tek Dental Lab and Denture Clinic","amenity":"dentist","addr:street":"State Street","addr:housenumber":"190","addr:postcode":"04769","addr:city":"Presque Isle","opening_hours":"Mo-Fr 08:00-17:00"}},
+{"lat":46.68245,"lon":-68.01556,"t":{"name":"Central Aroostook Psychiatric Services (CAPS)","amenity":"doctors","healthcare:speciality":"psychiatry","addr:street":"Main Street","addr:housenumber":"521","addr:postcode":"04769","addr:city":"Presque Isle"}},
+{"lat":46.68852,"lon":-68.01232,"t":{"name":"White Smiles Family Dentistry","amenity":"dentist","addr:street":"North Street","addr:housenumber":"1","addr:postcode":"04769","addr:city":"Presque Isle","phone":"+1-207-760-7216","website":"https://www.whitesmilesfamilydentistry.com/"}},
+{"lat":46.68888,"lon":-68.01033,"t":{"name":"Northern Light Work Health","amenity":"clinic","addr:street":"North Street","addr:housenumber":"19","addr:postcode":"04769","addr:city":"Presque Isle"}},
+{"lat":46.68889,"lon":-68.00974,"t":{"name":"Northern Light Health","amenity":"clinic","website":"https://northernlighthealth.org/"}},
+{"lat":46.69352,"lon":-68.01053,"t":{"name":"Presque Isle VA Clinic","amenity":"clinic"}}
+]}

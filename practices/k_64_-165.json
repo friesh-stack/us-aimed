@@ -1,0 +1,9 @@
+{"p":[
+{"lat":32.07948,"lon":-82.11023,"t":{"name":"Reidsville Family Dentistry","amenity":"dentist","addr:street":"South Main Street","addr:housenumber":"244","addr:postcode":"30453","addr:city":"Reidsville"}},
+{"lat":32.20195,"lon":-82.36453,"t":{"name":"Dental center of Vidalia","amenity":"dentist"}},
+{"lat":32.20232,"lon":-82.3642,"t":{"name":"Orthodontic center","amenity":"dentist"}},
+{"lat":32.20396,"lon":-82.34224,"t":{"name":"Toombs County Health Department","amenity":"doctors","addr:street":"Northwest Broad Street","addr:housenumber":"714","addr:postcode":"30436","addr:city":"Lyons","phone":"+1 855 473 4374","website":"http://www.sehdph.org/toombs-county.htm","opening_hours":"Mo-Th 07:30-17:30; Fr 08:00-17:00"}},
+{"lat":32.21395,"lon":-82.41202,"t":{"name":"Jordan Dental of Vidalia","amenity":"dentist","healthcare:speciality":"dentist","addr:street":"Durden Street","addr:housenumber":"401","addr:postcode":"30474","addr:city":"Vidalia"}},
+{"lat":32.40616,"lon":-82.06565,"t":{"name":"Candler Gastroenterology","amenity":"clinic","healthcare:speciality":"gastroenterology"}},
+{"lat":32.4064,"lon":-82.06553,"t":{"name":"Family Medical Clinic","amenity":"clinic","addr:street":"Cedar Street","addr:housenumber":"380","addr:postcode":"30439","addr:city":"Metter"}}
+]}

@@ -1,0 +1,7 @@
+{"p":[
+{"lat":43.03449,"lon":-83.48799,"t":{"name":"Davison Veterinary Hospital","amenity":"veterinary"}},
+{"lat":43.2296,"lon":-83.17619,"t":{"name":"Thumbs Up Dental - North Branch","amenity":"dentist","healthcare:speciality":"dentist;dentistry","addr:street":"Bernie Kohler Drive","addr:housenumber":"6668","addr:postcode":"48461","addr:city":"North Branch"}},
+{"lat":43.46713,"lon":-83.42464,"t":{"name":"Caro Veterinary Clinic","amenity":"veterinary","addr:street":"Dixon Road","addr:housenumber":"1990","addr:postcode":"48723","addr:city":"Caro","phone":"+1-989-673-4109","website":"http://www.carovetclinic.vetstreet.com/","opening_hours":"Mo,Fr 08:00-17:00; Tu,Th 08:00-18:00; We 08:00-14:00"}},
+{"lat":43.47247,"lon":-83.41953,"t":{"name":"Maple Grove Veterinary Clinic","amenity":"veterinary"}},
+{"lat":43.48115,"lon":-83.40735,"t":{"name":"Doctors of Physical Therapy","amenity":"doctors"}}
+]}

@@ -1,0 +1,10 @@
+{"p":[
+{"lat":43.61022,"lon":-71.74222,"t":{"name":"Mid-State Health Center","amenity":"doctors"}},
+{"lat":43.64166,"lon":-71.50084,"t":{"name":"Interlakes Animal Hospital","amenity":"veterinary","addr:street":"Daniel Webster Highway","addr:housenumber":"182","addr:postcode":"03253","addr:city":"Meredith","phone":"+1-603-279-0707","website":"https://interlakesanimalhospital.net/index"}},
+{"lat":43.7526,"lon":-71.68807,"t":{"name":"Pemi Baker Family Dental","amenity":"dentist"}},
+{"lat":43.75859,"lon":-71.69655,"t":{"name":"Plymouth Pediatric & Adolescent Medicine","amenity":"doctors","healthcare:speciality":"paediatrics","addr:street":"Highland Street","addr:housenumber":"71","addr:postcode":"03264","addr:city":"Plymouth","website":"https://spearehospital.com/pediatrics/"}},
+{"lat":43.75865,"lon":-71.69582,"t":{"name":"Plymouth General Dentistry","amenity":"dentist","addr:street":"Highland Street","addr:housenumber":"65","addr:postcode":"03264","addr:city":"Plymouth","website":"https://www.pgdentistry.com/"}},
+{"lat":43.75866,"lon":-71.68735,"t":{"name":"Main Street Dental","amenity":"dentist"}},
+{"lat":43.80529,"lon":-71.80817,"t":{"name":"Rumney Animal Hospital","amenity":"veterinary","website":"http://rumneyanimalhospital.com/"}},
+{"lat":43.91941,"lon":-71.88947,"t":{"name":"Ammonoosuc Community Health Services","amenity":"clinic"}}
+]}

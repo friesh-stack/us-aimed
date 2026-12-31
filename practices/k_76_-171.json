@@ -1,0 +1,19 @@
+{"p":[
+{"lat":38.04206,"lon":-85.34045,"t":{"name":"All Children Pediatrics","amenity":"doctors","healthcare:speciality":"paediatrics"}},
+{"lat":38.04322,"lon":-85.3389,"t":{"name":"Baptist Medical Asssociates","amenity":"doctors","addr:street":"Taylorsville Road","addr:housenumber":"870","addr:postcode":"40071","addr:city":"Taylorsville"}},
+{"lat":38.04346,"lon":-85.33885,"t":{"name":"Snider Family Dental","amenity":"dentist","addr:street":"Taylorsville Road","addr:housenumber":"880","addr:postcode":"40071","addr:city":"Taylorsville"}},
+{"lat":38.10471,"lon":-85.37243,"t":{"name":"Elk Creek Animal Hospital","amenity":"veterinary"}},
+{"lat":38.20238,"lon":-85.2653,"t":{"name":"Associates in Pediatric Therapy - Shelbyville","amenity":"doctors","addr:street":"Howard Drive","addr:housenumber":"90","addr:postcode":"40065","addr:city":"Shelbyville","phone":"+1-502-633-1007"}},
+{"lat":38.20298,"lon":-85.26584,"t":{"name":"AHS Primary Care (Shelbyville)","amenity":"doctors","phone":"+1-502-437-0450"}},
+{"lat":38.21162,"lon":-85.25059,"t":{"name":"Stonecrest Family Medicine","amenity":"doctors"}},
+{"lat":38.21205,"lon":-85.25057,"t":{"name":"Baptist East Urgent Care Center","amenity":"clinic"}},
+{"lat":38.22139,"lon":-85.34507,"t":{"name":"Johnson Veterinary Clinic","amenity":"veterinary","addr:street":"Buckcreek Road","addr:housenumber":"89","addr:postcode":"40067","website":"https://www.johnsonveterinary.com/"}},
+{"lat":38.22471,"lon":-85.25397,"t":{"name":"Shelby Veterinary Clinic PLLC","amenity":"veterinary"}},
+{"lat":38.27396,"lon":-85.49541,"t":{"name":"Medical Center Northeast","amenity":"clinic","healthcare:speciality":"oncology;physiatry;general;nephrology","addr:street":"Terra Crossing Boulevard","addr:housenumber":"2401","addr:postcode":"40245","addr:city":"Louisville","website":"https://uoflhealth.org/locations/medical-center-northeast/"}},
+{"lat":38.32309,"lon":-85.48651,"t":{"name":"Internal Medicine & Pediatric Associates","amenity":"doctors","healthcare:speciality":"internal;paediatrics","addr:street":"W Hwy 22","addr:housenumber":"7101","addr:postcode":"40014","addr:city":"Crestwood","phone":"+1-502-241-6567","website":"http://www.impadocs.com/","opening_hours":"Mo-Fr 07:30-16:30"}},
+{"lat":38.32955,"lon":-85.46439,"t":{"name":"Mortenson Family Dental","amenity":"dentist"}},
+{"lat":38.33438,"lon":-85.46633,"t":{"name":"Crestwood Animal Hospital","amenity":"veterinary"}},
+{"lat":38.33908,"lon":-85.46527,"t":{"name":"Taylor Orthodonics","amenity":"dentist","addr:street":"Crestwood Station","addr:housenumber":"6010","addr:postcode":"40014","addr:city":"Crestwood","phone":"+1-502-241-1515","website":"https://www.taylororthodontics.com/crestwood-office","opening_hours":"Mo-We 08:00-17:00; Fr \"by appointment\""}},
+{"lat":38.36812,"lon":-85.18341,"t":{"name":"U of L Physicians","amenity":"doctors","addr:street":"Fairview Court","addr:housenumber":"150","phone":"+1-502-845-5672","website":"https://uoflhealth.org/locations/uofl-physicians-primary-care-150-fairview-ct/"}},
+{"lat":38.38497,"lon":-85.43848,"t":{"name":"Buckner Animal Clinic","amenity":"veterinary"}}
+]}

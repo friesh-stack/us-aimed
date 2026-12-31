@@ -1,0 +1,8 @@
+{"p":[
+{"lat":35.17054,"lon":-92.72096,"t":{"name":"Susan Hooten, APRN","amenity":"doctors","healthcare:speciality":"internal"}},
+{"lat":35.17159,"lon":-92.71963,"t":{"name":"Rohlman Animal Hospital","amenity":"veterinary"}},
+{"lat":35.24254,"lon":-92.93472,"t":{"name":"Pope County Emergency Medical Service Station 2","amenity":"doctors"}},
+{"lat":35.25511,"lon":-92.94037,"t":{"name":"Atkins Animal Clinic","amenity":"veterinary","addr:street":"Northwest 12th Street","addr:housenumber":"304","addr:postcode":"72823","addr:city":"Atkins","phone":"+1-479-641-2244"}},
+{"lat":35.25804,"lon":-92.93799,"t":{"name":"Millard Henry Clinic","amenity":"clinic","addr:street":"North Church Street","addr:housenumber":"1601","addr:postcode":"72823","addr:city":"Atkins"}},
+{"lat":35.49542,"lon":-92.61452,"t":{"name":"Scotland Area Fire / Emergency Medical Service","amenity":"doctors"}}
+]}

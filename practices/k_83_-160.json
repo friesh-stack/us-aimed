@@ -1,0 +1,11 @@
+{"p":[
+{"lat":41.6333,"lon":-79.67488,"t":{"name":"Union Street Dentistry","amenity":"dentist","healthcare:speciality":"dentistry","addr:street":"Union Street","addr:postcode":"16354","addr:city":"Titusville"}},
+{"lat":41.63365,"lon":-79.69528,"t":{"name":"Veterinary Clinic","amenity":"veterinary","addr:street":"Hydetown Road"}},
+{"lat":41.8234,"lon":-79.68803,"t":{"name":"Spartansburg Regional Medical Center, John Balmer, DO","amenity":"doctors","addr:street":"Mechanic Street","addr:housenumber":"132"}},
+{"lat":41.87677,"lon":-79.50998,"t":{"name":"Nursing station","amenity":"doctors"}},
+{"lat":41.92442,"lon":-79.63925,"t":{"name":"Doleski & Wolford Orthodontics","amenity":"dentist","healthcare:speciality":"orthodontics","website":"https://www.doleskiwolfordortho.com/"}},
+{"lat":41.93621,"lon":-79.6437,"t":{"name":"Family Dentistry","amenity":"dentist","addr:street":"West Columbus Avenue","addr:housenumber":"62","addr:postcode":"16407","addr:city":"Corry","website":"https://www.familydentistrycorryuc.com/","opening_hours":"Mo-Th 08:00-20:00; Fr 08:00-14:00"}},
+{"lat":41.93688,"lon":-79.64061,"t":{"name":"Corry Companion Animal Hospital","amenity":"veterinary","addr:street":"East Columbus Avenue","addr:housenumber":"15","addr:postcode":"16407","addr:city":"Corry"}},
+{"lat":41.95074,"lon":-79.99066,"t":{"name":"Animal Hospital of Waterford","amenity":"veterinary","addr:street":"US-19","addr:housenumber":"941","addr:postcode":"16441","addr:city":"Waterford","phone":"+1-814-796-6115","website":"https://www.vetsatwaterford.com/"}},
+{"lat":41.95209,"lon":-79.99125,"t":{"name":"UPMC Outpatient Center","amenity":"clinic","addr:street":"Peach Street","addr:housenumber":"991","addr:postcode":"16441","addr:city":"Waterford"}}
+]}

@@ -1,0 +1,4 @@
+{"p":[
+{"lat":37.81187,"lon":-94.70702,"t":{"name":"Community Health Center of Southeast Kansas","amenity":"clinic","addr:street":"South Main Street","addr:housenumber":"2322","addr:postcode":"66701","addr:city":"Fort Scott","opening_hours":"Mo-Fr 07:00-19:00"}},
+{"lat":37.82993,"lon":-94.70016,"t":{"name":"Animal Care Center","amenity":"veterinary","addr:street":"East 10th Street","addr:housenumber":"601","addr:postcode":"66701","addr:city":"Fort Scott","phone":"+1-620-223-1770","website":"https://animalcarefs.com/","opening_hours":"Mo-Th 07:30-17:30"}}
+]}

@@ -1,0 +1,7 @@
+{"p":[
+{"lat":37.12866,"lon":-92.09024,"t":{"name":"Cabool Veterinary Clinic","amenity":"veterinary"}},
+{"lat":37.14198,"lon":-92.26384,"t":{"name":"Mercy Clinic","amenity":"clinic","addr:street":"West 16th Street","addr:housenumber":"120","addr:postcode":"65711","addr:city":"Mountain Grove"}},
+{"lat":37.14385,"lon":-92.25931,"t":{"name":"Westrock Orthodontics","amenity":"dentist","healthcare:speciality":"orthodontics","addr:street":"East 17th Street","addr:housenumber":"237","addr:postcode":"65711","addr:city":"Mountain Grove","phone":"+1 417 248 2132","website":"https://westrockortho.com/location/mountain-grove-mo/"}},
+{"lat":37.1459,"lon":-92.25661,"t":{"name":"OMC Clinic","amenity":"clinic"}},
+{"lat":37.14606,"lon":-92.26501,"t":{"name":"TCMH Clinic","amenity":"clinic","addr:street":"West 19th Street","addr:housenumber":"1905b","addr:postcode":"65711","addr:city":"Mountain Grove"}}
+]}

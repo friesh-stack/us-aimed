@@ -1,0 +1,21 @@
+{"p":[
+{"lat":36.02509,"lon":-78.47493,"t":{"name":"Youngsville Animal Hospital","amenity":"veterinary","addr:street":"East Main Street","addr:housenumber":"141","addr:postcode":"27596","addr:city":"Youngsville","phone":"+19194945511"}},
+{"lat":36.08122,"lon":-78.31807,"t":{"name":"Carolina QuickCare Urgent Care","amenity":"clinic","addr:street":"Retail Way","addr:housenumber":"506","addr:postcode":"27549","addr:city":"Louisburg"}},
+{"lat":36.08322,"lon":-78.31007,"t":{"name":"Louisburg Family Dentistry","amenity":"dentist","addr:street":"South Bickett Boulevard","addr:housenumber":"531, 533","addr:postcode":"27549","addr:city":"Louisburg"}},
+{"lat":36.09643,"lon":-78.29589,"t":{"name":"Axiom Dentistry","amenity":"dentist","addr:street":"Shannon Village","addr:housenumber":"110","addr:postcode":"27549","addr:city":"Louisburg"}},
+{"lat":36.09988,"lon":-78.294,"t":{"name":"North Carolina Pediatric Associates","amenity":"doctors","addr:street":"North Bickett Boulevard","addr:housenumber":"216","addr:postcode":"27549","addr:city":"Louisburg","phone":"+1-919-496-7337"}},
+{"lat":36.10085,"lon":-78.30193,"t":{"name":"Louisburg Veterinary Hospital","amenity":"veterinary","addr:street":"North Church Street","addr:housenumber":"115","addr:postcode":"27549","addr:city":"Louisburg","phone":"+1 919-496-2638","website":"https://louisburgvet.com"}},
+{"lat":36.1045,"lon":-78.4641,"t":{"name":"Franklinton Animal Hospital","amenity":"veterinary"}},
+{"lat":36.11065,"lon":-78.29274,"t":{"name":"Hardy Family Dentistry: Cosmetic and Implant Dentistry","amenity":"dentist","addr:street":"Jolly Street","addr:housenumber":"122","addr:postcode":"27549","addr:city":"Louisburg","phone":"+1-919-496-3088"}},
+{"lat":36.11065,"lon":-78.29249,"t":{"name":"Raleigh Orthodontics - Louisburg, NC","amenity":"dentist","addr:street":"North Bickett Boulevard","addr:housenumber":"1007","addr:postcode":"27549","addr:city":"Louisburg","phone":"+1-919-496-6555"}},
+{"lat":36.1113,"lon":-78.29389,"t":{"name":"Connie Hicks, NP","amenity":"doctors","healthcare:speciality":"general","addr:street":"Jolly Street","addr:housenumber":"109","addr:postcode":"27549","addr:city":"Louisburg"}},
+{"lat":36.11364,"lon":-78.29354,"t":{"name":"Louisburg Family Practice And Pain Mg","amenity":"doctors","addr:street":"North Bickett Boulevard","addr:housenumber":"1501","addr:postcode":"27549","addr:city":"Louisburg","phone":"+1-919-496-1247"}},
+{"lat":36.12037,"lon":-78.29386,"t":{"name":"DaVita Dialysis Care Of Franklin County","amenity":"doctors","addr:street":"NC-39","addr:housenumber":"1706","addr:postcode":"27549","addr:city":"Louisburg","phone":"+1-866-544-6741"}},
+{"lat":36.31959,"lon":-78.39416,"t":{"name":"Vance County Health Center","amenity":"doctors"}},
+{"lat":36.33823,"lon":-78.42737,"t":{"name":"Rural Health Group","amenity":"doctors","website":"https://rhgnc.org/"}},
+{"lat":36.39726,"lon":-78.15038,"t":{"name":"Warrenton Animal Clinic","amenity":"veterinary","addr:street":"East Macon Street","addr:housenumber":"327","addr:postcode":"27589","addr:city":"Warrenton","phone":"+1-252-257-0737"}},
+{"lat":36.39985,"lon":-78.15601,"t":{"name":"Lake Gaston Dental","amenity":"dentist","addr:street":"Graham Street","addr:housenumber":"202","addr:postcode":"27589","addr:city":"Warrenton"}},
+{"lat":36.40662,"lon":-78.16311,"t":{"name":"Warren County Health Department","amenity":"clinic"}},
+{"lat":36.4095,"lon":-78.2705,"t":{"name":"HealthCo Clinic","amenity":"clinic"}},
+{"lat":36.44514,"lon":-78.19232,"t":{"name":"Rural Health Group","amenity":"clinic","addr:street":"Division Street","addr:housenumber":"110","addr:postcode":"27563","addr:city":"Norlina"}}
+]}

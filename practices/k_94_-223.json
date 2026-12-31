@@ -1,0 +1,21 @@
+{"p":[
+{"lat":47.48055,"lon":-111.34658,"t":{"name":"BioLife","amenity":"clinic"}},
+{"lat":47.48115,"lon":-111.34431,"t":{"name":"Pacific Cataract and Laser Institute","amenity":"clinic"}},
+{"lat":47.48586,"lon":-111.26346,"t":{"name":"Fresenius Great Falls Clinic Dialysis","amenity":"clinic"}},
+{"lat":47.48589,"lon":-111.26439,"t":{"name":"Elkin Family Dentistry","amenity":"dentist"}},
+{"lat":47.48655,"lon":-111.26354,"t":{"name":"Northern Montana Oral Surgery","amenity":"dentist","healthcare:speciality":"orthodontics"}},
+{"lat":47.48656,"lon":-111.30083,"t":{"name":"Great Falls Pediatric Dentistry","amenity":"dentist"}},
+{"lat":47.4877,"lon":-111.29315,"t":{"name":"Montana Plastic Surgery Center","amenity":"clinic"}},
+{"lat":47.48809,"lon":-111.29319,"t":{"name":"Best Friends Animal Hospital","amenity":"veterinary"}},
+{"lat":47.48834,"lon":-111.26194,"t":{"name":"Great Falls Periodontics and Dental Implants","amenity":"dentist"}},
+{"lat":47.48852,"lon":-111.26002,"t":{"name":"Babb Care & Aesthetics","amenity":"doctors"}},
+{"lat":47.48853,"lon":-111.26184,"t":{"name":"Dental Care of Great Falls","amenity":"dentist"}},
+{"lat":47.48886,"lon":-111.25676,"t":{"name":"Great Falls Surgery Center","amenity":"clinic"}},
+{"lat":47.48986,"lon":-111.29975,"t":{"name":"Benefis Dermatology","amenity":"clinic"}},
+{"lat":47.49066,"lon":-111.25831,"t":{"name":"Great Falls Clinic","amenity":"clinic"}},
+{"lat":47.49075,"lon":-111.29113,"t":{"name":"Premier Care Pediatrics","amenity":"clinic"}},
+{"lat":47.49234,"lon":-111.28443,"t":{"name":"West Orthodontics","amenity":"dentist","healthcare:speciality":"orthodontics"}},
+{"lat":47.49285,"lon":-111.26486,"t":{"name":"Alluvion Health","amenity":"clinic"}},
+{"lat":47.49571,"lon":-111.28389,"t":{"name":"Echoz Pregnancy Care Center","amenity":"clinic","healthcare:speciality":"fertility"}},
+{"lat":47.49889,"lon":-111.2636,"t":{"name":"Homegrown Dental","amenity":"dentist","healthcare:speciality":"dentist","addr:street":"6th Avenue South","addr:housenumber":"2507","addr:postcode":"59405","addr:city":"Great Falls","phone":"+1 406-760-1077","website":"https://www.yourgreatfallsdentist.com","opening_hours":"Tu,Th 07:00-16:00, We 10:00-19:00, Fr 07:00-15:00, Sa 08:00-13:00"}}
+]}

@@ -1,0 +1,5 @@
+{"p":[
+{"lat":39.60446,"lon":-93.3437,"t":{"name":"Hale Medical Clinic","amenity":"clinic"}},
+{"lat":39.78234,"lon":-93.07231,"t":{"name":"Harland's Veterinary Office","amenity":"veterinary","addr:street":"South Main Street","addr:housenumber":"219","addr:postcode":"64628","addr:city":"Brookfield","phone":"+16602684032"}},
+{"lat":39.78399,"lon":-93.07199,"t":{"name":"Montgomery Veterinary Clinic","amenity":"veterinary","addr:street":"East Helm Street","addr:housenumber":"124","addr:postcode":"64628","addr:city":"Brookfield","phone":"+16602587452"}}
+]}

@@ -1,0 +1,14 @@
+{"p":[
+{"lat":38.00095,"lon":-92.75948,"t":{"name":"VA Clinic","amenity":"clinic","addr:street":"Lakeview Drive","addr:housenumber":"30","addr:postcode":"65020","addr:city":"Camdenton"}},
+{"lat":38.01564,"lon":-92.73419,"t":{"name":"Lake Region Oral Surgery and Dental Implants","amenity":"dentist","addr:street":"US 54","addr:housenumber":"771","addr:postcode":"65020","addr:city":"Camdenton"}},
+{"lat":38.02397,"lon":-92.72493,"t":{"name":"DDS Dentures + Implant Solutions","amenity":"dentist","addr:street":"Cecil Street","addr:housenumber":"108","addr:postcode":"65020","addr:city":"Camdenton","website":"https://locations.dentalservice.net/camdenton-dentures"}},
+{"lat":38.02756,"lon":-92.76757,"t":{"name":"Lake Regional Clinic - Camdenton","amenity":"doctors","healthcare:speciality":"family_medicine","addr:street":"North Business Route 5","addr:housenumber":"1930","addr:city":"Camdenton","phone":"+1 573 346 5624","website":"https://www.lakeregional.com/locations/primarycare/camdenton/default.aspx","opening_hours":"Mo-Fr 07:30-16:30"}},
+{"lat":38.03686,"lon":-92.70651,"t":{"name":"Lake of the Ozarks Animal Hospital","amenity":"veterinary","addr:street":"Business Park Road","addr:housenumber":"76","addr:postcode":"65052","addr:city":"Linn Creek","website":"https://www.lake.vet/"}},
+{"lat":38.03686,"lon":-92.70649,"t":{"name":"R Veterinary at The Lake","amenity":"veterinary","addr:street":"Business Park Rd","addr:housenumber":"76","addr:postcode":"65052","addr:city":"Linn Creek"}},
+{"lat":38.12072,"lon":-92.68096,"t":{"name":"Lake Regional Medical Suites","amenity":"clinic"}},
+{"lat":38.12148,"lon":-92.68105,"t":{"name":"Lake Regional Express Care & Clinic","amenity":"clinic"}},
+{"lat":38.12245,"lon":-92.68089,"t":{"name":"Lake Regional Imaging Center","amenity":"clinic"}},
+{"lat":38.12663,"lon":-92.65885,"t":{"name":"Lake Hills Veterinary Clinic","amenity":"veterinary","addr:street":"Osage Beach Parkway","addr:housenumber":"5298","addr:postcode":"65065","addr:city":"Osage Beach","phone":"+15733028100","website":"https://www.lakehillsveterinary.com/"}},
+{"lat":38.15041,"lon":-92.60098,"t":{"name":"Osage Animal Hospital","amenity":"veterinary","addr:street":"State Highway 42","addr:housenumber":"835","addr:postcode":"65065","addr:city":"Osage Beach","phone":"+1-573-348-1788","website":"https://www.osageanimalhospital.com"}},
+{"lat":38.42873,"lon":-92.85218,"t":{"name":"Versailles Medical Clinic - St. Mary's","amenity":"doctors","addr:street":"Kidwell Drive","addr:housenumber":"801","addr:postcode":"65084","addr:city":"Versailles"}}
+]}

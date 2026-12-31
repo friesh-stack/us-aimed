@@ -1,0 +1,10 @@
+{"p":[
+{"lat":41.59947,"lon":-122.97663,"t":{"name":"Anav Tribal Health Clinic","amenity":"clinic","healthcare:speciality":"community","addr:street":"Sniktaw Lane","addr:housenumber":"9024","addr:postcode":"96032","addr:city":"Fort Jones","phone":"+1-530-468-4470","website":"https://qvir.com/anav-tribal-health-clinic/","opening_hours":"Mo-Fr 08:00-12:00,13:00-17:00"}},
+{"lat":41.70643,"lon":-122.56797,"t":{"name":"Shasta valley veterinary","amenity":"veterinary"}},
+{"lat":41.71812,"lon":-122.64657,"t":{"name":"Fairchild Medical Clinic","amenity":"clinic","addr:street":"Bruce Street","addr:housenumber":"475","addr:postcode":"96097","addr:city":"Yreka"}},
+{"lat":41.72987,"lon":-122.63097,"t":{"name":"Fairchild Rehabilitation North","amenity":"clinic","addr:street":"Executive Court","addr:housenumber":"205","addr:postcode":"96097","addr:city":"Yreka"}},
+{"lat":41.73272,"lon":-122.63944,"t":{"name":"Family Smiles Dentists","amenity":"dentist","addr:street":"West Miner Street","addr:housenumber":"444","addr:postcode":"96097","addr:city":"Yreka","phone":"+1-530-842-7323","website":"https://www.familysmiles.net/"}},
+{"lat":41.73654,"lon":-122.63398,"t":{"name":"Siskiyou Smile Design","amenity":"dentist","addr:street":"North Main Street","addr:housenumber":"518","addr:postcode":"96097","addr:city":"Yreka"}},
+{"lat":41.73762,"lon":-122.63362,"t":{"name":"Yreka Family Nursing","amenity":"doctors"}},
+{"lat":41.74082,"lon":-122.63239,"t":{"name":"Steven L. Nelson MD Incorporated","amenity":"doctors","addr:street":"North Main Street","addr:housenumber":"814","addr:postcode":"96097","addr:city":"Yreka"}}
+]}

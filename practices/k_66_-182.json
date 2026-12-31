@@ -1,0 +1,7 @@
+{"p":[
+{"lat":33.27021,"lon":-90.87871,"t":{"name":"Arcola Medical Clinic","amenity":"clinic"}},
+{"lat":33.40419,"lon":-90.89756,"t":{"name":"Delta Pediatric Care","amenity":"doctors","healthcare:speciality":"paediatrics"}},
+{"lat":33.44884,"lon":-90.63189,"t":{"name":"Sunflower County Health Department","amenity":"clinic","healthcare:speciality":"public_health","addr:street":"North Martin Luther King Drive","addr:housenumber":"227","addr:postcode":"38751","addr:city":"Indianola"}},
+{"lat":33.45689,"lon":-90.66268,"t":{"name":"Fresenius Kidney Care","amenity":"clinic","healthcare:speciality":"dialysis"}},
+{"lat":33.45831,"lon":-90.64772,"t":{"name":"Jenkins Dental Clinic","amenity":"dentist","addr:street":"US Highway 82 E","addr:housenumber":"211","addr:postcode":"38751","addr:city":"Indianola"}}
+]}

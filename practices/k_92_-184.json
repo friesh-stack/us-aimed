@@ -1,0 +1,7 @@
+{"p":[
+{"lat":46.00178,"lon":-91.50339,"t":{"name":"Marshfield Clinic Hayward Center","amenity":"clinic","addr:street":"North Greenwood Lane","addr:housenumber":"10212N","addr:postcode":"54843","addr:city":"Hayward"}},
+{"lat":46.00531,"lon":-91.50459,"t":{"name":"Birch Point Dental","amenity":"dentist","addr:street":"North Greenwood Lane","addr:housenumber":"10317"}},
+{"lat":46.10077,"lon":-91.82677,"t":{"name":"Hayward Family Dentist","amenity":"dentist","addr:street":"US Hwy 53 (Bus)","addr:housenumber":"440","addr:postcode":"54859","addr:city":"Minong","phone":"+1-715-466-4243","opening_hours":"09:00-17:00"}},
+{"lat":46.10176,"lon":-91.82635,"t":{"name":"Keith Family Wellness","amenity":"clinic","addr:street":"US Hwy 53 (Bus)","addr:housenumber":"312","addr:postcode":"54859","addr:city":"Minong","phone":"+1-715-466-4400"}},
+{"lat":46.10391,"lon":-91.82752,"t":{"name":"NorthLakes Community Clinic-Minong","amenity":"clinic","addr:street":"Shell Creek Road","addr:housenumber":"600","addr:postcode":"54859","addr:city":"Minong","phone":"+1-715-466-2201","website":"https://nlccwi.org/locations/minong/","opening_hours":"Mo-Th 09:00-17:00; Fr 09:15-17:00"}}
+]}

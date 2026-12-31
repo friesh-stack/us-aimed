@@ -1,0 +1,6 @@
+{"p":[
+{"lat":32.24039,"lon":-85.41511,"t":{"name":"Hurtsboro Veterinary Clinic","amenity":"veterinary","addr:street":"Main Street","addr:housenumber":"534","addr:postcode":"36860","addr:city":"Hurtsboro","phone":"+1-334-667-6800","website":"https://www.hurtsborovetclinic.com/","opening_hours":"Mo-Tu 08:00-17:00; We 08:00-15:30; Th-Fr 08:00-17:00"}},
+{"lat":32.24101,"lon":-85.41539,"t":{"name":"Hurtsboro Family Clinic","amenity":"clinic","phone":"+1-334-232-6551"}},
+{"lat":32.47338,"lon":-85.01575,"t":{"name":"Phenix Animal Hospital","amenity":"veterinary","addr:street":"Crawford Road","addr:housenumber":"1700","addr:postcode":"36867","addr:city":"Phenix City","phone":"+1-334-298-3841","website":"https://www.phenixanimalhospital.com/"}},
+{"lat":32.49971,"lon":-85.04454,"t":{"name":"Companion Animal Hospital","amenity":"veterinary","addr:housenumber":"3720","addr:postcode":"36867","addr:city":"Phenix City","phone":"+1-334-297-2316","website":"https://www.companionanimalphenixcity.com/","opening_hours":"Mo-Fr 08:00-18:00; Sa-Su off"}}
+]}

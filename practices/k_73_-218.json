@@ -1,0 +1,4 @@
+{"p":[
+{"lat":36.80082,"lon":-108.68963,"t":{"name":"Nizhoni Smiles","amenity":"dentist","healthcare:speciality":"orthodontics;dentistry","addr:street":"US 491 N","addr:postcode":"87420","addr:city":"Shiprock","opening_hours":"Mo-Fr 08:00-17:00"}},
+{"lat":36.80126,"lon":-108.68946,"t":{"name":"DaVita Dialysis","amenity":"clinic","healthcare:speciality":"nephrology","addr:street":"US 491","addr:city":"Shiprock"}}
+]}

@@ -1,0 +1,5 @@
+{"p":[
+{"lat":38.66057,"lon":-87.50613,"t":{"name":"Aspen Dental","amenity":"dentist","addr:street":"Kimmell Road","addr:housenumber":"630","addr:postcode":"47591","addr:city":"Vincennes","phone":"+1-812-316-3100","website":"https://www.aspendental.com"}},
+{"lat":38.6831,"lon":-87.5293,"t":{"name":"Good Samaritan Skin Spa","amenity":"clinic","addr:street":"North 1st Street","addr:housenumber":"406","addr:postcode":"47591","addr:city":"Vincennes","phone":"+1-812-885-2456","website":"https://www.skinspavincennes.com/","opening_hours":"Mo-Tu 08:30-17:00, Th-Fr 08:30-17:00"}},
+{"lat":38.72784,"lon":-87.69436,"t":{"name":"Lawrence County Medical Clinic","amenity":"clinic"}}
+]}

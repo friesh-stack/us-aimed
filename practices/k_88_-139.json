@@ -1,0 +1,7 @@
+{"p":[
+{"lat":44.09434,"lon":-69.13713,"t":{"name":"Aspen Dental","amenity":"dentist","addr:street":"Thomaston Commons Way","addr:housenumber":"17","addr:postcode":"04861","addr:city":"Thomaston"}},
+{"lat":44.09913,"lon":-69.38127,"t":{"name":"Waldoboro Family Medicine","amenity":"doctors","addr:street":"Mill Street","addr:housenumber":"27","addr:postcode":"04572","addr:city":"Waldoboro"}},
+{"lat":44.2062,"lon":-69.07009,"t":{"name":"Hope Health Family Practice","amenity":"doctors","addr:street":"Elm Street","addr:housenumber":"77","addr:postcode":"04843","addr:city":"Camden","phone":"+1-207-236-2201","website":"https://www.hopehealthfnp.com/"}},
+{"lat":44.42316,"lon":-69.0189,"t":{"name":"Walgreens Healthcare Clinic","amenity":"doctors","healthcare:speciality":"community","addr:street":"Main Street","addr:housenumber":"268","addr:postcode":"04915","addr:city":"Belfast","phone":"+1-207-338-6844","website":"https://www.walgreens.com/locator/walgreens-268+main+st-belfast-me-04915/id=13615","opening_hours":"Mo-Su 07:00-22:00"}},
+{"lat":44.43267,"lon":-69.01905,"t":{"name":"Belfast Family Planning","amenity":"clinic","healthcare:speciality":"abortion","addr:street":"Waldo Avenue","addr:housenumber":"147","addr:postcode":"04915","addr:city":"Belfast","opening_hours":"Tu, Th 10:00-18:00"}}
+]}

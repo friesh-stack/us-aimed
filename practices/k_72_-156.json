@@ -1,0 +1,11 @@
+{"p":[
+{"lat":36.10511,"lon":-77.71247,"t":{"name":"Rural Health Group at Whitakers","amenity":"doctors","addr:street":"Southeast Railroad Street","addr:housenumber":"105","addr:postcode":"27891","addr:city":"Whitakers","phone":"+12524372171"}},
+{"lat":36.2491,"lon":-77.95878,"t":{"name":"Rural Health Group, Inc. - Hollister","amenity":"clinic","addr:street":"Evans Road","addr:housenumber":"204","addr:postcode":"27844","addr:city":"Hollister"}},
+{"lat":36.34873,"lon":-77.62394,"t":{"name":"Rainbow Animal Rescue","amenity":"veterinary","addr:street":"Dog Pound Road","addr:housenumber":"54","addr:postcode":"27839","addr:city":"Halifax","phone":"+12528836413"}},
+{"lat":36.40431,"lon":-77.64781,"t":{"name":"Rural Health Group, Inc. - Roanoke Rapids","amenity":"clinic","addr:street":"NC 125","addr:housenumber":"2066","addr:postcode":"27870","addr:city":"Roanoke Rapids"}},
+{"lat":36.42437,"lon":-77.63252,"t":{"name":"Aspen Dental","amenity":"dentist","healthcare:speciality":"dental_oral_maxillo_facial_surgery","addr:street":"Premier Boulevard","addr:housenumber":"310","addr:postcode":"27870","addr:city":"Roanoke Rapids"}},
+{"lat":36.4354,"lon":-77.91048,"t":{"name":"Family Dentistry","amenity":"dentist"}},
+{"lat":36.43676,"lon":-77.9142,"t":{"name":"Rural Health Group, Inc. - Littleton","amenity":"clinic","addr:street":"North Mosby Avenue","addr:housenumber":"108","addr:postcode":"27850","addr:city":"Littleton"}},
+{"lat":36.44013,"lon":-77.64867,"t":{"name":"Ronoake Animal Hospital","amenity":"veterinary","addr:street":"Julian R Allsbrook Highway","addr:housenumber":"824","addr:postcode":"27870","addr:city":"Roanoke Rapids","phone":"+12525353117","website":"https://www.roanokeanimalhosp.com/","opening_hours":"Mo-Fr 07:30-17:30"}},
+{"lat":36.49769,"lon":-77.63375,"t":{"name":"Vitality Holistic Wellness","amenity":"clinic","addr:street":"Garysburg Road","addr:housenumber":"700","addr:postcode":"27832","addr:city":"Gaston"}}
+]}

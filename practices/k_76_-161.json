@@ -1,0 +1,5 @@
+{"p":[
+{"lat":38.13607,"lon":-80.21126,"t":{"name":"Community Care of West Virginia","amenity":"clinic"}},
+{"lat":38.21858,"lon":-80.08585,"t":{"name":"Dr John M Mallow Jr, DDS, Family Dentistry","amenity":"dentist","healthcare:speciality":"family_dentistry","addr:street":"13th Avenue","addr:housenumber":"818","addr:postcode":"24954","addr:city":"Marlinton"}},
+{"lat":38.22385,"lon":-80.09519,"t":{"name":"Greenbrier Veterinary Hospital","amenity":"veterinary","addr:street":"8th Street","addr:housenumber":"104","addr:postcode":"24954","addr:city":"Marlinton"}}
+]}

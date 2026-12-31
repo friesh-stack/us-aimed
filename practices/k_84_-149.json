@@ -1,0 +1,12 @@
+{"p":[
+{"lat":42.00658,"lon":-74.10578,"t":{"name":"Robert Dutton, DDS","amenity":"dentist","phone":"+1-845-679-9744","website":"https://www.robertduttondds.com"}},
+{"lat":42.01023,"lon":-74.26901,"t":{"name":"Argos Animal Hospital","amenity":"veterinary","addr:street":"State Route 28","addr:housenumber":"4155","addr:postcode":"12412","addr:city":"Boiceville","phone":"+1-845-657-8899","website":"https://www.argosanimalhospital.com/","opening_hours":"Mo-We,Fr 09:00-17:00; Sa 09:00-13:00"}},
+{"lat":42.02166,"lon":-74.10419,"t":{"name":"Woodstock General & Implant Dentistry","amenity":"dentist","addr:street":"West Hurley Road","addr:housenumber":"121","addr:postcode":"12498","addr:city":"Woodstock","phone":"+1-845-679-3706","website":"https://woodstockgeneraldentistry.com"}},
+{"lat":42.04007,"lon":-74.11454,"t":{"name":"Medical Associates of the Hudson Valley","amenity":"clinic","addr:street":"Elwyn Lane","addr:housenumber":"9","addr:postcode":"12498","addr:city":"Woodstock","phone":"+1-845-338-7140","website":"https://www.mahv.net/","opening_hours":"Mo 14:00-17:00; Tu-Fr 09:00-17:00"}},
+{"lat":42.04053,"lon":-74.12599,"t":{"name":"Hudson Valley Gastroenterology","amenity":"doctors","healthcare:speciality":"gastroenterology","website":"http://www.hvgpc.com"}},
+{"lat":42.04154,"lon":-74.14459,"t":{"name":"Woodstock Animal Hospital","amenity":"veterinary","phone":"+1-845-679-8724","website":"https://www.woodstockanimalhospital.com/"}},
+{"lat":42.08436,"lon":-74.01274,"t":{"name":"Saugerties Wellness Center","amenity":"clinic","addr:street":"State Route 212","addr:housenumber":"854","addr:postcode":"12477","addr:city":"Saugerties","phone":"+1-845-246-2804","website":"https://www.sphp.com/location/saugerties-wellness-center"}},
+{"lat":42.08437,"lon":-74.31295,"t":{"name":"Medical Associates of the Hudson Valley","amenity":"clinic","addr:street":"Mount Ava Maria Drive","addr:housenumber":"9","addr:postcode":"12464","addr:city":"Phoenicia","phone":"+1-845-338-7140","website":"https://www.mahv.net/","opening_hours":"Mo,Tu,Th,Fr 08:00-16:00"}},
+{"lat":42.21223,"lon":-74.21751,"t":{"name":"Elena Suditu Dentist PC","amenity":"dentist"}},
+{"lat":42.29239,"lon":-74.21881,"t":{"name":"Windham Medical Care","amenity":"clinic","addr:street":"Route 296","addr:housenumber":"345","addr:postcode":"12439","addr:city":"Hensonville","phone":"+1-518-734-3260"}}
+]}

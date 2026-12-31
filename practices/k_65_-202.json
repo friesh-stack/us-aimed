@@ -1,0 +1,5 @@
+{"p":[
+{"lat":32.69105,"lon":-100.91998,"t":{"name":"Snyder Smiles","amenity":"dentist"}},
+{"lat":32.70486,"lon":-100.89798,"t":{"name":"Cave EyeCare Associates","amenity":"doctors","healthcare:speciality":"ophthalmology","opening_hours":"Mo-Fr 09:00-17:00"}},
+{"lat":32.72612,"lon":-100.89115,"t":{"name":"West Texas Animal Clinic","amenity":"veterinary","addr:street":"County Road 122","addr:housenumber":"389","addr:postcode":"79549","addr:city":"Snyder"}}
+]}

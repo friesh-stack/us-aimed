@@ -1,0 +1,7 @@
+{"p":[
+{"lat":32.84152,"lon":-104.42003,"t":{"name":"DaVita Dialysis","amenity":"clinic","healthcare:speciality":"nephrology","addr:housenumber":"1903"}},
+{"lat":32.84205,"lon":-104.40271,"t":{"name":"Yucca Dental Center","amenity":"dentist","addr:housenumber":"505","phone":"+1-575-736-3100"}},
+{"lat":32.84205,"lon":-104.40046,"t":{"name":"Taylor Family and Aesthetic Medicine","amenity":"doctors","addr:housenumber":"319","phone":"+1-575-216-8031"}},
+{"lat":32.8427,"lon":-104.41867,"t":{"name":"Artesia Professionals Healthcare","amenity":"clinic","phone":"+1-575-736-8120"}},
+{"lat":32.84316,"lon":-104.42801,"t":{"name":"VA Clinic","amenity":"clinic","addr:housenumber":"2410"}}
+]}

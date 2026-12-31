@@ -1,0 +1,9 @@
+{"p":[
+{"lat":43.94685,"lon":-75.91568,"t":{"name":"Jefferson Dental","amenity":"dentist","addr:street":"US 11","addr:housenumber":"19333","phone":"+1-315-788-7070","website":"https://www.jeffersondentalhealth.com/"}},
+{"lat":43.9478,"lon":-75.917,"t":{"name":"Alexander Korwek, DDS, PC","amenity":"dentist","addr:street":"Howell Drive","addr:housenumber":"19436","addr:postcode":"13601","website":"https://www.watertowndds.com/","opening_hours":"Mo-Th 07:30-17:00; Fr 08:00-17:00"}},
+{"lat":43.96686,"lon":-75.87835,"t":{"name":"Watertown Eye Center","amenity":"clinic","addr:street":"State Street","addr:housenumber":"1815","addr:postcode":"13601","addr:city":"Watertown","phone":"+1-315-688-6070","opening_hours":"Mo-Fr 08:00-16:30"}},
+{"lat":43.96847,"lon":-75.87817,"t":{"name":"VA Clinic","amenity":"clinic","addr:street":"Eastern Boulevard","addr:housenumber":"144","addr:postcode":"13601","addr:city":"Watertown","phone":"+1-315-221-7026","website":"https://www.syracuse.va.gov/locations/Watertown_Community_Based_Outpatient_Clinic.asp","opening_hours":"08:00-16:30"}},
+{"lat":43.97394,"lon":-75.94483,"t":{"name":"Aqua Dental PC","amenity":"dentist","addr:street":"Arsenal Street","addr:housenumber":"1283","addr:postcode":"13601","addr:city":"Watertown"}},
+{"lat":43.97546,"lon":-75.95287,"t":{"name":"Aspen Dental","amenity":"dentist"}},
+{"lat":43.97616,"lon":-75.94351,"t":{"name":"WellNow Urgent Care","amenity":"clinic","addr:street":"Arsenal Street","addr:housenumber":"1233","addr:postcode":"13601","addr:city":"Watertown"}}
+]}

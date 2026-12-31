@@ -1,0 +1,18 @@
+{"p":[
+{"lat":36.66517,"lon":-81.63574,"t":{"name":"Konnarock Family Health Center","amenity":"doctors","addr:street":"Azen Road","addr:housenumber":"20471","addr:postcode":"24236","phone":"+1 276 475 5116","opening_hours":"Mo-Fr 09:00-17:00"}},
+{"lat":36.70335,"lon":-81.9701,"t":{"name":"Living Water Vein Institute and Medical Spa","amenity":"doctors","healthcare:speciality":"dermatology"}},
+{"lat":36.70347,"lon":-81.96947,"t":{"name":"State of Franklin Healthcare Associates","amenity":"doctors","healthcare:speciality":"general"}},
+{"lat":36.70605,"lon":-81.9925,"t":{"name":"Gregory Owens DDS","amenity":"dentist","opening_hours":"Mo-Th 10:00-17:00"}},
+{"lat":36.70742,"lon":-81.98369,"t":{"name":"Savida Health","amenity":"clinic","addr:street":"West Main Street","addr:housenumber":"406","addr:city":"Abingdon"}},
+{"lat":36.71074,"lon":-81.97747,"t":{"name":"Abingdon Ear Nose Throat","amenity":"doctors"}},
+{"lat":36.71312,"lon":-81.92835,"t":{"name":"VCA Highlands Animal Hospital","amenity":"veterinary","addr:street":"Lee Highway","addr:housenumber":"25011","addr:postcode":"24211","addr:city":"Abingdon","phone":"+1-276-628-4115","website":"https://vcahospitals.com/highlands-va","opening_hours":"Mo-Fr 07:00-20:00; Sa 08:00-16:00"}},
+{"lat":36.71338,"lon":-81.97079,"t":{"name":"Jarrod Couch, DO","amenity":"doctors","healthcare:speciality":"general"}},
+{"lat":36.71395,"lon":-81.96406,"t":{"name":"Westfall Orthodontics","amenity":"dentist","healthcare:speciality":"orthodontics"}},
+{"lat":36.71565,"lon":-81.97159,"t":{"name":"Abingdon Smiles","amenity":"dentist"}},
+{"lat":36.7756,"lon":-81.82771,"t":{"name":"Emory Internal Medicine","amenity":"doctors","healthcare:speciality":"general","addr:street":"Alder Street","addr:housenumber":"12180","addr:postcode":"24361","addr:city":"Meadowview","phone":"+1-276-695-0205"}},
+{"lat":36.79043,"lon":-81.77145,"t":{"name":"Town Square Medical","amenity":"clinic","addr:street":"Town Square Street","addr:housenumber":"202","addr:postcode":"24340","addr:city":"Glade Spring"}},
+{"lat":36.85233,"lon":-81.50826,"t":{"name":"Mel Leaman Free Clinic at Emory & Henry College","amenity":"doctors","addr:street":"Radio Hill Road","addr:housenumber":"601","addr:postcode":"24354","addr:city":"Marion","phone":"+1 276 781 2090","website":"https://www.melleamanfreeclinic.org/"}},
+{"lat":36.87634,"lon":-81.76923,"t":{"name":"Saltville Community Health Center","amenity":"clinic","addr:street":"West Main Street","addr:housenumber":"308","addr:postcode":"24370","addr:city":"Saltville"}},
+{"lat":36.87987,"lon":-81.76545,"t":{"name":"Saltville Animal Clinic","amenity":"veterinary","addr:street":"West Main Street","addr:housenumber":"151","addr:postcode":"24370","addr:city":"Saltville"}},
+{"lat":36.88097,"lon":-81.75705,"t":{"name":"Southwest Virginia Community Health Systems","amenity":"clinic"}}
+]}

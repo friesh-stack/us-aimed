@@ -1,0 +1,6 @@
+{"p":[
+{"lat":45.81947,"lon":-120.81283,"t":{"name":"Reimche-Vu Family Dentistry","amenity":"dentist"}},
+{"lat":45.81947,"lon":-120.81258,"t":{"name":"Goldendale Dental - Kent Large DMD","amenity":"dentist"}},
+{"lat":45.82009,"lon":-120.81028,"t":{"name":"KVH Family Medicine - Rural Health Clinic","amenity":"clinic","healthcare:speciality":"general;community;radiology;psychiatry;cardiology","addr:street":"Sanders Way","addr:housenumber":"317","addr:postcode":"98620","addr:city":"Goldendale","website":"https://kvhealth.net/clinic.html","opening_hours":"Mo-Sa 08:00-17:00"}},
+{"lat":45.82054,"lon":-120.82399,"t":{"name":"Goldendale Pregnancy Resource Center","amenity":"clinic"}}
+]}

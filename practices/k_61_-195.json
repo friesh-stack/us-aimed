@@ -1,0 +1,8 @@
+{"p":[
+{"lat":30.57606,"lon":-97.41001,"t":{"name":"Taylor Dental and Braces","amenity":"dentist","healthcare:speciality":"dentist","addr:street":"North Main Street","addr:housenumber":"920","addr:postcode":"76574","addr:city":"Taylor","phone":"+1-512-352-5577","website":"https://www.taylordentist.com","opening_hours":"Mo-Th 08:00-17:00; Fr 08:00-14:00"}},
+{"lat":30.59062,"lon":-97.41643,"t":{"name":"Scott & White Clinic","amenity":"clinic"}},
+{"lat":30.59951,"lon":-97.41661,"t":{"name":"FastMed Urgent Care","amenity":"clinic","addr:street":"North Main Street","addr:housenumber":"3705","phone":"+1 512-352-6862","website":"https://www.fastmed.com/urgent-care-centers/taylor-tx-walk-in-clinic/","opening_hours":"Mo-Fr 08:00-20:00; Sa-Su off"}},
+{"lat":30.60206,"lon":-97.41955,"t":{"name":"Ace Dental","amenity":"dentist"}},
+{"lat":30.64552,"lon":-97.03112,"t":{"name":"Integrity Urgent Care","amenity":"clinic","addr:street":"US 79","addr:housenumber":"630","addr:postcode":"76567","addr:city":"Rockdale"}},
+{"lat":30.65061,"lon":-97.01842,"t":{"name":"Family Denistry","amenity":"dentist"}}
+]}

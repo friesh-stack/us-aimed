@@ -1,0 +1,8 @@
+{"p":[
+{"lat":36.58679,"lon":-89.52509,"t":{"name":"New Madrid Medical Center","amenity":"clinic"}},
+{"lat":36.75945,"lon":-89.58679,"t":{"name":"Family Preference Health Care","amenity":"clinic","addr:street":"West Main Street","addr:housenumber":"201","addr:postcode":"63867","addr:city":"Matthews"}},
+{"lat":36.805,"lon":-89.99194,"t":{"name":"Animal Health Center of Dexter","amenity":"veterinary","addr:street":"North Outer Road","addr:housenumber":"2030"}},
+{"lat":36.86623,"lon":-89.58185,"t":{"name":"Restart","amenity":"clinic","addr:street":"South Main Street"}},
+{"lat":36.88981,"lon":-89.58355,"t":{"name":"Missouri Delta Medical Center","amenity":"clinic"}},
+{"lat":36.89043,"lon":-89.58523,"t":{"name":"Ferguson Medical Group","amenity":"clinic"}}
+]}

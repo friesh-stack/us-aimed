@@ -1,0 +1,10 @@
+{"p":[
+{"lat":34.11936,"lon":-93.08773,"t":{"name":"CHI St. Vincent Urology Clinic - Arkadelphia","amenity":"clinic"}},
+{"lat":34.11961,"lon":-93.08659,"t":{"name":"South Arkansas Veterinary Hospital","amenity":"veterinary"}},
+{"lat":34.12121,"lon":-93.05457,"t":{"name":"Scott Byrd DDS","amenity":"dentist"}},
+{"lat":34.12349,"lon":-93.08662,"t":{"name":"Arkadelphia Dental Care","amenity":"dentist","contact:phone":"+18702462242","website":"https://www.dentistarkadelphia.com/"}},
+{"lat":34.12382,"lon":-93.08648,"t":{"name":"Ortho Arkansas","amenity":"dentist","healthcare:speciality":"orthodontics","contact:phone":"+18706691661","website":"https://www.orthoarkansas.com/"}},
+{"lat":34.18858,"lon":-93.07249,"t":{"name":"Providence Veterinary Care","amenity":"veterinary","website":"https://www.providencevc.com/"}},
+{"lat":34.44425,"lon":-93.08882,"t":{"name":"All Creatures Animal Hospital","amenity":"veterinary","addr:street":"Higdon Ferry Road","addr:housenumber":"2350"}},
+{"lat":34.45294,"lon":-93.07615,"t":{"name":"Temperance Hill Animal Hospital","amenity":"veterinary","addr:street":"Temperance Hill Road","addr:housenumber":"111","addr:postcode":"71913","addr:city":"Hot Springs","phone":"+1-501-525-5723"}}
+]}

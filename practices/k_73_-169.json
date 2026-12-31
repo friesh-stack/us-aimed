@@ -1,0 +1,15 @@
+{"p":[
+{"lat":36.57557,"lon":-84.12742,"t":{"name":"Parkway Cardiology Associates - Jellico","amenity":"doctors","healthcare:speciality":"cardiology","addr:street":"Hospital Lane","addr:housenumber":"131","addr:postcode":"37762","addr:city":"Jellico"}},
+{"lat":36.57616,"lon":-84.12946,"t":{"name":"Indian Mountain Clinic","amenity":"doctors","addr:street":"Sunset Trail","addr:housenumber":"550","addr:postcode":"37762","addr:city":"Jellico"}},
+{"lat":36.58236,"lon":-84.11645,"t":{"name":"Anders Charles w DDS","amenity":"dentist","addr:street":"5th Street","addr:housenumber":"1244","addr:postcode":"37762","addr:city":"Jellico"}},
+{"lat":36.58938,"lon":-84.1263,"t":{"name":"Appalachia Health Services","amenity":"doctors","addr:street":"N Main St","addr:housenumber":"292","addr:postcode":"37762","addr:city":"Jellico"}},
+{"lat":36.91792,"lon":-84.12555,"t":{"name":"Fast Pace Health","amenity":"clinic"}},
+{"lat":36.92878,"lon":-84.10844,"t":{"name":"Corbin Animal Clinic","amenity":"veterinary"}},
+{"lat":36.92973,"lon":-84.10596,"t":{"name":"Amy E. Brock, DMD Family & Cosmetic Dentistry","amenity":"dentist"}},
+{"lat":36.9329,"lon":-84.09143,"t":{"name":"Love Family Practice","amenity":"doctors"}},
+{"lat":36.95978,"lon":-84.07496,"t":{"name":"Trinity Family Health Behavioral Health","amenity":"doctors"}},
+{"lat":36.95983,"lon":-84.07486,"t":{"name":"Trinity Family Health Primary Care","amenity":"doctors","healthcare:speciality":"general"}},
+{"lat":36.97262,"lon":-84.10266,"t":{"name":"Advent Health Clinic Corbin","amenity":"clinic"}},
+{"lat":36.97368,"lon":-84.10011,"t":{"name":"Tackett Orthodontics","amenity":"dentist","addr:street":"727 West Cumberland Gap Pkwy Suite D, Corbin, KY 40701","phone":"+1-606-523-2000"}},
+{"lat":36.9751,"lon":-84.10127,"t":{"name":"Couch Dental","amenity":"dentist"}}
+]}

@@ -1,0 +1,10 @@
+{"p":[
+{"lat":40.16869,"lon":-92.5708,"t":{"name":"Cleaver Dermatology","amenity":"doctors","healthcare:speciality":"dermatology"}},
+{"lat":40.18177,"lon":-92.57057,"t":{"name":"Complete Family Medicine","amenity":"doctors"}},
+{"lat":40.18228,"lon":-92.57065,"t":{"name":"Northeast Regional Medical Group","amenity":"doctors","addr:street":"South Baltimore Street","addr:housenumber":"1607","addr:city":"Kirksville","phone":"+1-660-627-3363"}},
+{"lat":40.19368,"lon":-92.57146,"t":{"name":"Anthony C Van Soast, DMD","amenity":"dentist"}},
+{"lat":40.19368,"lon":-92.57146,"t":{"name":"Anthony C Van Soast, DMD","amenity":"dentist"}},
+{"lat":40.212,"lon":-92.58085,"t":{"name":"Kirksville Dental Group","amenity":"dentist"}},
+{"lat":40.22227,"lon":-92.58431,"t":{"name":"Northeast Missouri Senior Citizens Wellness Clinic","amenity":"clinic"}},
+{"lat":40.24962,"lon":-92.58369,"t":{"name":"Adair County Veterinary Clinic","amenity":"veterinary","phone":"+1-660-665-6696"}}
+]}

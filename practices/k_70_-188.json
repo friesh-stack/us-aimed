@@ -1,0 +1,5 @@
+{"p":[
+{"lat":35.11156,"lon":-93.53317,"t":{"name":"Western Yell County Medical","amenity":"clinic"}},
+{"lat":35.14823,"lon":-93.86545,"t":{"name":"Logan County Emergency Medical Service - State Highway 10","amenity":"doctors"}},
+{"lat":35.2888,"lon":-93.72469,"t":{"name":"Cooper Clinic","amenity":"doctors","healthcare:speciality":"family_medicine","addr:street":"South 5th Street","addr:housenumber":"303","addr:postcode":"72855","addr:city":"Paris","phone":"+1 479 963 2132","website":"https://www.cooperclinic.com/clinics/paris-clinic/"}}
+]}

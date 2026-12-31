@@ -1,0 +1,9 @@
+{"p":[
+{"lat":37.50543,"lon":-82.53629,"t":{"name":"Aspen Dental","amenity":"dentist","addr:street":"Cassidy Boulevard","addr:housenumber":"220","phone":"+1 606 653 2850","website":"https://www.aspendental.com/dentist/ky/pikeville/220-cassidy-blvd","opening_hours":"Mo-We 08:00-18:00; Th 09:00-19:00; Fr 08:00-13:00"}},
+{"lat":37.52879,"lon":-82.78646,"t":{"name":"Beaver Creek Veterinary Hospital","amenity":"veterinary"}},
+{"lat":37.56161,"lon":-82.7596,"t":{"name":"ARH Our Lady of the Way Primary Care Associates","amenity":"clinic","healthcare:speciality":"general","addr:street":"Main Street","addr:housenumber":"11087","addr:postcode":"41649","addr:city":"Martin"}},
+{"lat":37.57892,"lon":-82.75084,"t":{"name":"Martin City Outpatient Complex","amenity":"clinic","healthcare:speciality":"psychiatry","addr:street":"Main Street","addr:housenumber":"11206","addr:postcode":"41649","addr:city":"Martin","phone":"+1-606-285-3142","website":"https://www.mtcomp.org/facility/martin-city-complex","opening_hours":"Mo-Fr 08:00-17:00"}},
+{"lat":37.57929,"lon":-82.75045,"t":{"name":"ARH Our Lady of the Way Sleep Center","amenity":"clinic","healthcare:speciality":"sleep_medicine","addr:street":"Main Street","addr:housenumber":"11168","addr:postcode":"41649","addr:city":"Martin"}},
+{"lat":37.66603,"lon":-82.77189,"t":{"name":"Tech Medical","amenity":"clinic"}},
+{"lat":37.80829,"lon":-82.77674,"t":{"name":"Highland Veterinary Clinic","amenity":"veterinary"}}
+]}

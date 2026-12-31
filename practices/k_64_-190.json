@@ -1,0 +1,8 @@
+{"p":[
+{"lat":32.13157,"lon":-94.80436,"t":{"name":"Henderson Smiles","amenity":"dentist"}},
+{"lat":32.32255,"lon":-94.52226,"t":{"name":"Tatum Medical Clinic","amenity":"clinic","healthcare:speciality":"general","addr:street":"Hill Street","addr:housenumber":"800","addr:postcode":"75691","addr:city":"Tatum","opening_hours":"Mo-Fr 08:00-17:00"}},
+{"lat":32.37245,"lon":-94.86867,"t":{"name":"CHRISTUS Trinity Clinic","amenity":"clinic"}},
+{"lat":32.39037,"lon":-94.86789,"t":{"name":"UT Health East Texas Urgent Care - Kilgore, TX","amenity":"clinic","addr:street":"North Kilgore Street","addr:housenumber":"1016","addr:postcode":"75662","addr:city":"Kilgore"}},
+{"lat":32.49681,"lon":-94.7275,"t":{"name":"Woman & Child Health Center Of Longview","amenity":"clinic","addr:street":"North Seventh Street","addr:housenumber":"402","addr:postcode":"75601","addr:city":"Longview","website":"https://www.womanandchildlongview.org/"}},
+{"lat":32.497,"lon":-94.73235,"t":{"name":"Longview Family Dental","amenity":"dentist","addr:street":"North Third Street","addr:housenumber":"410","addr:postcode":"75601","addr:city":"Longview"}}
+]}

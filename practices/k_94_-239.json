@@ -1,0 +1,20 @@
+{"p":[
+{"lat":47.11033,"lon":-119.25935,"t":{"name":"Lakeside Dental","amenity":"dentist","opening_hours":"Mo-Th 08:00-17:00; Fr 08:00-14:00; Sa,Su off"}},
+{"lat":47.11079,"lon":-119.26177,"t":{"name":"Sloan K. Jorgensen DDS. Cosmetic and Family Dentistry","amenity":"dentist"}},
+{"lat":47.11178,"lon":-119.2621,"t":{"name":"Central Washington Oral and Facial Surgery","amenity":"dentist","opening_hours":"We 07:30-16:30; Fr 08:00-15:00"}},
+{"lat":47.11207,"lon":-119.26066,"t":{"name":"Samaritan Healthcare Clinic - Pioneer","amenity":"clinic","addr:street":"South Pioneer Way","addr:housenumber":"1550","addr:postcode":"98837","addr:city":"Moses Lake","website":"https://wearesamaritan.org/"}},
+{"lat":47.1124,"lon":-119.26231,"t":{"name":"Moses Lake Dental Group","amenity":"dentist"}},
+{"lat":47.11254,"lon":-119.26179,"t":{"name":"Pioneer Veterinary Clinic","amenity":"veterinary"}},
+{"lat":47.11297,"lon":-119.26234,"t":{"name":"Paris Dental Laboratory","amenity":"dentist"}},
+{"lat":47.11334,"lon":-119.26182,"t":{"name":"Legacy Dental","amenity":"dentist"}},
+{"lat":47.11425,"lon":-119.26334,"t":{"name":"Brent C Jones PLLC","amenity":"dentist"}},
+{"lat":47.1147,"lon":-119.26121,"t":{"name":"Assured Home Health","amenity":"clinic"}},
+{"lat":47.115,"lon":-119.26156,"t":{"name":"Feller Orthodontics","amenity":"dentist","healthcare:speciality":"orthodontics"}},
+{"lat":47.11508,"lon":-119.2609,"t":{"name":"Cacchiotti Orthodonics","amenity":"dentist","healthcare:speciality":"orthodontics"}},
+{"lat":47.11609,"lon":-119.26062,"t":{"name":"Moses Lake Family Dentistry","amenity":"dentist"}},
+{"lat":47.11613,"lon":-119.26136,"t":{"name":"Rory A Knapp DDS.","amenity":"dentist"}},
+{"lat":47.12171,"lon":-119.2657,"t":{"name":"Confluence Health","amenity":"clinic","opening_hours":"Sa,Su 08:30-15:30; Mo-Fr 08:30-18:30"}},
+{"lat":47.12176,"lon":-119.26567,"t":{"name":"Confluence Health","amenity":"clinic","opening_hours":"Mo-Sa 07:30-17:00; Su off"}},
+{"lat":47.12199,"lon":-119.29169,"t":{"name":"Animal World Vet Clinic","amenity":"veterinary","addr:street":"West Broadway Avenue","addr:housenumber":"1105","phone":"+1-509-765-8125"}},
+{"lat":47.16255,"lon":-119.312,"t":{"name":"Samaritan Clinic on Patton","amenity":"clinic","healthcare:speciality":"family_medicine;urgent"}}
+]}

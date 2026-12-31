@@ -1,0 +1,10 @@
+{"p":[
+{"lat":41.0727,"lon":-90.22539,"t":{"name":"Lundeen Animal Hospital","amenity":"veterinary"}},
+{"lat":41.43619,"lon":-90.13708,"t":{"name":"Geneseo Veterinary Service","amenity":"veterinary","addr:street":"US 6","addr:housenumber":"1005","addr:postcode":"61254","addr:city":"Geneseo"}},
+{"lat":41.43888,"lon":-90.14752,"t":{"name":"Geneseo Family Dental","amenity":"dentist","addr:street":"South Congress Street","addr:housenumber":"1090","addr:postcode":"61254","addr:city":"Geneseo"}},
+{"lat":41.45121,"lon":-90.15682,"t":{"name":"Daniels Family Dentistry","amenity":"dentist","addr:street":"South Center Street","addr:housenumber":"215","addr:postcode":"61254","addr:city":"Geneseo"}},
+{"lat":41.45173,"lon":-90.1568,"t":{"name":"Fehlman Dental Practice","amenity":"dentist","addr:street":"West 2nd Street","addr:housenumber":"116","addr:postcode":"61254","addr:city":"Geneseo"}},
+{"lat":41.45263,"lon":-90.15666,"t":{"name":"Geneseo Vision Center","amenity":"doctors","healthcare:speciality":"ophthalmology","addr:street":"South Center Street","addr:housenumber":"112","addr:postcode":"61254","addr:city":"Geneseo"}},
+{"lat":41.45569,"lon":-90.15605,"t":{"name":"Step Ahead Foot Care","amenity":"doctors","healthcare:speciality":"podiatry"}},
+{"lat":41.47127,"lon":-90.47361,"t":{"name":"The Project","amenity":"clinic","addr:street":"John Deere Road","addr:housenumber":"4101","addr:postcode":"61265","phone":"+1-309-762-5433","website":"https://www.tpqc.org/","opening_hours":"Mo-Th 08:00-17:00; Fr 08:00-15:00"}}
+]}

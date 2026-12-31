@@ -1,0 +1,5 @@
+{"p":[
+{"lat":36.7647,"lon":-90.41125,"t":{"name":"Rockwell Dental","amenity":"dentist","healthcare:speciality":"dental_extractions;dentures;dental_emergencies","addr:street":"North Westwood Boulevard","addr:housenumber":"914","addr:postcode":"63901","addr:city":"Poplar Bluff","phone":"+1-573-785-7071","website":"https://rockwelldentalmo.com","opening_hours":"Mo-Th 10:00-17:00; Fr 10:00-13:00"}},
+{"lat":36.78661,"lon":-90.42566,"t":{"name":"Poplar Bluff Regional Medical Center - Westwood","amenity":"clinic","addr:street":"North Westwood Boulevard","addr:housenumber":"2620","addr:postcode":"63901","addr:city":"Poplar Bluff"}},
+{"lat":36.78958,"lon":-90.44399,"t":{"name":"Aspen Dental","amenity":"dentist"}}
+]}

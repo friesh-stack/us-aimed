@@ -1,0 +1,7 @@
+{"p":[
+{"lat":36.7109,"lon":-107.99018,"t":{"name":"San Juan County Bloomfield Public Health Office","amenity":"doctors","addr:street":"West Broadway Avenue","addr:housenumber":"903","addr:postcode":"87413","addr:city":"Bloomfield"}},
+{"lat":36.71095,"lon":-107.97951,"t":{"name":"Sundance Dental Care of Bloomfield","amenity":"dentist","addr:street":"South 1st Street","addr:housenumber":"100","addr:postcode":"87413","addr:city":"Bloomfield"}},
+{"lat":36.81567,"lon":-107.99881,"t":{"name":"Aztec Urgent Care","amenity":"clinic","addr:street":"S Rio Grande Ave","addr:housenumber":"604","addr:postcode":"87410","addr:city":"Aztec","phone":"+1-505-334-2664","website":"https://www.aztecurgentcare.com/","opening_hours":"Mo-Su 08:00-18:00"}},
+{"lat":36.81941,"lon":-107.99734,"t":{"name":"San Juan Health Partners Family Medicine - Aztec","amenity":"clinic","addr:street":"Llano Street","addr:housenumber":"120","addr:postcode":"87410","addr:city":"Aztec","website":"https://www.sanjuanregional.com/family-medicine/120-llano"}},
+{"lat":36.82585,"lon":-107.99303,"t":{"name":"Four Corners Urgent Care","amenity":"doctors","addr:street":"North Main Avenue","addr:housenumber":"422","addr:postcode":"87410","addr:city":"Aztec"}}
+]}

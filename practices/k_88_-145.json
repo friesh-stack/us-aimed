@@ -1,0 +1,9 @@
+{"p":[
+{"lat":44.18403,"lon":-72.49991,"t":{"name":"Adult Primary Care - Barre, UVM Health Network - Central Vermont Medical Center","amenity":"clinic","healthcare:speciality":"internist","addr:street":"South Main Street","addr:housenumber":"225","addr:postcode":"05641","addr:city":"Barre","opening_hours":"Mo-Fr 08:00-17:00"}},
+{"lat":44.2422,"lon":-72.0554,"t":{"name":"Ryegate Small Animal Hospital","amenity":"veterinary","addr:street":"Moore Lane","addr:housenumber":"54","addr:postcode":"05042","website":"http://Ryegatevet.com"}},
+{"lat":44.41764,"lon":-72.01607,"t":{"name":"Northern Express Care","amenity":"doctors","addr:street":"Eastern Avenue","addr:housenumber":"17","addr:postcode":"05819","addr:city":"Saint Johnsbury"}},
+{"lat":44.41925,"lon":-72.01571,"t":{"name":"Northern Express Care","amenity":"clinic","addr:street":"Railroad Street","addr:housenumber":"457","addr:postcode":"05819","website":"https://www.nchcvt.org/locations-providers/northern-express-care-st-johnsbury/"}},
+{"lat":44.42112,"lon":-72.00578,"t":{"name":"Planned Parenthood","amenity":"clinic","addr:street":"Portland Street","addr:housenumber":"501","addr:postcode":"05819","addr:city":"Saint Johnsbury"}},
+{"lat":44.4445,"lon":-72.01382,"t":{"name":"Fresenius Medical Care St. Johnsbury Dialysis","amenity":"clinic","healthcare:speciality":"nephrology;dialysis"}},
+{"lat":44.44463,"lon":-72.01174,"t":{"name":"St. Johnsbury Rehabilitation","amenity":"clinic","addr:street":"Hospital Drive","addr:housenumber":"1248","addr:postcode":"05819","addr:city":"Saint Johnsbury"}}
+]}

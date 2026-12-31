@@ -1,0 +1,6 @@
+{"p":[
+{"lat":34.37344,"lon":-89.49615,"t":{"name":"Dermatology Associates of Oxford","amenity":"doctors","healthcare:speciality":"dermatology","addr:street":"Sisk Avenue","addr:housenumber":"705","addr:postcode":"38655","addr:city":"Oxford","phone":"+1-662-371-1326","website":"https://www.daoxford.com/"}},
+{"lat":34.37363,"lon":-89.49423,"t":{"name":"Oxford Ortho","amenity":"doctors"}},
+{"lat":34.37595,"lon":-89.49835,"t":{"name":"Baptist Medical Group Oxford Internal Medicine","amenity":"doctors","addr:street":"Ed Perry Boulevard","addr:housenumber":"81","addr:postcode":"38655","addr:city":"Oxford"}},
+{"lat":34.49578,"lon":-89.03592,"t":{"name":"Red Med Urgent Clinic","amenity":"clinic"}}
+]}

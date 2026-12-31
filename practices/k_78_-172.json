@@ -1,0 +1,16 @@
+{"p":[
+{"lat":39.19826,"lon":-85.97423,"t":{"name":"Family Dental Care of Indiana","amenity":"dentist","addr:street":"Westwood Boulevard","addr:housenumber":"154","addr:postcode":"47201","addr:city":"Columbus","phone":"+18123420766","website":"https://www.dentalcareindiana.com"}},
+{"lat":39.19951,"lon":-85.94729,"t":{"name":"Dental Care at Columbus Crossing","amenity":"dentist"}},
+{"lat":39.19983,"lon":-85.92397,"t":{"name":"Franciscan Physician Network Columbus Primary & Specialty Care","amenity":"doctors","opening_hours":"Mo-Fr 08:00-17:00"}},
+{"lat":39.20701,"lon":-85.92339,"t":{"name":"Cummins LiveWell Center","amenity":"clinic"}},
+{"lat":39.21141,"lon":-85.87948,"t":{"name":"Aspen Dental","amenity":"dentist"}},
+{"lat":39.21652,"lon":-85.88295,"t":{"name":"24/7 Dental","amenity":"dentist"}},
+{"lat":39.2235,"lon":-85.89606,"t":{"name":"PromptMed","amenity":"clinic"}},
+{"lat":39.22494,"lon":-85.90124,"t":{"name":"Columbus Regional Health","amenity":"doctors"}},
+{"lat":39.22825,"lon":-85.90127,"t":{"name":"The Little Clinic","amenity":"doctors","healthcare:speciality":"community"}},
+{"lat":39.22905,"lon":-85.89921,"t":{"name":"MinuteClinic","amenity":"doctors","healthcare:speciality":"community"}},
+{"lat":39.22991,"lon":-85.90746,"t":{"name":"Watts Family Dentistry","amenity":"dentist","addr:street":"North National Road","addr:housenumber":"3146","addr:postcode":"47201","addr:city":"Columbus","website":"https://www.wattsfamilydds.com/"}},
+{"lat":39.23072,"lon":-85.91912,"t":{"name":"Tipton Park Dentistry","amenity":"dentist"}},
+{"lat":39.23107,"lon":-85.92045,"t":{"name":"Dermatology Physicians","amenity":"doctors","healthcare:speciality":"dermatology"}},
+{"lat":39.35263,"lon":-85.96826,"t":{"name":"Corn Family Dentistry","amenity":"dentist","phone":"+1-812-220-2676","website":"https://www.corndentistry.com/"}}
+]}

@@ -1,0 +1,6 @@
+{"p":[
+{"lat":38.24923,"lon":-93.36933,"t":{"name":"Alcantara Vet","amenity":"veterinary"}},
+{"lat":38.25999,"lon":-93.3693,"t":{"name":"Bothwell Health Center","amenity":"clinic","addr:street":"Commercial Street","addr:housenumber":"1765","addr:postcode":"65355","addr:city":"Warsaw","website":"https://www.brhc.org/contact-directions/locations/truman-lake/"}},
+{"lat":38.26089,"lon":-93.3695,"t":{"name":"Golden Valley Memorial Healthcare","amenity":"clinic","addr:street":"Commercial Street","addr:housenumber":"1771","addr:postcode":"65355","addr:city":"Warsaw","website":"https://www.gvmh.org/location/warsaw-clinic/"}},
+{"lat":38.26596,"lon":-93.36524,"t":{"name":"Warsaw Vet Clinic","amenity":"veterinary"}}
+]}

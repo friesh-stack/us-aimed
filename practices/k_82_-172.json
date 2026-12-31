@@ -1,0 +1,16 @@
+{"p":[
+{"lat":41.09621,"lon":-85.89307,"t":{"name":"Sommers Veterinary Clinic","amenity":"veterinary","addr:street":"State Road 15","addr:housenumber":"9347","website":"https://sommersvh.com/"}},
+{"lat":41.17011,"lon":-85.50859,"t":{"name":"Parkview Whitley First Care Walk-In Clinic","amenity":"clinic","addr:street":"Connexion Way","addr:housenumber":"885","addr:postcode":"46725","addr:city":"Columbia City"}},
+{"lat":41.17094,"lon":-85.50294,"t":{"name":"City Smiles Pediatric Dentistry","amenity":"dentist","addr:street":"Connexion Way","addr:housenumber":"604","addr:postcode":"46725","addr:city":"Columbia City","phone":"+1-260-285-5245","website":"https://citysmilespediatricdentistry.com/","opening_hours":"Mo-Tu 08:00-15:00"}},
+{"lat":41.17169,"lon":-85.50519,"t":{"name":"Patterson Family Dentistry, P.C.","amenity":"dentist","addr:street":"Opportunity Drive","addr:housenumber":"642","addr:postcode":"46725","addr:city":"Columbia City","phone":"+1-260-248-4858","website":"https://www.4ahealthysmile.com/","opening_hours":"Mo 10:00-18:00; Tu-Th 07:00-16:00"}},
+{"lat":41.26351,"lon":-85.84402,"t":{"name":"Aegis Dental Group","amenity":"dentist"}},
+{"lat":41.26375,"lon":-85.84471,"t":{"name":"Bowen Health - Warsaw","amenity":"clinic","addr:street":"Anchorage Point Drive","addr:housenumber":"901","addr:postcode":"46580","addr:city":"Warsaw"}},
+{"lat":41.27699,"lon":-85.85364,"t":{"name":"Physicians Urgent Care","amenity":"clinic","website":"https://physiciansimmediatecare.com/clinic/warsaw/"}},
+{"lat":41.27779,"lon":-85.85354,"t":{"name":"Aspen Dental","amenity":"dentist"}},
+{"lat":41.28494,"lon":-85.85419,"t":{"name":"Fort Wayne Dermatology Consultants","amenity":"doctors","healthcare:speciality":"dermatology"}},
+{"lat":41.285,"lon":-85.85399,"t":{"name":"Dental Solutions","amenity":"dentist"}},
+{"lat":41.28905,"lon":-85.85603,"t":{"name":"Community Animal Hospital","amenity":"veterinary"}},
+{"lat":41.41556,"lon":-85.74814,"t":{"name":"MedStat","amenity":"clinic","addr:street":"West Pickwick Drive","addr:housenumber":"107","addr:postcode":"46567","addr:city":"Syracuse"}},
+{"lat":41.45321,"lon":-85.98002,"t":{"name":"Goshen Physicians Osteopathic Family Clinic","amenity":"clinic","addr:street":"Waterfall DR","addr:housenumber":"1952","addr:postcode":"46550","addr:city":"Nappanee","opening_hours":"Mo-Th 08:00-17:00; Fr 08:00-16:00"}},
+{"lat":41.45979,"lon":-85.58735,"t":{"name":"Bruce Dragoo, DDS","amenity":"dentist"}}
+]}

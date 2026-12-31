@@ -1,0 +1,11 @@
+{"p":[
+{"lat":41.74105,"lon":-78.60083,"t":{"name":"Horse trailer parking (Knox & Kane Trail)","amenity":"doctors","healthcare:speciality":"internal"}},
+{"lat":41.95602,"lon":-78.65154,"t":{"name":"Bright Alternatives","amenity":"clinic","healthcare:speciality":"abortion","addr:street":"Mechanic Street","addr:housenumber":"3","addr:postcode":"16701","addr:city":"Bradford","website":"https://brightalternatives.org/"}},
+{"lat":41.95607,"lon":-78.64749,"t":{"name":"Apria Healthcare","amenity":"clinic","addr:street":"Main Street","addr:housenumber":"95","phone":"+1-814-362-3235","opening_hours":"Mo-Fr 08:30-17:00; Sa-Su off"}},
+{"lat":41.95623,"lon":-78.65034,"t":{"name":"Dennis L. Faucher, DDS","amenity":"dentist"}},
+{"lat":41.95665,"lon":-78.65497,"t":{"name":"Bradford Regional Health Services","amenity":"doctors","healthcare:speciality":"general;oncology","addr:street":"North Center Street","addr:housenumber":"2","addr:postcode":"16701","addr:city":"Bradford","phone":"+1-814-368-6929"}},
+{"lat":41.96034,"lon":-78.65955,"t":{"name":"Bradford Medical Park","amenity":"clinic","addr:street":"Interstate Parkway","addr:housenumber":"116","addr:postcode":"16701","addr:city":"Bradford","phone":"+1 814 368 4143","website":"https://www.brmc-ogh.org/","opening_hours":"24/7"}},
+{"lat":41.9628,"lon":-78.66198,"t":{"name":"Signature Smile Designs - Bradford","amenity":"dentist","healthcare:speciality":"cosmetic_dentistry;general_dentistry;restorative_dentistry;periodontics;emergency_dentistry;family_dentistry;dental_oral_maxillo_facial_surgery","addr:street":"Interstate Parkway","addr:housenumber":"197","addr:postcode":"16701","addr:city":"Bradford","phone":"+1-814-368-4492","website":"https://www.signaturesmiledesigns.com/bradford-pa/","opening_hours":"Mo,We 08:00-17:00; Tu off; Th off; Fr \"by appointment\""}},
+{"lat":41.9706,"lon":-78.62192,"t":{"name":"DaVita Dialysis","amenity":"clinic","healthcare:speciality":"nephrology","addr:street":"East Main Street","addr:housenumber":"665","addr:postcode":"16701","addr:city":"Bradford"}},
+{"lat":41.97734,"lon":-78.61925,"t":{"name":"Wellnow Urgent Care","amenity":"clinic","website":"https://www.wellnow.com/"}}
+]}

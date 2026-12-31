@@ -1,0 +1,8 @@
+{"p":[
+{"lat":44.66691,"lon":-74.9813,"t":{"name":"James P. Ferriter, DDS","amenity":"dentist","addr:street":"Pierrepont Avenue","addr:housenumber":"15","addr:postcode":"13676","addr:city":"Potsdam"}},
+{"lat":44.66894,"lon":-74.97872,"t":{"name":"Dr. John Carville","amenity":"dentist","addr:street":"Main Street","addr:housenumber":"70","addr:postcode":"13676","addr:city":"Potsdam"}},
+{"lat":44.6705,"lon":-74.96338,"t":{"name":"Sandstone Family & Cosmetic Dentistry","amenity":"dentist","healthcare:speciality":"dentistry","addr:street":"Elm Street","addr:housenumber":"150","addr:postcode":"13676","addr:city":"Potsdam","phone":"+1-315-265-5344","opening_hours":"Mo-Th 08:00-16:30; Fr 08:00-16:00"}},
+{"lat":44.67208,"lon":-74.98652,"t":{"name":"Medispa","amenity":"doctors","addr:housenumber":"74"}},
+{"lat":44.67448,"lon":-74.97355,"t":{"name":"St. Lawrence Health Urgent Care","amenity":"clinic","healthcare:speciality":"urgent","addr:street":"Lawrence Avenue","addr:housenumber":"49","addr:postcode":"13676","addr:city":"Potsdam","phone":"+1 315-261-5525","website":"https://www.stlawrencehealthsystem.org/locations/helen-snell-cheel/urgent-care"}},
+{"lat":44.71369,"lon":-74.98694,"t":{"name":"Orlando Chiropractic Center","amenity":"doctors"}}
+]}

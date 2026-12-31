@@ -1,0 +1,10 @@
+{"p":[
+{"lat":33.13687,"lon":-107.25093,"t":{"name":"Dr. M Basel Aswad","amenity":"doctors","healthcare:speciality":"oncology;internal;hematology","addr:street":"North Date Street","addr:housenumber":"612","addr:postcode":"87901","addr:city":"Truth or Consequences","phone":"+1-575-894-0025"}},
+{"lat":33.13831,"lon":-107.24981,"t":{"name":"M.H. Felts, D.D.S.","amenity":"dentist","addr:street":"North Cedar Street","addr:housenumber":"800","addr:postcode":"87901","addr:city":"Truth or Consequences"}},
+{"lat":33.13833,"lon":-107.2498,"t":{"name":"M.H. Felts, D.D.S.","amenity":"dentist"}},
+{"lat":33.14362,"lon":-107.23923,"t":{"name":"Sierra Health Care Center","amenity":"clinic","addr:street":"North Silver Street","addr:housenumber":"1400","addr:postcode":"87901","addr:city":"Truth or Consequences"}},
+{"lat":33.14634,"lon":-107.24641,"t":{"name":"Sierra Veterinary Services","amenity":"veterinary"}},
+{"lat":33.14637,"lon":-107.2464,"t":{"name":"Sierra Veterinary Services","amenity":"veterinary","addr:city":"Truth or Consequences"}},
+{"lat":33.15116,"lon":-107.24669,"t":{"name":"Ben Archer Health Care Center, School Base","amenity":"clinic"}},
+{"lat":33.15161,"lon":-107.24667,"t":{"name":"Ben Archer Health Care Center","amenity":"clinic","addr:street":"North Date Street","addr:city":"Truth or Consequences"}}
+]}

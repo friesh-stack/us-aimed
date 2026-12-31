@@ -1,0 +1,9 @@
+{"p":[
+{"lat":42.50605,"lon":-97.20334,"t":{"name":"Coleridge Medical Clinic","amenity":"doctors","addr:street":"South Main Street","addr:housenumber":"112","addr:postcode":"68727","addr:city":"Coleridge"}},
+{"lat":42.61766,"lon":-97.2697,"t":{"name":"Family First Dental of Hartington","amenity":"dentist","healthcare:speciality":"dentist","addr:street":"South Robinson Avenue","addr:housenumber":"304","addr:postcode":"68739","addr:city":"Hartington"}},
+{"lat":42.6185,"lon":-97.27138,"t":{"name":"Avera Medical Group Hartington","amenity":"clinic","addr:street":"West Darlene Street","addr:housenumber":"405","addr:postcode":"68739","addr:city":"Hartington","phone":"+1 402 254 3935","website":"https://locations.avera.org/avera-hartington-clinic"}},
+{"lat":42.61944,"lon":-97.26966,"t":{"name":"Filips Vision Source","amenity":"doctors","addr:street":"South Robinson Avenue","addr:housenumber":"202","addr:postcode":"68739","addr:city":"Hartington","phone":"+1 402 254 2020","website":"https://filips-visionsource.com/"}},
+{"lat":42.62247,"lon":-97.26499,"t":{"name":"Family 1st Dental of Hartington","amenity":"doctors","addr:street":"West Main Street","addr:housenumber":"103","addr:postcode":"68739","addr:city":"Hartington","phone":"+1 402 254 3969","website":"https://familyfirstdental.com/locations/family-1st-dental-of-hartington/","opening_hours":"Mo-Th 08:00-17:00"}},
+{"lat":42.73254,"lon":-97.49625,"t":{"name":"Avera Crofton Clinic","amenity":"clinic","addr:street":"West Main Street","addr:housenumber":"203","addr:postcode":"68730","addr:city":"Crofton","phone":"+1 402 388 2343","website":"https://locations.avera.org/avera-medical-group-crofton"}},
+{"lat":42.90939,"lon":-97.3931,"t":{"name":"Yankton Family Dentistry","amenity":"dentist"}}
+]}

@@ -1,0 +1,10 @@
+{"p":[
+{"lat":47.00278,"lon":-120.53505,"t":{"name":"Student Medical & Counseling Clinic","amenity":"clinic"}},
+{"lat":47.00438,"lon":-120.58416,"t":{"name":"Pearl Care Dental","amenity":"dentist","addr:street":"West Dolarway Road","addr:housenumber":"2401","addr:postcode":"98926","addr:city":"Ellensburg"}},
+{"lat":47.00674,"lon":-120.57015,"t":{"name":"Critter Care Animcal Clinic","amenity":"veterinary"}},
+{"lat":47.00676,"lon":-120.57011,"t":{"name":"Critter Care Animal Clinic","amenity":"veterinary","addr:street":"West University Way","addr:housenumber":"1442","addr:city":"Ellensburg"}},
+{"lat":47.00794,"lon":-120.58828,"t":{"name":"Creekside Dental Ellensburg","amenity":"dentist","addr:street":"Tripe L Loop","addr:housenumber":"2601","addr:postcode":"98926","addr:city":"Ellensburg"}},
+{"lat":47.19248,"lon":-120.92109,"t":{"name":"Cascade East Animal Clinic","amenity":"veterinary"}},
+{"lat":47.19526,"lon":-120.95016,"t":{"name":"Cle Elum Medical Center","amenity":"clinic","addr:street":"Alpha Way","addr:housenumber":"201","addr:postcode":"98922","addr:city":"Che Elum","website":"https://www.kvhealthcare.org/","opening_hours":"Mo-Fr 08:00-22:00; Sa,Su 10:00-22:00"}},
+{"lat":47.19553,"lon":-120.94161,"t":{"name":"KVH Urgent Care","amenity":"clinic","healthcare:speciality":"general","addr:street":"West 1st Street","addr:housenumber":"214","addr:postcode":"98922","addr:city":"Cle Elum","phone":"+1-509-674-6779","opening_hours":"Mo-Su 10:00-21:00"}}
+]}

@@ -1,0 +1,6 @@
+{"p":[
+{"lat":42.03312,"lon":-124.23948,"t":{"name":"Brookings Veterinary","amenity":"veterinary"}},
+{"lat":42.05593,"lon":-124.28844,"t":{"name":"Sutter Coast Health Center at Brookings-Harbor","amenity":"clinic","addr:street":"5th Street","addr:housenumber":"555","addr:postcode":"97415","addr:city":"Brookings","website":"https://www.sutterhealth.org/find-location/facility/sutter-coast-health-center-at-brookings-harbor"}},
+{"lat":42.06037,"lon":-124.29805,"t":{"name":"Healthcare Concierge LLC","amenity":"clinic","addr:street":"1st Street","addr:housenumber":"747","addr:postcode":"97415","addr:city":"Brookings"}},
+{"lat":42.41672,"lon":-124.42016,"t":{"name":"Family dentistry","amenity":"dentist"}}
+]}

@@ -1,0 +1,9 @@
+{"p":[
+{"lat":43.58336,"lon":-72.96844,"t":{"name":"Aspen Dental","amenity":"dentist"}},
+{"lat":43.60271,"lon":-72.95644,"t":{"name":"Pediatric Associates","amenity":"doctors","addr:street":"General Wing Road","addr:housenumber":"1","addr:city":"Rutland"}},
+{"lat":43.60807,"lon":-72.9738,"t":{"name":"Rutland Mental Health","amenity":"doctors","addr:street":"Court Square","addr:housenumber":"7","addr:city":"Rutland"}},
+{"lat":43.60911,"lon":-72.98643,"t":{"name":"Rutland County Free Clinic","amenity":"clinic","addr:street":"State Street","addr:housenumber":"145","website":"https://www.rutlandcountyfreeclinic.org/"}},
+{"lat":43.62706,"lon":-72.51376,"t":{"name":"Ottauquechee Health Center","amenity":"doctors","addr:street":"Pleasant Street","addr:housenumber":"32","addr:postcode":"05091","addr:city":"Woodstock","phone":"+1-802-457-3030","website":"https://www.mtascutneyhospital.org/community-services/ottauquechee-health-center","opening_hours":"Mo-We; Fr 08:00-17:00, Th 08:00-19:00, Sa 08:00-12:00"}},
+{"lat":43.62875,"lon":-72.5064,"t":{"name":"Sunset Valley Dental","amenity":"dentist","addr:street":"Maxham Meadow Way","addr:housenumber":"21710","addr:postcode":"05091","addr:city":"Woodstock","website":"https://www.sunsetvalleydental.com/","opening_hours":"Mo-Th 07:30-15:00; Fr-Sa closed"}},
+{"lat":43.82309,"lon":-72.59606,"t":{"name":"Country Animal Hospital","amenity":"veterinary","addr:street":"Vermont Route 107","addr:housenumber":"1533","addr:postcode":"05032","addr:city":"Bethel","phone":"+1-802-234-5999","website":"http://countryanimalhospital.com/","opening_hours":"Mo-Th 07:30-18:00; Fr 07:30-17:00; Sa 07:30-15:00"}}
+]}

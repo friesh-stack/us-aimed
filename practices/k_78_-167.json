@@ -1,0 +1,13 @@
+{"p":[
+{"lat":39.22812,"lon":-83.26879,"t":{"name":"Trusted Health Care","amenity":"clinic","addr:street":"East Main Street","addr:housenumber":"134","addr:postcode":"45612","addr:city":"Bainbridge"}},
+{"lat":39.33283,"lon":-83.01472,"t":{"name":"Shine Orthodontics","amenity":"dentist","healthcare:speciality":"orthodontics"}},
+{"lat":39.3329,"lon":-83.01515,"t":{"name":"Chillicothe Pediatric Dentistry","amenity":"dentist"}},
+{"lat":39.33353,"lon":-83.01267,"t":{"name":"Hopewell Health Centers","amenity":"clinic","addr:street":"Western Avenue","addr:housenumber":"1049","addr:postcode":"45601","addr:city":"Chillicothe"}},
+{"lat":39.34324,"lon":-83.0367,"t":{"name":"Family Dental Center","amenity":"dentist","addr:street":"Executive Center Drive","addr:housenumber":"19","addr:postcode":"45601","addr:city":"Chillicothe","phone":"+1 740-773-4066","website":"https://www.familydentalcenteroh.com/"}},
+{"lat":39.34371,"lon":-83.0341,"t":{"name":"Adena Wellness Center","amenity":"clinic","addr:street":"Western Avenue","addr:housenumber":"2077","addr:postcode":"45601","addr:city":"Chillicothe","phone":"+1 740-779-7500","website":"https://www.adena.org/locations/wellness-west"}},
+{"lat":39.34739,"lon":-83.40298,"t":{"name":"Roman Family HealthCare","amenity":"clinic","healthcare:speciality":"general","addr:street":"Jefferson Street","addr:housenumber":"1440","addr:postcode":"45123","addr:city":"Greenfield","website":"romanfamilyhealthcare.com"}},
+{"lat":39.34771,"lon":-83.39947,"t":{"name":"Greenfield Medical Services","amenity":"clinic","addr:street":"Jefferson Street","addr:housenumber":"1092","addr:postcode":"45123","addr:city":"Greenfield","phone":"+1 937-981-1121","website":"https://hhproviders.org/locations/greenfield-medical-services/"}},
+{"lat":39.34882,"lon":-83.39801,"t":{"name":"Greenfield Family Dentist","amenity":"dentist"}},
+{"lat":39.35057,"lon":-83.38292,"t":{"name":"Paint Creek Veterinary Clinic","amenity":"veterinary"}},
+{"lat":39.35377,"lon":-83.37931,"t":{"name":"Greenfield Veterinary Clinic","amenity":"veterinary"}}
+]}

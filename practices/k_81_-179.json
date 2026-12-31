@@ -1,0 +1,23 @@
+{"p":[
+{"lat":40.50087,"lon":-89.01237,"t":{"name":"Cottage Dental Care","amenity":"dentist"}},
+{"lat":40.60385,"lon":-89.47705,"t":{"name":"OSF Prompt Care","amenity":"doctors"}},
+{"lat":40.60385,"lon":-89.47705,"t":{"name":"OSF St. Francis Morton Health Center","amenity":"doctors"}},
+{"lat":40.61155,"lon":-89.46104,"t":{"name":"Opperman Family Dentistry","amenity":"dentist","addr:street":"North Main Street","addr:housenumber":"219"}},
+{"lat":40.61386,"lon":-89.47283,"t":{"name":"Heartland Veterinary Clinic","amenity":"veterinary","addr:street":"Detroit Avenue","addr:housenumber":"250","addr:postcode":"61550","addr:city":"Morton","phone":"+1-309-266-5306","website":"https://www.heartlandvetclinicmorton.com/"}},
+{"lat":40.61612,"lon":-89.46832,"t":{"name":"Hillcrest Dental Laboratory","amenity":"dentist"}},
+{"lat":40.61615,"lon":-89.46903,"t":{"name":"Morton Animal Hospital","amenity":"veterinary"}},
+{"lat":40.61769,"lon":-89.46955,"t":{"name":"Chiropractic Pysician-Daniel E Hall","amenity":"doctors","healthcare:speciality":"chiropractic"}},
+{"lat":40.61982,"lon":-89.46663,"t":{"name":"OSF Urgo","amenity":"clinic"}},
+{"lat":40.62798,"lon":-89.4574,"t":{"name":"Morton Animal Hospital","amenity":"veterinary"}},
+{"lat":40.62886,"lon":-89.46543,"t":{"name":"Unity Point Medical Center","amenity":"clinic"}},
+{"lat":40.70077,"lon":-89.27359,"t":{"name":"Eureka Family Dental","amenity":"dentist","addr:street":"South Main Street","addr:housenumber":"2000","addr:postcode":"61530","addr:city":"Eureka"}},
+{"lat":40.70701,"lon":-89.44479,"t":{"name":"Carle Health Illini Washington on Cummings","amenity":"clinic","addr:street":"North Cummings Lane","addr:housenumber":"201","addr:postcode":"61571","addr:city":"Washington","website":"https://carle.org/locations/carle-health-illini-washington-on-cummings"}},
+{"lat":40.70715,"lon":-89.45943,"t":{"name":"OSF Oncall Urgent Care","amenity":"clinic","addr:street":"Freedom Parkway","addr:housenumber":"1986","addr:postcode":"61571","phone":"+1-309-308-5100","opening_hours":"Mo-Su 08:00-20:00"}},
+{"lat":40.73463,"lon":-89.02455,"t":{"name":"El Paso Veterinary Service","amenity":"veterinary"}},
+{"lat":40.73481,"lon":-89.00775,"t":{"name":"Advocate Medical Group","amenity":"clinic"}},
+{"lat":40.7362,"lon":-89.0424,"t":{"name":"OSF Medical Group - Primary Care","amenity":"clinic","addr:street":"Delaney Drive","addr:housenumber":"100","addr:postcode":"61738","addr:city":"El Paso","website":"https://www.osfhealthcare.org/practices/31/938/osf-medical-group-primary-care/"}},
+{"lat":40.78994,"lon":-89.37391,"t":{"name":"UnityPoint Clinic Snyder Memorial Medical Clinic","amenity":"clinic","healthcare:speciality":"general","addr:street":"West Walnut Street","addr:housenumber":"901","addr:postcode":"61548","addr:city":"Metamora"}},
+{"lat":40.79704,"lon":-89.19678,"t":{"name":"OSF Doctor's Office","amenity":"doctors"}},
+{"lat":40.91141,"lon":-89.49154,"t":{"name":"St. Francis","amenity":"doctors"}},
+{"lat":40.91142,"lon":-89.49154,"t":{"name":"St. Francis","amenity":"doctors"}}
+]}

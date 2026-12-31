@@ -1,0 +1,14 @@
+{"p":[
+{"lat":35.50177,"lon":-108.73233,"t":{"name":"Urgent Care","amenity":"clinic"}},
+{"lat":35.5044,"lon":-108.72798,"t":{"name":"College Clinic","amenity":"clinic","addr:street":"College Drive","addr:housenumber":"2111","addr:city":"Gallup"}},
+{"lat":35.50823,"lon":-108.73294,"t":{"name":"DVR","amenity":"clinic"}},
+{"lat":35.51208,"lon":-108.73922,"t":{"name":"Basin Coordinated Healthcare","amenity":"clinic","addr:street":"South 2nd Street","addr:housenumber":"1662"}},
+{"lat":35.51437,"lon":-108.7382,"t":{"name":"Sundance Dental","amenity":"dentist"}},
+{"lat":35.51519,"lon":-108.73818,"t":{"name":"High Desert Nephrology Associates","amenity":"clinic","healthcare:speciality":"nephrology","addr:street":"South 2nd Street","addr:housenumber":"1551","addr:city":"Gallup"}},
+{"lat":35.52125,"lon":-108.66904,"t":{"name":"RMCHS Behavioral Health","amenity":"clinic","healthcare:speciality":"psychiatry","addr:street":"Vanden Bosch Parkway","addr:housenumber":"650","addr:city":"Gallup"}},
+{"lat":35.52742,"lon":-108.73884,"t":{"name":"RMCH Health & Hospice","amenity":"clinic"}},
+{"lat":35.52834,"lon":-108.74135,"t":{"name":"Healing Hands Studio","amenity":"clinic"}},
+{"lat":35.53348,"lon":-108.7576,"t":{"name":"Gallup Children's Dentistry1","amenity":"dentist"}},
+{"lat":35.547,"lon":-108.75969,"t":{"name":"Gallup Dental Group","amenity":"dentist"}},
+{"lat":35.85835,"lon":-108.76238,"t":{"name":"Tohatchi Comprehensive Health Center","amenity":"clinic","addr:street":"Choos Gai Drive","addr:housenumber":"7","addr:postcode":"87325","addr:city":"Tohatchi"}}
+]}

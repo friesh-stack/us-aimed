@@ -1,0 +1,11 @@
+{"p":[
+{"lat":40.57828,"lon":-85.67048,"t":{"name":"Marion Family Practice","amenity":"doctors","addr:street":"North Baldwin Avenue","addr:housenumber":"1391","addr:postcode":"46952","phone":"+1-765-660-7900","website":"https://www.marionhealth.com/locations/","opening_hours":"Mo-Fr 08:00-21:00"}},
+{"lat":40.80482,"lon":-85.82857,"t":{"name":"Conner Dentistry","amenity":"dentist","addr:street":"North Cass Street","addr:housenumber":"556","addr:postcode":"46992","addr:city":"Wabash","website":"https://connerdentistry.com/"}},
+{"lat":40.8082,"lon":-85.8306,"t":{"name":"June Pollydore MD","amenity":"doctors","healthcare:speciality":"gynaecology;obstetrics","addr:street":"North Cass Street","addr:housenumber":"807","addr:postcode":"46992","addr:city":"Wabash","phone":"+1-260-563-3300"}},
+{"lat":40.81697,"lon":-85.80594,"t":{"name":"Mattern Robert DDS","amenity":"dentist","healthcare:speciality":"general","addr:street":"Manchester Avenue","addr:housenumber":"999","addr:postcode":"46992","addr:city":"Wabash","phone":"+1 260-563-8329","opening_hours":"Mo-Fr 09:00-18:00"}},
+{"lat":40.81744,"lon":-85.80559,"t":{"name":"Parkview Physicians Group - Family Medicine","amenity":"doctors","healthcare:speciality":"general","addr:street":"Manchester Avenue","addr:housenumber":"1025","addr:postcode":"46992","addr:city":"Wabash","opening_hours":"Mo-Fr 08:00-17:00"}},
+{"lat":40.81894,"lon":-85.83297,"t":{"name":"Parkview FirstCare Walk-In Clinic","amenity":"clinic","healthcare:speciality":"general","addr:street":"North Cass Street","addr:housenumber":"1655","addr:postcode":"46992","addr:city":"Wabash"}},
+{"lat":40.87823,"lon":-85.5307,"t":{"name":"Healthier Pet","amenity":"veterinary","addr:street":"West Park Drive","addr:housenumber":"2996","addr:postcode":"46750","addr:city":"Huntington"}},
+{"lat":40.87919,"lon":-85.53446,"t":{"name":"DaVita Renal Care Of Huntington","amenity":"clinic","addr:street":"West Park Drive","addr:housenumber":"3040","addr:postcode":"46750","addr:city":"Huntington"}},
+{"lat":40.99887,"lon":-85.76935,"t":{"name":"Willium Hanks Dentist","amenity":"dentist"}}
+]}

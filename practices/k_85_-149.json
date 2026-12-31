@@ -1,0 +1,9 @@
+{"p":[
+{"lat":42.67958,"lon":-74.47714,"t":{"name":"WellNow Urgent Care","amenity":"clinic","addr:street":"East Main Street","addr:housenumber":"721","addr:postcode":"12043","addr:city":"Cobleskill"}},
+{"lat":42.96098,"lon":-74.18365,"t":{"name":"Mohawk Valley Dialisys Center","amenity":"clinic"}},
+{"lat":42.96473,"lon":-74.18715,"t":{"name":"Aspen Dental","amenity":"dentist","addr:street":"State Highway 30","addr:housenumber":"4930","opening_hours":"Mo,Th 09:00-18:00; Tu,We 09:00-19:00; Fr 08:00-13:00"}},
+{"lat":42.97135,"lon":-74.17911,"t":{"name":"Amsterdam Animal Hospital","amenity":"veterinary","addr:street":"Wallins Corners Road","addr:housenumber":"191","addr:postcode":"12010","addr:city":"Amsterdam"}},
+{"lat":42.97247,"lon":-74.18963,"t":{"name":"Amsterdam Family Practice","amenity":"clinic","addr:street":"Holland Circle Drive","addr:housenumber":"119","addr:postcode":"12010","addr:city":"Amsterdam"}},
+{"lat":42.97355,"lon":-74.03028,"t":{"name":"Charlton Urgent Care","amenity":"clinic"}},
+{"lat":42.97468,"lon":-74.18866,"t":{"name":"Dove Creek Animal Hospital","amenity":"veterinary"}}
+]}

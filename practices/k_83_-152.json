@@ -1,0 +1,8 @@
+{"p":[
+{"lat":41.51592,"lon":-75.54803,"t":{"name":"The Wright Center","amenity":"doctors","healthcare:speciality":"general","website":"https://thewrightcenter.org/"}},
+{"lat":41.53528,"lon":-75.73572,"t":{"name":"Rink E. Susan Dmd","amenity":"dentist"}},
+{"lat":41.53852,"lon":-75.9431,"t":{"name":"Endless Mountains Veterinary Center, PC","amenity":"veterinary"}},
+{"lat":41.54248,"lon":-75.95841,"t":{"name":"Kerr Orthodontics","amenity":"dentist"}},
+{"lat":41.60844,"lon":-75.55561,"t":{"name":"Finch Hill Veterinary Clinic","amenity":"veterinary"}},
+{"lat":41.82941,"lon":-75.8805,"t":{"name":"Rechlics David J DMD","amenity":"dentist"}}
+]}

@@ -1,0 +1,18 @@
+{"p":[
+{"lat":45.78829,"lon":-108.48608,"t":{"name":"Intermountain Veterinary Supply","amenity":"veterinary"}},
+{"lat":45.79739,"lon":-108.43291,"t":{"name":"Lockwood Clinic","amenity":"clinic"}},
+{"lat":45.81161,"lon":-108.47263,"t":{"name":"Brewer Dental Center","amenity":"dentist"}},
+{"lat":45.81407,"lon":-108.47355,"t":{"name":"The Foot Care Center","amenity":"doctors","healthcare:speciality":"podiatry"}},
+{"lat":45.81427,"lon":-108.47353,"t":{"name":"Trailhead Pediatric Dentistry","amenity":"dentist"}},
+{"lat":45.81482,"lon":-108.47131,"t":{"name":"Pediatric Dental Specialists","amenity":"dentist"}},
+{"lat":45.81574,"lon":-108.47145,"t":{"name":"Murdock Family Dentistry","amenity":"dentist"}},
+{"lat":45.81574,"lon":-108.40698,"t":{"name":"Lockwood Veterinary Service","amenity":"veterinary","addr:street":"Old Hardin Road","addr:housenumber":"3025","addr:postcode":"59101","addr:city":"Lockwood"}},
+{"lat":45.81872,"lon":-108.47158,"t":{"name":"The Animal Hospital of Billings","amenity":"veterinary"}},
+{"lat":45.82582,"lon":-108.46663,"t":{"name":"Best Friends Animal Hospital and Urgent Care Center","amenity":"veterinary"}},
+{"lat":45.82624,"lon":-108.48638,"t":{"name":"SCL Health Medical Group","amenity":"clinic"}},
+{"lat":45.82686,"lon":-108.46659,"t":{"name":"Guzman Glenn, MD","amenity":"doctors","healthcare:speciality":"doctor","addr:street":"Wicks Lane","addr:housenumber":"760","addr:postcode":"59105","addr:city":"Billings"}},
+{"lat":45.82686,"lon":-108.46649,"t":{"name":"Billings Clinic Heights","amenity":"clinic","healthcare:speciality":"general;physiatry","addr:street":"Wicks Lane","addr:housenumber":"760","addr:postcode":"59105","addr:city":"Billings","phone":"+1-406-238-2475","website":"https://www.billingsclinic.com/care-at-billings-clinic/care-locations-and-directions/location-profile/billings-clinic-heights/","opening_hours":"Mo-Fr 07:00-17:00"}},
+{"lat":45.82691,"lon":-108.47693,"t":{"name":"Ellis Dental Care","amenity":"dentist"}},
+{"lat":45.82698,"lon":-108.46631,"t":{"name":"Dr. Adam Ostby, DDS","amenity":"dentist","healthcare:speciality":"dentist","addr:street":"Wicks Lane","addr:housenumber":"760","addr:postcode":"59105","addr:city":"Billings"}},
+{"lat":45.82703,"lon":-108.48942,"t":{"name":"Planned Parenthood","amenity":"clinic"}}
+]}

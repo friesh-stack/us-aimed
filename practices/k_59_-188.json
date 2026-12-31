@@ -1,0 +1,11 @@
+{"p":[
+{"lat":29.76303,"lon":-93.69076,"t":{"name":"Johnson Bayou Rural Healthcare Clinic","amenity":"clinic","addr:street":"Gulf Beach Highway","addr:housenumber":"6240","addr:city":"Johnson Bayou","phone":"+1-337-569-2245"}},
+{"lat":29.90906,"lon":-93.92065,"t":{"name":"DaVita Kidney Care","amenity":"clinic","healthcare:speciality":"nephrology"}},
+{"lat":29.93128,"lon":-93.92914,"t":{"name":"Twin City Dental PA","amenity":"dentist","addr:street":"North Twin City Highway","addr:housenumber":"3707","addr:postcode":"77642","addr:city":"Port Arthur","phone":"+1 409-962-9391","website":"https://www.twincitydentalpa.com/","opening_hours":"Mo-Th 08:00-17:00"}},
+{"lat":29.9415,"lon":-93.91794,"t":{"name":"Neighborhood Veterinary Centers","amenity":"veterinary","addr:street":"East Parkway Street","addr:housenumber":"3548","addr:postcode":"77619","addr:city":"Groves","phone":"+1 409-276-6390","website":"https://gonvc.com/locations/groves","opening_hours":"Mo-Fr 07:00-18:00"}},
+{"lat":29.94249,"lon":-93.99066,"t":{"name":"CHRISTUS Trinity Clinic","amenity":"clinic","addr:street":"Memorial Boulevard","addr:housenumber":"8445","addr:postcode":"77640","addr:city":"Port Arthur"}},
+{"lat":29.94278,"lon":-93.99101,"t":{"name":"Aspen Dental","amenity":"dentist"}},
+{"lat":29.94838,"lon":-93.99374,"t":{"name":"Neighborhood Veterinary Centers","amenity":"veterinary","addr:street":"Highway 365 West","addr:housenumber":"3606","addr:postcode":"77627","addr:city":"Nederland","phone":"+1 409-276-6391","website":"https://gonvc.com/locations/nederland","opening_hours":"24/7"}},
+{"lat":29.95305,"lon":-93.98685,"t":{"name":"First Response Urgent Care","amenity":"clinic"}},
+{"lat":29.9543,"lon":-93.98727,"t":{"name":"MinuteClinic","amenity":"doctors","healthcare:speciality":"community"}}
+]}

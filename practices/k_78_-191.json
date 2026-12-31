@@ -1,0 +1,5 @@
+{"p":[
+{"lat":39.19577,"lon":-95.20857,"t":{"name":"McLouth Medical Clinic","amenity":"doctors","addr:street":"South Union Street","addr:housenumber":"313","addr:postcode":"66054","addr:city":"McLouth"}},
+{"lat":39.34565,"lon":-95.45703,"t":{"name":"The University of Kansas Health System St. Francis Campus- Family Medicine","amenity":"clinic","addr:street":"Sycamore Street","addr:housenumber":"403","addr:postcode":"66088","addr:city":"Valley Falls","phone":"+1-785-295-5346"}},
+{"lat":39.41645,"lon":-95.33599,"t":{"name":"Riverbend Rural Health Clinic","amenity":"doctors"}}
+]}

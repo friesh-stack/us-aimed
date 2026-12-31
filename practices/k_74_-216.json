@@ -1,0 +1,7 @@
+{"p":[
+{"lat":37.24508,"lon":-107.872,"t":{"name":"Riverview Animal Hospital","amenity":"veterinary"}},
+{"lat":37.28455,"lon":-107.87743,"t":{"name":"Joy of Life Family Medicine","amenity":"doctors","addr:street":"Main Avenue","addr:housenumber":"1911","addr:postcode":"81301","addr:city":"Durango","website":"http://www.joyoflifefm.com/"}},
+{"lat":37.29251,"lon":-107.87462,"t":{"name":"Durango Urgent Care","amenity":"doctors","addr:street":"Main Avenue","addr:housenumber":"2577","addr:postcode":"81301","addr:city":"Durango","phone":"+1-970-247-8382","website":"https://durangourgentcare.com/","opening_hours":"09:00-19:00"}},
+{"lat":37.2986,"lon":-107.84911,"t":{"name":"Durango Dental","amenity":"dentist","addr:street":"County Road 250","addr:housenumber":"73","addr:postcode":"81301","addr:city":"Durango","contact:phone":"+1 970 259 3112","contact:website":"https://www.durangodmd.com/","opening_hours":"Mo-Th 08:00-18:00; Fr 08:00-16:00"}},
+{"lat":37.29968,"lon":-107.84887,"t":{"name":"Kent T Haynes DDS","amenity":"dentist","healthcare:speciality":"cosmetic_dentist","addr:street":"County Road 250","addr:housenumber":"143","addr:postcode":"81301","addr:city":"Durango","phone":"+1-970-247-9549","website":"https://kenthaynesdds.com/"}}
+]}

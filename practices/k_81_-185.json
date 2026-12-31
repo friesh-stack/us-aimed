@@ -1,0 +1,5 @@
+{"p":[
+{"lat":40.75071,"lon":-92.42156,"t":{"name":"Davis County Dental","amenity":"dentist","addr:street":"South Pine Street","addr:housenumber":"107","addr:postcode":"52537","addr:city":"Bloomfield","phone":"+1-641-664-1121","website":"https://daviscountydental.com/"}},
+{"lat":40.75917,"lon":-92.4158,"t":{"name":"Medical Associates Clinic","amenity":"doctors"}},
+{"lat":40.84016,"lon":-92.08634,"t":{"name":"Douds Medical Clinic","amenity":"doctors","addr:street":"IA 98","addr:housenumber":"14204","addr:postcode":"52551","addr:city":"Douds","phone":"+1-319-293-3171","website":"https://vbch.org/clinics.html"}}
+]}

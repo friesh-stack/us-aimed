@@ -1,0 +1,11 @@
+{"p":[
+{"lat":39.74257,"lon":-93.99836,"t":{"name":"Hamilton Family Health Center","amenity":"clinic"}},
+{"lat":39.75297,"lon":-93.99635,"t":{"name":"Hamilton Veterinary Clinic","amenity":"veterinary"}},
+{"lat":39.77511,"lon":-93.53565,"t":{"name":"DaVita Dialysis","amenity":"clinic","healthcare:speciality":"nephrology"}},
+{"lat":39.77573,"lon":-93.5489,"t":{"name":"Chillicothe Animal Hospital","amenity":"veterinary"}},
+{"lat":39.78444,"lon":-93.55251,"t":{"name":"Cari Blackburn FNP - Complete Family Medicine - Family Medicine","amenity":"doctors","healthcare:speciality":"general","phone":"+16607529006"}},
+{"lat":39.79119,"lon":-93.55414,"t":{"name":"Baxter Orthodontics","amenity":"dentist","healthcare:speciality":"orthodontics"}},
+{"lat":39.81178,"lon":-93.55434,"t":{"name":"McCoy Samples Mattingly Dental Clinic","amenity":"dentist","website":"https://www.msmdental.net/"}},
+{"lat":39.81819,"lon":-93.55402,"t":{"name":"Chillicothe Family Dentistry","amenity":"dentist"}},
+{"lat":39.83141,"lon":-93.54286,"t":{"name":"Young Veterinary Clinic","amenity":"veterinary","addr:street":"North Washington Street","addr:housenumber":"3145","addr:postcode":"64601","addr:city":"Chillicothe","phone":"+1 660 646 7878","website":"https://www.youngvetclinic.com/"}}
+]}

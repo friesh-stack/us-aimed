@@ -1,0 +1,9 @@
+{"p":[
+{"lat":34.59387,"lon":-98.46107,"t":{"name":"LCHC Southwest","amenity":"clinic","addr:street":"Southwest Lee Boulevard","addr:housenumber":"5404","addr:postcode":"73505","addr:city":"Lawton","phone":"+1-580-280-4376","website":"https://www.lawtoncommunityhealthcenter.com/","opening_hours":"Mo-Th 08:00-17:00; Fr 08:00-12:00"}},
+{"lat":34.59404,"lon":-98.46361,"t":{"name":"The Surgery Center","amenity":"doctors","healthcare:speciality":"surgery"}},
+{"lat":34.61567,"lon":-98.4139,"t":{"name":"Freeman Veterinary Clinic","amenity":"veterinary","addr:street":"Northwest Ferris Avenue","addr:housenumber":"1702","addr:postcode":"73507","addr:city":"Lawton","phone":"+1-580-280-2400","website":"https://freemanvetclinic.com/"}},
+{"lat":34.62287,"lon":-98.43878,"t":{"name":"Dr. Garrison - Exemplar Wellness","amenity":"doctors","healthcare:speciality":"general","addr:street":"Northwest Cache Road","addr:housenumber":"3414","addr:postcode":"73505-3878","addr:city":"Lawton","phone":"+1-580-265-8871","website":"https://www.exemplarwellness.com","opening_hours":"Mo,Tu,Th,Fr 07:00-17:00; We 07:00-13:00"}},
+{"lat":34.65223,"lon":-98.41468,"t":{"name":"Reynolds Army Health Clinic","amenity":"clinic","addr:street":"Wilson Street","addr:housenumber":"4301","addr:postcode":"73503","addr:city":"Fort Sill","phone":"+1 580 558 2000","website":"https://reynolds.tricare.mil/"}},
+{"lat":34.66112,"lon":-98.37847,"t":{"name":"Bleak Medical Clinic","amenity":"clinic"}},
+{"lat":34.66171,"lon":-98.37802,"t":{"name":"Allen Dental Clinic","amenity":"dentist"}}
+]}

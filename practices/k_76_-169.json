@@ -1,0 +1,20 @@
+{"p":[
+{"lat":38.00028,"lon":-84.43935,"t":{"name":"Lexington Clinic East","amenity":"clinic","addr:street":"North Eagle Creek Drive","addr:housenumber":"160","phone":"+1-859-258-4000"}},
+{"lat":38.02222,"lon":-84.41816,"t":{"name":"Banfield Pet Hospital","amenity":"veterinary","addr:street":"Pavilion Way","addr:housenumber":"1945","addr:city":"Lexington"}},
+{"lat":38.02408,"lon":-84.42445,"t":{"name":"Chiro One Wellness Center","amenity":"doctors","addr:street":"Star Shoot Parkway","addr:housenumber":"1890","addr:city":"Lexington","website":"https://www.chiroone.net/locations/kentucky/hamburg"}},
+{"lat":38.02881,"lon":-84.4921,"t":{"name":"Chevy Chase Dentisry","amenity":"dentist","addr:street":"Chevy Chase Place","addr:housenumber":"810","addr:city":"Lexington"}},
+{"lat":38.02924,"lon":-84.41985,"t":{"name":"Beaumont Family Dentistry","amenity":"dentist","addr:street":"Sir Barton Way","addr:housenumber":"2408","addr:city":"Lexington","website":"https://beaumontfamilydentistry.com/"}},
+{"lat":38.03029,"lon":-84.42001,"t":{"name":"Bluegrass Periodontics: Elliot D. Neuman, D.M.D., M.S.","amenity":"dentist","addr:street":"Sir Barton Way","addr:housenumber":"2452","addr:postcode":"40509","addr:city":"Lexington","phone":"+1-859-252-7726","website":"https://www.bluegrassperio.com/","opening_hours":"Mo-Fr 08:00-17:00"}},
+{"lat":38.03172,"lon":-84.47095,"t":{"name":"Lexington Hearing & Speech Center","amenity":"clinic","addr:street":"Henry Clay Boulevard","addr:housenumber":"350","addr:city":"Lexington"}},
+{"lat":38.03476,"lon":-84.42138,"t":{"name":"Baptist Health Medical Group Primary Care Hamburg","amenity":"clinic","healthcare:speciality":"general;paediatrics;internal","addr:street":"Sir Barton Way","addr:housenumber":"2530","addr:city":"Lexington","phone":"+1-859-639-0030"}},
+{"lat":38.03714,"lon":-84.42222,"t":{"name":"VetIQ","amenity":"veterinary"}},
+{"lat":38.03758,"lon":-84.46475,"t":{"name":"Cornerstone Chiropractic Wellness","amenity":"doctors","addr:street":"Henry Clay Boulevard","addr:housenumber":"716","addr:postcode":"40505","addr:city":"Lexington","phone":"+1 859 253 0038"}},
+{"lat":38.03819,"lon":-84.42218,"t":{"name":"Baptist Health Systems, Inc. KY","amenity":"clinic"}},
+{"lat":38.03824,"lon":-84.48835,"t":{"name":"Buchart + Wachs Orthodontics of Downtown Lexington","amenity":"dentist","healthcare:speciality":"orthodontics","addr:street":"East Main Street","addr:housenumber":"540","addr:postcode":"40508","addr:city":"Lexington"}},
+{"lat":38.0383,"lon":-84.48831,"t":{"name":"John J Culler III, DMD","amenity":"dentist","addr:street":"East Main Street","addr:housenumber":"540","addr:postcode":"40508","addr:city":"Lexington","phone":"+1-859-253-2285","website":"https://www.johnjcullerdmd.com/"}},
+{"lat":38.05676,"lon":-84.48817,"t":{"name":"AMS Dental","amenity":"dentist","addr:street":"North Broadway","addr:housenumber":"624","addr:postcode":"40508","addr:city":"Lexington","website":"https://amsdentalcare.com/"}},
+{"lat":38.06444,"lon":-84.47951,"t":{"name":"Oak Street Health","amenity":"clinic"}},
+{"lat":38.08504,"lon":-84.49205,"t":{"name":"UK Veterinary Diagnostic Laboratory (UKVDL)","amenity":"veterinary","addr:street":"Bull Lea Road","addr:housenumber":"1490","addr:city":"Lexington"}},
+{"lat":38.21163,"lon":-84.25036,"t":{"name":"Downtown Dentistry","amenity":"dentist","addr:street":"Main Street","addr:housenumber":"436","addr:postcode":"40361","addr:city":"Paris","phone":"+1-859-987-5550","website":"www.downtowndentistryparis.com"}},
+{"lat":38.21929,"lon":-84.23935,"t":{"name":"Bourbon County Health Department","amenity":"clinic"}}
+]}

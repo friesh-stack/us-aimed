@@ -1,0 +1,5 @@
+{"p":[
+{"lat":43.09419,"lon":-79.04485,"t":{"name":"St. Gianna Pregnancy Outreach Center","amenity":"clinic","healthcare:speciality":"abortion","addr:street":"Tronolone Place","addr:housenumber":"625","addr:postcode":"14301","addr:city":"Niagara Falls"}},
+{"lat":43.09527,"lon":-79.04156,"t":{"name":"Summit Life Center","amenity":"clinic","healthcare:speciality":"abortion","addr:street":"Pine Avenue","addr:housenumber":"1622","addr:postcode":"14301","addr:city":"Niagara Falls","website":"https://summitlifecenter.com"}},
+{"lat":43.17287,"lon":-79.03289,"t":{"name":"WellNow Urgent Care","amenity":"clinic"}}
+]}

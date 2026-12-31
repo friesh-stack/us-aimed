@@ -1,0 +1,9 @@
+{"p":[
+{"lat":43.03043,"lon":-91.12849,"t":{"name":"Tender Care Animal Hospital","amenity":"veterinary","addr:street":"East Lessard Street","addr:housenumber":"1420","addr:postcode":"53821","phone":"+1-608-326-7101"}},
+{"lat":43.05169,"lon":-91.13287,"t":{"name":"Mayo Clinic","amenity":"clinic","addr:street":"East Blackhawk Avenue","addr:housenumber":"800","addr:postcode":"53821","addr:city":"Prairie du Chien","website":"https://www.mayoclinichealthsystem.org/locations/prairie-du-chien"}},
+{"lat":43.05261,"lon":-91.39101,"t":{"name":"Elkader Medical Associates Office","amenity":"doctors","addr:street":"South Page Street","addr:housenumber":"107","addr:postcode":"52159","addr:city":"Monona","phone":"+1-563-539-4631","website":"https://www.mahealthcare.com/medical-services/clinic-primary-specialty-care/family-medicine/family-care-regional-clinics/elkader-monona-clinics/","opening_hours":"Mo-Fr 09:00-17:00"}},
+{"lat":43.05499,"lon":-91.39046,"t":{"name":"Family Dentistry Associates","amenity":"dentist","addr:street":"Franklin Street","addr:housenumber":"101","addr:postcode":"52159","addr:city":"Monona","phone":"+1-563-569-4651","website":"https://www.familydentistrymonona.com/","opening_hours":"Mo-Fr 08:00-17:00; Sa \"By appointment\""}},
+{"lat":43.26996,"lon":-91.47645,"t":{"name":"Waukon Dental Clinic","amenity":"dentist","addr:street":"1st Avenue Northwest","addr:housenumber":"18","addr:postcode":"52172","addr:city":"Waukon","phone":"+1 563 568 4528","website":"https://www.waukondental.com/"}},
+{"lat":43.36167,"lon":-91.21623,"t":{"name":"Lansing Dental Clinic","amenity":"dentist"}},
+{"lat":43.3621,"lon":-91.21857,"t":{"name":"Gundersen Lansing Clinic","amenity":"doctors","addr:street":"North 4th Street","addr:housenumber":"50","addr:postcode":"52151","addr:city":"Lansing","phone":"+1-563-538-4874","website":"https://www.gundersenhealth.org/locations/medical-clinics/lansing-clinic/","opening_hours":"Mo-Th 08:00-16:15"}}
+]}

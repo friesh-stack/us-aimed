@@ -1,0 +1,11 @@
+{"p":[
+{"lat":46.37203,"lon":-120.31959,"t":{"name":"Toppenish Chiropractor","amenity":"doctors"}},
+{"lat":46.37457,"lon":-120.31687,"t":{"name":"Toppenish Medical-Dental Clinic","amenity":"clinic","addr:street":"West 1st Avenue","addr:housenumber":"510","addr:postcode":"98948","addr:city":"Toppenish","contact:website":"https://www.yvfwc.com/locations/toppenish-medical-dental-clinic/"}},
+{"lat":46.3748,"lon":-120.31903,"t":{"name":"Yakima Valley Farm Workers Clinic","amenity":"clinic"}},
+{"lat":46.37582,"lon":-120.34282,"t":{"name":"Yakama Indian Health Service","amenity":"clinic"}},
+{"lat":46.40388,"lon":-120.2758,"t":{"name":"River Rock Dental","amenity":"dentist","addr:street":"Zillah West Road","addr:housenumber":"812","addr:postcode":"98953","addr:city":"Zillah","phone":"+1-509-314-6600","website":"https://riverrockzillah.com/","opening_hours":"Mo-Th 08:00-17:00; Fr 08:00-15:00"}},
+{"lat":46.40446,"lon":-120.37959,"t":{"name":"Wapato Toppenish Veterinary Clinic","amenity":"veterinary"}},
+{"lat":46.40515,"lon":-120.2752,"t":{"name":"DaVita Dialysis","amenity":"clinic","healthcare:speciality":"nephrology","addr:street":"Zillah West Road","addr:housenumber":"823","addr:postcode":"98953","addr:city":"Zillah","website":"https://davita.com/locations/wa/zillah/823-zillah-west-rd--2409/"}},
+{"lat":46.40733,"lon":-120.27274,"t":{"name":"Zillah Veterinary Hospital","amenity":"veterinary"}},
+{"lat":46.4483,"lon":-120.42714,"t":{"name":"Mid-Valley Family Medicine","amenity":"clinic","addr:street":"West 1st Street","addr:housenumber":"620","addr:postcode":"98951","addr:city":"Wapato","contact:website":"https://www.yvfwc.com/locations/mid-valley-family-medicine/"}}
+]}

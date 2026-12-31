@@ -1,0 +1,5 @@
+{"p":[
+{"lat":47.09106,"lon":-95.85554,"t":{"name":"White Earth Health Center","amenity":"clinic","addr:street":"County Highway 34","addr:housenumber":"40520","addr:postcode":"56569","addr:city":"Ogema","phone":"+1-218-983-4300","contact:website":"https://www.ihs.gov/bemidji/healthcarefacilities/whiteearth/","opening_hours":"Mo-Fr 08:00-18:30"}},
+{"lat":47.28555,"lon":-95.61916,"t":{"name":"NayTahWaush MAT/MOMs & Behavioral Health","amenity":"clinic","addr:street":"310th Ave","addr:housenumber":"2469","addr:postcode":"56557","addr:city":"Mahnomen","contact:website":"https://www.whiteearth.com/","opening_hours":"Mo-Fr 08:00-16:30; PH off"}},
+{"lat":47.28558,"lon":-95.61739,"t":{"name":"NayTahWaush Health Center","amenity":"clinic","addr:street":"310th Ave","addr:housenumber":"2471","addr:postcode":"56557","addr:city":"Mahnomen","contact:phone":"+1-218-935-2238","contact:website":"https://www.ihs.gov/bemidji/healthcarefacilities/whiteearth/","opening_hours":"Mo-Fr 08:00-16:30; PH off"}}
+]}

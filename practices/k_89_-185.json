@@ -1,0 +1,6 @@
+{"p":[
+{"lat":44.74326,"lon":-92.48624,"t":{"name":"Pierce Veterinary Clinic","amenity":"veterinary","addr:street":"North Brown Street","addr:housenumber":"707","addr:postcode":"54011","addr:city":"Ellsworth","opening_hours":"Mo-Fr 08:00-17:00; Sa 08:00-13:00"}},
+{"lat":44.84143,"lon":-92.24452,"t":{"name":"Spring Valley Dentistry","amenity":"dentist"}},
+{"lat":44.84646,"lon":-92.23865,"t":{"name":"Elm Valley Vet Clinic","amenity":"veterinary"}},
+{"lat":44.9503,"lon":-92.37131,"t":{"name":"ReforMedicine","amenity":"clinic","healthcare:speciality":"weight_loss","addr:street":"Vande Berg Street","addr:housenumber":"660","addr:postcode":"54022","addr:city":"Baldwin","phone":"+1-715-569-8302"}}
+]}

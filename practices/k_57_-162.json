@@ -1,0 +1,9 @@
+{"p":[
+{"lat":28.52318,"lon":-80.68055,"t":{"name":"First Aid","amenity":"clinic"}},
+{"lat":28.5573,"lon":-80.82196,"t":{"name":"Young's Animal Hospital","amenity":"veterinary","addr:street":"Cheney Highway","addr:housenumber":"1795","addr:postcode":"32780","addr:city":"Titusville","phone":"+1 321-267-3841","website":"https://www.thrivepetcare.com/locations/florida/titusville/youngs-animal-hospital","opening_hours":"Mo-Fr 08:00-18:00; Sa 08:00-13:00; Su closed"}},
+{"lat":28.5715,"lon":-80.82331,"t":{"name":"Gregory L. Gullikson, DMD, PA","amenity":"dentist","addr:street":"Knox McRae Drive","addr:housenumber":"1853","addr:postcode":"32780","addr:city":"Titusville","phone":"+1 321-267-2934","website":"https://drgreggullikson.com"}},
+{"lat":28.60898,"lon":-80.80869,"t":{"name":"Brian P. Baker, DMD","amenity":"dentist","addr:street":"South Hopkins Avenue","addr:housenumber":"600","addr:postcode":"32796","addr:city":"Titusville"}},
+{"lat":28.61569,"lon":-80.83102,"t":{"name":"Garden Street Animal Hospital","amenity":"veterinary","addr:street":"Garden Street","addr:housenumber":"2220","addr:postcode":"32796","addr:city":"Titusville","phone":"+1 321-267-4615","website":"https://gardenstreetanimalhospital.com/","opening_hours":"Mo-Fr 07:30-17:45; Sa closed; Su closed"}},
+{"lat":28.94803,"lon":-80.88535,"t":{"name":"Island Doctors","amenity":"doctors","addr:street":"South Ridgewood Avenue","addr:housenumber":"2984","addr:postcode":"32141","addr:city":"Edgewater"}},
+{"lat":28.99615,"lon":-80.90929,"t":{"name":"Advanced Gastroenterology & Endoscopy Center","amenity":"doctors","healthcare:speciality":"gastroenterology","addr:street":"Ridgewood Avenue","addr:housenumber":"239","addr:postcode":"32132","addr:city":"Edgewater","phone":"+1 386 763 4920","website":"http://www.advancedgi.org/"}}
+]}

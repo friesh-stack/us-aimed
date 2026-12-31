@@ -1,0 +1,16 @@
+{"p":[
+{"lat":35.61238,"lon":-117.66923,"t":{"name":"Vetinary Hospital","amenity":"veterinary","phone":"+1-760-371-1000"}},
+{"lat":35.61555,"lon":-117.67069,"t":{"name":"Anderson Dental Hygiene","amenity":"dentist"}},
+{"lat":35.62041,"lon":-117.66819,"t":{"name":"Ridgecrest Dentistry","amenity":"dentist","addr:street":"East California Avenue","addr:housenumber":"133","addr:postcode":"93555","addr:city":"Ridgecrest","opening_hours":"Mo-Th 08:00-17:00"}},
+{"lat":35.63363,"lon":-117.67188,"t":{"name":"Dr. Danielsson","amenity":"dentist","phone":"+1 760 371 4800","website":"https://www.ridgecrestcosmeticdentistry.com/","opening_hours":"Mo-Th 07:30-16:30"}},
+{"lat":35.63383,"lon":-117.67186,"t":{"name":"Dr. Bachman","amenity":"dentist","opening_hours":"Mo-Th 08:00-17:00"}},
+{"lat":35.63738,"lon":-117.68052,"t":{"name":"The Dentist House","amenity":"dentist","addr:street":"Drummond Avenue","addr:housenumber":"544","addr:postcode":"93555","addr:city":"Ridgecrest","phone":"+1 760 446 7343","website":"https://thedentisthouseridgecrest.com/"}},
+{"lat":35.63771,"lon":-117.67445,"t":{"name":"Heatherstone Medical Clinic","amenity":"clinic"}},
+{"lat":35.64003,"lon":-117.67071,"t":{"name":"South Plaza - C","amenity":"clinic","addr:street":"North China Lake Boulevard","addr:housenumber":"1041","addr:postcode":"93555","addr:city":"Ridgecrest","phone":"+1 760 446 3551","website":"https://www.rrh.org/locations/c-south-plaza/"}},
+{"lat":35.64054,"lon":-117.66892,"t":{"name":"Southern Sierra Medical Clinic","amenity":"clinic"}},
+{"lat":35.64193,"lon":-117.67152,"t":{"name":"Rural Health Clinic","amenity":"clinic","phone":"+1 760 499 3855","website":"https://www.rrh.org/locations/rural-health-clinic/"}},
+{"lat":35.64193,"lon":-117.67151,"t":{"name":"Urgent Care","amenity":"clinic","phone":"+1 760 499 3800","website":"https://www.rrh.org/locations/urgent-care/"}},
+{"lat":35.64193,"lon":-117.67143,"t":{"name":"North Plaza - A","amenity":"clinic","addr:street":"North China Lake Boulevard","addr:housenumber":"1111","website":"https://www.rrh.org/locations/a-north-plaza/"}},
+{"lat":35.64288,"lon":-117.66899,"t":{"name":"Ridgecrest Dermatology & Skin Cancer","amenity":"doctors","healthcare:speciality":"dermatology"}},
+{"lat":35.64309,"lon":-117.67912,"t":{"name":"Dr. Paul K. Mayberry","amenity":"dentist","addr:street":"West Joyner Avenue","addr:housenumber":"501","addr:postcode":"93555","addr:city":"Ridgecrest"}}
+]}

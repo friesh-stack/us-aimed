@@ -1,0 +1,6 @@
+{"p":[
+{"lat":39.16479,"lon":-90.78311,"t":{"name":"Dr. Gregory Casalone","amenity":"dentist","addr:street":"South 4th Street","addr:housenumber":"110","addr:postcode":"63343","addr:city":"Elsberry"}},
+{"lat":39.16584,"lon":-90.78142,"t":{"name":"Mercy Family Medicine","amenity":"clinic"}},
+{"lat":39.16598,"lon":-90.78267,"t":{"name":"Elsberry Animal Hospital","amenity":"veterinary"}},
+{"lat":39.4436,"lon":-90.87226,"t":{"name":"Dr. Michael Vallar","amenity":"dentist","addr:street":"North Main Street","addr:housenumber":"102","addr:postcode":"62366","addr:city":"Pleasant Hill","phone":"+1-217-734-2922"}}
+]}

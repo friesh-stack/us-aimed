@@ -1,0 +1,6 @@
+{"p":[
+{"lat":37.67653,"lon":-95.4721,"t":{"name":"Ashley Clinic/Walk-in Care","amenity":"clinic","healthcare:speciality":"general;paediatrics;psychiatry;imaging;blood_check;community","addr:street":"South Plummer Avenue","addr:housenumber":"505","addr:postcode":"66720","addr:city":"Chanute"}},
+{"lat":37.92274,"lon":-95.38737,"t":{"name":"The Family Physicians, PA","amenity":"doctors","addr:street":"East Street","addr:housenumber":"1408","addr:postcode":"66749","addr:city":"Iola"}},
+{"lat":37.92475,"lon":-95.40373,"t":{"name":"Southeast Kansas Mental Health Center","amenity":"clinic","healthcare:speciality":"psychiatry","addr:street":"North Jefferson Avenue","addr:housenumber":"304","addr:postcode":"66749","addr:city":"Iola","phone":"+1 620 365 5717","website":"https://www.sekmhcenter.org/"}},
+{"lat":37.94126,"lon":-95.40811,"t":{"name":"Community Health Center Of Southeast Kansas","amenity":"clinic","healthcare:speciality":"general","addr:street":"North State Street","addr:housenumber":"2051","addr:postcode":"66749-1677","addr:city":"Iola","phone":"+1-620-380-6600","website":"https://chcsek.org/communities/iola/"}}
+]}

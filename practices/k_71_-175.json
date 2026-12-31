@@ -1,0 +1,9 @@
+{"p":[
+{"lat":35.60731,"lon":-87.0639,"t":{"name":"Columbia Urological Associates","amenity":"doctors","addr:street":"101 Berrywood Dr","opening_hours":"Mo-Th 08:00-16:30; Fr 08:00-15:30"}},
+{"lat":35.60792,"lon":-87.06432,"t":{"name":"First Stop Urgent Care and Wound Center","amenity":"clinic","addr:street":"Trotwood Avenue","addr:housenumber":"1218","addr:postcode":"38401","addr:city":"Columbia"}},
+{"lat":35.61594,"lon":-87.06419,"t":{"name":"Fresenius Kidney Care","amenity":"clinic","healthcare:speciality":"nephrology"}},
+{"lat":35.62089,"lon":-87.0679,"t":{"name":"TOA Columbia","amenity":"doctors","healthcare:speciality":"orthopaedics","addr:street":"North James Campbell Boulevard","addr:housenumber":"1050","addr:postcode":"38401","addr:city":"Columbia","phone":"+1-931-381-2663","website":"https://toacolumbia.com/"}},
+{"lat":35.96335,"lon":-87.1342,"t":{"name":"Fast Pace","amenity":"clinic"}},
+{"lat":35.97792,"lon":-87.12612,"t":{"name":"Fairview Dental Center","amenity":"dentist"}},
+{"lat":35.99933,"lon":-87.06898,"t":{"name":"White Oak Animal Hospital","amenity":"veterinary"}}
+]}

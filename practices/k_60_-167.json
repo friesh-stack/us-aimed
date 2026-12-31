@@ -1,0 +1,5 @@
+{"p":[
+{"lat":30.05279,"lon":-83.16064,"t":{"name":"Mayo Town & Country Animal Hospital","amenity":"veterinary","addr:street":"E Main Street","addr:housenumber":"974","addr:postcode":"32066","addr:city":"Mayo","phone":"+1-386-294-5000","website":"https://www.mtacah.com/"}},
+{"lat":30.05644,"lon":-83.18467,"t":{"name":"Doctors Memorial Family Medicine","amenity":"clinic","addr:street":"SW Virginia Circle","addr:housenumber":"117","addr:postcode":"32066","addr:city":"Mayo","phone":"+1-386-294-2475"}},
+{"lat":30.05683,"lon":-83.18322,"t":{"name":"North Florida Medical - Mayo","amenity":"clinic","addr:street":"West Main Street","addr:housenumber":"710","addr:postcode":"32066","addr:city":"Mayo","phone":"+1-386-294-1226","website":"https://www.northfloridamedicalcenters.org/locations/mayo/"}}
+]}

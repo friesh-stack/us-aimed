@@ -1,0 +1,7 @@
+{"p":[
+{"lat":41.11557,"lon":-102.97459,"t":{"name":"White Bluffs","amenity":"veterinary"}},
+{"lat":41.11589,"lon":-102.97134,"t":{"name":"Life Smiles","amenity":"dentist"}},
+{"lat":41.11763,"lon":-102.954,"t":{"name":"SRMC Walk-In Clinic","amenity":"clinic"}},
+{"lat":41.13743,"lon":-102.97253,"t":{"name":"Sidney Regional Medical Center Walk-In Clinic","amenity":"doctors","addr:street":"Dorwart Drive","addr:housenumber":"1625","addr:postcode":"69162","addr:city":"Sidney","phone":"+1 308 254 4752","website":"https://www.sidneyrmc.com/services/walk-in-clinic","opening_hours":"Mo-Fr 07:00-19:00; Sa 09:00-12:00"}},
+{"lat":41.14368,"lon":-102.99265,"t":{"name":"Sidney Rehabilitation & Wellness Clinic","amenity":"doctors","addr:street":"23rd Avenue","addr:housenumber":"1425","addr:postcode":"69162","addr:city":"Sidney","phone":"+1 308 254 4979","website":"https://www.sidneyrehab.com/","opening_hours":"Mo-Th 08:00-17:00; Fr 08:00-15:00"}}
+]}

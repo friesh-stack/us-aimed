@@ -1,0 +1,8 @@
+{"p":[
+{"lat":46.84014,"lon":-113.99918,"t":{"name":"Smile Missoula","amenity":"dentist"}},
+{"lat":46.85882,"lon":-113.99779,"t":{"name":"Granite Peak Orthodontics","amenity":"dentist","healthcare:speciality":"orthodontics","addr:street":"South Higgins Avenue","addr:housenumber":"1221","addr:postcode":"59801","addr:city":"Missoula","website":"https://www.granitepeakortho.com/","opening_hours":"Mo-Th 08:00-17:00, Fr 08:00-13:00"}},
+{"lat":46.8633,"lon":-113.98766,"t":{"name":"Robert B Curry Health Center","amenity":"clinic","healthcare:speciality":"dentistry;general;psychiatry","addr:street":"Eddy Avenue","addr:housenumber":"634","addr:postcode":"59812","addr:city":"Missoula","opening_hours":"Mo-Fr 08:00-17:00"}},
+{"lat":46.87019,"lon":-113.99223,"t":{"name":"Planned Parenthood","amenity":"clinic"}},
+{"lat":46.87707,"lon":-113.99663,"t":{"name":"Partnership Health Center","amenity":"clinic","healthcare:speciality":"dentistry;general","addr:street":"West Railroad Street","addr:housenumber":"401","addr:postcode":"59802","addr:city":"Missoula","phone":"+1-406-258-4789","website":"http://www.partnershiphealthcenter.com/"}},
+{"lat":46.87836,"lon":-113.99259,"t":{"name":"Providence Center","amenity":"clinic","addr:street":"North Orange Street","addr:housenumber":"900","addr:postcode":"59802","addr:city":"Missoula"}}
+]}

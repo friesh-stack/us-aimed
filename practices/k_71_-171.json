@@ -1,0 +1,10 @@
+{"p":[
+{"lat":35.60501,"lon":-85.18903,"t":{"name":"Pikeville Family Dentistry","amenity":"dentist"}},
+{"lat":35.92978,"lon":-85.00899,"t":{"name":"Physicians' Associates","amenity":"doctors"}},
+{"lat":35.931,"lon":-85.01018,"t":{"name":"Cumberland County Department of Health Community Health Center","amenity":"clinic","healthcare:speciality":"general","addr:street":"South Main Street","addr:housenumber":"1503","contact:phone":"+1 931-484-6196","contact:website":"https://www.tn.gov/health/local.html","opening_hours":"Mo-Fr 08:00-16:30"}},
+{"lat":35.94188,"lon":-85.48542,"t":{"name":"ReVIDA Recovery","amenity":"clinic","healthcare:speciality":"addiction_treatment","addr:street":"Mose Drive","addr:housenumber":"161","addr:postcode":"38583","addr:city":"Sparta","phone":"+1-931-222-0139","website":"https://www.revidarecovery.com/sparta-tn/"}},
+{"lat":35.94416,"lon":-85.02264,"t":{"name":"Cumberland Medical Plaza","amenity":"doctors"}},
+{"lat":35.95622,"lon":-85.03223,"t":{"name":"fast pace health","amenity":"clinic"}},
+{"lat":35.98653,"lon":-85.03574,"t":{"name":"Plateau Family Dentistry","amenity":"dentist","addr:street":"Interstate Drive","addr:housenumber":"1357","addr:postcode":"38555","addr:city":"Crossville","phone":"+1 931-787-1277","website":"https://www.pfdcrossville.com/","opening_hours":"Mo, Tu, Th 08:00-13:00, 14:00-17:00; We 08:00-15:00"}},
+{"lat":35.98713,"lon":-85.03806,"t":{"name":"Aspen Dental","amenity":"dentist"}}
+]}

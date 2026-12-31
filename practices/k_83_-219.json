@@ -1,0 +1,4 @@
+{"p":[
+{"lat":41.50663,"lon":-109.48003,"t":{"name":"Castle Rock Veterinary Hospital","amenity":"veterinary"}},
+{"lat":41.51332,"lon":-109.47143,"t":{"name":"Birch Family Dental","amenity":"dentist","healthcare:speciality":"cosmetic_dentistry","addr:street":"Uinta Drive","addr:housenumber":"661","addr:postcode":"82935","addr:city":"Green River","website":"https://www.birchfamilydental.com/","opening_hours":"Mo,We 09:00-18:00, Tu,Th 08:00-17:00, Fr 08:00-14:00; Sa,Su off"}}
+]}

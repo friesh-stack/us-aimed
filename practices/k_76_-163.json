@@ -1,0 +1,6 @@
+{"p":[
+{"lat":38.01066,"lon":-81.14524,"t":{"name":"Shady Spring Dental Care - Lochgelly","amenity":"dentist","healthcare:speciality":"dentist;dental_oral_maxillo_facial_surgery","addr:street":"Physicians Plaza","addr:housenumber":"1","addr:postcode":"25866","addr:city":"Lochgelly","phone":"+1 304-469-4911","website":"https://www.shadyspringdentalcare.com/Office-Tour-Lochgelly.asp","opening_hours":"Mo 07:00-16:00, Mo 08:00-15:00"}},
+{"lat":38.14108,"lon":-81.45328,"t":{"name":"Cabin Creek Health Center","amenity":"clinic"}},
+{"lat":38.44339,"lon":-81.47875,"t":{"name":"Gibson Family Dentistry","amenity":"dentist","addr:street":"Elk River Road","addr:housenumber":"5057","phone":"+1-304-965-1200"}},
+{"lat":38.44789,"lon":-81.48432,"t":{"name":"Elk Valley Veterinary Hospital","amenity":"veterinary","addr:street":"Old Frame Road","addr:housenumber":"913","addr:postcode":"25071","addr:city":"Elkview"}}
+]}

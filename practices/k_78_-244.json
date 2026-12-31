@@ -1,0 +1,11 @@
+{"p":[
+{"lat":39.11984,"lon":-121.56728,"t":{"name":"Peach Tree Clinic","amenity":"clinic"}},
+{"lat":39.1414,"lon":-121.63161,"t":{"name":"Western Dental & Orthodontics","amenity":"dentist","phone":"+1 530-755-9900"}},
+{"lat":39.1421,"lon":-121.62038,"t":{"name":"Harmony Health","amenity":"clinic"}},
+{"lat":39.14262,"lon":-121.61491,"t":{"name":"Planned Parenthood Mar Monte","amenity":"clinic","healthcare:speciality":"venereology;abortion;fertility","addr:street":"Alturas Street","addr:housenumber":"347","addr:postcode":"95992","addr:city":"Yuba City","phone":"+1 530 674 2603","website":"https://www.plannedparenthood.org/health-center/california/yuba-city/95912/yuba-city-health-center-2374-90130","opening_hours":"Mo-Fr 08:30-17:00"}},
+{"lat":39.15131,"lon":-121.61996,"t":{"name":"Feather River Kids Dentistry - Yuba City","amenity":"dentist","healthcare:speciality":"pediatric_dentistry;dental_oral_maxillo_facial_surgery;dentist","addr:street":"Live Oak Blvd,","addr:housenumber":"1473","addr:postcode":"95991","addr:city":"Yuba City","website":"https://featherriverkd.com/","opening_hours":"Mo-Th 07:00-15:00"}},
+{"lat":39.15261,"lon":-121.58801,"t":{"name":"Marysville Veterinary Hospital","amenity":"veterinary"}},
+{"lat":39.15309,"lon":-121.58755,"t":{"name":"B Street Dental","amenity":"dentist"}},
+{"lat":39.27475,"lon":-121.6602,"t":{"name":"Live Oak Dentist","amenity":"dentist","addr:street":"Larkin Road","addr:housenumber":"9900","addr:postcode":"95953","addr:city":"Live Oak"}},
+{"lat":39.27562,"lon":-121.6617,"t":{"name":"Peach Tree Health","amenity":"clinic","addr:street":"Live Oak Boulevard","addr:housenumber":"9980","addr:postcode":"95953","addr:city":"Live Oak","website":"https://pickpeach.org/location/peach-tree-live-oak/","opening_hours":"Mo-Fr 07:30-17:00"}}
+]}

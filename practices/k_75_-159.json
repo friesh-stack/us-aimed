@@ -1,0 +1,21 @@
+{"p":[
+{"lat":37.56649,"lon":-79.06367,"t":{"name":"Amherst Medical Center","amenity":"clinic","healthcare:speciality":"general;paediatrics","addr:street":"Ambriar Court","addr:housenumber":"115","addr:postcode":"24521","addr:city":"Amherst","phone":"+1 434-946-9565","opening_hours":"Mo 08:00-20:00, Tu-Fr 08:00-17:00, Sa-Su off"}},
+{"lat":37.56695,"lon":-79.06274,"t":{"name":"Amherst Family Physicians","amenity":"doctors","addr:street":"Ambriar Court","addr:housenumber":"124","addr:postcode":"24521","addr:city":"Amherst"}},
+{"lat":37.58478,"lon":-79.05272,"t":{"name":"Blue Ridge Medical Center","amenity":"clinic","addr:street":"South Main Street","addr:housenumber":"210","addr:postcode":"24521","addr:city":"Amherst"}},
+{"lat":37.58532,"lon":-79.05217,"t":{"name":"Central Virginia Family Dentistry","amenity":"dentist","healthcare:speciality":"oral_surgery;dental_implants","addr:street":"South Main Street","addr:housenumber":"192","addr:postcode":"24521","addr:city":"Amherst","phone":"+1 434-946-2480","website":"https://www.centralvafamilydentistry.com/amherst-va/","opening_hours":"Mo-Fr 08:00-17:00"}},
+{"lat":37.59017,"lon":-79.05083,"t":{"name":"Laurel Stone Veterinary Hospital","amenity":"veterinary","addr:street":"Lexington Turnpike","addr:housenumber":"150","addr:postcode":"24521","addr:city":"Amherst","phone":"+1 434-946-5059","website":"https://www.laurelstoneveterinaryhospital.com/","opening_hours":"Mo-Fr 09:00-17:00"}},
+{"lat":37.7342,"lon":-79.35539,"t":{"name":"Augusta Health","amenity":"doctors"}},
+{"lat":37.78051,"lon":-79.44014,"t":{"name":"Carilion Clinic","amenity":"clinic","addr:street":"Spotswood Drive","addr:housenumber":"100","addr:postcode":"24450","addr:city":"Lexington"}},
+{"lat":37.7832,"lon":-79.45015,"t":{"name":"Lexington Health Clinic","amenity":"clinic"}},
+{"lat":37.78448,"lon":-79.44323,"t":{"name":"Lexington Reflexology","amenity":"clinic","healthcare:speciality":"reflexology","addr:street":"West Nelson Street","addr:housenumber":"9","addr:postcode":"24450","addr:city":"Lexington","phone":"+1-540-784-9700","opening_hours":"Mo-Su 09:00-18:30"}},
+{"lat":37.78993,"lon":-79.4449,"t":{"name":"The Lindley Center for Student Wellness","amenity":"clinic","addr:street":"East Denny Circle","addr:housenumber":"200","addr:postcode":"24450","addr:city":"Lexington"}},
+{"lat":37.79037,"lon":-79.43208,"t":{"name":"Virginia Military Institute Infirmary","amenity":"doctors"}},
+{"lat":37.79043,"lon":-79.43211,"t":{"name":"Virginia Military Institute Health Center","amenity":"clinic","addr:street":"Institute Hill","addr:housenumber":"448","addr:postcode":"24450","addr:city":"Lexington","opening_hours":"24/7"}},
+{"lat":37.79539,"lon":-79.41951,"t":{"name":"The PetWellness Group","amenity":"veterinary","addr:street":"North Lee Highway","addr:housenumber":"766","addr:postcode":"24450","addr:city":"Lexington"}},
+{"lat":37.79583,"lon":-79.42156,"t":{"name":"DaVita Dialysis","amenity":"clinic","healthcare:speciality":"nephrology","addr:street":"North Lee Highway","addr:housenumber":"756","addr:postcode":"24450","addr:city":"Lexington"}},
+{"lat":37.80375,"lon":-79.40509,"t":{"name":"Rockbridge Area Health Center","amenity":"clinic","addr:street":"Northridge Lane","addr:housenumber":"25","addr:postcode":"24450","addr:city":"Lexington"}},
+{"lat":37.80872,"lon":-79.42668,"t":{"name":"Farrier Vet","amenity":"veterinary"}},
+{"lat":37.8113,"lon":-79.40002,"t":{"name":"Animal Clinic of Rockbridge","amenity":"veterinary","addr:street":"North Lee Highway","addr:housenumber":"1541","addr:postcode":"24450","addr:city":"Lexington"}},
+{"lat":37.96061,"lon":-79.45248,"t":{"name":"First Aid","amenity":"clinic","opening_hours":"Jun-Jul Mo-Su 00:00-24:00"}},
+{"lat":37.96762,"lon":-79.44338,"t":{"name":"PMI First Aid","amenity":"clinic"}}
+]}

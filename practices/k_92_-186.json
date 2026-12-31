@@ -1,0 +1,6 @@
+{"p":[
+{"lat":46.11865,"lon":-92.8853,"t":{"name":"Gateway Family Healthcare Clinic","amenity":"clinic","addr:street":"Lundorff Drive","addr:housenumber":"707","addr:postcode":"55072","addr:city":"Sandstone"}},
+{"lat":46.11875,"lon":-92.88469,"t":{"name":"Gateway Cinic","amenity":"clinic"}},
+{"lat":46.13263,"lon":-92.86507,"t":{"name":"Sandstone Dental","amenity":"dentist","healthcare:speciality":"general","addr:street":"Commercial Avenue","addr:housenumber":"501","addr:postcode":"55072","addr:city":"Sandstone"}},
+{"lat":46.44175,"lon":-92.77621,"t":{"name":"Gateway Family Health Clinic","amenity":"clinic","addr:street":"County Highway 61","addr:housenumber":"4570","addr:postcode":"55767","addr:city":"Moose Lake","phone":"+1-218-485-4491","website":"https://gatewayclinic.com/"}}
+]}

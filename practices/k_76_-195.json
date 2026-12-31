@@ -1,0 +1,8 @@
+{"p":[
+{"lat":38.01537,"lon":-97.33747,"t":{"name":"Tippin Dental Group","amenity":"dentist","addr:street":"Victoria Road","addr:housenumber":"431","addr:postcode":"67114","addr:city":"Newton"}},
+{"lat":38.02953,"lon":-97.33809,"t":{"name":"Newton Dialysis Center","amenity":"clinic","addr:street":"Washington Road","addr:housenumber":"1223","addr:postcode":"67114","addr:city":"Newton"}},
+{"lat":38.04776,"lon":-97.34483,"t":{"name":"Gust Orthodontics","amenity":"dentist"}},
+{"lat":38.0575,"lon":-97.34392,"t":{"name":"NMC Health Immediate Care","amenity":"clinic"}},
+{"lat":38.14077,"lon":-97.43564,"t":{"name":"Hesston Vetrenary Clinic","amenity":"veterinary"}},
+{"lat":38.35302,"lon":-97.20374,"t":{"name":"Hillsboro Dentist Office","amenity":"dentist"}}
+]}

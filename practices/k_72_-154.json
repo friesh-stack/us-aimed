@@ -1,0 +1,6 @@
+{"p":[
+{"lat":36.20136,"lon":-76.76898,"t":{"name":"Colerain Primary Care","amenity":"doctors","addr:street":"West River Street","addr:housenumber":"109","addr:postcode":"27924","addr:city":"Colerain","phone":"+12523562404"}},
+{"lat":36.30268,"lon":-76.79281,"t":{"name":"Family Medicine of Harrellsville","amenity":"doctors","addr:street":"East Main Street","addr:housenumber":"103","addr:postcode":"27942","addr:city":"Harrellsville"}},
+{"lat":36.40884,"lon":-76.75332,"t":{"name":"Gateway Community Health Center","amenity":"clinic","addr:street":"Main Street","addr:housenumber":"501","addr:postcode":"27938","addr:city":"Gatesville","phone":"+12523571226"}},
+{"lat":36.45044,"lon":-76.87373,"t":{"name":"Gates County Animal Clinic","amenity":"veterinary","addr:street":"Tinkham Road","addr:housenumber":"66","addr:postcode":"27935","addr:city":"Eure","phone":"+12523572557"}}
+]}

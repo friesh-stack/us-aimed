@@ -1,0 +1,5 @@
+{"p":[
+{"lat":60.48197,"lon":-151.07046,"t":{"name":"Peninsula Allergy & Asthma Center","amenity":"clinic"}},
+{"lat":60.49183,"lon":-151.08029,"t":{"name":"Advanced Biomechanics, Inc.","amenity":"clinic","addr:street":"North Fireweed Street","addr:housenumber":"215","addr:city":"Soldotna","phone":"+1 907-262-1515","website":"https://akbiomech.com/"}},
+{"lat":60.49547,"lon":-151.06465,"t":{"name":"Peninsula Community Health Services","amenity":"clinic","addr:street":"Marydale Avenue","addr:housenumber":"230","addr:postcode":"99669"}}
+]}

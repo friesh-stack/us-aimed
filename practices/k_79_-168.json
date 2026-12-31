@@ -1,0 +1,6 @@
+{"p":[
+{"lat":39.68512,"lon":-83.93047,"t":{"name":"Comfort Dental","amenity":"dentist","addr:street":"Xenia Town Square","addr:housenumber":"44","addr:postcode":"45385","addr:city":"Xenia","website":"https://comfortdental.com/office/oh-xenia/"}},
+{"lat":39.70161,"lon":-83.92978,"t":{"name":"Hagler Orthodontics","amenity":"dentist","addr:street":"North Monroe Drive","addr:housenumber":"1290","addr:postcode":"45385","addr:city":"Xenia"}},
+{"lat":39.75094,"lon":-83.80936,"t":{"name":"Kyle Medical Center","amenity":"doctors","addr:street":"North Main Street","addr:housenumber":"400","addr:postcode":"45314","addr:city":"Cedarville"}},
+{"lat":39.93975,"lon":-83.81135,"t":{"name":"Mercy Health — Springfield Heart House","amenity":"doctors","healthcare:speciality":"cardiology","addr:street":"West McCreight Avenue","addr:housenumber":"100","addr:postcode":"45504","addr:city":"Springfield","website":"https://www.mercy.com/locations/specialty-locations/heart-care-vascular-care/cardiologists-of-clark-and-champaign-counties-springfield"}}
+]}

@@ -1,0 +1,23 @@
+{"p":[
+{"lat":34.60397,"lon":-79.10204,"t":{"name":"Saving Grace Dog Rescue Robeson County","amenity":"veterinary","addr:street":"Kenric Drive","addr:housenumber":"273","addr:postcode":"28360","addr:city":"Lumberton","phone":"+1-910-827-7132"}},
+{"lat":34.6366,"lon":-79.00829,"t":{"name":"Calvary Internal Medicine","amenity":"doctors"}},
+{"lat":34.6676,"lon":-79.00586,"t":{"name":"FastMED","amenity":"clinic"}},
+{"lat":34.67614,"lon":-79.19569,"t":{"name":"Pembroke Family Practice","amenity":"doctors","addr:street":"South Jones Street","addr:housenumber":"410","addr:postcode":"28372","addr:city":"Pembroke"}},
+{"lat":34.68042,"lon":-79.19433,"t":{"name":"Barefoot Babies","amenity":"doctors","healthcare:speciality":"radiology"}},
+{"lat":34.686,"lon":-79.2022,"t":{"name":"Campus Student Health Services","amenity":"clinic"}},
+{"lat":34.69076,"lon":-79.01558,"t":{"name":"Northend Veterinary Clinic","amenity":"veterinary","opening_hours":"Mo-Fr 08:00-17:00; Sa 08:00-12:00"}},
+{"lat":34.69316,"lon":-79.20191,"t":{"name":"Brave Health Center","amenity":"clinic"}},
+{"lat":34.73283,"lon":-79.3423,"t":{"name":"Maxton Medical Center","amenity":"doctors","addr:street":"East Doctor Martin Luther King Junior Drive","addr:housenumber":"610","addr:postcode":"28364","addr:city":"Maxton","phone":"+1 910 844 5253","website":"https://www.rhcchealth.org/maxtonmedical"}},
+{"lat":34.73287,"lon":-79.34478,"t":{"name":"Maxton Medical Center","amenity":"doctors","addr:street":"East Doctor Martin Luther King Junior Drive","addr:housenumber":"610","addr:postcode":"28364","addr:city":"Maxton","phone":"+1 910 844 5253","website":"https://rhcchealth.org/maxton-medical-center/"}},
+{"lat":34.73998,"lon":-79.36256,"t":{"name":"Maxton Family Practice Center","amenity":"doctors","addr:street":"West Dr M L King Jr Drive","addr:housenumber":"1001","addr:postcode":"28364","addr:city":"Maxton"}},
+{"lat":34.80493,"lon":-79.16691,"t":{"name":"Robeson Family Practice Associates","amenity":"doctors","addr:street":"East 4th Avenue","addr:housenumber":"1002","addr:postcode":"28377","addr:city":"Red Springs","phone":"+1-910-843-3311"}},
+{"lat":34.81335,"lon":-79.18292,"t":{"name":"Oxendine Michelle","amenity":"clinic","addr:street":"South Main Street","addr:housenumber":"301","addr:postcode":"28377","addr:city":"Red Springs"}},
+{"lat":34.8137,"lon":-79.18284,"t":{"name":"Locklear Cheryl R DDS","amenity":"dentist","addr:street":"South Main Street","addr:housenumber":"239","addr:postcode":"28377","addr:city":"Red Springs","phone":"+19108434262"}},
+{"lat":34.81385,"lon":-79.18249,"t":{"name":"Robeson Family Practice Pediatric Clinic","amenity":"clinic","addr:street":"South Main Street","addr:housenumber":"229","addr:postcode":"28377","addr:city":"Red Springs","phone":"+19108439383"}},
+{"lat":34.88612,"lon":-79.36633,"t":{"name":"Wagram Family Practice","amenity":"doctors","addr:street":"Marlboro Street","addr:housenumber":"24420","addr:postcode":"28396","addr:city":"Wagram"}},
+{"lat":34.97217,"lon":-79.22548,"t":{"name":"Goshen Medical Center","amenity":"clinic","addr:street":"Southern Avenue","addr:housenumber":"102","addr:postcode":"28376","addr:city":"Raeford"}},
+{"lat":34.97253,"lon":-79.22366,"t":{"name":"DaVita Dialysis","amenity":"clinic","healthcare:speciality":"nephrology","addr:street":"South Main Street","addr:housenumber":"403","addr:postcode":"28376","addr:city":"Raeford"}},
+{"lat":34.98024,"lon":-79.22305,"t":{"name":"Daymark","amenity":"doctors","addr:street":"East Elwood Avenue","addr:housenumber":"121","addr:postcode":"28376","addr:city":"Raeford"}},
+{"lat":34.98144,"lon":-79.01358,"t":{"name":"FastMed Urgent Care","amenity":"clinic"}},
+{"lat":34.98199,"lon":-79.22548,"t":{"name":"Sandhills Pediatrics","amenity":"doctors","addr:street":"Campus Avenue","addr:housenumber":"116","addr:postcode":"28376","addr:city":"Raeford"}}
+]}

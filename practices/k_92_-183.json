@@ -1,0 +1,11 @@
+{"p":[
+{"lat":46.00066,"lon":-91.45356,"t":{"name":"Hayward Animal Hospital Inc","amenity":"veterinary","addr:street":"County Road B","addr:housenumber":"15226","addr:postcode":"54843"}},
+{"lat":46.00486,"lon":-91.48658,"t":{"name":"Northlakes Community Clinic","amenity":"clinic","addr:street":"Rivers Edge Drive","addr:housenumber":"15954","addr:postcode":"54843","addr:city":"Hayward"}},
+{"lat":46.0059,"lon":-91.49072,"t":{"name":"New Life Resource Center","amenity":"clinic","healthcare:speciality":"abortion;wa","addr:street":"Dyno Drive","addr:housenumber":"16018","addr:postcode":"54843","addr:city":"Hayward","phone":"+17156342681","website":"https://echohealthmw.com/locations/"}},
+{"lat":46.01402,"lon":-91.46924,"t":{"name":"Dr Abby Veterinary Services","amenity":"veterinary","addr:street":"State Highway 77","addr:housenumber":"15535","addr:postcode":"54843","phone":"+1-715-415-7063"}},
+{"lat":46.02727,"lon":-91.48894,"t":{"name":"Marshfield Clinic Hayward Physical Therapy Center","amenity":"clinic","addr:street":"Company Lake Road","addr:housenumber":"15910","addr:postcode":"54843","addr:city":"Hayward"}},
+{"lat":46.03451,"lon":-91.48643,"t":{"name":"Tamarack Health Hayward Clinic","amenity":"clinic","healthcare:speciality":"general;gynaecology;orthopaedics","addr:street":"State Highway 27","addr:housenumber":"11128","addr:postcode":"54843","addr:city":"Hayward"}},
+{"lat":46.03539,"lon":-91.48634,"t":{"name":"Essentia Health-Hayward Clinic","amenity":"clinic","addr:street":"State Highway 77","addr:housenumber":"1134N","addr:postcode":"54843","addr:city":"Hayward"}},
+{"lat":46.04136,"lon":-91.31032,"t":{"name":"Family and farm veterinary clinic","amenity":"veterinary","addr:street":"West Twin Lake Road","addr:housenumber":"12370","addr:postcode":"54843"}},
+{"lat":46.11884,"lon":-91.3422,"t":{"name":"Seeley Veterinary Clinic","amenity":"veterinary","addr:street":"West County Road OO","addr:housenumber":"12942","addr:postcode":"54843","addr:city":"Hayward","phone":"+1-715-634-5996","website":"https://seeleyvetclinic.com/","opening_hours":"Mo-Fr 08:00-16:00"}}
+]}

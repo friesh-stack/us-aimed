@@ -1,0 +1,17 @@
+{"p":[
+{"lat":36.12774,"lon":-88.98604,"t":{"name":"The Rutherford Clinic","amenity":"clinic","addr:street":"East Main Street","addr:housenumber":"104","addr:postcode":"38396","addr:city":"Rutherford"}},
+{"lat":36.13077,"lon":-88.51772,"t":{"name":"Russell DDS","amenity":"dentist"}},
+{"lat":36.13241,"lon":-88.51833,"t":{"name":"Trusty Health","amenity":"clinic","addr:street":"Cedar Street","addr:housenumber":"2372","addr:postcode":"38201","addr:city":"McKenzie"}},
+{"lat":36.33298,"lon":-88.8688,"t":{"name":"Martin Orthopaedics LLC","amenity":"doctors"}},
+{"lat":36.3332,"lon":-88.86714,"t":{"name":"Surgical Associates of Martin","amenity":"doctors"}},
+{"lat":36.33377,"lon":-88.86717,"t":{"name":"Brewer Susan C MD","amenity":"doctors","healthcare:speciality":"pediatrician"}},
+{"lat":36.33502,"lon":-88.87068,"t":{"name":"Martin Speciality Clinic","amenity":"clinic"}},
+{"lat":36.34269,"lon":-88.87409,"t":{"name":"West Tennessee Bone & Joint Clinic","amenity":"clinic"}},
+{"lat":36.34348,"lon":-88.87293,"t":{"name":"Martin's Childrens Clinic","amenity":"clinic"}},
+{"lat":36.34356,"lon":-88.84857,"t":{"name":"Gary E. Brown, PhD","amenity":"doctors"}},
+{"lat":36.35262,"lon":-88.88277,"t":{"name":"Fast Pace Urgent Care","amenity":"clinic"}},
+{"lat":36.36483,"lon":-88.85055,"t":{"name":"Weakley County Animal Clinic","amenity":"veterinary"}},
+{"lat":36.48194,"lon":-88.8714,"t":{"name":"West Tennessee Medical Group Hillview","amenity":"clinic"}},
+{"lat":36.49392,"lon":-88.89652,"t":{"name":"Hawks Michael L DMD","amenity":"dentist"}},
+{"lat":36.49393,"lon":-88.89656,"t":{"name":"Hawks Family Dentistry","amenity":"dentist"}}
+]}

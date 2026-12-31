@@ -1,0 +1,7 @@
+{"p":[
+{"lat":34.5722,"lon":-87.01552,"t":{"name":"Outpatient Diagnostic Center","amenity":"clinic"}},
+{"lat":34.57421,"lon":-87.01683,"t":{"name":"Aspen Dental","amenity":"dentist","addr:street":"Betline Road Southwest","addr:housenumber":"1821","addr:postcode":"35601","addr:city":"Decatur","phone":"+1 256-432-7063","website":"https://www.aspendental.com/dentist/al/decatur/1821-beltline-road-sw/","opening_hours":"Mo-Th 07:30-17:30; Fr 07:30-12:30"}},
+{"lat":34.5853,"lon":-87.02427,"t":{"name":"Beltline Animal Clinic","amenity":"veterinary","addr:street":"Beltline Road Southwest","addr:housenumber":"2218","addr:postcode":"35601","addr:city":"Decatur","phone":"+1-256-350-6222","website":"https://beltlineanimalclinic.com/","opening_hours":"Mo-Fr 07:30-17:00"}},
+{"lat":34.79461,"lon":-87.00049,"t":{"name":"DaVita Limestone County at Home","amenity":"clinic","healthcare:speciality":"nephrology","addr:street":"Lucas Ferry Road","addr:housenumber":"16236","addr:postcode":"35611","addr:city":"Athens","website":"https://www.davita.com/find-a-dialysis-center/davita-limestone-county-at-home/16236-lucas-ferry-rd-athens-35611/id/5819/dva/1"}},
+{"lat":34.82419,"lon":-87.29653,"t":{"name":"Dental Associates of Rogersville","amenity":"dentist","addr:street":"United States Highway 72","addr:housenumber":"16100","addr:postcode":"35652"}}
+]}

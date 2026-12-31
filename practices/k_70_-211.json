@@ -1,0 +1,4 @@
+{"p":[
+{"lat":35.19891,"lon":-105.12085,"t":{"name":"La Loma Medical Clinic","amenity":"doctors","addr:street":"La Loma Road","addr:housenumber":"1058","addr:postcode":"87711","addr:city":"Anton Chico","phone":"+1 575 427 5036","website":"https://ecfh.org/index.php?option=com_content&view=article&id=178:la-loma-medical-clinic&catid=90&Itemid=651","opening_hours":"Tu,We,Fr 08:00-17:00"}},
+{"lat":35.36355,"lon":-105.44961,"t":{"name":"San Miguel Medical Clinic","amenity":"doctors","addr:street":"New Mexico 3","addr:housenumber":"275","addr:postcode":"87560","addr:city":"Ribera","phone":"+1-575-421-1113","website":"https://ecfh.org/index.php?option=com_content&view=article&id=184:san-miguel-medical-clinic&catid=84&Itemid=648","opening_hours":"Mo,Tu,Th 08:00-17:00; We 10:00-19:00"}}
+]}

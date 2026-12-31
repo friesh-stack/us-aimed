@@ -1,0 +1,9 @@
+{"p":[
+{"lat":44.193,"lon":-85.21093,"t":{"name":"Great Lakes Family Care Clinic","amenity":"clinic","addr:street":"North Roland Street","addr:housenumber":"117","addr:postcode":"49657","addr:city":"McBain","phone":"+1-231-825-2643","website":"https://www.familyhealthcare.org/"}},
+{"lat":44.2258,"lon":-85.39682,"t":{"name":"Cadillac Family Physicians Clinic","amenity":"doctors","addr:street":"Professional Drive","addr:housenumber":"8950","addr:postcode":"49601","addr:city":"Cadillac","phone":"+1-231-775-2493","website":"https://cadillacfamilyphysicians.com/"}},
+{"lat":44.22762,"lon":-85.39503,"t":{"name":"Munson Surgery Center","amenity":"doctors","healthcare:speciality":"surgery"}},
+{"lat":44.24421,"lon":-85.38495,"t":{"name":"Great Lakes Family Care","amenity":"clinic","addr:street":"Cobb Street","addr:housenumber":"520","addr:postcode":"49601","addr:city":"Cadillac","phone":"+1-231-775-6521","website":"https://www.familyhealthcare.org/"}},
+{"lat":44.24493,"lon":-85.38989,"t":{"name":"Cadillac After Hours Clinic","amenity":"clinic","addr:street":"Cobb Street","addr:housenumber":"440","addr:postcode":"49601","addr:city":"Cadillac","phone":"+1-231-775-8814","website":"http://www.cadillacahc.com/"}},
+{"lat":44.25292,"lon":-85.38468,"t":{"name":"Family Practice of Cadillac","amenity":"doctors","addr:street":"East Division Street","addr:housenumber":"827","addr:postcode":"49601","addr:city":"Cadillac","phone":"+1-231-775-9741","website":"http://www.familypracticecadillac.com/"}},
+{"lat":44.40406,"lon":-85.39683,"t":{"name":"Brite White Dental","amenity":"dentist","healthcare:speciality":"dentist","addr:street":"East 7th Street","addr:housenumber":"113","addr:postcode":"49663","addr:city":"Manton","phone":"+1 231-824-3711","opening_hours":"Mo-We 09:00-17:00; Th 09:00-14:00"}}
+]}

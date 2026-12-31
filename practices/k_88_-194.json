@@ -1,0 +1,20 @@
+{"p":[
+{"lat":44.04706,"lon":-96.60835,"t":{"name":"Flandreau Veterinary Clinic","amenity":"veterinary"}},
+{"lat":44.28221,"lon":-96.79183,"t":{"name":"Lone Oak Dental","amenity":"dentist","healthcare:speciality":"general"}},
+{"lat":44.28276,"lon":-96.78498,"t":{"name":"Bisson Dental","amenity":"dentist","healthcare:speciality":"general"}},
+{"lat":44.29172,"lon":-96.76954,"t":{"name":"Knutzen Family Dentistry","amenity":"dentist","addr:street":"12th Street South","addr:housenumber":"2110","addr:postcode":"57006","addr:city":"Brookings","phone":"+16056929463","website":"https://www.knutzendental.com/"}},
+{"lat":44.29531,"lon":-96.77005,"t":{"name":"Sanford Health","amenity":"clinic","addr:street":"22nd Avenue South","addr:housenumber":"922","addr:postcode":"57006","addr:city":"Brookings"}},
+{"lat":44.29742,"lon":-96.79665,"t":{"name":"Brookings Family Dentistry","amenity":"dentist","addr:street":"8th Street South","addr:housenumber":"427","addr:postcode":"57006","addr:city":"Brookings","phone":"+16056927788","website":"https://www.brookingsfamilydentistry.com/"}},
+{"lat":44.29853,"lon":-96.76984,"t":{"name":"Hearing Life","amenity":"clinic","addr:street":"22nd Avenue South","addr:housenumber":"762","addr:postcode":"57006","addr:city":"Brookings"}},
+{"lat":44.30125,"lon":-96.76734,"t":{"name":"Brookings Dental Clinic","amenity":"dentist","addr:street":"Derdall Drive","addr:housenumber":"2215","addr:postcode":"57006","addr:city":"Brookings"}},
+{"lat":44.30262,"lon":-96.79899,"t":{"name":"Big Sioux Veterinary Care South","amenity":"veterinary","addr:street":"Main Avenue South","addr:housenumber":"312","addr:postcode":"57006","addr:city":"Brookings","phone":"+16056975111","website":"https://bigsiouxveterinarycare.com/"}},
+{"lat":44.30699,"lon":-96.7974,"t":{"name":"Prairie Skies Family Dentistry","amenity":"dentist","addr:street":"Front Street","addr:housenumber":"420","addr:postcode":"57006","addr:city":"Brookings","phone":"+16056929555","website":"https://prairieskiesdentistry.com/"}},
+{"lat":44.30907,"lon":-96.7669,"t":{"name":"Avera Medical Clinic","amenity":"clinic","addr:street":"22nd Avenue","addr:housenumber":"400","addr:postcode":"57006","addr:city":"Brookings","phone":"+1 605 697 9500","website":"https://www.avera.org/locations/profile/avera-medical-group-brookings/","opening_hours":"Mo-Fr 08:00-17:00"}},
+{"lat":44.30915,"lon":-96.7687,"t":{"name":"Corey P. Rothrock, MD | Orthopedic Surgeon","amenity":"doctors","healthcare:speciality":"orthopaedics","addr:street":"22nd Avenue","addr:housenumber":"407","addr:postcode":"57006","addr:city":"Brookings"}},
+{"lat":44.32566,"lon":-96.81853,"t":{"name":"Heartland Veterinary Clinic","amenity":"veterinary"}},
+{"lat":44.32633,"lon":-96.77284,"t":{"name":"Big Sioux Veterinary Care","amenity":"veterinary","addr:street":"Highway 14 Bypass","addr:housenumber":"1907","addr:postcode":"57006","addr:city":"Brookings","phone":"+1-605-697-5200","website":"http://www.bigsiouxveterinarycare.com/"}},
+{"lat":44.32633,"lon":-96.77072,"t":{"name":"Sutton Veterinary Clinic, PC","amenity":"veterinary","addr:street":"Highway 14 Bypass","addr:housenumber":"2005","addr:postcode":"57006","addr:city":"Brookings","phone":"+1605-6927101","website":"https://suttonveterinary.com/"}},
+{"lat":44.33372,"lon":-96.74737,"t":{"name":"East River Equine Veterinary Services","amenity":"veterinary","addr:street":"34th Avenue","addr:housenumber":"2606","addr:postcode":"57006","addr:city":"Brookings","phone":"+16056519327","website":"https://eastriverequinevet.com/"}},
+{"lat":44.43292,"lon":-96.64271,"t":{"name":"White Medical Clinic","amenity":"clinic","addr:street":"East 5th Street","addr:housenumber":"302","addr:postcode":"57276","addr:city":"Brookings"}},
+{"lat":44.43451,"lon":-96.64948,"t":{"name":"White Veterinary Services","amenity":"veterinary"}}
+]}

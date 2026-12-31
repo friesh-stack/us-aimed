@@ -1,0 +1,6 @@
+{"p":[
+{"lat":30.50626,"lon":-90.4624,"t":{"name":"The OMS Center of South Louisiana","amenity":"dentist","addr:street":"Northwest Railroad Avenue","addr:housenumber":"305","addr:postcode":"70401","addr:city":"Hammond","phone":"+1-985-277-1030","website":"https://omsclouisiana.com/","opening_hours":"Mo-Fr 08:00-16:30"}},
+{"lat":30.5132,"lon":-90.46688,"t":{"name":"University Health Center","amenity":"clinic","website":"https://www.southeastern.edu/admin/health_ctr/"}},
+{"lat":30.51858,"lon":-90.49884,"t":{"name":"North Oaks Urgent Care","amenity":"clinic","healthcare:speciality":"general","addr:street":"West University Avenue","addr:housenumber":"14158","addr:postcode":"70401","addr:city":"Hammond","opening_hours":"07:00-20:00"}},
+{"lat":30.84675,"lon":-90.13886,"t":{"name":"Fair City Dental Clinic","amenity":"dentist"}}
+]}

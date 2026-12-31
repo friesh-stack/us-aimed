@@ -1,0 +1,5 @@
+{"p":[
+{"lat":46.51838,"lon":-95.37654,"t":{"name":"Perham Health New York Mills Clinic","amenity":"doctors","addr:street":"West Centennial 84 Drive","addr:housenumber":"20","addr:postcode":"56567","addr:city":"New York Mills","phone":"+1 218 385 1800","website":"https://www.sanfordhealth.org/locations/perham-health-new-york-mills-clinic","opening_hours":"Mo-Fr 08:00-17:00"}},
+{"lat":46.63018,"lon":-95.08874,"t":{"name":"Astera Health - Sebeka Clinic","amenity":"clinic","addr:street":"East Minnesota Avenue","addr:housenumber":"106","addr:postcode":"56477","addr:city":"Sebeka","contact:phone":"+1 218-837-5333","contact:website":"https://asterahealth.org/clinics/sebeka-clinic/","opening_hours":"Mo,We-Fr 08:00-16:30"}},
+{"lat":46.75611,"lon":-95.09881,"t":{"name":"Seth Roiko, APRN, CN","amenity":"doctors"}}
+]}

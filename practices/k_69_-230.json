@@ -1,0 +1,8 @@
+{"p":[
+{"lat":34.83096,"lon":-114.61881,"t":{"name":"San Bernardino County Behavioral Health","amenity":"clinic","healthcare:speciality":"behavior","addr:street":"Bailey Avenue","addr:housenumber":"1600","addr:postcode":"92363","addr:city":"Needles","phone":"+1-760-326-9313"}},
+{"lat":34.83259,"lon":-114.61977,"t":{"name":"Colorado River Home Health","amenity":"clinic","addr:street":"Bailey Avenue","addr:housenumber":"1406","addr:postcode":"92363","addr:city":"Needles","phone":"+1-909-278-8343","opening_hours":"Mo-Fr 09:00-17:00; Sa,Su \"on call\""}},
+{"lat":34.83261,"lon":-114.6191,"t":{"name":"Bruce V. Graff, OD","amenity":"clinic","addr:street":"Bailey Avenue","addr:housenumber":"1406","addr:postcode":"92363","addr:city":"Needles","opening_hours":"Mo-Th 08:00-16:00; Fr 08:00-12:00"}},
+{"lat":34.83266,"lon":-114.61934,"t":{"name":"Needles Public Health Clinic","amenity":"clinic","addr:street":"Bailey Avenue","addr:housenumber":"1406","addr:postcode":"92363","addr:city":"Needles","phone":"+1-760-326-9230","website":"https://wp.sbcounty.gov/dph/programs/clinics/needles/","opening_hours":"Mo-Th 07:00-17:30"}},
+{"lat":34.83277,"lon":-114.61866,"t":{"name":"Tri-State Community Healthcare Center","amenity":"clinic","addr:street":"Bailey Avenue","addr:housenumber":"1402","addr:postcode":"92363","addr:city":"Needles","phone":"+1-760-326-0222","website":"https://www.tristateclinics.org/"}},
+{"lat":34.987,"lon":-114.59723,"t":{"name":"Advanced Animal Care","amenity":"veterinary","opening_hours":"Su-Th 08:00-16:00"}}
+]}

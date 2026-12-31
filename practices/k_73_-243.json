@@ -1,0 +1,23 @@
+{"p":[
+{"lat":36.5051,"lon":-121.44239,"t":{"name":"Alta Medical Clinic","amenity":"doctors"}},
+{"lat":36.50798,"lon":-121.44361,"t":{"name":"Gonzales Medical Group","amenity":"doctors"}},
+{"lat":36.83552,"lon":-121.38681,"t":{"name":"Marbie Northside","amenity":"clinic"}},
+{"lat":36.836,"lon":-121.39079,"t":{"name":"Bright Now! Dental","amenity":"dentist","addr:street":"Airline Highway","addr:housenumber":"1760","addr:postcode":"95023","addr:city":"Hollister"}},
+{"lat":36.83909,"lon":-121.37928,"t":{"name":"Hollister Veterinary Clinic","amenity":"veterinary"}},
+{"lat":36.84028,"lon":-121.39571,"t":{"name":"Craig Nagareda, D.D.S. Family Dentistry","amenity":"dentist","addr:street":"Tres Pinos Road","addr:housenumber":"330","addr:postcode":"95023","addr:city":"Hollister","opening_hours":"Mo 08:00-12:00,14:00-17:00; Tu,Th 08:00-12:00,13:15-17:00; Fr 08:00-12:00,12:30-17:00; We,Sa,Su off"}},
+{"lat":36.8426,"lon":-121.39108,"t":{"name":"Aspen Dental","amenity":"dentist","addr:street":"East Park Street","addr:housenumber":"1210","addr:postcode":"95023","addr:city":"Hollister"}},
+{"lat":36.84431,"lon":-121.39367,"t":{"name":"Satellite Heathcare","amenity":"clinic","addr:street":"East Park Street","addr:housenumber":"1100","addr:postcode":"95023","addr:city":"Hollister"}},
+{"lat":36.85202,"lon":-121.3979,"t":{"name":"Premier Dental Care","amenity":"dentist","addr:street":"Meridian Street","addr:housenumber":"195","addr:postcode":"95023","addr:city":"Hollister"}},
+{"lat":36.85246,"lon":-121.41484,"t":{"name":"Hazel Hawkins Health Clinic","amenity":"clinic","addr:street":"San Juan Road","addr:housenumber":"991","addr:postcode":"95023-3423","addr:city":"Hollister"}},
+{"lat":36.85324,"lon":-121.41633,"t":{"name":"San Benito Health Foundation and Clinic","amenity":"clinic","addr:street":"Felice Drive","addr:housenumber":"351","addr:postcode":"95023-3361","addr:city":"Hollister","phone":"+1 831 637 5306","website":"https://www.sanbenitohealth.org/","opening_hours":"Mo-Fr 08:00-20:00"}},
+{"lat":36.8539,"lon":-121.39875,"t":{"name":"Hollister Dental","amenity":"dentist"}},
+{"lat":36.85538,"lon":-121.39796,"t":{"name":"Focus Sports Therapy","amenity":"clinic","addr:street":"McCray Street","addr:housenumber":"101","addr:postcode":"95023","addr:city":"Hollister","phone":"+1 831 638 4860","website":"https://hazelhawkins.com/labs-clinics/focus-sports-therapy/"}},
+{"lat":36.85604,"lon":-121.40109,"t":{"name":"Family Pet Care Center","amenity":"veterinary","addr:street":"East St","addr:housenumber":"38","addr:postcode":"95023-4044","addr:city":"Hollister"}},
+{"lat":36.85893,"lon":-121.40027,"t":{"name":"Especially for Women","amenity":"doctors","healthcare:speciality":"gynaecology","addr:street":"San Felipe Road","addr:housenumber":"191","addr:postcode":"95023","addr:city":"Hollister","contact:phone":"+1 831 634 4666","opening_hours":"Tu,Th 09:30-12:00,13:00-17:30; Mo,We,Fr,Sa,Su off"}},
+{"lat":36.85916,"lon":-121.40026,"t":{"name":"Prosthetic Solutions","amenity":"doctors","addr:street":"San Felipe Road","addr:housenumber":"191","addr:postcode":"95023","addr:city":"Hollister"}},
+{"lat":36.85948,"lon":-121.40055,"t":{"name":"Animal Hospital of Hollister","amenity":"veterinary","addr:street":"San Felipe Road","addr:housenumber":"191","addr:postcode":"95023","addr:city":"Hollister","contact:phone":"+1 831 637 0031"}},
+{"lat":36.86089,"lon":-121.40015,"t":{"name":"A New Way of Life","amenity":"doctors","addr:housenumber":"15"}},
+{"lat":36.86089,"lon":-121.40006,"t":{"name":"Hollister Physical Therapy","amenity":"doctors","addr:housenumber":"16"}},
+{"lat":36.86091,"lon":-121.40073,"t":{"name":"San Felipe Dental Care","amenity":"dentist","addr:housenumber":"8"}},
+{"lat":36.95244,"lon":-121.37028,"t":{"name":"Ausaymas Veterinary Service","amenity":"veterinary","addr:street":"Orchard Road","addr:housenumber":"1750"}}
+]}

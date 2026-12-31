@@ -1,0 +1,8 @@
+{"p":[
+{"lat":39.22405,"lon":-106.00224,"t":{"name":"All Smiles Dental","amenity":"dentist"}},
+{"lat":39.28516,"lon":-106.06316,"t":{"name":"Alma Animal Clinic","amenity":"veterinary","addr:street":"North Main Street","addr:housenumber":"112","addr:postcode":"80420","addr:city":"Alma","phone":"+1-719-836-3127"}},
+{"lat":39.4764,"lon":-106.0453,"t":{"name":"Howard Head Sports Medicine","amenity":"clinic","addr:street":"South Main Street","addr:housenumber":"505","addr:postcode":"80424","addr:city":"Breckenridge"}},
+{"lat":39.47648,"lon":-106.04705,"t":{"name":"CommonSpirit Emergency & Urgent Care","amenity":"clinic","healthcare:speciality":"emergency","addr:street":"South Park Avenue","addr:housenumber":"555","addr:postcode":"80424","addr:city":"Breckenridge","website":"https://www.mountain.commonspirit.org/location/commonspirit-emergency-urgent-care-breckenridge","opening_hours":"Mo-Su 08:30-18:00"}},
+{"lat":39.48272,"lon":-106.04577,"t":{"name":"Elite IV Lounge","amenity":"clinic","addr:city":"Breckenridge"}},
+{"lat":39.49551,"lon":-106.0451,"t":{"name":"Breckenridge Animal Clinic","amenity":"veterinary","addr:street":"Highway 9","addr:housenumber":"11072","addr:postcode":"80424","addr:city":"Breckenridge","contact:phone":"+1 970 453 0821","contact:website":"http://www.breckenridgeanimalclinic.com/","opening_hours":"Mo-Fr 08:00-18:00; Sa 09:00-12:00 \"Varies, please call.\""}}
+]}

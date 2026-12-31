@@ -1,0 +1,13 @@
+{"p":[
+{"lat":38.65654,"lon":-120.97169,"t":{"name":"Action Urgent Care","amenity":"clinic","addr:street":"Coach Lane","addr:housenumber":"3380","addr:postcode":"95682","addr:city":"Cameron Park","phone":"+1-530-384-8068","website":"http://actionurgentcare.com/ActionHealthClinic_CameronPark.html"}},
+{"lat":38.68345,"lon":-120.6628,"t":{"name":"Pleasant Valley Pet Clinic","amenity":"veterinary","addr:street":"Pleasant Valley Road","addr:housenumber":"4561","addr:city":"Placerville"}},
+{"lat":38.706,"lon":-120.82669,"t":{"name":"Marshall Medical Pediatrics","amenity":"doctors","healthcare:speciality":"paediatrics"}},
+{"lat":38.72641,"lon":-120.79076,"t":{"name":"Golden Grove Dental","amenity":"dentist"}},
+{"lat":38.7267,"lon":-120.79074,"t":{"name":"Greenwald Douglas K DDS","amenity":"dentist"}},
+{"lat":38.72683,"lon":-120.79247,"t":{"name":"Gastroenterology Clinic","amenity":"clinic","healthcare:speciality":"gastroenterology","addr:street":"Fowler Way","addr:housenumber":"1000","addr:postcode":"95667","phone":"+1-530-622-6430"}},
+{"lat":38.72844,"lon":-120.79629,"t":{"name":"One Loose Tooth","amenity":"dentist","addr:street":"Main Street","addr:housenumber":"596","addr:postcode":"95667"}},
+{"lat":38.73143,"lon":-120.75721,"t":{"name":"Premier Healthcare Placerville","amenity":"doctors"}},
+{"lat":38.7384,"lon":-120.67575,"t":{"name":"Camino Animal Hospital","amenity":"veterinary"}},
+{"lat":38.90409,"lon":-120.83861,"t":{"name":"Black Oak Animal Hospital","amenity":"veterinary"}},
+{"lat":38.90906,"lon":-120.85041,"t":{"name":"Georgetown Dental Office","amenity":"dentist"}}
+]}

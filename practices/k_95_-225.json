@@ -1,0 +1,6 @@
+{"p":[
+{"lat":47.8078,"lon":-112.1803,"t":{"name":"East Slope Veternary","amenity":"veterinary","addr:street":"Main Avenue South","addr:housenumber":"302"}},
+{"lat":47.81115,"lon":-112.18725,"t":{"name":"Center for Mental Health","amenity":"doctors","healthcare:speciality":"psychiatry","addr:street":"1st Street Northwest","addr:housenumber":"316","addr:postcode":"59422","addr:city":"Choteau","phone":"+1 406 466 5681","website":"https://www.center4mh.org/"}},
+{"lat":47.81257,"lon":-112.18334,"t":{"name":"Allen Dental","amenity":"dentist","addr:street":"1st Street Northeast","addr:housenumber":"15"}},
+{"lat":47.81265,"lon":-112.18313,"t":{"name":"Alluvion Health","amenity":"clinic","addr:street":"1st Street Northeast","addr:housenumber":"19"}}
+]}

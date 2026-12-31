@@ -1,0 +1,8 @@
+{"p":[
+{"lat":33.00186,"lon":-94.95915,"t":{"name":"Pittsburg Veterinary Clinic","amenity":"veterinary","addr:street":"North Greer Boulevard","addr:housenumber":"203","addr:postcode":"75686","addr:city":"Pittsburg","website":"https://www.pittsburgveterinaryclinic.com","opening_hours":"Mo-Fr 08:00-17:30; Sa 08:00-12:00"}},
+{"lat":33.00609,"lon":-94.99278,"t":{"name":"Piney Woods Animal Clinic","amenity":"veterinary"}},
+{"lat":33.05219,"lon":-94.73527,"t":{"name":"Daingerfield Veterinary Hospital Dr, Dennis Seymore DVM","amenity":"veterinary"}},
+{"lat":33.17443,"lon":-94.9748,"t":{"name":"East Texas Children's Dentistry","amenity":"dentist","addr:street":"West 19th Street","addr:housenumber":"401","addr:postcode":"75455","addr:city":"Mount Pleasant"}},
+{"lat":33.17499,"lon":-94.97358,"t":{"name":"Community Care Center","amenity":"clinic","addr:street":"Mulberry Street","addr:housenumber":"1901","addr:postcode":"75455","addr:city":"Mount Pleasant"}},
+{"lat":33.17554,"lon":-94.97344,"t":{"name":"Northeast Texas Pediatrics","amenity":"clinic","addr:street":"Mulberry Street","addr:housenumber":"2001","addr:postcode":"75455","addr:city":"Mount Pleasant"}}
+]}

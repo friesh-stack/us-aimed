@@ -1,0 +1,5 @@
+{"p":[
+{"lat":45.80455,"lon":-88.08096,"t":{"name":"Dickinson Family Practice Center","amenity":"clinic","addr:street":"Pyle Drive","addr:housenumber":"844","addr:postcode":"49802","addr:city":"Kingsford","phone":"+1-906-774-6383","website":"https://www.dchs.org/family-practice-center.html"}},
+{"lat":45.80929,"lon":-88.04549,"t":{"name":"Dickinson Internal Medicine Clinic","amenity":"clinic","phone":"+1-906-776-5860","website":"https://www.dchs.org/internal-medicine-clinic.html"}},
+{"lat":45.92377,"lon":-88.25841,"t":{"name":"Florence Medical Center","amenity":"clinic","addr:street":"Olive Avenue","addr:housenumber":"1010","addr:postcode":"54121","addr:city":"Florence"}}
+]}

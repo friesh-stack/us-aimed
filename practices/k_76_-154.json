@@ -1,0 +1,16 @@
+{"p":[
+{"lat":38.07136,"lon":-76.77491,"t":{"name":"Westmoreland Health Clinic","amenity":"clinic"}},
+{"lat":38.25602,"lon":-76.97167,"t":{"name":"East Coast Physicians, P.C.","amenity":"clinic","addr:street":"Euclid Avenue","addr:housenumber":"525","addr:postcode":"22443","addr:city":"Colonial Beach"}},
+{"lat":38.28985,"lon":-76.62411,"t":{"name":"Breton Veterinary Hospital","amenity":"veterinary"}},
+{"lat":38.29096,"lon":-76.84644,"t":{"name":"Camp St. Charles Infirmary","amenity":"clinic"}},
+{"lat":38.29868,"lon":-76.50834,"t":{"name":"MedExpress Urgent Care","amenity":"clinic","phone":"+1-301-862-1807","website":"https://www.medexpress.com/location/md/california/cam/","opening_hours":"Mo-Su 08:00-20:00"}},
+{"lat":38.30392,"lon":-76.52281,"t":{"name":"MedStar Health Urgent Care","amenity":"clinic","addr:street":"Saint Andrews Church Road","addr:housenumber":"44980","addr:postcode":"20619","addr:city":"California","phone":"+1 855 910 3278","website":"https://www.medstarhealth.org/locations/urgent-care-california#California","opening_hours":"08:00-20:00"}},
+{"lat":38.30865,"lon":-76.53246,"t":{"name":"Dylan Scheider Orthodontics","amenity":"dentist","healthcare:speciality":"orthodontics","addr:street":"Three Notch Road","addr:housenumber":"23415","addr:postcode":"20619","addr:city":"California","website":"https://www.schneiderbraces.com/"}},
+{"lat":38.31119,"lon":-76.53538,"t":{"name":"MedStar Shah Medical Group at Wildewood Medical Center","amenity":"clinic","addr:street":"Three Notch Road","addr:housenumber":"23415","addr:postcode":"20619","addr:city":"California","phone":"+1 301-373-7800","website":"https://www.medstarhealth.org/locations/shah-group-wildewood-medical-center-cancer-recovery-center"}},
+{"lat":38.31144,"lon":-76.53552,"t":{"name":"Southern Maryland Foot & Ankle","amenity":"clinic","addr:street":"Three Notch Road","addr:housenumber":"23415","addr:postcode":"20619","addr:city":"California","phone":"+1 301-690-6044","website":"https://somdfootandankle.com/","opening_hours":"Mo-Th 07:30-16:00; Fr 07:00-15:00"}},
+{"lat":38.32131,"lon":-76.54613,"t":{"name":"Amit Khanna, DMD","amenity":"dentist","website":"http://www.californiamddentist.com/"}},
+{"lat":38.32207,"lon":-76.67255,"t":{"name":"Shanti Medical Center","amenity":"doctors","addr:street":"Point Lookout Road","addr:housenumber":"26840","addr:postcode":"20650","addr:city":"Leonardtown","phone":"+1 301 475 8885"}},
+{"lat":38.48295,"lon":-76.77413,"t":{"name":"Charlotte Hall VA Clinic","amenity":"clinic","addr:street":"Three Notch Road","addr:housenumber":"29640","addr:postcode":"20622-3244","addr:city":"Charlotte Hall","phone":"+1-301-884-7102","website":"https://www.va.gov/washington-dc-health-care/locations/charlotte-hall-va-clinic/","opening_hours":"Mo-Fr 07:30-16:00"}},
+{"lat":38.4941,"lon":-76.77575,"t":{"name":"Tidewater Veterinary Hospital","amenity":"veterinary","addr:street":"Three Notch Road","addr:housenumber":"30079","addr:postcode":"20622","phone":"301-884-3231","website":"https://tidewatervethosp.com/","opening_hours":"Mo-Fr 09:00-19:00; Sa 08:00-12:00"}},
+{"lat":38.49422,"lon":-76.77189,"t":{"name":"Saint Mary's Medical Center","amenity":"doctors","addr:street":"Market Drive","addr:housenumber":"37767","addr:postcode":"20622","addr:city":"Charlotte Hall"}}
+]}

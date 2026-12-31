@@ -1,0 +1,5 @@
+{"p":[
+{"lat":32.6126,"lon":-110.62866,"t":{"name":"Sun Life Family Health Center","amenity":"clinic","addr:street":"South McNab Parkway","addr:housenumber":"23","addr:postcode":"85631","addr:city":"San Manuel","phone":"+1 520 385 2234","website":"http://www.slfhc.org/component/center/?cid=37"}},
+{"lat":32.61641,"lon":-110.78484,"t":{"name":"Sunlife Family Health Clinic","amenity":"doctors","addr:street":"West American Avenue","addr:housenumber":"1040","addr:city":"Oracle"}},
+{"lat":32.6195,"lon":-110.79399,"t":{"name":"Pinal County Public Health","amenity":"doctors","addr:street":"West American Avenue","addr:housenumber":"1870","addr:city":"Oracle"}}
+]}

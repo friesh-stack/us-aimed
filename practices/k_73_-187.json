@@ -1,0 +1,7 @@
+{"p":[
+{"lat":36.64527,"lon":-93.22661,"t":{"name":"Dr. Wes Allai Orthodontist","amenity":"dentist"}},
+{"lat":36.66135,"lon":-93.22398,"t":{"name":"Mercy Clinic","amenity":"clinic","addr:street":"State Highway 248","addr:housenumber":"448","website":"https://www.mercy.net/practice/mercy-clinic-family-medicine-branson-highway-248/"}},
+{"lat":36.66276,"lon":-93.22105,"t":{"name":"Oral Maxillofacial Surgery Group","amenity":"clinic"}},
+{"lat":36.67043,"lon":-93.2245,"t":{"name":"Branson Veterinary Hospital","amenity":"veterinary","addr:street":"Wintergreen Road","addr:housenumber":"29","addr:postcode":"65616","addr:city":"Branson","phone":"+1 417-337-9777"}},
+{"lat":36.68848,"lon":-93.12013,"t":{"name":"Forsyth Family Dental - Dr. Nathan Woodward DDS","amenity":"dentist","addr:street":"US-160","addr:housenumber":"16040","addr:postcode":"65653","addr:city":"Forsyth","phone":"+1-417-546-2151","website":"https://www.forsythfamdental.com/","opening_hours":"Mo-Fr 08:00-17:00"}}
+]}

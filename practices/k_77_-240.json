@@ -1,0 +1,9 @@
+{"p":[
+{"lat":38.91692,"lon":-119.99801,"t":{"name":"Tahoe Dental Arts","amenity":"dentist"}},
+{"lat":38.9365,"lon":-119.75113,"t":{"name":"Animal Medical Services","amenity":"veterinary","addr:street":"Centerville Lane","addr:housenumber":"1355","addr:postcode":"89410","addr:city":"Gardnerville","phone":"+17757822297","website":"https://www.animalmedicalservicesnv.com","opening_hours":"Mo-Fr 08:00-17:00,Sa 08:30-12:00"}},
+{"lat":38.94114,"lon":-119.97756,"t":{"name":"Sierra Veterinary Hospital","amenity":"veterinary","addr:street":"Lake Tahoe Boulevard","addr:housenumber":"3091"}},
+{"lat":38.95779,"lon":-119.77198,"t":{"name":"CVH Primary Care Minden Village","amenity":"clinic","website":"https://www.cvmchospital.org/locations/cvh-primary-care-minden-village/"}},
+{"lat":38.96302,"lon":-119.77793,"t":{"name":"Carson Tahoe Health - Minden Medical Center","amenity":"clinic","addr:street":"Ironwood Drive","addr:housenumber":"925","addr:postcode":"89423","addr:city":"Minden","website":"https://www.carsontahoe.com/carson-tahoe-minden-medical-center.html"}},
+{"lat":38.96394,"lon":-119.77835,"t":{"name":"Carson Valley Medical Center Urgent Care","amenity":"clinic","addr:street":"Ironwood Drive","addr:housenumber":"897","addr:postcode":"89423","addr:city":"Minden"}},
+{"lat":38.98712,"lon":-119.94359,"t":{"name":"Zephyr Cove Dental Center","amenity":"dentist","addr:street":"McFaul Way","addr:housenumber":"120","addr:postcode":"89448","addr:city":"Zephyr Cove"}}
+]}

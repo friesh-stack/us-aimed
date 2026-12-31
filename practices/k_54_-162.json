@@ -1,0 +1,4 @@
+{"p":[
+{"lat":27.24421,"lon":-80.82665,"t":{"name":"Urgent Care Okeechobee","amenity":"doctors","healthcare:speciality":"clinic;general","addr:street":"Northeast Park Street","addr:housenumber":"305","addr:postcode":"34972","addr:city":"Okeechobee","phone":"+1 863 484 8154","website":"https://okeechobeeurgentcare.com/"}},
+{"lat":27.246,"lon":-80.83423,"t":{"name":"Health Haven","amenity":"clinic","healthcare:speciality":"psychiatry","addr:street":"Northwest 5th Avenue","addr:housenumber":"308","addr:postcode":"34972","addr:city":"Okeechobee","phone":"+1-863-261-8354","website":"https://gohealthhaven.com/locations/okeechobee","opening_hours":"Mo-Fr 08:30-17:00"}}
+]}

@@ -1,0 +1,7 @@
+{"p":[
+{"lat":39.54966,"lon":-81.63003,"t":{"name":"C. Gillespie","amenity":"dentist"}},
+{"lat":39.94607,"lon":-81.98012,"t":{"name":"Family HealthCare Partners","amenity":"clinic","addr:street":"Sunrise Center Drive","addr:housenumber":"230","addr:postcode":"43701","addr:city":"Zanesville","contact:phone":"+1 740-868-8428","website":"https://www.familyhealthcarepartners.com/","opening_hours":"Mo-We 08:00-15:00, Th off, Fr 09:00-15:00, Sa 08:00-12:00, Su off"}},
+{"lat":39.94657,"lon":-81.98178,"t":{"name":"SonRise Pediatrics & Wellness","amenity":"clinic","healthcare:speciality":"paediatrics","addr:street":"Sunrise Center Drive","addr:housenumber":"305","addr:postcode":"43701","addr:city":"Zanesville","contact:phone":"+1 740-562-6868","website":"https://sonrisepediatrics.com/","opening_hours":"Mo-We 08:00-16:30, Th-Fr 08:30-15:00, Sa-Su off"}},
+{"lat":39.98223,"lon":-81.57672,"t":{"name":"OhioHealth WorkHealth Cambridge","amenity":"clinic"}},
+{"lat":39.99346,"lon":-81.73375,"t":{"name":"Genesis HealthCenter New Concord","amenity":"clinic","addr:street":"East Main Street","addr:housenumber":"1","addr:postcode":"43762","addr:city":"New Concord","contact:phone":"+1 740-826-7155","website":"https://www.genesishcs.org/find-locations/genesis-healthcenter-new-concord","opening_hours":"Mo-Th 07:30-18:00, Fr 07:30-16:00, Sa-Su off"}}
+]}

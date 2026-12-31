@@ -1,0 +1,5 @@
+{"p":[
+{"lat":39.30725,"lon":-123.79804,"t":{"name":"Village Veterinary","amenity":"veterinary","addr:street":"Howard Street","addr:housenumber":"10490"}},
+{"lat":39.41245,"lon":-123.75774,"t":{"name":"Covington Creek Veterinary Hospital","amenity":"veterinary","addr:street":"Fort Bragg-Willits Road","addr:housenumber":"30303","addr:postcode":"95437","addr:city":"Fort Bragg"}},
+{"lat":39.43022,"lon":-123.80246,"t":{"name":"Mendocino Coast Clinic","amenity":"doctors","opening_hours":"Mo-Fr 07:30-18:30"}}
+]}

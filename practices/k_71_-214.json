@@ -1,0 +1,4 @@
+{"p":[
+{"lat":35.60158,"lon":-106.72979,"t":{"name":"Jemez Pueblo Health Clinic","amenity":"clinic","healthcare:speciality":"general;tribal;ihs","addr:street":"Sheep Springs Way","addr:housenumber":"110","addr:postcode":"87024","addr:city":"Jemez Pueblo"}},
+{"lat":35.65606,"lon":-106.73498,"t":{"name":"Jemez Valley Medical Clinic","amenity":"doctors","healthcare:speciality":"general","addr:street":"Highway 4","addr:housenumber":"8372","addr:postcode":"87024","addr:city":"Canon","phone":"+1-575-834-0802","website":"https://www.pmsnm.org/locations/jemez-valley-medical-clinic","opening_hours":"Mo,We,Fr 08:30-16:30"}}
+]}

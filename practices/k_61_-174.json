@@ -1,0 +1,13 @@
+{"p":[
+{"lat":30.51796,"lon":-86.50286,"t":{"name":"Emergency Veterinary Clinic Niceville","amenity":"veterinary","addr:street":"Government Avenue","addr:housenumber":"203","addr:postcode":"32578","phone":"+1-850-729-3335","website":"https://emergencyvetniceville.com/","opening_hours":"24/7"}},
+{"lat":30.71537,"lon":-86.57036,"t":{"name":"Comfort Dental","amenity":"dentist","addr:street":"Riverwood Drive","addr:housenumber":"10","addr:postcode":"32536","addr:city":"Crestview","phone":"+1-850-343-4340"}},
+{"lat":30.73368,"lon":-86.5672,"t":{"name":"Aspen Dental","amenity":"dentist"}},
+{"lat":30.73527,"lon":-86.56744,"t":{"name":"North Okaloosa Medical Outpatient Center","amenity":"clinic"}},
+{"lat":30.73622,"lon":-86.56631,"t":{"name":"Crestview Urgent Care / Walk-In-Clinic","amenity":"clinic","addr:street":"South Ferdon Boulevard","addr:housenumber":"2400","addr:city":"Crestview"}},
+{"lat":30.75629,"lon":-86.5706,"t":{"name":"Bridgeway Center Inc.","amenity":"doctors","addr:street":"Railroad Avenue West","addr:housenumber":"299","addr:city":"Crestview"}},
+{"lat":30.7599,"lon":-86.56928,"t":{"name":"Rigsby Orthodontics","amenity":"dentist","addr:street":"South Ferdon Boulevard","addr:housenumber":"285","addr:city":"Crestview"}},
+{"lat":30.76012,"lon":-86.5711,"t":{"name":"Main Street Medical Center","amenity":"clinic","healthcare:speciality":"general","addr:street":"Main Street","addr:housenumber":"369","addr:city":"Crestview"}},
+{"lat":30.76024,"lon":-86.569,"t":{"name":"Rawson & Braxton Oral","amenity":"dentist","addr:street":"Oakdale Avenue East","addr:housenumber":"261","addr:city":"Crestview"}},
+{"lat":30.76027,"lon":-86.57105,"t":{"name":"All Seasons Allergy & Asthma","amenity":"doctors","addr:street":"East Beech Avenue","addr:housenumber":"115","addr:city":"Crestview"}},
+{"lat":30.76614,"lon":-86.56893,"t":{"name":"Dr. Richard Thomas - Family Dentistry","amenity":"dentist","addr:street":"Alabama Street","addr:housenumber":"102","addr:city":"Crestview"}}
+]}

@@ -1,0 +1,6 @@
+{"p":[
+{"lat":25.93967,"lon":-97.50209,"t":{"name":"Boca Chica Animal Hospital","amenity":"veterinary","addr:street":"North Expressway","addr:housenumber":"1245","addr:postcode":"78520","addr:city":"Brownsville","phone":"+1-956-541-5249","website":"https://www.bocachicaanimalhospital.com/"}},
+{"lat":25.94733,"lon":-97.50402,"t":{"name":"Texas Oncology - Brownsville","amenity":"clinic","healthcare:speciality":"oncology"}},
+{"lat":25.96404,"lon":-97.51531,"t":{"name":"Heart Institute of Brownsville","amenity":"clinic"}},
+{"lat":25.98759,"lon":-97.51899,"t":{"name":"Gomez Cardiovascular Clinic","amenity":"doctors","healthcare:speciality":"cardiology","addr:street":"North Expressway","addr:housenumber":"5700","addr:city":"Brownsville","phone":"+1 956 504 7121","website":"https://www.jaimesgomezmd.com/","opening_hours":"Mo-Fr 08:00-17:00"}}
+]}

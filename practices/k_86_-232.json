@@ -1,0 +1,9 @@
+{"p":[
+{"lat":43.12927,"lon":-115.71687,"t":{"name":"Knight Veterinary Clinic","amenity":"veterinary","addr:street":"Northwest Elmcrest Avenue","addr:housenumber":"220","addr:postcode":"83647","addr:city":"Mountain Home"}},
+{"lat":43.13352,"lon":-115.67275,"t":{"name":"The Dental Center","amenity":"dentist"}},
+{"lat":43.13417,"lon":-115.67445,"t":{"name":"Doctors Clinic","amenity":"clinic"}},
+{"lat":43.13428,"lon":-115.6737,"t":{"name":"Desert Sage Health Centers","amenity":"clinic"}},
+{"lat":43.13846,"lon":-115.69535,"t":{"name":"St Luke's Clinic - Elmore Specialty","amenity":"clinic","addr:street":"North 4th East Street","addr:housenumber":"840","addr:postcode":"83647","addr:city":"Mountain Home","phone":"+1 208 587 1850","website":"https://stlukesonline.org/en/get-care/locations/clinics/st-lukes-clinic-elmore-specialty-mountain-home/","opening_hours":"Mo-Fr 08:00-17:00"}},
+{"lat":43.13864,"lon":-115.69536,"t":{"name":"St Luke's Urgent Care: Mountain Home","amenity":"clinic","addr:street":"North 4th East Street","addr:housenumber":"840","addr:postcode":"83647","addr:city":"Mountain Home","phone":"+1 208 587 1850","website":"https://stlukesonline.org/en/get-care/locations/urgent-care/st-lukes-urgent-care-mountain-home/","opening_hours":"Mo-Su 08:00-20:00"}},
+{"lat":43.13903,"lon":-115.69468,"t":{"name":"St Luke's Clinic - Trinity Mountain Medical","amenity":"clinic","addr:street":"McKenna Drive","addr:housenumber":"465","addr:postcode":"83647","addr:city":"Mountain Home","phone":"+1-208-587-9703","website":"https://stlukesonline.org/en/get-care/locations/clinics/st-lukes-clinic-trinity-mountain-medical-mountain-home/","opening_hours":"Mo-Fr 08:00-17:00"}}
+]}

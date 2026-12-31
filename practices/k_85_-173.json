@@ -1,0 +1,17 @@
+{"p":[
+{"lat":42.6439,"lon":-86.19937,"t":{"name":"Alámar Medical Spa","amenity":"clinic","addr:street":"East Center Street","addr:housenumber":"150"}},
+{"lat":42.67674,"lon":-86.18196,"t":{"name":"Holland Hospital Primary Care – Saugatuck","amenity":"doctors","addr:street":"Blue Star Highway","addr:housenumber":"6490","addr:postcode":"49453","addr:city":"Saugatuck","website":"https://www.hollandhospital.org/find-a-service/primary-care-saugatuck","opening_hours":"Mo,We,Th 07:00-18:00; Tu,Fr 07:00-17:00"}},
+{"lat":42.76118,"lon":-86.11558,"t":{"name":"Holland Eye Surgery & Laser Center","amenity":"doctors","addr:street":"South Washington Avenue","addr:housenumber":"999","addr:postcode":"49423","addr:city":"Holland"}},
+{"lat":42.77096,"lon":-86.08465,"t":{"name":"RAI","amenity":"doctors"}},
+{"lat":42.7723,"lon":-86.07893,"t":{"name":"Diabetes & Endocrinology Clinic at the Gym","amenity":"clinic","healthcare:speciality":"endocrinology","addr:street":"South Waverly Road","addr:housenumber":"650","addr:postcode":"49423","addr:city":"Holland","phone":"+1-616-312-2859","website":"https://endocrineclinicatthegym.com/","opening_hours":"Mo-Th 08:00-16:00; Fr 08:00-12:00"}},
+{"lat":42.77707,"lon":-86.11071,"t":{"name":"Holland Family Dentistry","amenity":"dentist","addr:street":"Michigan Avenue","addr:housenumber":"545","phone":"+1-616-396-1058","website":"https://hollandfamilydentistry.com"}},
+{"lat":42.79322,"lon":-86.1586,"t":{"name":"Dr. Madeline J. Ginn","amenity":"clinic","addr:street":"Ottawa Beach Road","addr:housenumber":"1180","addr:postcode":"49424","addr:city":"Holland","phone":"+1-616-251-1815","website":"https://drvisger.org/holland/"}},
+{"lat":42.7933,"lon":-86.15861,"t":{"name":"Ottawa Beach Dental","amenity":"dentist","addr:street":"Ottawa Beach Road","addr:housenumber":"1180","addr:postcode":"49424","addr:city":"Holland","phone":"+1-616-399-9530","website":"https://www.ottawabeachdental.com/","opening_hours":"Tu-We 08:00-17:00; Th 00:00-16:00; Fr 07:00-15:00"}},
+{"lat":42.80382,"lon":-86.08283,"t":{"name":"Spectrum Health","amenity":"clinic"}},
+{"lat":42.81254,"lon":-86.01534,"t":{"name":"Moxy Dental & Airway - Formerly Smedley Dental","amenity":"dentist","addr:street":"East Main Avenue","addr:housenumber":"133 1/2","addr:postcode":"49464","addr:city":"Zeeland"}},
+{"lat":42.81604,"lon":-86.12544,"t":{"name":"Ottawa Animal Hopsital West","amenity":"veterinary","addr:street":"Butternut Drive","addr:housenumber":"620","addr:city":"Holland","phone":"+1 616-399-2540","opening_hours":"Mo-Fr 08:00-17:00"}},
+{"lat":42.82719,"lon":-86.08589,"t":{"name":"Holland Hospital Urgent Care","amenity":"clinic","addr:street":"North Wellness Drive","addr:housenumber":"3232","website":"https://www.hollandhospital.org"}},
+{"lat":42.82858,"lon":-86.08771,"t":{"name":"Plastic Surgery Arts of West Michigan","amenity":"doctors","healthcare:speciality":"plastic_surgery","addr:street":"North Wellness Drive","addr:housenumber":"3124","addr:postcode":"49424","addr:city":"Holland","phone":"+1-616-682-7236","website":"https://www.drdodde.com/"}},
+{"lat":42.82916,"lon":-86.09389,"t":{"name":"Aspen Dental","amenity":"dentist","addr:street":"West Shore Drive","addr:housenumber":"3351","addr:postcode":"49424","addr:city":"Holland","phone":"+1-616-393-2100","website":"https://www.aspendental.com/dentist/mi/holland/3351-west-shore-drive-ste-20","opening_hours":"Mo-Th 08:00-17:00; Fr 08:00-14:00"}},
+{"lat":42.83902,"lon":-86.20986,"t":{"name":"Serenity Cottage","amenity":"clinic"}}
+]}

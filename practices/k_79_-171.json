@@ -1,0 +1,13 @@
+{"p":[
+{"lat":39.60649,"lon":-85.12378,"t":{"name":"Connersville Veterinarian Clinic","amenity":"veterinary","opening_hours":"Mo-Sa 08:00-12:00, Mo-Fr 13:00-18:00"}},
+{"lat":39.62354,"lon":-85.44335,"t":{"name":"Winters Morgan & Wiles Family Dentistry","amenity":"dentist","addr:street":"Conrad Harcourt Way","addr:housenumber":"200","addr:postcode":"46173","addr:city":"Rushville","phone":"+1-765-932-5533","website":"https://www.rushvilledentistry.com/"}},
+{"lat":39.77203,"lon":-85.44436,"t":{"name":"Buck Creek Veterinary Clinic","amenity":"veterinary"}},
+{"lat":39.89384,"lon":-85.38452,"t":{"name":"New Castle Animal Hospital","amenity":"veterinary"}},
+{"lat":39.91435,"lon":-85.38234,"t":{"name":"Parkview Family Dentistry","amenity":"dentist","healthcare:speciality":"preventive_dentistry;cosmetic_dentistry;restorative_dentistry","addr:street":"Parkview Drive","addr:housenumber":"340","addr:postcode":"47362","addr:city":"New Castle","phone":"+1 765-529-7616","website":"https://www.pfdentistry.com/","opening_hours":"Mo 08:00-18:00; Tu-Th 08:00-17:00"}},
+{"lat":39.92485,"lon":-85.38306,"t":{"name":"Reid Family & Specialty Care","amenity":"clinic"}},
+{"lat":39.92822,"lon":-85.38227,"t":{"name":"First Care Urgent Care","amenity":"doctors"}},
+{"lat":39.92961,"lon":-85.37991,"t":{"name":"Raintree Dental","amenity":"dentist"}},
+{"lat":39.93623,"lon":-85.38003,"t":{"name":"Rai Care Center","amenity":"doctors"}},
+{"lat":39.93736,"lon":-85.38065,"t":{"name":"New Castle Pediatrics","amenity":"doctors"}},
+{"lat":39.93829,"lon":-85.38133,"t":{"name":"Henry Community Health Primary Care","amenity":"clinic"}}
+]}

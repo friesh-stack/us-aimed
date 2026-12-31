@@ -1,0 +1,21 @@
+{"p":[
+{"lat":42.50456,"lon":-92.46933,"t":{"name":"Cedar Brook Dental Group","amenity":"dentist","addr:street":"University Avenue","addr:housenumber":"9219","phone":"+1-319-266-1906","website":"https://cedarbrookcf.com/"}},
+{"lat":42.50717,"lon":-92.41509,"t":{"name":"Cornerstone Caregiving","amenity":"clinic"}},
+{"lat":42.50763,"lon":-92.41576,"t":{"name":"Metro Infusion Center","amenity":"clinic"}},
+{"lat":42.50772,"lon":-92.41573,"t":{"name":"Night Care Telehealth","amenity":"clinic"}},
+{"lat":42.5095,"lon":-92.42142,"t":{"name":"Cedar Heights Pet Clinic","amenity":"veterinary"}},
+{"lat":42.51649,"lon":-92.46325,"t":{"name":"Student Health Center","amenity":"clinic"}},
+{"lat":42.51709,"lon":-92.44553,"t":{"name":"Midwest Dental","amenity":"dentist"}},
+{"lat":42.52469,"lon":-92.44509,"t":{"name":"Cedar Falls Family Dentistry","amenity":"dentist"}},
+{"lat":42.5288,"lon":-92.34106,"t":{"name":"Allen Women's Health - Waterloo","amenity":"doctors","addr:street":"Vold Drive","addr:housenumber":"233","addr:postcode":"50703","addr:city":"Waterloo","phone":"+1-319-235-5090","website":"https://www.unitypoint.org/waterloo/clinic.aspx?id=399","opening_hours":"Mo,Tu 08:00-17:00; We 08:00-18:00; Th 08:00-19:00; Fr 08:00-12:00"}},
+{"lat":42.52919,"lon":-92.46611,"t":{"name":"Holahan and Boe Orthodontics","amenity":"dentist"}},
+{"lat":42.53006,"lon":-92.4664,"t":{"name":"All Smiles Family Dentistry","amenity":"dentist","addr:street":"Hudson Road","addr:housenumber":"915","addr:postcode":"50613","addr:city":"Cedar Falls"}},
+{"lat":42.53348,"lon":-92.45879,"t":{"name":"Cedar Valley Medical Clinic","amenity":"clinic","opening_hours":"Mo-Fr 08:00-17:00"}},
+{"lat":42.53543,"lon":-92.44465,"t":{"name":"Taylor Veterinary Hospital","amenity":"veterinary","addr:street":"State Street","addr:housenumber":"315","addr:postcode":"50613","addr:city":"Cedar Falls","website":"https://taylorvet.com/"}},
+{"lat":42.72282,"lon":-92.48248,"t":{"name":"UnityPoint Clinic Family Medicine – Rohlf Memorial","amenity":"clinic","addr:street":"9th Street Southwest","addr:housenumber":"312","addr:postcode":"50677","addr:city":"Waverly","phone":"+1-319-352-4340","website":"https://www.unitypoint.org/waterloo/clinic.aspx?id=49","opening_hours":"Mo-Fr 08:00-17:00; Sa 08:00-12:00"}},
+{"lat":42.72754,"lon":-92.49547,"t":{"name":"MercyOne Waverly Family Medicine","amenity":"doctors","addr:street":"20th Street Northwest","addr:housenumber":"217","addr:postcode":"50677","addr:city":"Waverly","phone":"+1-319-352-9500","website":"https://www.wheatoniowa.org/locations/covenant-clinic/clinic-locations/waverly/","opening_hours":"Mo-Fr 08:30-17:00"}},
+{"lat":42.72841,"lon":-92.49696,"t":{"name":"Family Foot Health Care","amenity":"doctors","healthcare:speciality":"podiatry","addr:street":"21st Street Northwest","addr:housenumber":"325","addr:postcode":"50677","addr:city":"Waverly","phone":"+1-319-352-6860","website":"https://familyfoothealthcare.com/"}},
+{"lat":42.80318,"lon":-92.26455,"t":{"name":"MercyOne Tripoli Family Medicine","amenity":"clinic"}},
+{"lat":42.84692,"lon":-92.10934,"t":{"name":"CMH Medical Clinic","amenity":"doctors","addr:postcode":"50674","addr:city":"Sumner","phone":"+1-563-578-5375","website":"https://www.unitypoint.org/waterloo/physicians-and-clinics.aspx","opening_hours":"Mo-Th 07:00-20:00; Fr 07:00-17:00"}},
+{"lat":42.95907,"lon":-92.19813,"t":{"name":"Fredericksburg Family Health Clinic","amenity":"doctors","addr:street":"Schult Ridge Road","addr:housenumber":"115","addr:postcode":"50630","addr:city":"Fredericksburg","phone":"+1-563-237-5316","website":"http://ffhcpllc.com/","opening_hours":"Mo-Fr 08:00-17:00"}}
+]}

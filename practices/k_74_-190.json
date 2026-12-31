@@ -1,0 +1,10 @@
+{"p":[
+{"lat":37.05459,"lon":-94.52194,"t":{"name":"Maningas Cosmetic Surgery: Dr. Talon Maningas","amenity":"doctors","healthcare:speciality":"plastic_surgery;cosmetic_surgeon","addr:street":"West 32nd Street","addr:housenumber":"620","addr:postcode":"64804","addr:city":"Joplin","phone":"+1 417-437-0303","website":"https://www.mcosmeticsurgery.com/","opening_hours":"Mo-Th 08:30-16:00; Fr 08:30-12:00; Sa,Su off"}},
+{"lat":37.06299,"lon":-94.53471,"t":{"name":"Gardner Express Care","amenity":"doctors","healthcare:speciality":"general","addr:street":"West 26th Street","addr:housenumber":"1701","addr:postcode":"64804","addr:city":"Joplin","phone":"+1-417-952-2369","website":"https://www.gardnerexpresscare.com","opening_hours":"Mo-Fr 09:00-18:00"}},
+{"lat":37.06347,"lon":-94.53242,"t":{"name":"Parkview Animal Hospital","amenity":"veterinary","addr:street":"South Maiden Lane","addr:housenumber":"2508","addr:postcode":"64804","addr:city":"Joplin","phone":"+1-417-781-0906"}},
+{"lat":37.07901,"lon":-94.61983,"t":{"name":"Ortho Four States","amenity":"clinic","addr:street":"Four States Drive","addr:housenumber":"444","addr:postcode":"66739","addr:city":"Galena","website":"https://www.ortho4states.com/"}},
+{"lat":37.08725,"lon":-94.51697,"t":{"name":"Joplin Periodontist & Implant Dentistry","amenity":"dentist","addr:street":"South Pearl Avenue","addr:housenumber":"420","addr:postcode":"64801","addr:city":"Joplin","phone":"+1-417-553-0856","website":"https://joplinperio.com/","opening_hours":"Mo-Fr 08:00-16:00"}},
+{"lat":37.17128,"lon":-94.85461,"t":{"name":"Manzer Clinic","amenity":"clinic"}},
+{"lat":37.39,"lon":-94.70463,"t":{"name":"Bryant Student Health Center","amenity":"clinic","addr:street":"South Broadway Street","addr:housenumber":"1801","addr:postcode":"66762","addr:city":"Pittsburg","phone":"+1 620 235 4452","website":"https://www.pittstate.edu/office/health/","opening_hours":"Mo-Fr 08:00-16:00"}},
+{"lat":37.40649,"lon":-94.70446,"t":{"name":"Broadway Animal Hospital","amenity":"veterinary","addr:city":"Pittsburg"}}
+]}

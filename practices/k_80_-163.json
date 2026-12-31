@@ -1,0 +1,5 @@
+{"p":[
+{"lat":40.49101,"lon":-81.4419,"t":{"name":"Applied Behavioral Connections","amenity":"doctors","healthcare:speciality":"child_psychiatry","addr:street":"Fair Avenue Northeast","addr:housenumber":"225","addr:postcode":"44663","addr:city":"New Philadelphia","phone":"+1-330-243-8770","website":"https://www.appliedbehavioralconnections.com/","opening_hours":"Mo,We,Fr 09:00-15:00; Tu,Th 09:00-18:00"}},
+{"lat":40.4937,"lon":-81.46471,"t":{"name":"Mercy Health Center of Tuscarawas County","amenity":"doctors"}},
+{"lat":40.49378,"lon":-81.4652,"t":{"name":"Akron Children's Hospital - New Philadelphia Health Center","amenity":"clinic","healthcare:speciality":"general;paediatrics;cardiology","addr:street":"West High Avenue","addr:housenumber":"1045","addr:postcode":"44663","addr:city":"New Philadelphia"}}
+]}

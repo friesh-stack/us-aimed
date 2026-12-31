@@ -1,0 +1,5 @@
+{"p":[
+{"lat":37.2693,"lon":-75.97306,"t":{"name":"Cape Charles Animal Hospital","amenity":"veterinary","addr:street":"Lankford Highway","addr:housenumber":"22491","addr:postcode":"23310","addr:city":"Cape Charles","phone":"+1-757-695-8378","website":"https://capecharlesanimalhospital.com/","opening_hours":"Mo 09:00-18:00; Tu,Th-Fr 08:00-17:00; We 08:00-12:00"}},
+{"lat":37.34865,"lon":-75.94146,"t":{"name":"Eastville Community Health Center","amenity":"clinic","addr:street":"Lankford Highway","addr:housenumber":"17068","addr:postcode":"23347","addr:city":"Eastville","phone":"+1-757-331-1086","opening_hours":"Mo-Fr 08:00-17:00"}},
+{"lat":37.48269,"lon":-75.85481,"t":{"name":"Northampton County Health Department","amenity":"clinic","addr:street":"Lankford Highway","addr:housenumber":"7114","addr:postcode":"23413","addr:city":"Nassawadox","phone":"+1-757-442-6228","website":"https://www.vdh.virginia.gov/eastern-shore/","opening_hours":"Mo-Fr 08:00-17:00"}}
+]}

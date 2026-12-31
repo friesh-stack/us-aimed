@@ -1,0 +1,13 @@
+{"p":[
+{"lat":42.01789,"lon":-86.4942,"t":{"name":"Southwestern Medical Clinic","amenity":"doctors","addr:street":"Cleveland Avenue","addr:housenumber":"5515","addr:postcode":"49127","addr:city":"Stevensville","phone":"+1-269-429-9677","website":"https://www.lakelandhealth.org/southwestern-medical-clinic"}},
+{"lat":42.04783,"lon":-86.45896,"t":{"name":"Lakeland Health Park","amenity":"clinic","addr:street":"Hollywood Road","addr:housenumber":"3900","addr:postcode":"49085","addr:city":"Saint Joseph"}},
+{"lat":42.05047,"lon":-86.45542,"t":{"name":"Stonegate Dermatology and Medical Spa","amenity":"doctors","addr:street":"Hollywood Road","addr:housenumber":"3901","addr:postcode":"49085","opening_hours":"Mo-Th 08:00-17:00; Fr 08:00-12:00"}},
+{"lat":42.08532,"lon":-86.42017,"t":{"name":"Great Lakes Medical Clinic","amenity":"doctors"}},
+{"lat":42.08664,"lon":-86.20421,"t":{"name":"U-Med Center","amenity":"doctors","addr:street":"M-152","addr:housenumber":"67892","addr:postcode":"49047","addr:city":"Dowagiac","phone":"+1-269-944-1244","website":"https://www.umedcenters.com"}},
+{"lat":42.10167,"lon":-86.44028,"t":{"name":"Allergy Asthma and Sinus Center","amenity":"doctors","addr:street":"Pipestone Street","addr:housenumber":"951","addr:city":"Benton Harbor","phone":"+1-269-925-0323","website":"https://www.sneezedocs.com/"}},
+{"lat":42.10234,"lon":-86.43607,"t":{"name":"InterCare Community Health Network","amenity":"clinic","addr:street":"M-139","addr:housenumber":"800","addr:postcode":"49022","website":"https://www.intercare.org/","opening_hours":"Tu-We, Fr 08:00-17:00; Mo, Th 08:00-18:00"}},
+{"lat":42.1936,"lon":-86.29274,"t":{"name":"Coloma Medical Center","amenity":"doctors","addr:street":"Paw Paw Avenue","addr:housenumber":"6701","addr:postcode":"49038","addr:city":"Coloma","phone":"+1-269-463-3600","website":"https://www.lakelandhealth.org/locations/Detail/coloma-medical-center/992e40ad-c230-6723-add8-ff0000ca780f"}},
+{"lat":42.38952,"lon":-86.26477,"t":{"name":"South Haven Family Dentistry","amenity":"dentist"}},
+{"lat":42.39082,"lon":-86.26446,"t":{"name":"South Haven Urgent Care","amenity":"doctors","healthcare:speciality":"urgent","addr:street":"South Bailey Avenue","addr:housenumber":"970","addr:postcode":"49090","addr:city":"South Haven","phone":"+1 269 639 2916","website":"https://www.bronsonhealth.com/locations/locations-profile/bronson-urgent-care-south-haven/","opening_hours":"11:00-21:00"}},
+{"lat":42.40644,"lon":-86.24375,"t":{"name":"Fresenius Kidney Care","amenity":"clinic","healthcare:speciality":"dialysis"}}
+]}

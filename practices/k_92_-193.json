@@ -1,0 +1,17 @@
+{"p":[
+{"lat":46.27494,"lon":-96.07333,"t":{"name":"Fresenius Medical Care Center","amenity":"clinic","healthcare:speciality":"nephrology"}},
+{"lat":46.27715,"lon":-96.07451,"t":{"name":"Lake Region Clinic","amenity":"clinic"}},
+{"lat":46.28057,"lon":-96.07216,"t":{"name":"Family Denistry","amenity":"dentist"}},
+{"lat":46.28131,"lon":-96.07384,"t":{"name":"Prarie's Edge Dental","amenity":"dentist","addr:street":"East Washington Avenue","addr:housenumber":"106","addr:postcode":"56537","addr:city":"Fergus Falls"}},
+{"lat":46.28326,"lon":-96.0729,"t":{"name":"Riverfront Dental","amenity":"dentist"}},
+{"lat":46.28385,"lon":-96.07119,"t":{"name":"Lakes Area Pediatric Dentistry","amenity":"dentist"}},
+{"lat":46.28393,"lon":-96.07217,"t":{"name":"Fergus Falls Animal Clinic","amenity":"veterinary"}},
+{"lat":46.28499,"lon":-96.07205,"t":{"name":"Lake Region Dental Center","amenity":"dentist"}},
+{"lat":46.28559,"lon":-96.10317,"t":{"name":"Swelstad Orthodontics","amenity":"dentist","healthcare:speciality":"orthodontics","addr:street":"North Tower Road","addr:housenumber":"215","addr:postcode":"56537","addr:city":"Fergus Falls"}},
+{"lat":46.28559,"lon":-96.10301,"t":{"name":"Lakes Area Pediatric Dentistry","amenity":"dentist","addr:street":"North Tower Road","addr:housenumber":"215","addr:postcode":"56537","addr:city":"Fergus Falls"}},
+{"lat":46.28578,"lon":-96.11661,"t":{"name":"Apple Tree Dental","amenity":"dentist","addr:street":"Western Avenue","addr:housenumber":"327","addr:postcode":"56537","addr:city":"Fergus Falls"}},
+{"lat":46.2858,"lon":-96.103,"t":{"name":"Soderholm Oral Surgery & Implants","amenity":"dentist","healthcare:speciality":"dental_oral_maxillo_facial_surgery","addr:street":"North Tower Road","addr:housenumber":"215","addr:postcode":"56537","addr:city":"Fergus Falls"}},
+{"lat":46.28636,"lon":-96.1172,"t":{"name":"Companion Animal Hospital","amenity":"veterinary","addr:street":"Western Avenue","addr:housenumber":"405","addr:postcode":"56537","addr:city":"Fergus Falls","phone":"+12187393383"}},
+{"lat":46.28885,"lon":-96.11373,"t":{"name":"Lake Region Walk-in Clinic","amenity":"clinic"}},
+{"lat":46.29628,"lon":-96.04469,"t":{"name":"Autism Innovation in Motion","amenity":"clinic","healthcare:speciality":"autism","addr:street":"East Fir Avenue","addr:housenumber":"1806","addr:postcode":"56537","addr:city":"Fergus Falls"}}
+]}

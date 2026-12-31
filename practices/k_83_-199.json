@@ -1,0 +1,5 @@
+{"p":[
+{"lat":41.64026,"lon":-99.36952,"t":{"name":"Central Nebraska Medical Clinic","amenity":"doctors","addr:street":"West Main Street","addr:housenumber":"404","addr:postcode":"68874","addr:city":"Sargent","phone":"+1 308 527 4300","website":"https://www.cnmcpc.com/"}},
+{"lat":41.77831,"lon":-99.13501,"t":{"name":"Burwell Family Practice Clinic","amenity":"doctors"}},
+{"lat":41.78269,"lon":-99.13696,"t":{"name":"Valley County Health System Medical Clinic - Burwell","amenity":"doctors","addr:street":"North 9th Avenue","addr:housenumber":"150","addr:postcode":"68823","addr:city":"Burwell","phone":"+1 308 346 5442","website":"https://www.valleycountyhealthsystem.org/medical-services/medical-clinics/burwell-medical-clinic","opening_hours":"Mo,Tu,Th 08:30-12:00,13:30-16:30; Fr 09:30-12:00,13:30-16:30"}}
+]}

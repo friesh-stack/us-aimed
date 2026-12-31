@@ -1,0 +1,12 @@
+{"p":[
+{"lat":33.10443,"lon":-81.01468,"t":{"name":"Ehrhardt Medical Practice LLC","amenity":"clinic"}},
+{"lat":33.30702,"lon":-81.02691,"t":{"name":"Bamberg County Health Department","amenity":"clinic","addr:street":"Dickinson Ext","addr:housenumber":"50","addr:postcode":"29003","addr:city":"Bamberg","website":"https://dph.sc.gov/public/public-health-clinics"}},
+{"lat":33.30762,"lon":-81.02951,"t":{"name":"Padgett Family Health","amenity":"doctors"}},
+{"lat":33.30837,"lon":-81.02918,"t":{"name":"Bamberg Dentistry","amenity":"dentist"}},
+{"lat":33.32406,"lon":-81.02824,"t":{"name":"Bamburg Vetetinary Clinic","amenity":"veterinary"}},
+{"lat":33.325,"lon":-81.14153,"t":{"name":"Denmark Dentistry","amenity":"dentist","addr:housenumber":"174","addr:postcode":"29042","addr:city":"Denmark","phone":"+1 803 793 3653"}},
+{"lat":33.32614,"lon":-81.12436,"t":{"name":"Denmark Dentistry","amenity":"dentist","phone":"+1 803 793 3653;+1 803 793 3365"}},
+{"lat":33.35567,"lon":-81.26605,"t":{"name":"Family Medical Center of Blackville","amenity":"clinic","addr:street":"North Baker Street","addr:housenumber":"130","addr:postcode":"29817","addr:city":"Blackville","phone":"+1 803 284 1045","opening_hours":"Mo-Fr 08:00-12:00,13:00-17:00; Sa-Su"}},
+{"lat":33.35578,"lon":-81.27055,"t":{"name":"Family Medical Center of Blackville","amenity":"clinic","addr:street":"Solomon Blatt Avenue","addr:housenumber":"19340","addr:postcode":"29817","addr:city":"Blackville","phone":"+1 803 284 1045","opening_hours":"Mo-Fr 08:00-12:00,13:00-17:00; Sa-Su off"}},
+{"lat":33.40305,"lon":-81.43419,"t":{"name":"Williston Family Medicine","amenity":"doctors","healthcare:speciality":"general"}}
+]}

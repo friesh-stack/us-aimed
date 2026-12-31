@@ -1,0 +1,9 @@
+{"p":[
+{"lat":37.41437,"lon":-86.87786,"t":{"name":"Dr. Travis Wilson Family Dentistry","amenity":"dentist","healthcare:speciality":"general","addr:street":"North Main Street","addr:housenumber":"1042","addr:postcode":"42320","addr:city":"Beaver Dam","phone":"+1-270-274-3645","website":"https://traviswilsondmd.com/","opening_hours":"Mo-Fr 08:00-17:00"}},
+{"lat":37.41817,"lon":-86.8788,"t":{"name":"Coffman Family Care and Wellness","amenity":"doctors"}},
+{"lat":37.41871,"lon":-86.87917,"t":{"name":"Owensboro Health Wound Center","amenity":"clinic","website":"https://www.owensborohealth.org/locations/profile/wound-care-beaver-dam"}},
+{"lat":37.419,"lon":-86.87926,"t":{"name":"Ohio County Family Care","amenity":"clinic","addr:street":"North Main Street","addr:housenumber":"1313","addr:postcode":"42320","addr:city":"Beaver Dam"}},
+{"lat":37.4213,"lon":-86.88068,"t":{"name":"Fast Pace Health Urgent Care","amenity":"clinic","addr:street":"North Main Street","addr:housenumber":"1430","addr:postcode":"42320","addr:city":"Beaver Dam"}},
+{"lat":37.42607,"lon":-86.88063,"t":{"name":"Ohio County Behavioral Health","amenity":"doctors","healthcare:speciality":"psychiatry","addr:street":"N Main Street","addr:housenumber":"1621","addr:postcode":"42320","addr:city":"Beaver Dam","website":"https://ochcares.com/Behavioral-Health"}},
+{"lat":37.47264,"lon":-86.92132,"t":{"name":"Rough River Veterinary Clinic","amenity":"veterinary","addr:postcode":"42347","addr:city":"Hartford"}}
+]}

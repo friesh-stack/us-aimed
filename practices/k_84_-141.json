@@ -1,0 +1,9 @@
+{"p":[
+{"lat":42.04913,"lon":-70.1943,"t":{"name":"Cape Cod Healthcare","amenity":"doctors","addr:street":"Shank Painter Road","addr:housenumber":"30","addr:postcode":"02657","addr:city":"Provincetown"}},
+{"lat":42.05236,"lon":-70.19523,"t":{"name":"Herring Cove Animal Hospital","amenity":"veterinary","addr:street":"Shank Painter Road","addr:housenumber":"83","addr:postcode":"02657","addr:city":"Provincetown","website":"http://herringcovevet.com"}},
+{"lat":42.05276,"lon":-70.18641,"t":{"name":"Provincetown Dental Arts","amenity":"dentist","addr:street":"Bradford Street","addr:housenumber":"135","addr:postcode":"02657","addr:city":"Provincetown","phone":"+1-508-487-2800","website":"https://www.ptowndentalarts.com/","opening_hours":"Mo off; Tu-Fr 09:00-17:00; Sa \"by appointment\"; Su off"}},
+{"lat":42.05596,"lon":-70.18585,"t":{"name":"Provincetown Dental Associates","amenity":"dentist","addr:street":"Harry Kemp Way","addr:housenumber":"86","addr:postcode":"02657","addr:city":"Provincetown","phone":"+1 508-487-9936"}},
+{"lat":42.05816,"lon":-70.1838,"t":{"name":"Outer Cape Dental Services","amenity":"dentist"}},
+{"lat":42.05817,"lon":-70.1836,"t":{"name":"Outer Cape Health Services","amenity":"clinic","addr:street":"Harry Kemp Way","addr:housenumber":"49"}},
+{"lat":42.06082,"lon":-70.18161,"t":{"name":"Provincetown Dental Associates","amenity":"dentist","addr:street":"Harry Kemp Way","addr:housenumber":"86"}}
+]}

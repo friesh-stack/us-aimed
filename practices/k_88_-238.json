@@ -1,0 +1,4 @@
+{"p":[
+{"lat":44.41684,"lon":-118.95822,"t":{"name":"John Day Smiles","amenity":"dentist","healthcare:speciality":"Family_dentistry;Kids_dentistry;Restorative_dentistry","addr:street":"Ogilvie Drive","addr:housenumber":"150","addr:postcode":"97845","addr:city":"John Day","phone":"+1-541-575-0550","website":"https://www.johndaysmiles.com/","opening_hours":"Tu-Th 08:00-17:00; Fr 08:00-13:00"}},
+{"lat":44.41831,"lon":-118.9562,"t":{"name":"Michael B. Desjardin, DDS","amenity":"dentist","addr:street":"Northwest Canton Street","addr:housenumber":"208","addr:postcode":"97845","addr:city":"John Day","phone":"+1-541-575-2725"}}
+]}

@@ -1,0 +1,8 @@
+{"p":[
+{"lat":39.55888,"lon":-120.82942,"t":{"name":"Western Sierra Medical Clinic","amenity":"doctors"}},
+{"lat":39.93367,"lon":-120.90068,"t":{"name":"Family Dentistry & Orthodonics","amenity":"dentist","healthcare:speciality":"orthodontics"}},
+{"lat":39.93413,"lon":-120.91084,"t":{"name":"Van Delt Family Dentistry","amenity":"dentist"}},
+{"lat":39.93533,"lon":-120.90178,"t":{"name":"American Valley Animal Hospital","amenity":"veterinary"}},
+{"lat":39.93694,"lon":-120.94673,"t":{"name":"Lost Serria Dental","amenity":"dentist"}},
+{"lat":39.9389,"lon":-120.96222,"t":{"name":"Plumas District Hospital Dental Clinic","amenity":"dentist"}}
+]}

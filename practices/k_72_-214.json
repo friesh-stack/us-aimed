@@ -1,0 +1,6 @@
+{"p":[
+{"lat":36.01382,"lon":-106.9661,"t":{"name":"Cuba Health Center","amenity":"clinic","addr:street":"US 550","addr:housenumber":"6349","addr:postcode":"87013","addr:city":"Cuba","phone":"+1-575-289-3291","website":"https://www.pmsnm.org/locations/cuba-health-center/"}},
+{"lat":36.01396,"lon":-106.96329,"t":{"name":"Dialysis Clinic","amenity":"clinic","healthcare:speciality":"nephrology"}},
+{"lat":36.02623,"lon":-106.94437,"t":{"name":"Cuba School Based Health Center","amenity":"clinic","healthcare:speciality":"paediatrics","addr:street":"County Road 13","addr:housenumber":"50","addr:city":"Cuba","phone":"+1-575-289-2082"}},
+{"lat":36.16519,"lon":-106.61249,"t":{"name":"Coyote Medical Clinic","amenity":"clinic","healthcare:speciality":"general","addr:street":"State Road 96","addr:housenumber":"3396","addr:postcode":"87012","addr:city":"Coyote","phone":"+1-575-638-5487","website":"http://www.ecfh.org/index.php?option=com_content&view=article&id=174:coyote-medical-clinic&catid=85&Itemid=647","opening_hours":"Mo,We,Th 08:00-17:00"}}
+]}

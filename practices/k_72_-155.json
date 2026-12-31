@@ -1,0 +1,7 @@
+{"p":[
+{"lat":36.27282,"lon":-77.2858,"t":{"name":"Rural Health Group, Inc. - Rich Square","amenity":"clinic","addr:street":"South Main Street","addr:housenumber":"200","addr:postcode":"27869","addr:city":"Rich Square"}},
+{"lat":36.43682,"lon":-77.22765,"t":{"name":"Northampton Family Practice","amenity":"doctors","addr:street":"East Main Street","addr:housenumber":"111","addr:postcode":"27820","addr:city":"Conway"}},
+{"lat":36.4383,"lon":-77.22926,"t":{"name":"Fresenius Medical Center","amenity":"clinic","healthcare:speciality":"nephrology","addr:street":"Church Street","addr:housenumber":"121","addr:postcode":"27820","addr:city":"Conway"}},
+{"lat":36.43955,"lon":-77.08848,"t":{"name":"Murfreesboro Primary Care","amenity":"doctors","addr:street":"Beechwood Boulevard","addr:housenumber":"305","addr:postcode":"27855","addr:city":"Murfreesboro"}},
+{"lat":36.48963,"lon":-77.44145,"t":{"name":"Sallie Ransom Johnson Health Clinic","amenity":"clinic","addr:street":"Clay Street","addr:housenumber":"106","addr:postcode":"27876","addr:city":"Seaboard"}}
+]}

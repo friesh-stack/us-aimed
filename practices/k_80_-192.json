@@ -1,0 +1,12 @@
+{"p":[
+{"lat":40.01675,"lon":-95.94227,"t":{"name":"First Aid Station/Dakota Room","amenity":"clinic"}},
+{"lat":40.0595,"lon":-95.60322,"t":{"name":"Falls City Family Practice","amenity":"doctors","addr:street":"Stone Street","addr:housenumber":"1423","addr:postcode":"68355","addr:city":"Falls City"}},
+{"lat":40.06357,"lon":-95.60433,"t":{"name":"McPeak Optometry","amenity":"doctors","addr:street":"Chase Street","addr:housenumber":"1823","addr:postcode":"68355","addr:city":"Falls City","phone":"+1 402 245 2017","website":"https://www.mcpeakoptometry.com/","opening_hours":"Mo,We,Th,Fr 08:00-17:00"}},
+{"lat":40.06393,"lon":-95.60436,"t":{"name":"Kobza Dental","amenity":"dentist","addr:street":"Chase Street","addr:housenumber":"1901","addr:postcode":"68355","addr:city":"Falls City","phone":"+1 402 245 2243","website":"https://www.kobzadental.com/"}},
+{"lat":40.06416,"lon":-95.60391,"t":{"name":"Terry L. Malcolm DDS","amenity":"dentist","addr:street":"Chase Street","addr:housenumber":"1910","addr:postcode":"68355","addr:city":"Falls City","phone":"+1 402 245 4636"}},
+{"lat":40.07793,"lon":-95.60776,"t":{"name":"Family Medicine Clinic","amenity":"doctors","addr:street":"Barada Street","addr:housenumber":"3307","addr:postcode":"68355","addr:city":"Falls City","phone":"+1 402 245 4475","website":"https://www.cmcfc.org/fmclinic.php"}},
+{"lat":40.17257,"lon":-95.93962,"t":{"name":"Humboldt Family Practice","amenity":"doctors","addr:street":"Grand Avenue","addr:housenumber":"1128","addr:postcode":"68376","addr:city":"Humboldt","phone":"+1 402 862 3280","website":"https://www.cmcfc.org/fmclinic.php"}},
+{"lat":40.391,"lon":-95.85307,"t":{"name":"Auburn Family Health Center","amenity":"doctors","addr:street":"14th Street","addr:housenumber":"2115","addr:postcode":"68305","addr:city":"Auburn","phone":"+1 402 274 4993","website":"https://www.auburnfamilyhealthcenter.com/"}},
+{"lat":40.39312,"lon":-95.84178,"t":{"name":"Auburn Clinic","amenity":"doctors"}},
+{"lat":40.41191,"lon":-95.5139,"t":{"name":"Family Medical Center","amenity":"doctors","healthcare:speciality":"general","addr:street":"East Cass Street","addr:housenumber":"100","addr:postcode":"64482","addr:city":"Rock Port"}}
+]}

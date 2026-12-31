@@ -1,0 +1,8 @@
+{"p":[
+{"lat":43.63141,"lon":-96.21409,"t":{"name":"Rock Vet Clinic","amenity":"veterinary"}},
+{"lat":43.63142,"lon":-96.21409,"t":{"name":"Rock Veterinary Clinic PA","amenity":"veterinary","addr:street":"101st Street","addr:housenumber":"1295","addr:postcode":"56156","website":"https://www.rockvetclinic.org/"}},
+{"lat":43.65339,"lon":-96.20482,"t":{"name":"Southwestern Mental Health Center","amenity":"clinic","healthcare:speciality":"psychiatry","addr:street":"South Spring Street","addr:housenumber":"117","addr:postcode":"56156","addr:city":"Luverne","phone":"+1 507 283 9511","website":"https://www.avera.org/locations/profile/southwestern-mental-health-center-avera-luverne/"}},
+{"lat":43.65454,"lon":-96.20878,"t":{"name":"Dental Office","amenity":"dentist"}},
+{"lat":43.71769,"lon":-96.49605,"t":{"name":"Avera Medical Group Garretson","amenity":"doctors","addr:street":"4th Street","addr:housenumber":"980","addr:postcode":"57030","addr:city":"Garretson","phone":"+1 605 594 3431","website":"https://www.avera.org/locations/profile/?id=269"}},
+{"lat":43.9916,"lon":-96.32289,"t":{"name":"Pipestone Medical Group","amenity":"doctors"}}
+]}

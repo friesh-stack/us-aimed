@@ -1,0 +1,20 @@
+{"p":[
+{"lat":46.03283,"lon":-114.17742,"t":{"name":"Saint Francis' Pet Hospital","amenity":"veterinary"}},
+{"lat":46.20773,"lon":-114.15607,"t":{"name":"Skalkaho Creek Veterinary Clinic","amenity":"veterinary"}},
+{"lat":46.22209,"lon":-114.15463,"t":{"name":"Valley Pet Clinic","amenity":"veterinary"}},
+{"lat":46.24007,"lon":-114.15425,"t":{"name":"Elk Meadow Dental Care","amenity":"dentist"}},
+{"lat":46.24111,"lon":-114.15446,"t":{"name":"Capron Family Dental","amenity":"dentist"}},
+{"lat":46.24672,"lon":-114.16726,"t":{"name":"Big Sky Eye Care","amenity":"doctors","healthcare:speciality":"optometry","addr:street":"West Main Street","addr:housenumber":"820","addr:postcode":"59840","addr:city":"Hamilton","phone":"+1 406 363 2020","website":"https://www.bigskyeyecare.com/","opening_hours":"Mo,Tu,We,Fr 08:00-17:00; Th 09:00-17:00"}},
+{"lat":46.24701,"lon":-114.17079,"t":{"name":"Montana Spine and Pain Center","amenity":"doctors","addr:street":"Westwood Drive","addr:housenumber":"1103","addr:postcode":"59840","addr:city":"Hamilton","phone":"+1 406 363 4209","website":"http://montana.providence.org/clinics/montana-spine-and-pain-center/"}},
+{"lat":46.24814,"lon":-114.16977,"t":{"name":"Alpine Oral And Facial Surgery","amenity":"dentist"}},
+{"lat":46.24912,"lon":-114.1689,"t":{"name":"Family Medicine Center","amenity":"clinic"}},
+{"lat":46.24974,"lon":-114.15566,"t":{"name":"Tamarack Health Direct Primary Care","amenity":"clinic"}},
+{"lat":46.24977,"lon":-114.15857,"t":{"name":"Sapphire Community Health","amenity":"clinic"}},
+{"lat":46.25385,"lon":-114.15611,"t":{"name":"Canyon View Dental","amenity":"dentist"}},
+{"lat":46.26384,"lon":-114.15856,"t":{"name":"Hamilton VA Clinic","amenity":"clinic"}},
+{"lat":46.26906,"lon":-114.15916,"t":{"name":"On Point Veterinary Services","amenity":"veterinary"}},
+{"lat":46.30833,"lon":-114.11305,"t":{"name":"Tammany Veterinary Hospital","amenity":"veterinary"}},
+{"lat":46.31536,"lon":-114.11593,"t":{"name":"Bitterroot Health - Corvallis","amenity":"clinic"}},
+{"lat":46.31559,"lon":-114.11582,"t":{"name":"Willow Mountain Veterinary Clinic","amenity":"veterinary"}},
+{"lat":46.41741,"lon":-114.14523,"t":{"name":"Bitterroot Health - Victor","amenity":"clinic"}}
+]}

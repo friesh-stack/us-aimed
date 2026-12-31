@@ -1,0 +1,4 @@
+{"p":[
+{"lat":46.33008,"lon":-113.2941,"t":{"name":"Philipsburg Clinic","amenity":"doctors","addr:street":"South Sansome Street","addr:housenumber":"310","addr:postcode":"59858","addr:city":"Philipsburg","phone":"+1 406 859 3271","website":"https://www.gcmedcenter.org/departments/department.php?department=Philipsburg+Clinic&did=2"}},
+{"lat":46.33022,"lon":-113.29428,"t":{"name":"Granite County Medical Center","amenity":"clinic","addr:street":"South Sansome Street","addr:housenumber":"310","addr:postcode":"59858","addr:city":"Philipsburg","phone":"+1 406 859 3271","website":"https://granitecountyhospital.com/","opening_hours":"24/7"}}
+]}

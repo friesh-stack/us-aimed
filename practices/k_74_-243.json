@@ -1,0 +1,11 @@
+{"p":[
+{"lat":37.30428,"lon":-121.01708,"t":{"name":"Westside Auction","amenity":"veterinary","addr:street":"N Street","addr:housenumber":"2215","addr:postcode":"95360","addr:city":"Newman"}},
+{"lat":37.3079,"lon":-121.0187,"t":{"name":"G-N Veterinary Clinic","amenity":"veterinary","addr:street":"N Street","addr:housenumber":"2025","addr:postcode":"95360","addr:city":"Newman"}},
+{"lat":37.31017,"lon":-121.02004,"t":{"name":"Robert DiGiorno","amenity":"dentist","addr:street":"N Street","addr:housenumber":"1925 E","addr:postcode":"95360","addr:city":"Newman"}},
+{"lat":37.31343,"lon":-121.02247,"t":{"name":"Jeffrey M. Carter, DDS","amenity":"dentist","addr:street":"Merced Street","addr:housenumber":"1017","addr:postcode":"95360","addr:city":"Newman"}},
+{"lat":37.31489,"lon":-121.02285,"t":{"name":"Newman Medical Clinic","amenity":"doctors","addr:street":"Main Street","addr:housenumber":"1349","addr:postcode":"95360","addr:city":"Newman","opening_hours":"Mo-Fr 08:30-17:00, Sa 09:00-15:00"}},
+{"lat":37.31505,"lon":-121.01634,"t":{"name":"Golden Valley Health Center","amenity":"doctors","addr:street":"Merced Street","addr:housenumber":"637","addr:postcode":"95360","addr:city":"Newman"}},
+{"lat":37.31582,"lon":-121.02251,"t":{"name":"Newman Dental, Gabor Csendes, DMD","amenity":"dentist","addr:street":"Tulare Street","addr:housenumber":"990-A","addr:postcode":"95360","addr:city":"Newman"}},
+{"lat":37.3171,"lon":-121.02224,"t":{"name":"Westside Animal Hospital","amenity":"veterinary","addr:street":"N Street","addr:housenumber":"1205","addr:postcode":"95360","addr:city":"Newman","opening_hours":"Mo-Sa 08:30-17:00"}},
+{"lat":37.46532,"lon":-121.14325,"t":{"name":"Apricot Veterinary","amenity":"veterinary"}}
+]}

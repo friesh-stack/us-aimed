@@ -1,0 +1,14 @@
+{"p":[
+{"lat":36.20242,"lon":-76.49255,"t":{"name":"Brian Center Health and Rehabilitation of Hertford","amenity":"doctors"}},
+{"lat":36.28833,"lon":-76.24378,"t":{"name":"Lannon's Animal Hospital","amenity":"veterinary","addr:street":"Lannon's Ln","addr:housenumber":"100","addr:postcode":"27909","addr:city":"Elizabeth City"}},
+{"lat":36.28837,"lon":-76.26465,"t":{"name":"Boone Dentistry","amenity":"dentist","addr:street":"Mill End Court","addr:housenumber":"101","addr:postcode":"27909","addr:city":"Elizabeth City","website":"https://www.boonedentistry.com/"}},
+{"lat":36.28919,"lon":-76.2657,"t":{"name":"Active Foot and Ankle of Carolina PLLC Dr. Munjed S Salem","amenity":"doctors","addr:street":"US 17","addr:housenumber":"1076","addr:postcode":"27909","addr:city":"Elizabeth City","website":"https://www.activefac.com/"}},
+{"lat":36.29142,"lon":-76.25112,"t":{"name":"Next Care Urgent Care","amenity":"clinic"}},
+{"lat":36.29171,"lon":-76.24681,"t":{"name":"Robert T Gillam DDS PA","amenity":"dentist","addr:street":"West Ehringhaus Street","addr:housenumber":"1609","addr:postcode":"27909","addr:city":"Elizabeth City"}},
+{"lat":36.29398,"lon":-76.29555,"t":{"name":"Aspen Dental","amenity":"dentist"}},
+{"lat":36.29647,"lon":-76.25669,"t":{"name":"Tidal Smiles Pediatric Dentistry","amenity":"dentist","healthcare:speciality":"dentist;pediatric_dentist","addr:street":"City Center Boulevard","addr:housenumber":"1755","addr:postcode":"27909","addr:city":"Elizabeth City"}},
+{"lat":36.29864,"lon":-76.27308,"t":{"name":"Sentara Albemarle Regional Health Campus","amenity":"clinic"}},
+{"lat":36.30068,"lon":-76.22054,"t":{"name":"Drs Morris and Taylor Limited","amenity":"dentist","healthcare:speciality":"orthodontics"}},
+{"lat":36.30075,"lon":-76.22077,"t":{"name":"Dental Transformations","amenity":"dentist"}},
+{"lat":36.32892,"lon":-76.22792,"t":{"name":"DaVita Albermarle Dialysis","amenity":"clinic","healthcare:speciality":"nephrology","addr:street":"Davita Lane","addr:housenumber":"101","addr:postcode":"27909","addr:city":"Elizabeth City"}}
+]}

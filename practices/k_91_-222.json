@@ -1,0 +1,6 @@
+{"p":[
+{"lat":45.64118,"lon":-110.57373,"t":{"name":"Colmey Veterinary Hospital","amenity":"veterinary","addr:housenumber":"5288","addr:postcode":"59047","addr:city":"Livingston","website":"https://www.colmeyveterinaryhospital.com/"}},
+{"lat":45.64202,"lon":-110.57298,"t":{"name":"Livingston Health Care","amenity":"clinic","addr:street":"Centennial Drive","addr:housenumber":"104","website":"https://www.livingstonhealthcare.org/Locations/UrgentCare.aspx","opening_hours":"Mo-Fr 08:00-19:00; Sa-Su 08:00-16:00"}},
+{"lat":45.65587,"lon":-110.57552,"t":{"name":"Well Child Clinic","amenity":"doctors"}},
+{"lat":45.66053,"lon":-110.55929,"t":{"name":"Community Health Partners","amenity":"clinic","addr:street":"West Lewis Street","addr:housenumber":"112","addr:postcode":"59047","addr:city":"Livingston"}}
+]}

@@ -1,0 +1,20 @@
+{"p":[
+{"lat":45.13973,"lon":-89.13943,"t":{"name":"Volm Cancer Center - Aspirus Langlade Hospital","amenity":"clinic","addr:street":"Aurora Street","addr:housenumber":"501","addr:postcode":"54409","addr:city":"Antigo"}},
+{"lat":45.13987,"lon":-89.13948,"t":{"name":"Aspirus Kidney Care - Antigo","amenity":"clinic","addr:street":"Aurora Street","addr:housenumber":"501","addr:postcode":"54409","addr:city":"Antigo"}},
+{"lat":45.13991,"lon":-89.13931,"t":{"name":"St. Joseph's Outpatient Center-Antigo","amenity":"clinic","addr:street":"Aurora Street","addr:housenumber":"501","addr:postcode":"54409","addr:city":"Antigo"}},
+{"lat":45.14115,"lon":-89.13996,"t":{"name":"Walkabout Orthotics & Prosthetics-Antigo","amenity":"clinic","addr:street":"5th Avenue","addr:housenumber":"110","addr:postcode":"54409","addr:city":"Antigo","website":"https://walkaboutwausau.com/"}},
+{"lat":45.14126,"lon":-89.13997,"t":{"name":"Aspirus Langlade Health and Rehabilitation","amenity":"clinic","addr:street":"5th Avenue","addr:housenumber":"112","addr:postcode":"54409","addr:city":"Antigo"}},
+{"lat":45.14139,"lon":-89.13997,"t":{"name":"Aspirus Antigo Clinic","amenity":"clinic","addr:street":"5th Avenue","addr:housenumber":"110","addr:postcode":"54409","addr:city":"Antigo"}},
+{"lat":45.14264,"lon":-89.13519,"t":{"name":"Eastview Medical and Rehab Center","amenity":"clinic","addr:street":"Park Street","addr:housenumber":"729","addr:postcode":"54409","addr:city":"Antigo","website":"https://mgmhealthcare.com/eastview-medical-and-rehab-center"}},
+{"lat":45.14312,"lon":-89.15701,"t":{"name":"Aldrich, Mark A., Inc., D.P.M.","amenity":"clinic"}},
+{"lat":45.14363,"lon":-89.15254,"t":{"name":"Antigo Vision Clinic, S.C.","amenity":"clinic"}},
+{"lat":45.14706,"lon":-89.13491,"t":{"name":"Bridge Clinic Antigo Dental Clinic","amenity":"dentist","addr:street":"Langlade Road","addr:housenumber":"1111","addr:postcode":"54409","addr:city":"Antigo"}},
+{"lat":45.14722,"lon":-89.13488,"t":{"name":"Steve A. Weber, D.O.","amenity":"clinic"}},
+{"lat":45.14831,"lon":-89.13298,"t":{"name":"North Central Health Care - Antigo Behavioral Health","amenity":"clinic","addr:street":"Langlade Road","addr:housenumber":"1225","addr:postcode":"54409","addr:city":"Antigo"}},
+{"lat":45.15952,"lon":-89.15158,"t":{"name":"Health In Motion of WI, LLC - Antigo","amenity":"clinic","addr:street":"Ackley Street","addr:housenumber":"725","addr:postcode":"54409","addr:city":"Antigo"}},
+{"lat":45.15954,"lon":-89.15176,"t":{"name":"Family Foot & Ankle Clinic, LLC - Antigo","amenity":"clinic","addr:street":"Ackley Street","addr:housenumber":"720","addr:postcode":"54409","addr:city":"Antigo"}},
+{"lat":45.16162,"lon":-89.14061,"t":{"name":"Eye Clinic of Wisconsin","amenity":"clinic","addr:street":"State Highway 64","addr:housenumber":"109","addr:postcode":"54409","addr:city":"Antigo","opening_hours":"Mo-Fr 08:00-17:00"}},
+{"lat":45.16245,"lon":-89.13509,"t":{"name":"Spring Brook Vet","amenity":"veterinary","addr:street":"State Highway 64","addr:housenumber":"334","addr:postcode":"54409","phone":"+1-715-623-6119","website":"https://springbrookvet.com"}},
+{"lat":45.16604,"lon":-89.15015,"t":{"name":"Antigo Veterinary Clinic LLC","amenity":"veterinary","addr:street":"Amron Avenue","addr:housenumber":"610","addr:postcode":"54409","phone":"+1-715-623-4116","website":"https://www.antigovet.com"}},
+{"lat":45.43332,"lon":-89.18465,"t":{"name":"Aspirus Elcho Clinic","amenity":"clinic","addr:street":"Clinic Street","addr:housenumber":"W10618","addr:postcode":"54428","addr:city":"Elcho"}}
+]}

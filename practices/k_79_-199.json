@@ -1,0 +1,6 @@
+{"p":[
+{"lat":39.75335,"lon":-99.31017,"t":{"name":"Phillips County Medical Clinic","amenity":"clinic","addr:street":"Highway 183","addr:housenumber":"1717","addr:postcode":"67661","addr:city":"Phillipsburg"}},
+{"lat":39.75518,"lon":-99.32207,"t":{"name":"Professional Family Eye Care","amenity":"doctors","healthcare:speciality":"ophthalmology","addr:street":"5th Street","addr:housenumber":"655","addr:postcode":"67661","addr:city":"Phillipsburg"}},
+{"lat":39.75628,"lon":-99.32295,"t":{"name":"Patton & Patton General Family Dentistry","amenity":"dentist"}},
+{"lat":39.75687,"lon":-99.32521,"t":{"name":"Dr. Bill Miller D.D.S. - General Dentistry","amenity":"dentist","addr:street":"F Street","addr:housenumber":"252","addr:postcode":"67661","addr:city":"Phillipsburg"}}
+]}

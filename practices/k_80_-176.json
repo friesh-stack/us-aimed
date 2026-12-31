@@ -1,0 +1,8 @@
+{"p":[
+{"lat":40.08436,"lon":-87.63637,"t":{"name":"Horizon Health","amenity":"clinic","addr:street":"Illiana Drive","addr:housenumber":"2","addr:city":"Tilton","contact:phone":"+1-217-655-4362","contact:website":"http://myhorizonhealth.org/tilton","opening_hours":"Mo-Th 07:00-16:00; Fr 07:00-11:00"}},
+{"lat":40.12693,"lon":-87.63763,"t":{"name":"Christie Clinic at The Riverfront","amenity":"clinic","addr:street":"Robinson Street","addr:housenumber":"108","addr:city":"Danville"}},
+{"lat":40.13253,"lon":-87.64532,"t":{"name":"Affirmative Care Solutions","amenity":"clinic","healthcare:speciality":"abortion;venereology","addr:street":"North Logan Avenue","addr:housenumber":"700","addr:city":"Danville"}},
+{"lat":40.13453,"lon":-87.64445,"t":{"name":"Danville Polyclinic","amenity":"clinic","addr:street":"North Logan Avenue","addr:housenumber":"707","addr:city":"Danville"}},
+{"lat":40.17019,"lon":-87.63005,"t":{"name":"Aspen Dental","amenity":"dentist","addr:street":"North Vermilion Street","addr:housenumber":"2811","addr:postcode":"61832","addr:city":"Danville","website":"https://www.aspendental.com/dentist/il/danville/2811-n-vermillion-st/"}},
+{"lat":40.17426,"lon":-87.63107,"t":{"name":"East Lake Hospital for Animals","amenity":"veterinary","addr:street":"North Vermilion Street","addr:housenumber":"3180","addr:postcode":"61832","addr:city":"Danville","website":"https://www.eastlakehospitalforanimals.com/"}}
+]}

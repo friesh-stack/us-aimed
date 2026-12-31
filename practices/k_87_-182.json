@@ -1,0 +1,11 @@
+{"p":[
+{"lat":43.55818,"lon":-90.88615,"t":{"name":"Door of Hope","amenity":"clinic","healthcare:speciality":"abortion","addr:street":"North Washington Street","addr:housenumber":"304","addr:postcode":"54665","addr:city":"Viroqua","website":"https://www.viroquahope.com/"}},
+{"lat":43.57449,"lon":-90.88573,"t":{"name":"Animal Tracks","amenity":"veterinary"}},
+{"lat":43.57564,"lon":-90.64079,"t":{"name":"La Farge Medical Clinic","amenity":"clinic","addr:street":"North Mill Street","addr:housenumber":"206","addr:postcode":"54639","addr:city":"La Farge","phone":"+1 608 625 2494","website":"https://www.vmh.org/patients-visitors/la-farge-medical-clinic/","opening_hours":"Mo-Fr 08:00-17:00; Sa 08:30-12:00"}},
+{"lat":43.73973,"lon":-90.78698,"t":{"name":"Scenic Bluffs Community Health Center","amenity":"clinic","addr:street":"Front Street","addr:housenumber":"238"}},
+{"lat":43.83417,"lon":-90.62426,"t":{"name":"Scenic Bluffs Community Health Center","amenity":"clinic","addr:street":"West North Street","addr:housenumber":"200"}},
+{"lat":43.89306,"lon":-90.99143,"t":{"name":"Bangor Veterinary Services","amenity":"veterinary","addr:street":"Pearl Street","addr:housenumber":"1714","addr:postcode":"54614","addr:city":"Bangor","phone":"+1-608-486-2524"}},
+{"lat":43.94292,"lon":-90.81478,"t":{"name":"Sparta-Gundersen Clinic","amenity":"clinic"}},
+{"lat":43.97278,"lon":-90.51608,"t":{"name":"Tomah Care Center","amenity":"clinic"}},
+{"lat":43.98338,"lon":-90.51545,"t":{"name":"Mayo Clinic - Tomah, Franciscan Healthcare","amenity":"clinic"}}
+]}

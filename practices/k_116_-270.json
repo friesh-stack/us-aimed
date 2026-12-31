@@ -1,0 +1,6 @@
+{"p":[
+{"lat":58.35929,"lon":-134.55151,"t":{"name":"Gastineau Humane Society","amenity":"veterinary"}},
+{"lat":58.36196,"lon":-134.57287,"t":{"name":"Juneau Urgent Care","amenity":"doctors"}},
+{"lat":58.36323,"lon":-134.58151,"t":{"name":"Moontide Healing Arts LLC","amenity":"clinic","addr:street":"Glacier Highway","addr:housenumber":"9000","addr:postcode":"99801","phone":"+1-907-209-9518","website":"http://moontidehealing.com"}},
+{"lat":58.36586,"lon":-134.59101,"t":{"name":"Richard Chan Orthodontics","amenity":"dentist","addr:street":"Dunn Street","addr:housenumber":"2220","addr:postcode":"99801","addr:city":"Juneau","phone":"+1 907-738-3204","opening_hours":"Mo-Fr 08:00-17:00"}}
+]}

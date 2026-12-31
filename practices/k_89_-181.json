@@ -1,0 +1,17 @@
+{"p":[
+{"lat":44.58803,"lon":-90.4626,"t":{"name":"Badger Animal Clinic","amenity":"veterinary","addr:street":"Maple Street","addr:housenumber":"115","addr:postcode":"54436","addr:city":"Granton","phone":"+1 7152387686","website":"https://badgeranimalclinic.com/","opening_hours":"Mo-Fr 07:30-17:00"}},
+{"lat":44.63291,"lon":-90.18323,"t":{"name":"Wildwood Animal Hospital and Clinic","amenity":"veterinary","addr:street":"Air Park Road","addr:housenumber":"210","addr:postcode":"54449","addr:city":"Marshfield","phone":"+1 715-387-1225"}},
+{"lat":44.65697,"lon":-90.18573,"t":{"name":"Castlerock Veterinary Clinic","amenity":"veterinary","addr:street":"South Oak Avenue","addr:housenumber":"1214","addr:postcode":"54449","addr:city":"Marshfield","phone":"+1 715-389-1011"}},
+{"lat":44.6683,"lon":-90.17312,"t":{"name":"Aspirus Clinic - Marshfield","amenity":"clinic","addr:street":"North Central Avenue","addr:housenumber":"146","addr:postcode":"54449","addr:city":"Marshfield"}},
+{"lat":44.67767,"lon":-90.17728,"t":{"name":"Marshfield Clinic Marshfield Center","amenity":"clinic","addr:street":"North Oak Avenue","addr:housenumber":"1000","addr:postcode":"54449","addr:city":"Marshfield","phone":"+1 715 387 5511","website":"https://www.marshfieldclinic.org/locations/marshfield-center"}},
+{"lat":44.68002,"lon":-90.16207,"t":{"name":"Marshfield Clinic Marshfield Plaza Therapy Center","amenity":"clinic","addr:street":"East Upham Street","addr:housenumber":"212","addr:postcode":"54449","addr:city":"Marshfield"}},
+{"lat":44.68206,"lon":-90.17866,"t":{"name":"Marshfield Clinic Marshfield Dental Center","amenity":"dentist","addr:street":"Saint Joseph Avenue","addr:housenumber":"1307","addr:postcode":"54449","addr:city":"Marshfield"}},
+{"lat":44.68364,"lon":-90.14033,"t":{"name":"First Choice Pregnancy Resource Center","amenity":"clinic","healthcare:speciality":"abortion","addr:street":"North Galvin Avenue","addr:housenumber":"1722","addr:postcode":"54449","addr:city":"Marshfield"}},
+{"lat":44.70019,"lon":-90.16113,"t":{"name":"Marshfield Veterinary Service","amenity":"veterinary","addr:street":"Mann Street","addr:housenumber":"112244","addr:postcode":"54449","addr:city":"Mcmillan;Marshfield","phone":"+1 715-387-1119"}},
+{"lat":44.78907,"lon":-90.07994,"t":{"name":"Stratford Veterinary Clinic","amenity":"veterinary","addr:street":"Barkley Way","addr:housenumber":"211602","addr:postcode":"54484","addr:city":"Stratford"}},
+{"lat":44.79994,"lon":-90.0873,"t":{"name":"Marshfield Clinic Stratford Center","amenity":"clinic"}},
+{"lat":44.79995,"lon":-90.07873,"t":{"name":"Blue Skies Large & Small Animal Clinic LLC","amenity":"veterinary","addr:street":"State Highway 97","addr:housenumber":"212805","addr:postcode":"54484","addr:city":"Stratford","phone":"+1 715-687-3310"}},
+{"lat":44.9189,"lon":-90.31433,"t":{"name":"Marshfield Clinic Colby/Abbotsford Center","amenity":"clinic","addr:street":"Dehne Drive","addr:housenumber":"111","addr:postcode":"54421","addr:city":"Colby"}},
+{"lat":44.91968,"lon":-90.31424,"t":{"name":"Marshfield Clinic Colby/Abbotsford Physical Therapy Center","amenity":"clinic","addr:street":"Dehne Drive","addr:housenumber":"120","addr:postcode":"54421","addr:city":"Colby"}},
+{"lat":44.92577,"lon":-90.31494,"t":{"name":"Medford Ventriany Clinic;Medford Veterinary Clinic","amenity":"veterinary","addr:street":"N Division S;Division Street","addr:housenumber":"1010","addr:postcode":"54421","addr:city":"Colby","website":"https://medfordvet.com"}}
+]}

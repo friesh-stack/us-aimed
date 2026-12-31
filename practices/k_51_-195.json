@@ -1,0 +1,16 @@
+{"p":[
+{"lat":25.90513,"lon":-97.43851,"t":{"name":"Mary P. Lucio Health Center","amenity":"clinic"}},
+{"lat":25.92048,"lon":-97.46278,"t":{"name":"ABC Pediatrics","amenity":"doctors","healthcare:speciality":"paediatrics"}},
+{"lat":25.92054,"lon":-97.46303,"t":{"name":"Villarreal Dental","amenity":"dentist"}},
+{"lat":25.92085,"lon":-97.47537,"t":{"name":"Brident Dental & Orthodontics","amenity":"dentist","healthcare:speciality":"dentistry;orthodontics","addr:street":"Boca Chica Boulevard","addr:housenumber":"2960","addr:postcode":"78521","addr:city":"Brownsville","phone":"+1-956-465-0092","website":"https://www.brident.com/en-us/find-a-location/texas/brownsville/2960-boca-chica-boulevard"}},
+{"lat":25.92276,"lon":-97.49133,"t":{"name":"Agua Dental","amenity":"dentist","addr:street":"Boca Chica Boulevard","addr:housenumber":"1873","addr:postcode":"78520","addr:city":"Brownsville"}},
+{"lat":25.93143,"lon":-97.46264,"t":{"name":"New Horizon Health Center","amenity":"clinic","addr:street":"East Price Road","addr:housenumber":"191","addr:postcode":"78521","addr:city":"Brownsville","website":"https://www.newhorizonhc.org/"}},
+{"lat":25.93231,"lon":-97.4677,"t":{"name":"Nyla C. Gordon, DDS","amenity":"dentist","addr:street":"East Price Road","addr:housenumber":"143","addr:postcode":"78521","addr:city":"Brownsville","phone":"+1 956-546-1161"}},
+{"lat":25.94408,"lon":-97.43052,"t":{"name":"Ayala Family Care & Night Clinic","amenity":"clinic"}},
+{"lat":25.94774,"lon":-97.4814,"t":{"name":"Dr. Teresa Saavedra D.O","amenity":"doctors"}},
+{"lat":25.95158,"lon":-97.4998,"t":{"name":"Sunrise Clinic","amenity":"clinic"}},
+{"lat":25.95216,"lon":-97.48908,"t":{"name":"Triangle Specialized Family Clinic","amenity":"clinic"}},
+{"lat":25.95279,"lon":-97.48906,"t":{"name":"Rawkstar ENT","amenity":"doctors"}},
+{"lat":25.9739,"lon":-97.36387,"t":{"name":"The Port Occupational & Medical Clinic","amenity":"clinic","addr:street":"Brownsville-Port Isabel Highway","addr:housenumber":"20035","addr:postcode":"78521","addr:city":"Brownsville"}},
+{"lat":25.99231,"lon":-97.18091,"t":{"name":"Starbase Medical Building","amenity":"clinic","addr:city":"Starbase"}}
+]}

@@ -1,0 +1,13 @@
+{"p":[
+{"lat":45.51798,"lon":-123.09048,"t":{"name":"Maple Street Clinic","amenity":"clinic","addr:street":"Maple Street","addr:housenumber":"1825","addr:postcode":"97116","addr:city":"Forest Grove","contact:website":"https://tuality.org/primary-care-forest-grove/welcome/"}},
+{"lat":45.51895,"lon":-123.09595,"t":{"name":"Kindness Family Pet Clinic","amenity":"veterinary","addr:street":"19th Avenue","addr:housenumber":"2835","addr:postcode":"97116","addr:city":"Forest Grove","phone":"+15033599548","website":"http://www.kindnessfamilypetclinic.com/"}},
+{"lat":45.51981,"lon":-123.09956,"t":{"name":"Pacific Avenue Veterinary Clinic","amenity":"veterinary","addr:street":"Pacific Avenue","addr:housenumber":"2625","addr:postcode":"97116","website":"http://pacificavenuevetclinic.com","opening_hours":"Tu-Th 08:00-18:00; Mo, Fr 08:00-17:30"}},
+{"lat":45.51991,"lon":-123.08782,"t":{"name":"Pacific Oak Dental","amenity":"dentist","addr:street":"Oak Street","addr:housenumber":"1951","addr:postcode":"97116","addr:city":"Forest Grove","website":"https://pacificoakdental.com/Index.asp"}},
+{"lat":45.52038,"lon":-123.05804,"t":{"name":"Virginia Garcia Dental","amenity":"dentist"}},
+{"lat":45.52069,"lon":-123.05763,"t":{"name":"Virginia Garcia Cornelius Wellness Center","amenity":"clinic","addr:street":"North Adair Street","addr:housenumber":"1151","addr:postcode":"97113","addr:city":"Cornelius","phone":"+1-503-359-5564","website":"https://virginiagarcia.org"}},
+{"lat":45.5208,"lon":-123.04673,"t":{"name":"ZoomCare","amenity":"clinic","healthcare:speciality":"urgent","addr:street":"North 20th Avenue","addr:housenumber":"116","addr:city":"Cornelius","contact:website":"https://www.zoomcare.com/clinic/zoomcare-cornelius"}},
+{"lat":45.60974,"lon":-123.11301,"t":{"name":"TenderCare Dental","amenity":"dentist","phone":"+1-503-747-3409","website":"https://www.tendercaredental.net","opening_hours":"Mo-Fr 08:00-17:00"}},
+{"lat":45.61837,"lon":-123.11479,"t":{"name":"Banks Veterinary Service","amenity":"veterinary"}},
+{"lat":45.85677,"lon":-123.19685,"t":{"name":"Vernonia Health Center","amenity":"clinic","addr:street":"Cougar Street","addr:housenumber":"1005","addr:postcode":"97064","addr:city":"Vernonia"}},
+{"lat":45.85885,"lon":-123.19269,"t":{"name":"Vernonia Dental","amenity":"dentist"}}
+]}

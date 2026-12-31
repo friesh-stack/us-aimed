@@ -1,0 +1,8 @@
+{"p":[
+{"lat":40.0731,"lon":-93.59542,"t":{"name":"Affordable Veterinary Care","amenity":"veterinary"}},
+{"lat":40.07399,"lon":-93.59582,"t":{"name":"Animal Kingdom Veterinary Hospital","amenity":"veterinary","addr:street":"Kerfoot Street","addr:housenumber":"818","addr:postcode":"64683","addr:city":"Trenton"}},
+{"lat":40.07511,"lon":-93.57891,"t":{"name":"Green Hills Medical Clinic","amenity":"clinic"}},
+{"lat":40.07577,"lon":-93.61948,"t":{"name":"Cox Family Dentistry","amenity":"dentist"}},
+{"lat":40.46778,"lon":-93.98689,"t":{"name":"Eagleville Medical Clinic","amenity":"clinic","addr:street":"Locust Street","addr:housenumber":"12050","addr:postcode":"64442","addr:city":"Eagleville"}},
+{"lat":40.46799,"lon":-93.98257,"t":{"name":"North Harrison Medical Clinic","amenity":"clinic","addr:street":"Locust Street","addr:housenumber":"16027","addr:postcode":"64442","addr:city":"Eagleville","phone":"+1 660 8675111","website":"https://www.hcchospital.org/medical-clinics/north-harrison/"}}
+]}

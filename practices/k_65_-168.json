@@ -1,0 +1,21 @@
+{"p":[
+{"lat":32.50349,"lon":-83.66218,"t":{"name":"VA Clinic","amenity":"clinic","addr:street":"Houston Lake Road","addr:housenumber":"2370","addr:postcode":"31047","addr:city":"Kathleen","phone":"+1 478 224 1309","website":"https://www.dublin.va.gov/locations/perry.asp"}},
+{"lat":32.50555,"lon":-83.64853,"t":{"name":"Houston Lake Med-Stop","amenity":"clinic"}},
+{"lat":32.54689,"lon":-83.69406,"t":{"name":"Lake Joy Med-Stop","amenity":"clinic","healthcare:speciality":"urgent","addr:street":"Highway 96","addr:housenumber":"1118","addr:postcode":"31047","addr:city":"Kathleen","phone":"+14789756890","website":"https://www.hhc.org/locations/emory-healthcare-urgent-care-lake-joy-/","opening_hours":"Su-Sa 09:00-21:00"}},
+{"lat":32.54872,"lon":-83.6687,"t":{"name":"Central Georgia Cancer Care","amenity":"doctors","healthcare:speciality":"oncology"}},
+{"lat":32.61281,"lon":-83.6953,"t":{"name":"Cantrell Center","amenity":"clinic"}},
+{"lat":32.61308,"lon":-83.69534,"t":{"name":"Cantrell Center","amenity":"clinic"}},
+{"lat":32.61347,"lon":-83.69085,"t":{"name":"OrthoGeorgia","amenity":"clinic","healthcare:speciality":"orthopaedics","addr:street":"Margie Drive","addr:housenumber":"301","addr:postcode":"31088","addr:city":"Warner Robins"}},
+{"lat":32.61385,"lon":-83.71313,"t":{"name":"Byron Family Dental Care","amenity":"dentist","addr:street":"Watson Boulevard","addr:housenumber":"6005","addr:postcode":"31008","addr:city":"Byron","phone":"+1-478-999-8201","website":"https://byronfamilydentalcare.com","opening_hours":"Mo-Th 07:00-17:00"}},
+{"lat":32.61774,"lon":-83.61641,"t":{"name":"Renal Physicians of Georgia","amenity":"clinic","healthcare:speciality":"nephrology","addr:street":"Watson Boulevard","addr:housenumber":"1205","addr:postcode":"31093","addr:city":"Warner Robins","phone":"+1-478-217-2347"}},
+{"lat":32.6178,"lon":-83.61661,"t":{"name":"DaVita Downtown Warner Robins Dialysis Center","amenity":"clinic","healthcare:speciality":"nephrology","addr:street":"Watson Boulevard","addr:housenumber":"1205","addr:postcode":"31093","addr:city":"Warner Robins","phone":"+18336661676"}},
+{"lat":32.62041,"lon":-83.64354,"t":{"name":"Roy H. \"Sonny\" Watson Health Pavilion","amenity":"clinic","addr:street":"North Houston Road","addr:housenumber":"233","addr:postcode":"31093","addr:city":"Warner Robins"}},
+{"lat":32.65009,"lon":-83.75899,"t":{"name":"Byron Family Healthcare","amenity":"clinic"}},
+{"lat":32.83536,"lon":-83.63765,"t":{"name":"AHN Children's Care Pediatric Developmental & Behavior Health","amenity":"doctors","addr:street":"Forsyth Street","addr:housenumber":"1014","addr:postcode":"31201","phone":"+1-478-633-8100"}},
+{"lat":32.83554,"lon":-83.63786,"t":{"name":"Center for Ambulatory Services","amenity":"clinic","addr:street":"Forsyth Street","addr:housenumber":"1014"}},
+{"lat":32.89513,"lon":-83.69135,"t":{"name":"Ortho Georgia","amenity":"clinic","healthcare:speciality":"orthodontics"}},
+{"lat":32.91349,"lon":-83.69605,"t":{"name":"Women's Health Institute","amenity":"clinic","addr:street":"Arkwright Landing","addr:housenumber":"112","addr:postcode":"31210","addr:city":"Macon","website":"https://womenshealthmacon.com","opening_hours":"Mo-Th 09:00-16:00; Fr 09:00-14:00; Sa, Su off"}},
+{"lat":32.9257,"lon":-83.73019,"t":{"name":"Urology Specialists of Georgia","amenity":"clinic","healthcare:speciality":"urology","addr:street":"Bowman Road","addr:housenumber":"5400","addr:postcode":"31210","addr:city":"Macon","website":"https://www.usofga.com/"}},
+{"lat":32.92788,"lon":-83.7379,"t":{"name":"Woods Medical","amenity":"doctors"}},
+{"lat":32.92816,"lon":-83.73707,"t":{"name":"Providence Dental","amenity":"dentist"}}
+]}

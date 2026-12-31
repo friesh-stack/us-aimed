@@ -1,0 +1,6 @@
+{"p":[
+{"lat":42.52924,"lon":-98.9826,"t":{"name":"West Holt Medical Clinic","amenity":"doctors","addr:street":"West Pearl Street","addr:housenumber":"406","addr:postcode":"68713","addr:city":"Atkinson","phone":"+1 402 925 2631","website":"https://www.westholtmed.org/"}},
+{"lat":42.53503,"lon":-98.97334,"t":{"name":"Atkinson Family Dental Center, PC","amenity":"dentist","addr:street":"North Hill Street","addr:housenumber":"506","addr:postcode":"68713","addr:city":"Atkinson","phone":"+1-402-925-5444","website":"https://www.atkinsondentist.com/","opening_hours":"Mo-Th 09:00-17:00"}},
+{"lat":42.87276,"lon":-98.7022,"t":{"name":"Niobrara Valley Medical Clinic","amenity":"doctors"}},
+{"lat":42.91305,"lon":-98.85025,"t":{"name":"Avera Medical Group Butte","amenity":"doctors","addr:street":"Wilson Street","addr:housenumber":"730","addr:postcode":"68722","addr:city":"Butte","phone":"+1-402-775-2508","website":"https://www.avera.org/locations/profile/?id=136"}}
+]}

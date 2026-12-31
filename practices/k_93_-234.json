@@ -1,0 +1,4 @@
+{"p":[
+{"lat":46.72349,"lon":-116.99292,"t":{"name":"Animal Clinic & Hospital","amenity":"veterinary","addr:street":"South Logan Street","addr:housenumber":"1222","addr:postcode":"83843","addr:city":"Moscow","phone":"+1 208 8824712","website":"https://animalclinic.org/","opening_hours":"Mo,We,Th 08:00-21:00,Tu,Fr 08:00-17:30,Sa 08:00-12:00"}},
+{"lat":46.72982,"lon":-116.98482,"t":{"name":"Moscow Family Dentistry","amenity":"dentist","addr:street":"East 6th Street","addr:housenumber":"1215","addr:postcode":"83843","addr:city":"Moscow","opening_hours":"Mo-Th 07:00-17:00"}}
+]}

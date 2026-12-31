@@ -1,0 +1,10 @@
+{"p":[
+{"lat":37.05445,"lon":-94.49432,"t":{"name":"Joplin Ear, Nose and Throat","amenity":"clinic","phone":"+1-417-781-4613","website":"https://joplinent.com/","opening_hours":"Mo-Th 08:00-16:30; Fr 08:00-12:00"}},
+{"lat":37.07066,"lon":-94.12707,"t":{"name":"Royce Clinic","amenity":"doctors","addr:street":"Miner","addr:housenumber":"1407"}},
+{"lat":37.11446,"lon":-94.47691,"t":{"name":"Joplin Urgent Care","amenity":"clinic"}},
+{"lat":37.12795,"lon":-94.47481,"t":{"name":"Pet Clinic","amenity":"veterinary"}},
+{"lat":37.13489,"lon":-94.31201,"t":{"name":"Manzer Family Medicine","amenity":"doctors","website":"https://manzerfamilymedicine.com/"}},
+{"lat":37.1391,"lon":-94.3099,"t":{"name":"Heartland Kidney Center","amenity":"clinic","healthcare:speciality":"dialysis","website":"https://www.hkcdialysis.com/"}},
+{"lat":37.15036,"lon":-94.31442,"t":{"name":"Carthage Animal Hospital","amenity":"veterinary","addr:street":"Fairlawn Drive","addr:housenumber":"2213","addr:postcode":"64836","addr:city":"Carthage"}},
+{"lat":37.15532,"lon":-94.29282,"t":{"name":"Access Family Care","amenity":"clinic","healthcare:speciality":"behavior","addr:street":"East Fairview Avenue","addr:housenumber":"1335","addr:postcode":"64836","addr:city":"Carthage"}}
+]}

@@ -1,0 +1,10 @@
+{"p":[
+{"lat":34.23026,"lon":-111.32341,"t":{"name":"Banner Health Clinic","amenity":"clinic","healthcare:speciality":"oncology;cardiology;surgery","addr:street":"East Main Street","addr:housenumber":"122","addr:postcode":"85541","addr:city":"Payson"}},
+{"lat":34.23029,"lon":-111.32309,"t":{"name":"Banner Health Clinic","amenity":"clinic","healthcare:speciality":"orthopaedics","addr:street":"East Main Street","addr:housenumber":"126","addr:postcode":"85541","addr:city":"Payson"}},
+{"lat":34.23087,"lon":-111.33226,"t":{"name":"Psych Assist","amenity":"doctors","healthcare:speciality":"psychiatry","addr:street":"West Main Street","addr:housenumber":"405","addr:postcode":"85541","addr:city":"Payson","phone":"+1-480-648-7628","website":"https://www.psychassistaz.com/","opening_hours":"Mo,We,Th 09:00-17:00"}},
+{"lat":34.23127,"lon":-111.32025,"t":{"name":"Biltmore Cardiology At Payson","amenity":"doctors","healthcare:speciality":"cardiology","addr:street":"South Coeur d'Alene Lane","addr:housenumber":"708","addr:postcode":"85072","addr:city":"Payson","website":"https://www.biltmorecardiology.com/locations/detail/biltmore-cardiology-at-payson"}},
+{"lat":34.23178,"lon":-111.32102,"t":{"name":"Banner Health Clinic","amenity":"clinic","healthcare:speciality":"paediatrics","addr:street":"South Ponderosa Street","addr:housenumber":"803","addr:postcode":"85072","addr:city":"Payson"}},
+{"lat":34.24969,"lon":-111.3232,"t":{"name":"Anderson Dental Group","amenity":"dentist","addr:street":"North Beeline Highway","addr:housenumber":"712","addr:postcode":"85541","addr:city":"Payson","phone":"+1-928-474-4581","website":"https://www.andersondentalonline.com/","opening_hours":"Mo-Th 08:00-17:00; Fr 08:00-13:00"}},
+{"lat":34.38471,"lon":-111.45614,"t":{"name":"Banner Health Clinic","amenity":"clinic","healthcare:speciality":"general","addr:street":"West Hardscrabble Mesa Road","addr:housenumber":"6152","addr:postcode":"85544","addr:city":"Pine"}},
+{"lat":34.40787,"lon":-111.37215,"t":{"name":"Camp Geronimo health lodge","amenity":"clinic","addr:street":"Caddo Pl.","addr:housenumber":"197","addr:postcode":"85541"}}
+]}

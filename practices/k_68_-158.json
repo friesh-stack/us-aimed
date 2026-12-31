@@ -1,0 +1,14 @@
+{"p":[
+{"lat":34.05668,"lon":-78.89339,"t":{"name":"Fresenius Medical Care","amenity":"clinic","healthcare:speciality":"dialysis"}},
+{"lat":34.05712,"lon":-78.89483,"t":{"name":"Atlantic Urology Clinics","amenity":"clinic"}},
+{"lat":34.05826,"lon":-78.88634,"t":{"name":"Low Country Urgent Care","amenity":"clinic"}},
+{"lat":34.31218,"lon":-78.71075,"t":{"name":"Columbus County Community Health Center","amenity":"doctors","addr:street":"Hill Plaza Suite","addr:housenumber":"15","addr:postcode":"28472","addr:city":"Whiteville"}},
+{"lat":34.32307,"lon":-78.82632,"t":{"name":"Goshen Medical Center, Inc. Chadbourn NC","amenity":"clinic","addr:street":"North Brown Street","addr:housenumber":"110","addr:postcode":"28431","addr:city":"Chadbourn","phone":"+1-910-654-1701"}},
+{"lat":34.32817,"lon":-78.92781,"t":{"name":"Columbus Veterinary Clinic","amenity":"veterinary","addr:street":"Andrew Jackson Highway Southwest","addr:housenumber":"7495","addr:postcode":"28430","addr:city":"Cerro Gordo","website":"https://www.columbusvet.net/"}},
+{"lat":34.32921,"lon":-78.9278,"t":{"name":"G&G Healthcare","amenity":"clinic","addr:street":"Andrew Jackson Highway Southwest","addr:housenumber":"7490","addr:postcode":"28430","addr:city":"Cerro Gordo"}},
+{"lat":34.32952,"lon":-78.82603,"t":{"name":"Chadbourn Family Practice","amenity":"clinic"}},
+{"lat":34.33417,"lon":-78.82907,"t":{"name":"Dialysis Clinic","amenity":"clinic","healthcare:speciality":"nephrology","addr:street":"Strawberry Lane","addr:housenumber":"210","addr:postcode":"28431","addr:city":"Chadbourn","phone":"+1-866-544-6741"}},
+{"lat":34.33792,"lon":-78.70805,"t":{"name":"Whiteville Urgent Care North","amenity":"clinic","addr:street":"Washington Street","addr:housenumber":"614","addr:postcode":"28472","addr:city":"Whiteville"}},
+{"lat":34.3461,"lon":-78.70079,"t":{"name":"Liberty Commons Nursing and Rehabilitation of Columbus","amenity":"doctors","addr:street":"Pinckney Street","addr:housenumber":"1402","addr:postcode":"28472","addr:city":"Whiteville"}},
+{"lat":34.34892,"lon":-78.70512,"t":{"name":"Shoreland Health Care and Retirement Center","amenity":"doctors","addr:street":"Flowers-Pridgen Drive","addr:housenumber":"200","addr:postcode":"28472","addr:city":"Whiteville"}}
+]}

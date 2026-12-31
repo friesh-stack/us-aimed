@@ -1,0 +1,9 @@
+{"p":[
+{"lat":45.17375,"lon":-89.68262,"t":{"name":"Marshfield Clinic Merrill Center","amenity":"clinic","addr:street":"O'Day Street","addr:housenumber":"1205","addr:postcode":"54452","addr:city":"Merrill"}},
+{"lat":45.17639,"lon":-89.68093,"t":{"name":"Eye Clinic of Wisconsin","amenity":"clinic","addr:street":"South Center Avenue","addr:housenumber":"503","addr:postcode":"54452","addr:city":"Merrill"}},
+{"lat":45.17645,"lon":-89.6811,"t":{"name":"Bridge Clinic Merrill Dental Clinic","amenity":"dentist","addr:street":"South Center Avenue","addr:housenumber":"503","addr:postcode":"54452","addr:city":"Merrill"}},
+{"lat":45.17693,"lon":-89.65342,"t":{"name":"Aspirus","amenity":"clinic"}},
+{"lat":45.18123,"lon":-89.68491,"t":{"name":"Family Foot and Ankle Clinic","amenity":"clinic"}},
+{"lat":45.4765,"lon":-89.71246,"t":{"name":"Reilly Family Dental","amenity":"dentist","website":"https://www.reillyfamilydental.com/"}},
+{"lat":45.4765,"lon":-89.71238,"t":{"name":"Fehrman Orthodontics","amenity":"dentist","healthcare:speciality":"orthodontics","website":"https://www.fehrmanorthodontics.com"}}
+]}

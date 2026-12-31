@@ -1,0 +1,6 @@
+{"p":[
+{"lat":41.02579,"lon":-121.42352,"t":{"name":"Fall River Veterinary Hospital","amenity":"veterinary"}},
+{"lat":41.02861,"lon":-121.42147,"t":{"name":"Fall River Valley Health Center","amenity":"clinic","addr:street":"CA 299","addr:housenumber":"43658","addr:postcode":"96028","addr:city":"Fall River Mills","phone":"+1-530-999-9020","website":"https://www.mountainvalleys.org/fall-river-valley-health-center","opening_hours":"Mo-Fr 08:00-17:00"}},
+{"lat":41.04984,"lon":-121.39805,"t":{"name":"Fall River Valley Dentist - McArthur","amenity":"dentist","healthcare:speciality":"dentist;dentistry;fall_river_valley_dentist_-_mcarthur","addr:street":"Highway 299 East","addr:housenumber":"44255","addr:postcode":"96056","addr:city":"McArthur"}},
+{"lat":41.13168,"lon":-121.12957,"t":{"name":"Big Valley Health Center","amenity":"clinic","addr:street":"Medical Center Drive","addr:housenumber":"554-850","addr:postcode":"96009","addr:city":"Bieber","phone":"+1-530-999-9010","website":"https://www.mountainvalleys.org/big-valley-health-center"}}
+]}

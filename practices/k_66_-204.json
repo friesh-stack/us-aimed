@@ -1,0 +1,11 @@
+{"p":[
+{"lat":33.43657,"lon":-101.64264,"t":{"name":"Slaton Dentistry","amenity":"dentist","healthcare:speciality":"dentistry","addr:street":"West Lubbock Street","addr:housenumber":"105","addr:city":"Slaton"}},
+{"lat":33.43742,"lon":-101.64495,"t":{"name":"Family Medical Clinic","amenity":"clinic","addr:street":"West Garza Street","addr:housenumber":"235","addr:city":"Slaton"}},
+{"lat":33.43889,"lon":-101.64113,"t":{"name":"Slaton Primary Medical Clinic","amenity":"clinic","addr:street":"North 7th Street","addr:housenumber":"130","addr:city":"Slaton"}},
+{"lat":33.45545,"lon":-101.66479,"t":{"name":"South Plains Veterinary Clinic","amenity":"veterinary","addr:street":"North Highway 84","addr:housenumber":"1914","addr:postcode":"79364","addr:city":"Slaton"}},
+{"lat":33.48416,"lon":-101.88709,"t":{"name":"Cooper Veterinary Clinic","amenity":"veterinary"}},
+{"lat":33.49122,"lon":-101.90801,"t":{"name":"UMC Orchard Park Family Medicine","amenity":"clinic","addr:street":"114th Street","addr:housenumber":"4420","addr:postcode":"79424","addr:city":"Lubbock","phone":"+1 806-761-0420","website":"https://www.waitfromhome.com/MobileClinic.aspx?id=247"}},
+{"lat":33.49197,"lon":-101.88826,"t":{"name":"Live Oak Animal Hospital South","amenity":"veterinary","addr:street":"Indiana Avenue","addr:housenumber":"11302","addr:postcode":"79423","addr:city":"Lubbock"}},
+{"lat":33.49347,"lon":-101.90538,"t":{"name":"Hancock and Johnston Dentistry","amenity":"dentist"}},
+{"lat":33.49562,"lon":-101.95643,"t":{"name":"Hub City Veterinary Clinic","amenity":"veterinary","addr:street":"Milwaukee Avenue","addr:housenumber":"10717","addr:postcode":"79424","addr:city":"Lubbock"}}
+]}

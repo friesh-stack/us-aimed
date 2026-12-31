@@ -1,0 +1,23 @@
+{"p":[
+{"lat":35.0336,"lon":-90.02364,"t":{"name":"DaVita Dialysis","amenity":"clinic","healthcare:speciality":"nephrology"}},
+{"lat":35.09385,"lon":-90.05782,"t":{"name":"South Third Primary Care","amenity":"clinic"}},
+{"lat":35.12492,"lon":-90.05025,"t":{"name":"Memphis Health Center","amenity":"clinic"}},
+{"lat":35.12907,"lon":-90.05874,"t":{"name":"Berclair Downtown Animal Hospital","amenity":"veterinary","addr:street":"South Main Street","addr:housenumber":"668","addr:postcode":"38103","addr:city":"Memphis","phone":"+1-901-685-8205"}},
+{"lat":35.13295,"lon":-90.01887,"t":{"name":"Martin Rodney","amenity":"clinic","addr:street":"Peabody Avenue","addr:housenumber":"1286","addr:postcode":"38104","addr:city":"Memphis"}},
+{"lat":35.13487,"lon":-90.00133,"t":{"name":"Methodist Minor Medical Center - Midtown","amenity":"clinic"}},
+{"lat":35.13538,"lon":-90.01732,"t":{"name":"Medical Arts Center","amenity":"clinic"}},
+{"lat":35.13559,"lon":-90.02901,"t":{"name":"Campbell’s Clinic","amenity":"clinic"}},
+{"lat":35.13638,"lon":-90.0453,"t":{"name":"Promedica Clinic","amenity":"clinic","addr:street":"Dr. Martin Luther King Jr Avenue","addr:housenumber":"439","addr:postcode":"38103","addr:city":"Memphis"}},
+{"lat":35.13788,"lon":-90.03255,"t":{"name":"Dunn Dental Building","amenity":"dentist"}},
+{"lat":35.1405,"lon":-90.0297,"t":{"name":"Hamilton Eye Institute","amenity":"clinic","healthcare:speciality":"ophthalmology","addr:street":"Madison Avenue","addr:housenumber":"930","addr:postcode":"38163","addr:city":"Memphis"}},
+{"lat":35.14094,"lon":-90.03196,"t":{"name":"Outpatient Center","amenity":"clinic","addr:street":"Madison Avenue","addr:housenumber":"880","addr:postcode":"38104","addr:city":"Memphis","phone":"+1 901 545 6969","website":"https://www.regionalonehealth.org/outpatient-clinics/"}},
+{"lat":35.14111,"lon":-90.0337,"t":{"name":"Van Vleet Memorial Cancer Center","amenity":"clinic","healthcare:speciality":"oncology"}},
+{"lat":35.14254,"lon":-90.05411,"t":{"name":"Main Street Dental","amenity":"dentist"}},
+{"lat":35.14292,"lon":-90.05394,"t":{"name":"Rentrop Geater","amenity":"clinic"}},
+{"lat":35.14359,"lon":-90.05371,"t":{"name":"Frix-Jennings Clinic","amenity":"clinic"}},
+{"lat":35.14373,"lon":-90.01602,"t":{"name":"Satellite Healthcare Poplar Avenue","amenity":"clinic","healthcare:speciality":"nephrology","addr:street":"Poplar Avenue","addr:housenumber":"1333","addr:postcode":"38104","addr:city":"Memphis","opening_hours":"Mo 06:00-21:00; Tu 06:00-17:00; We 06:00-21:00; Th 06:00-17:00; Fr 06:00-21:00; Sa 06:00-17:00"}},
+{"lat":35.15066,"lon":-90.0136,"t":{"name":"Sanitas Medical Center","amenity":"doctors","addr:street":"North Cleveland Street","addr:housenumber":"438","addr:postcode":"38104","addr:city":"Memphis"}},
+{"lat":35.1746,"lon":-90.03552,"t":{"name":"Nellie Harriette Center For Help","amenity":"dentist","addr:postcode":"38107","addr:city":"Memphis"}},
+{"lat":35.21246,"lon":-90.19217,"t":{"name":"Marion Emergency Medical Services","amenity":"doctors"}},
+{"lat":35.27094,"lon":-90.47385,"t":{"name":"Earle Family Medical Clinic","amenity":"clinic","addr:street":"2nd Street","addr:housenumber":"1605","addr:postcode":"72331","addr:city":"Earle","phone":"+1-870-792-8825"}}
+]}

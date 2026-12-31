@@ -1,0 +1,13 @@
+{"p":[
+{"lat":34.52783,"lon":-84.02632,"t":{"name":"VCA Dahlonega Animal Hospital","amenity":"veterinary","addr:street":"Dawsonville Highway","addr:housenumber":"1284","addr:postcode":"30533","addr:city":"Dahlonega","phone":"+1-706-864-7191","website":"https://vcahospitals.com/dahlonega","contact:website":"https://vcahospitals.com/dahlonega","opening_hours":"Mo-Fr 07:30-18:00; Sa 09:00-13:00"}},
+{"lat":34.65378,"lon":-84.48673,"t":{"name":"Total Joint Specialists - Ellijay","amenity":"doctors","healthcare:speciality":"orthopaedics","addr:street":"Highland Pkwy, Suite 102","addr:housenumber":"433","addr:postcode":"30540","addr:city":"Ellijay","phone":"+1-770-721-9052","website":"https://www.totaljointspecialists.com/locations/ellijay","opening_hours":"Mo-Fr 08:00-16:30"}},
+{"lat":34.65429,"lon":-84.4938,"t":{"name":"Piedmont","amenity":"clinic"}},
+{"lat":34.65557,"lon":-84.49143,"t":{"name":"MainStreet Family Care","amenity":"clinic","addr:street":"Highland Crossing South","addr:housenumber":"25","addr:postcode":"30540","addr:city":"East Ellijay","phone":"+1-706-273-1954","website":"https://mainstreetfamilycare.com/","opening_hours":"Mo-Fr 08:00-20:00, Sa-Su 08:00-16:00"}},
+{"lat":34.68473,"lon":-84.48348,"t":{"name":"Ellijay Animal Hospital","amenity":"veterinary","addr:street":"Gudger Street","addr:housenumber":"89","addr:postcode":"30540","addr:city":"Ellijay","phone":"+1-706-698-7387"}},
+{"lat":34.68612,"lon":-84.47155,"t":{"name":"VCA Appalachian Animal Hospital","amenity":"veterinary","addr:street":"Mulberry Street","addr:housenumber":"125","addr:postcode":"30540","addr:city":"East Ellijay","phone":"+1-706-635-7357","website":"https://vcahospitals.com/appalachian","contact:website":"https://vcahospitals.com/appalachian","opening_hours":"Mo-Fr 07:00-18:00; Sa 08:00-16:00"}},
+{"lat":34.69293,"lon":-84.02329,"t":{"name":"Union General Hospital - Suches Clinic","amenity":"clinic","addr:street":"Firewater Lane","addr:housenumber":"56","addr:postcode":"30572","addr:city":"Suches","phone":"+1-706-747-1036","website":"http://www.uniongeneralhospital.com/ughsc","contact:website":"http://www.uniongeneralhospital.com/ughsc","opening_hours":"Mo-Fr 08:30-17:00"}},
+{"lat":34.72746,"lon":-84.43061,"t":{"name":"Lifetime Medical Center","amenity":"clinic"}},
+{"lat":34.85198,"lon":-84.33796,"t":{"name":"Smile Blue Ridge","amenity":"dentist","addr:street":"Dunbarton Farm Road","addr:housenumber":"47","addr:postcode":"30513","phone":"+1-706-450-4321","website":"https://smileblueridge.com/","opening_hours":"Mo-Fr 08:00-16:00"}},
+{"lat":34.87574,"lon":-84.32642,"t":{"name":"Georgia Mountains Health","amenity":"clinic"}},
+{"lat":34.87694,"lon":-84.30122,"t":{"name":"Peachstate","amenity":"doctors"}}
+]}

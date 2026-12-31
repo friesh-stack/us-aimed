@@ -1,0 +1,5 @@
+{"p":[
+{"lat":46.92073,"lon":-98.01777,"t":{"name":"VC Vet","amenity":"veterinary"}},
+{"lat":46.92479,"lon":-98.0051,"t":{"name":"Bridge City Dentistry","amenity":"dentist"}},
+{"lat":46.92654,"lon":-98.00185,"t":{"name":"City-County Health","amenity":"clinic","healthcare:speciality":"vaccination","addr:street":"2nd Avenue Northeast","addr:housenumber":"415","addr:postcode":"58072","addr:city":"Valley City","phone":"+1 701 845 8518","website":"https://www.citycountyhealth.org/contact","opening_hours":"Mo-Fr 09:00-17:00"}}
+]}

@@ -1,0 +1,5 @@
+{"p":[
+{"lat":42.87514,"lon":-100.55036,"t":{"name":"Valentine Vision Center","amenity":"doctors"}},
+{"lat":42.8754,"lon":-100.55251,"t":{"name":"McCormick Eye Clinic","amenity":"doctors","addr:street":"North Cherry Street","addr:housenumber":"331","addr:postcode":"69201","addr:city":"Valentine","phone":"+1 402 376 2005","website":"https://visionsource-mec.com/"}},
+{"lat":42.87989,"lon":-100.53811,"t":{"name":"Cherry County Clinic","amenity":"doctors"}}
+]}

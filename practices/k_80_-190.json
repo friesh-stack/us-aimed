@@ -1,0 +1,14 @@
+{"p":[
+{"lat":40.31838,"lon":-94.87368,"t":{"name":"Patrick M Jordan DDS & Stan Snyder DMD","amenity":"dentist","addr:street":"South Main Street","addr:housenumber":"2825","addr:postcode":"64468","addr:city":"Maryville","phone":"+16605828601"}},
+{"lat":40.31928,"lon":-94.87349,"t":{"name":"The Source","amenity":"clinic"}},
+{"lat":40.32019,"lon":-94.87272,"t":{"name":"Compass Dental Group LLC","amenity":"dentist","healthcare:speciality":"dentistry","addr:street":"East Summit Drive","addr:housenumber":"231","addr:postcode":"64468","addr:city":"Maryville","phone":"+1-660-582-2273","website":"https://compassdentalgroup.com/"}},
+{"lat":40.32265,"lon":-94.87471,"t":{"name":"Mullock Health Care LLC","amenity":"doctors","healthcare:speciality":"general"}},
+{"lat":40.32286,"lon":-94.87552,"t":{"name":"Gardner Family Dentistry","amenity":"dentist"}},
+{"lat":40.32331,"lon":-94.87332,"t":{"name":"Mosaic Walk-in Clinic","amenity":"clinic"}},
+{"lat":40.32446,"lon":-94.87301,"t":{"name":"South Paws Veterinary Clinic","amenity":"veterinary"}},
+{"lat":40.32584,"lon":-94.87618,"t":{"name":"Mosaic Medical Center - Maryville","amenity":"clinic","addr:street":"South Main Street","addr:housenumber":"2016","addr:postcode":"64468","addr:city":"Maryville","phone":"+1 660 562 2600","website":"https://www.mymosaiclifecare.org/General/maryville-landing-page/","opening_hours":"24/7"}},
+{"lat":40.34092,"lon":-94.87343,"t":{"name":"Francis Kirk DVM","amenity":"veterinary"}},
+{"lat":40.34186,"lon":-94.87263,"t":{"name":"Gentle Dental Care - Phillip Poynter, DDS and Jeremy Poynter, DDS, FAGD","amenity":"dentist","addr:street":"South Main Street","addr:housenumber":"503","addr:postcode":"64468","addr:city":"Maryville","phone":"+16605828516"}},
+{"lat":40.37492,"lon":-94.87321,"t":{"name":"Maryville Veterinary Clinic","amenity":"veterinary"}},
+{"lat":40.3794,"lon":-94.87083,"t":{"name":"Nodaway Veterinary Clinic","amenity":"veterinary"}}
+]}

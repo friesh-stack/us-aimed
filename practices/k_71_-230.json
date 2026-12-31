@@ -1,0 +1,5 @@
+{"p":[
+{"lat":35.96855,"lon":-114.85771,"t":{"name":"Boulder City Smiles","amenity":"dentist","addr:street":"Boulder City Parkway","addr:housenumber":"1631","addr:postcode":"89005","addr:city":"Boulder City","phone":"+1-702-293-2436"}},
+{"lat":35.97216,"lon":-114.8459,"t":{"name":"Boulder Dental Group","amenity":"dentist","healthcare:speciality":"orthodontics","addr:street":"Buchanan Boulevard","addr:housenumber":"806","addr:postcode":"89005","addr:city":"Boulder City","phone":"+1-702-293-0205","website":"https://bouldercitydentalgroup.com/","opening_hours":"Tu-Th 08:00-17:00; Fr 08:00-15:00"}},
+{"lat":35.97699,"lon":-114.83631,"t":{"name":"Regina Evans, APRN","amenity":"clinic"}}
+]}

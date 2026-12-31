@@ -1,0 +1,17 @@
+{"p":[
+{"lat":30.51034,"lon":-87.18535,"t":{"name":"Ferry Pass Animal Hospital","amenity":"veterinary","addr:street":"North 9th Avenue","addr:housenumber":"8065","addr:postcode":"32514","addr:city":"Pensacola","phone":"+1 850-478-0287"}},
+{"lat":30.51312,"lon":-87.21938,"t":{"name":"Nemours Children's Helath","amenity":"doctors","addr:street":"North Davis Highway","addr:housenumber":"8331","addr:postcode":"32514","phone":"+1-850-505-4700","website":"https://www.nemours.org/locations/florida-pediatric-specialty-care-pensacola.html","opening_hours":"Mo-Fr 08:00-17:00"}},
+{"lat":30.52765,"lon":-87.21176,"t":{"name":"Davis Animal Hospital","amenity":"veterinary","addr:street":"North Davis Highway","addr:housenumber":"9051","addr:postcode":"32514","phone":"+18504799484","website":"https://davispetvet.com","opening_hours":"Mo-Sa 07:30-17:00"}},
+{"lat":30.53173,"lon":-87.22607,"t":{"name":"Aspen Dental","amenity":"dentist","addr:street":"East Nine Mile Road","addr:housenumber":"1711","addr:postcode":"32514","addr:city":"Pensacola","opening_hours":"Mo-Th 08:00-18:00; Fr 08:00-13:00"}},
+{"lat":30.53328,"lon":-87.24059,"t":{"name":"West Florida Medical Group","amenity":"clinic","addr:street":"East Nine Mile Road","addr:housenumber":"1190","addr:postcode":"32514","addr:city":"Pensacola","opening_hours":"Mo-Fr 08:00-17:00"}},
+{"lat":30.53337,"lon":-87.24275,"t":{"name":"Fresenius Kidney Care North Pensacola","amenity":"clinic","healthcare:speciality":"kidney","addr:street":"East Nine Mile Road","addr:housenumber":"1040","addr:postcode":"32514","addr:city":"Pensacola"}},
+{"lat":30.53552,"lon":-87.31071,"t":{"name":"Ascension Sacred Heart","amenity":"clinic"}},
+{"lat":30.54436,"lon":-87.26252,"t":{"name":"Chemstrand Oaks Veterinary Hospital","amenity":"veterinary","addr:street":"Chemstrand Road","addr:housenumber":"10229","addr:postcode":"32514","addr:city":"Pensacola","phone":"+1-850-474-1922","website":"https://www.chemstrandvet.com/","opening_hours":"Mo-Fr 07:30-17:30; Sa-Su off"}},
+{"lat":30.56658,"lon":-87.28842,"t":{"name":"West Florida Immediate Care at Kingsfield","amenity":"doctors","addr:street":"South Highway 29","addr:housenumber":"2360","addr:postcode":"32533","addr:city":"Cantonment"}},
+{"lat":30.56829,"lon":-87.28919,"t":{"name":"Cantonment Family Medicine","amenity":"clinic","addr:street":"South Highway 29","addr:housenumber":"2400","addr:postcode":"32533","addr:city":"Cantonment"}},
+{"lat":30.59467,"lon":-87.17091,"t":{"name":"Bernal Miguel Dmd","amenity":"dentist"}},
+{"lat":30.59882,"lon":-87.31275,"t":{"name":"Companion Animal Clinic","amenity":"veterinary","addr:street":"US-29","addr:housenumber":"450","addr:postcode":"32533","addr:city":"Cantonment","phone":"+1-850-968-0226","website":"https://cantonmentcompanionanimalclinic.com/","opening_hours":"08:00-17:00"}},
+{"lat":30.62419,"lon":-87.05713,"t":{"name":"Blackwater Health Direct Primary Care","amenity":"doctors","healthcare:speciality":"general","addr:street":"Dogwood Drive","addr:housenumber":"5211"}},
+{"lat":30.70881,"lon":-87.01973,"t":{"name":"Whiting Field Branch Medical Clinci","amenity":"clinic","healthcare:speciality":"general;aviation;pharmacy;dental","website":"https://www.health.mil/Military-Health-Topics/Access-Cost-Quality-and-Safety/Patient-Portal-for-MHS-Quality-Patient-Safety-and-Access-Information/See-How-Were-D","opening_hours":"Mo-Fr 07:00-18:00"}},
+{"lat":30.76434,"lon":-87.07526,"t":{"name":"School Clinic","amenity":"clinic"}}
+]}

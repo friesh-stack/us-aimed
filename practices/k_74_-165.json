@@ -1,0 +1,7 @@
+{"p":[
+{"lat":37.15293,"lon":-82.46293,"t":{"name":"Dickenson County Health Department","amenity":"clinic"}},
+{"lat":37.27705,"lon":-82.10166,"t":{"name":"Town Center Urgent Care","amenity":"clinic"}},
+{"lat":37.29607,"lon":-82.36016,"t":{"name":"Elkhorn City Clinic","amenity":"clinic"}},
+{"lat":37.30349,"lon":-82.35136,"t":{"name":"MCHC Elkhorn City Medical Clinic","amenity":"clinic","contact:phone":"+1 606-754-8445","contact:website":"https://www.mchcky.com/","opening_hours":"Mo-Fr 09:00-17:00"}},
+{"lat":37.30549,"lon":-82.35271,"t":{"name":"Elkhorn Dental","amenity":"dentist"}}
+]}

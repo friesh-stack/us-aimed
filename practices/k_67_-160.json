@@ -1,0 +1,5 @@
+{"p":[
+{"lat":33.66298,"lon":-79.83586,"t":{"name":"Kingstree Primary Care","amenity":"doctors","healthcare:speciality":"primary_care","addr:street":"West Main Street","addr:housenumber":"342","addr:postcode":"29556","addr:city":"Kingstree","phone":"+1 843 355 3621","website":"http://www.cmakingstreeprimarycare.com/","opening_hours":"Mo-Th 08:00-17:00; Fr 08:00-12:00"}},
+{"lat":33.88241,"lon":-79.75907,"t":{"name":"Pee Dee Family Practice","amenity":"clinic"}},
+{"lat":33.93548,"lon":-79.93759,"t":{"name":"Olanta Family Care","amenity":"doctors","healthcare:speciality":"general"}}
+]}

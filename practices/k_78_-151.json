@@ -1,0 +1,13 @@
+{"p":[
+{"lat":39.1221,"lon":-75.47546,"t":{"name":"436th Medical Group","amenity":"clinic","addr:street":"Tuskegee Boulevard","addr:housenumber":"300","addr:postcode":"19902","addr:city":"Dover Air Force Base","phone":"+1 302 730 4633","website":"https://dover.tricare.mil"}},
+{"lat":39.4082,"lon":-75.11029,"t":{"name":"Animal Clinic of Millville","amenity":"veterinary"}},
+{"lat":39.42323,"lon":-75.26796,"t":{"name":"Wilwynn Animal Hospital","amenity":"veterinary"}},
+{"lat":39.4266,"lon":-75.03642,"t":{"name":"Community Dental","amenity":"dentist","addr:street":"North 2nd Street","addr:housenumber":"2271","addr:postcode":"08332","addr:city":"Millville","phone":"+1 856-440-6993","website":"https://www.dentistcumberland.com/","opening_hours":"Mo-Fr 09:00-17:00"}},
+{"lat":39.42919,"lon":-75.23817,"t":{"name":"Dr. Mariana C. Elwell DDS, MAGD, ABGD","amenity":"dentist","healthcare:speciality":"dentistry","addr:street":"Franklin Street","addr:housenumber":"15","addr:postcode":"08302","addr:city":"Bridgeton","phone":"+1-856-455-4095","website":"https://www.mybridgetondentist.com/"}},
+{"lat":39.43616,"lon":-75.22011,"t":{"name":"Inspira Health Center Bridgeton","amenity":"clinic","addr:street":"Irving Avenue","addr:housenumber":"333","addr:postcode":"08302","addr:city":"Bridgeton","phone":"+1 856 575 4500","website":"https://www.inspirahealthnetwork.org/health-center-bridgeton","opening_hours":"24/7"}},
+{"lat":39.44856,"lon":-75.01419,"t":{"name":"Dentist Vineland - South Jersey Pediatric Dental","amenity":"dentist","healthcare:speciality":"pediatric_dentist","addr:street":"South Main Road","addr:housenumber":"2550","addr:postcode":"08360","addr:city":"Vineland","phone":"+1-856-367-5234","website":"https://www.sjpdental.com","opening_hours":"Mo-Fr 08:00-16:30"}},
+{"lat":39.45528,"lon":-75.29261,"t":{"name":"Dr. Dickson","amenity":"doctors"}},
+{"lat":39.46773,"lon":-75.20602,"t":{"name":"McGlynn Family Dentistry","amenity":"dentist"}},
+{"lat":39.48628,"lon":-75.03589,"t":{"name":"Cumberland County Community Based Outpatient Clinic","amenity":"clinic","addr:street":"West Landis Avenue","addr:housenumber":"79","addr:postcode":"08360","addr:city":"Vineland","phone":"+1 800 461 8262x6500","website":"https://www.wilmington.va.gov/locations/Cumberland_County_Community_Based_Outpatient_Clinic.asp","opening_hours":"Mo-Fr 07:30-16:30"}},
+{"lat":39.48685,"lon":-75.05048,"t":{"name":"Inspira Urgent Care Vineland","amenity":"doctors","addr:street":"West Landis Avenue","addr:housenumber":"1297","addr:postcode":"08360","addr:city":"Vineland","phone":"+1 856 507 8548","website":"http://www.inspiraurgentcare.org/vineland-location","opening_hours":"08:00-20:00"}}
+]}

@@ -1,0 +1,7 @@
+{"p":[
+{"lat":35.71021,"lon":-89.08609,"t":{"name":"Bells Family Medicine","amenity":"clinic","addr:street":"Front Street","addr:housenumber":"201","addr:postcode":"38006","addr:city":"Bells"}},
+{"lat":35.78425,"lon":-89.11761,"t":{"name":"Crockett County Medical Clinic","amenity":"clinic"}},
+{"lat":35.78461,"lon":-89.1165,"t":{"name":"Bennett Hunt DDS","amenity":"dentist"}},
+{"lat":35.78816,"lon":-89.11792,"t":{"name":"Crockett County Health Department","amenity":"clinic"}},
+{"lat":35.87438,"lon":-89.39521,"t":{"name":"SDG","amenity":"clinic","addr:street":"South Front Street","addr:housenumber":"201","addr:postcode":"38040","addr:city":"Halls"}}
+]}

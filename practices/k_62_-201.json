@@ -1,0 +1,12 @@
+{"p":[
+{"lat":31.41929,"lon":-100.48796,"t":{"name":"Omega Orthodontics - Dr. Ilene L Rees","amenity":"dentist","healthcare:speciality":"orthodontics;dentistry;braces;invisalign","addr:street":"Green Meadow Drive","addr:housenumber":"3123","addr:postcode":"76904","addr:city":"San Angelo","phone":"+1-325-949-4100","website":"https://www.omegaortho.net/","opening_hours":"Mo-Tu 08:00-17:00; We-Th 08:00-16:00; Fr-Su off"}},
+{"lat":31.42248,"lon":-100.49554,"t":{"name":"Green Meadow Veterinary Hospital","amenity":"veterinary","addr:street":"Green Meadow Drive","addr:housenumber":"3446","addr:postcode":"76904","addr:city":"San Angelo"}},
+{"lat":31.42267,"lon":-100.46595,"t":{"name":"Knickerbocker Road Animal Hospital","amenity":"veterinary","addr:street":"Knickerbocker Road","addr:postcode":"76904","opening_hours":"Mo-Fr 08:00-17:00"}},
+{"lat":31.42617,"lon":-100.49587,"t":{"name":"Shannon Clinic","amenity":"clinic","addr:street":"Southwest Boulevard","addr:housenumber":"4235","addr:postcode":"76904","addr:city":"San Angelo"}},
+{"lat":31.43649,"lon":-100.45721,"t":{"name":"University Sports Medicine Clinic and Shannon Clinic - Jackson","amenity":"clinic"}},
+{"lat":31.44661,"lon":-100.48272,"t":{"name":"Arden Road Animal Clinic","amenity":"veterinary","addr:street":"Arden Road","addr:housenumber":"3402","addr:postcode":"76901","addr:city":"San Angelo"}},
+{"lat":31.45745,"lon":-100.43166,"t":{"name":"MHMR Services for the Concho Valley","amenity":"clinic"}},
+{"lat":31.4584,"lon":-100.44197,"t":{"name":"Dr. Don M Lewis, MD, Plastic Surgeon","amenity":"doctors","addr:street":"West Concho Avenue","addr:housenumber":"320","addr:postcode":"76903","addr:city":"San Angelo"}},
+{"lat":31.47599,"lon":-100.43179,"t":{"name":"Main Street Animal Clinic","amenity":"veterinary","addr:street":"North Main Street","addr:housenumber":"812","addr:postcode":"76903","addr:city":"San Angelo"}},
+{"lat":31.48363,"lon":-100.45951,"t":{"name":"Shannon Clinic","amenity":"clinic"}}
+]}

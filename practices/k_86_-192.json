@@ -1,0 +1,11 @@
+{"p":[
+{"lat":43.07165,"lon":-95.90474,"t":{"name":"Hospers Medical Clinic","amenity":"doctors","addr:street":"3rd Avenue South","addr:housenumber":"102","addr:postcode":"51238","addr:city":"Hospers","phone":"+1-712-752-8800","website":"https://www.sanfordhealth.org/locations/hospers-medical-clinic","opening_hours":"Mo-Fr 08:30-16:30"}},
+{"lat":43.0875,"lon":-95.62722,"t":{"name":"Family First Dental of Primghar","amenity":"dentist","addr:street":"1st Street Northeast","addr:housenumber":"180","addr:postcode":"51245","addr:city":"Primghar","phone":"+1 712-957-2460","website":"https://ffdprimghar.com/"}},
+{"lat":43.17971,"lon":-95.85579,"t":{"name":"Sheldon Family Dental","amenity":"dentist"}},
+{"lat":43.18069,"lon":-95.85482,"t":{"name":"The Dentist Office","amenity":"dentist"}},
+{"lat":43.18331,"lon":-95.65612,"t":{"name":"Sanford Sheldon Sanborn Clinic","amenity":"doctors","addr:street":"Main Street","addr:housenumber":"321","addr:postcode":"51248","addr:city":"Sanborn","phone":"+1-712-729-3545","website":"https://www.sanfordhealth.org/locations/sanford-sheldon-sanborn-clinic","opening_hours":"Mo,Tu,We,Fr 08:00-17:00; Tu 08:00-12:00"}},
+{"lat":43.18657,"lon":-95.83504,"t":{"name":"Sheldon Veterinary Clinic","amenity":"veterinary"}},
+{"lat":43.18726,"lon":-95.8459,"t":{"name":"Sanford Sheldon Clinic","amenity":"clinic","addr:street":"Oak Street","addr:housenumber":"800","addr:postcode":"51201","addr:city":"Sheldon","phone":"+1 712 324 5356","website":"http://www.sanfordsheldon.org/ourfacilities/clinics/","opening_hours":"Mo-Th 08:00-20:00; Fr 08:00-17:00; Sa 08:00-12:00"}},
+{"lat":43.39953,"lon":-95.75118,"t":{"name":"Sibley Eyecare","amenity":"doctors","healthcare:speciality":"optometry","addr:street":"9th Street","addr:housenumber":"228","addr:postcode":"51249","addr:city":"Sibley","phone":"+1-712-754-4621","website":"https://www.sibleyeyecare.com/","opening_hours":"Mo 08:30-19:30; Tu-Fr 08:30-17:00"}},
+{"lat":43.40226,"lon":-95.75041,"t":{"name":"Friendly Dental Clinic","amenity":"dentist"}}
+]}

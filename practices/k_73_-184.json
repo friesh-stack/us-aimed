@@ -1,0 +1,11 @@
+{"p":[
+{"lat":36.6035,"lon":-91.66314,"t":{"name":"Mo Cat & Cow Vetinary Clinic","amenity":"veterinary","addr:street":"Co Rd 387","addr:housenumber":"593","addr:postcode":"65692","addr:city":"Koshkonong","phone":"+1-417-867-3262","opening_hours":"Mo-Fr 07:30-17:30,Sa 07:30-12:00"}},
+{"lat":36.70205,"lon":-91.879,"t":{"name":"West Plains Veterinary Clinic","amenity":"veterinary","addr:street":"US 160","addr:housenumber":"1716","addr:postcode":"65775","addr:city":"West Plains","phone":"+1 417-256-4515"}},
+{"lat":36.71579,"lon":-91.85112,"t":{"name":"Animal Clinic of West Plains","amenity":"veterinary","addr:street":"MO-17","addr:housenumber":"1101","addr:postcode":"65775","addr:city":"West Plains","phone":"+1 417-256-6145","website":"https://www.bigredbarnvet.com/","opening_hours":"Mo-Fr 07:30-17:00"}},
+{"lat":36.73154,"lon":-91.86075,"t":{"name":"Fresenius Kidney Care West Plains Midwest","amenity":"clinic","healthcare:speciality":"nephrology","addr:street":"West Broadway Street","addr:housenumber":"803","addr:postcode":"65775","addr:city":"West Plains","phone":"+1-800-881-5101","website":"https://www.freseniuskidneycare.com/dialysis-centers/missouri/9077/","opening_hours":"Mo 06:00-16:30; We 06:00-16:30; Fr 06:00-16:30"}},
+{"lat":36.7389,"lon":-91.87415,"t":{"name":"Women's Center","amenity":"clinic","addr:street":"North Kentucky Avenue","addr:housenumber":"1100","addr:postcode":"65775","addr:city":"West Plains","phone":"+1-417-256-9111","website":"https://www.ozarkshealthcare.com/services/womens/"}},
+{"lat":36.73952,"lon":-91.87513,"t":{"name":"Dermatology","amenity":"clinic","addr:street":"North Kentucky Avenue","addr:housenumber":"1210","addr:postcode":"65775","addr:city":"West Plains","phone":"+1-417-505-7114","website":"https://www.ozarkshealthcare.com/services/womens/"}},
+{"lat":36.74112,"lon":-91.87293,"t":{"name":"Ozarks Family Care","amenity":"clinic","addr:street":"Porter Wagoner Boulevard","addr:housenumber":"1307","addr:postcode":"65775","addr:city":"West Plains"}},
+{"lat":36.97636,"lon":-91.94576,"t":{"name":"Mercy Clinic","amenity":"clinic","addr:postcode":"65793"}},
+{"lat":36.98692,"lon":-91.95966,"t":{"name":"Ozarks Healthcare","amenity":"clinic","addr:postcode":"65793"}}
+]}

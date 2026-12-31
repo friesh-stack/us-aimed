@@ -1,0 +1,8 @@
+{"p":[
+{"lat":36.58676,"lon":-88.35228,"t":{"name":"Westside Veterinary Service, LLP","amenity":"veterinary"}},
+{"lat":36.59627,"lon":-88.31634,"t":{"name":"Village Medical Primary Care","amenity":"clinic"}},
+{"lat":36.59857,"lon":-88.31735,"t":{"name":"Fresenius Kidney Care Murray Calloway","amenity":"clinic","healthcare:speciality":"nephrology"}},
+{"lat":36.59974,"lon":-88.31809,"t":{"name":"Taylor Family Dental","amenity":"dentist"}},
+{"lat":36.6165,"lon":-88.32512,"t":{"name":"Murray Animal Hospital & Pet Hotel","amenity":"veterinary"}},
+{"lat":36.62781,"lon":-88.31434,"t":{"name":"Fast Pace Health Urgent Care - Murray, KY","amenity":"clinic"}}
+]}

@@ -1,0 +1,4 @@
+{"p":[
+{"lat":34.97389,"lon":-101.9187,"t":{"name":"CareXpress Urgent Care","amenity":"clinic","addr:street":"23rd Street","addr:housenumber":"911","addr:postcode":"79015","addr:city":"Canyon","phone":"+1 806 655 2104","website":"https://fmc-clinics.com/"}},
+{"lat":34.98457,"lon":-101.92211,"t":{"name":"Palo Duro Dermatology","amenity":"doctors","healthcare:speciality":"dermatology","addr:street":"North 2nd Avenue","addr:housenumber":"2005","addr:postcode":"79015","addr:city":"Canyon"}}
+]}

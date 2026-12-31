@@ -1,0 +1,8 @@
+{"p":[
+{"lat":46.53141,"lon":-122.4851,"t":{"name":"River Valley Community Health","amenity":"clinic","healthcare:speciality":"general","addr:street":"Williams Street","addr:housenumber":"424","addr:postcode":"98564","addr:city":"Mossyrock","phone":"+1-360-983-3589","website":"https://rivervalleyhealth.org/","opening_hours":"Tu-Sa 09:00-18:00"}},
+{"lat":46.53144,"lon":-122.48515,"t":{"name":"Hugo De Oliveira","amenity":"doctors","healthcare:speciality":"general","addr:street":"Williams Street","addr:housenumber":"424","addr:postcode":"98564","addr:city":"Mossyrock","phone":"+1-360-983-3589","website":"https://rivervalleyhealth.org/","opening_hours":"Tu-Sa 09:00-18:00"}},
+{"lat":46.55821,"lon":-122.27565,"t":{"name":"New Era Denture Service","amenity":"dentist","healthcare:speciality":"orthodontics","addr:street":"Main Avenue","addr:housenumber":"209","addr:postcode":"98356","addr:city":"Morton"}},
+{"lat":46.86569,"lon":-122.26599,"t":{"name":"Eatonville Veterinary Clinic","amenity":"veterinary"}},
+{"lat":46.86662,"lon":-122.26301,"t":{"name":"Eatonville Integrative Medicine","amenity":"doctors"}},
+{"lat":46.86834,"lon":-122.2659,"t":{"name":"MultiCare - Eatonville Clinic","amenity":"clinic","addr:street":"Washington Avenue North","addr:housenumber":"118","addr:postcode":"98328","addr:city":"Eatonville"}}
+]}

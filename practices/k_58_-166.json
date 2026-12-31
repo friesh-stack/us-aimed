@@ -1,0 +1,5 @@
+{"p":[
+{"lat":29.46411,"lon":-82.64327,"t":{"name":"Levy County Emergency Medical Station","amenity":"doctors"}},
+{"lat":29.47796,"lon":-82.85937,"t":{"name":"Frank Cox BS DMD PA DMD","amenity":"dentist","phone":"+1-352-493-2287"}},
+{"lat":29.48162,"lon":-82.86032,"t":{"name":"Palms Medical Group - Chiefland","amenity":"clinic","addr:street":"Northwest 4th Avenue","addr:housenumber":"410","addr:postcode":"32626","phone":"+1-352-493-7274","opening_hours":"Mo-Th 08:00-17:00"}}
+]}

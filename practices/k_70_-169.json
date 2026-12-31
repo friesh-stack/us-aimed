@@ -1,0 +1,10 @@
+{"p":[
+{"lat":35.03648,"lon":-84.38145,"t":{"name":"Grace Health Services","amenity":"clinic"}},
+{"lat":35.05651,"lon":-84.06767,"t":{"name":"Tri State Spay Neuter and Veterinary Clinic","amenity":"veterinary","addr:street":"West US 64","addr:housenumber":"3090","addr:postcode":"28906","addr:city":"Murphy"}},
+{"lat":35.07309,"lon":-84.0495,"t":{"name":"Dr. Daniel M. Eichenbaum, MD","amenity":"doctors","addr:street":"West US 64","addr:housenumber":"1321","addr:postcode":"28906","addr:city":"Murphy"}},
+{"lat":35.08261,"lon":-84.03597,"t":{"name":"Kurti Orthodontics","amenity":"dentist","healthcare:speciality":"orthodontics","addr:street":"Hiwassee Street","addr:housenumber":"426","addr:postcode":"28906","addr:city":"Murphy"}},
+{"lat":35.08499,"lon":-84.02526,"t":{"name":"Murphy Medical Center Urgent Care","amenity":"clinic","healthcare:speciality":"general","addr:street":"Ledford Street","addr:housenumber":"183","addr:postcode":"28906","addr:city":"Murphy","phone":"+1-828-837-4712"}},
+{"lat":35.09792,"lon":-84.01685,"t":{"name":"Carolina QuickCare - Murphy Urgent Care","amenity":"clinic","addr:street":"Bulldog Drive","addr:housenumber":"232","addr:postcode":"28906","addr:city":"Murphy"}},
+{"lat":35.10278,"lon":-84.02062,"t":{"name":"Murphy Dental Center","amenity":"dentist","addr:street":"Natural Springs Drive","addr:housenumber":"119","addr:postcode":"28906","addr:city":"Murphy","website":"https://murphydentalcenter.com/"}},
+{"lat":35.11041,"lon":-84.00948,"t":{"name":"DaVita Smoky Mountain Dialysis","amenity":"clinic","healthcare:speciality":"nephrology","addr:street":"Andrews Road","addr:housenumber":"1611","addr:postcode":"28906","addr:city":"Murphy"}}
+]}

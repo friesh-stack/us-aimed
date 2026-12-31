@@ -1,0 +1,4 @@
+{"p":[
+{"lat":33.80071,"lon":-93.38095,"t":{"name":"Teague Eye Clinic","amenity":"doctors","healthcare:speciality":"ophthalmology"}},
+{"lat":33.81154,"lon":-93.3755,"t":{"name":"Baptist Health Family Clinic-Prescott","amenity":"doctors","healthcare:speciality":"family_medicine","addr:street":"West Street North","addr:housenumber":"1484","addr:postcode":"71857","addr:city":"Prescott","opening_hours":"Mo,Tu,We,Fr 08:00-17:00; Th 08:00-12:00"}}
+]}

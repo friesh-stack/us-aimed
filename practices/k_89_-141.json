@@ -1,0 +1,7 @@
+{"p":[
+{"lat":44.67044,"lon":-70.14606,"t":{"name":"Richard Batstone MD PA","amenity":"doctors","opening_hours":"Mo-Th 07:30-16:00; Fr 07:30-14:00"}},
+{"lat":44.67046,"lon":-70.14606,"t":{"name":"Franklin Health Urology","amenity":"doctors","addr:street":"Middle Street","addr:housenumber":"126","addr:postcode":"04938","addr:city":"Farmington","opening_hours":"Mo-Th 07:30-16:00; Fr 07:30-14:00"}},
+{"lat":44.81943,"lon":-70.21731,"t":{"name":"Strong Area Medical Center","amenity":"doctors","addr:street":"North Main Street","addr:housenumber":"177","addr:postcode":"04983","addr:city":"Strong"}},
+{"lat":44.81958,"lon":-70.21737,"t":{"name":"Strong Area Dental Center","amenity":"dentist"}},
+{"lat":44.95801,"lon":-70.15718,"t":{"name":"Mount Abram Regional Health Center","amenity":"doctors","addr:street":"Depot Street","addr:housenumber":"25","addr:postcode":"04947","addr:city":"Kingfield","phone":"+1-207-265-4555","website":"http://www.mtabramchc.org/"}}
+]}

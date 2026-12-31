@@ -1,0 +1,17 @@
+{"p":[
+{"lat":31.10399,"lon":-85.69555,"t":{"name":"Dr. Vivian Simmons Family Practice","amenity":"clinic","healthcare:speciality":"general;osteopathy","addr:street":"2nd Avenue","addr:housenumber":"169","addr:postcode":"36344","addr:city":"Hartford"}},
+{"lat":31.31713,"lon":-85.85419,"t":{"name":"Southern Sleep Clinic","amenity":"clinic","healthcare:speciality":"sleep","website":"https://www.southernsleep.net"}},
+{"lat":31.31721,"lon":-85.82962,"t":{"name":"American Family Care Enterprise","amenity":"clinic","addr:street":"Boll Weevil Circle","addr:housenumber":"606","addr:postcode":"36330","addr:city":"Enterprise","phone":"+1 334-475-2462","website":"https://www.afcurgentcare.com/enterprise/","opening_hours":"Mo-Fr 08:00-19:00; Sa-Su 08:00-18:00"}},
+{"lat":31.31833,"lon":-85.85676,"t":{"name":"Southern Bone And Joint Specialists","amenity":"clinic"}},
+{"lat":31.31921,"lon":-85.85676,"t":{"name":"Enterprise Family Medicine","amenity":"clinic","healthcare:speciality":"family medicine"}},
+{"lat":31.31929,"lon":-85.83134,"t":{"name":"Aspen Dental","amenity":"dentist","addr:street":"Boll Weevil Circle","addr:housenumber":"623","addr:postcode":"36330","addr:city":"Enterprise","phone":"+1 334-352-3777","website":"https://www.aspendental.com/dentist/al/enterprise/623-c-boll-weevil-circle-ste-1/","opening_hours":"Mo-We 08:00-17:00; Th 07:00-18:00; Fr 08:00-13:00"}},
+{"lat":31.3271,"lon":-85.7238,"t":{"name":"Lyster Army Health Clinic","amenity":"clinic","healthcare:speciality":"general","addr:street":"Andrews Avenue","addr:housenumber":"301","addr:postcode":"36362","addr:city":"Fort Rucker","phone":"+1 800 261 7193","website":"http://lyster.amedd.army.mil/"}},
+{"lat":31.33365,"lon":-85.84647,"t":{"name":"Wiregrass Podiatry","amenity":"doctors","healthcare:speciality":"podiatry"}},
+{"lat":31.3337,"lon":-85.84659,"t":{"name":"Southern Sport And Spine","amenity":"clinic","healthcare:speciality":"orthopaedics"}},
+{"lat":31.33375,"lon":-85.84667,"t":{"name":"Wilson Family Dentistry","amenity":"dentist"}},
+{"lat":31.33477,"lon":-85.71083,"t":{"name":"Brown Dental Clinic","amenity":"dentist"}},
+{"lat":31.33481,"lon":-85.84962,"t":{"name":"Fastpace Health","amenity":"clinic","healthcare:speciality":"urgent care"}},
+{"lat":31.33608,"lon":-85.85493,"t":{"name":"Wiregrass Dental","amenity":"dentist"}},
+{"lat":31.45242,"lon":-85.6334,"t":{"name":"Ozark Family Dental","amenity":"dentist","addr:street":"James Street","addr:housenumber":"415","phone":"+1 334 774 9329"}},
+{"lat":31.45678,"lon":-85.64605,"t":{"name":"John Jennings, DMD","amenity":"dentist"}}
+]}

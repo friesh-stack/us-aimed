@@ -1,0 +1,16 @@
+{"p":[
+{"lat":37.58252,"lon":-81.38143,"t":{"name":"Southern Highlands Community Mental Health Center","amenity":"clinic"}},
+{"lat":37.6937,"lon":-81.09953,"t":{"name":"Shady Spring Dental Care - Shady Spring WV","amenity":"dentist","addr:street":"Flat Top Road","addr:housenumber":"479","addr:postcode":"25918","addr:city":"Shady Spring","phone":"+1-304-763-4665","website":"https://www.shadyspringdentalcare.com/our-location-shady-spring-wv/","opening_hours":"Mo-Fr 07:00-16:00"}},
+{"lat":37.76999,"lon":-81.15764,"t":{"name":"Primary Care Plus","amenity":"doctors"}},
+{"lat":37.77026,"lon":-81.32461,"t":{"name":"Jarrell Family Dentistry","amenity":"dentist","addr:street":"Harper Road","addr:housenumber":"6463","phone":"+13049346269","website":"https://jeffjarrelldds.com/","opening_hours":"Mo-Fr 08:00-16:30"}},
+{"lat":37.79328,"lon":-81.11779,"t":{"name":"Anchor Medical, LLC","amenity":"clinic","addr:street":"Lockheed Drive","addr:housenumber":"106","addr:postcode":"25813-8962","website":"https://anchormedicalwv.com/"}},
+{"lat":37.80175,"lon":-81.17818,"t":{"name":"Liberty Dental Centers","amenity":"dentist"}},
+{"lat":37.80275,"lon":-81.18378,"t":{"name":"MedExpress","amenity":"clinic"}},
+{"lat":37.80403,"lon":-81.1755,"t":{"name":"ARH Medical Mall","amenity":"doctors"}},
+{"lat":37.80639,"lon":-81.18048,"t":{"name":"Raleigh County Animal Hospital","amenity":"veterinary"}},
+{"lat":37.80982,"lon":-81.18378,"t":{"name":"Transformation Weight Loss","amenity":"clinic"}},
+{"lat":37.80992,"lon":-81.1849,"t":{"name":"Derm One","amenity":"doctors","healthcare:speciality":"dermatology"}},
+{"lat":37.81307,"lon":-81.1864,"t":{"name":"Aspen Dental","amenity":"dentist"}},
+{"lat":37.81902,"lon":-81.18977,"t":{"name":"My VeinCare","amenity":"doctors","healthcare:speciality":"general"}},
+{"lat":37.91528,"lon":-81.1238,"t":{"name":"Raleigh General Health Lodge","amenity":"clinic"}}
+]}

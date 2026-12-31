@@ -1,0 +1,17 @@
+{"p":[
+{"lat":42.64413,"lon":-85.31615,"t":{"name":"Bright Star Pediatric","amenity":"doctors","healthcare:speciality":"paediatrics"}},
+{"lat":42.64456,"lon":-85.31457,"t":{"name":"Bull Creek Veterinary","amenity":"veterinary","addr:street":"Green Street","addr:housenumber":"1420","addr:postcode":"49058","addr:city":"Hastings"}},
+{"lat":42.64526,"lon":-85.33295,"t":{"name":"Seidl Veterinary Hospital","amenity":"veterinary"}},
+{"lat":42.64753,"lon":-85.28543,"t":{"name":"Cherry Street Health","amenity":"doctors"}},
+{"lat":42.64786,"lon":-85.30153,"t":{"name":"Pennock Urgent Care/State Street Center","amenity":"doctors","addr:street":"West State Street","addr:housenumber":"1108","addr:postcode":"49058","addr:city":"Hastings","phone":"+1-269-948-3360","website":"http://www.pennockhealth.com/","opening_hours":"10:00-20:00"}},
+{"lat":42.66118,"lon":-85.28837,"t":{"name":"Gole Dental Group","amenity":"dentist"}},
+{"lat":42.68515,"lon":-85.29156,"t":{"name":"Broadway Veterinary Clinic","amenity":"veterinary"}},
+{"lat":42.71633,"lon":-85.47189,"t":{"name":"Corewell Health Pennock Hospital Family Medicine","amenity":"doctors","healthcare:speciality":"general","addr:street":"Edward Street","addr:housenumber":"490","addr:postcode":"49333","addr:city":"Middleville"}},
+{"lat":42.78301,"lon":-85.13796,"t":{"name":"Family Medical Center","amenity":"doctors","healthcare:speciality":"general","addr:street":"4th Avenue","addr:housenumber":"1020","addr:postcode":"48849","addr:city":"Lake Odessa","opening_hours":"Mo-Th 08:00-17:00"}},
+{"lat":42.78317,"lon":-85.15734,"t":{"name":"Corewell Health","amenity":"doctors","addr:street":"Laurel Drive","addr:housenumber":"4294","addr:postcode":"48849","addr:city":"Lake Odessa"}},
+{"lat":42.9492,"lon":-85.07313,"t":{"name":"DaVita Dialysis","amenity":"clinic","healthcare:speciality":"nephrology"}},
+{"lat":42.95582,"lon":-85.48644,"t":{"name":"Norman Family Dentistry","amenity":"dentist","addr:street":"Ada Drive Southeast","addr:housenumber":"519","addr:postcode":"49301","addr:city":"Ada"}},
+{"lat":42.9579,"lon":-85.49215,"t":{"name":"Corewell Health - Ada Care Center - Midwifery, Lab","amenity":"clinic","addr:street":"Fulton Street East","addr:housenumber":"7128"}},
+{"lat":42.98671,"lon":-85.04469,"t":{"name":"Mitten Family Dental","amenity":"dentist","healthcare:speciality":"dentist","addr:street":"Lovell Street","addr:housenumber":"330","addr:postcode":"48846","addr:city":"Ionia","phone":"+1-616-527-3460","website":"https://www.mittenfamilydental.com/","opening_hours":"Mo 07:00-18:00, Tu 07:00-16:00, We,Th 07:00-15:00, Fr \"by appointment\""}},
+{"lat":42.98672,"lon":-85.04471,"t":{"name":"Mitten Family Dental","amenity":"dentist","addr:street":"Lovell Street","addr:housenumber":"330","addr:postcode":"48846","addr:city":"Ionia","website":"https://mittenfamilydental.com/"}}
+]}

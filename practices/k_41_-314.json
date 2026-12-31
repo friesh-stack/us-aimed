@@ -1,0 +1,8 @@
+{"p":[
+{"lat":20.82584,"lon":-156.91724,"t":{"name":"Straub Medical Center - Lanai Clinic","amenity":"doctors","addr:street":"7th Street","addr:housenumber":"628","addr:postcode":"96763","addr:city":"Lanai City","phone":"+1 808 565 8450","website":"https://www.hawaiipacifichealth.org/straub/locations/straub-medical-center-lanai-clinic/","opening_hours":"Mo,Th 08:00-19:00; Tu,We,Fr 08:00-17:00; Sa 08:00-12:00 \"Every other Saturday\""}},
+{"lat":20.8796,"lon":-156.67859,"t":{"name":"Lahaina Veterinary Clinic","amenity":"veterinary"}},
+{"lat":20.88525,"lon":-156.68139,"t":{"name":"Rainbow Dialysis","amenity":"doctors"}},
+{"lat":20.88527,"lon":-156.68158,"t":{"name":"Minit Medical","amenity":"doctors","addr:street":"Keawe Street","addr:housenumber":"305","addr:postcode":"96761","addr:city":"Lahaina","website":"https://www.minitmed.com/locations-lahaina-hi","opening_hours":"Mo-Sa 08:00-18:00; Su 08:00-16:00"}},
+{"lat":20.92599,"lon":-156.69037,"t":{"name":"Urgent Care West Maui","amenity":"doctors"}},
+{"lat":20.94821,"lon":-156.68774,"t":{"name":"Doc Urgent Care Center","amenity":"clinic"}}
+]}

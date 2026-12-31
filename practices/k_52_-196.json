@@ -1,0 +1,23 @@
+{"p":[
+{"lat":26.16038,"lon":-97.67211,"t":{"name":"DHR Health Ear, Nose and Throat Institute","amenity":"clinic"}},
+{"lat":26.16038,"lon":-97.67211,"t":{"name":"DHR Health Ear, Nose and Throat Institute","amenity":"clinic","addr:street":"Victoria Lane","addr:housenumber":"510","addr:postcode":"78550"}},
+{"lat":26.16335,"lon":-97.67644,"t":{"name":"UT Health RGV Surgery & Women's Specialty","amenity":"doctors","healthcare:speciality":"surgery;gynaecology;obstetrics","addr:street":"Maco Drive","addr:housenumber":"614","addr:postcode":"78550","addr:city":"Harlingen","phone":"+1-956-296-7000","website":"https://uthealthrgv.org/locations/uthealthrgv-surgery-womens-specialty/","opening_hours":"Mo-Fr 08:00-17:00"}},
+{"lat":26.16345,"lon":-97.67566,"t":{"name":"UT Health RGV Surgical Specialty","amenity":"doctors","healthcare:speciality":"surgery","addr:street":"Camelot Drive","addr:housenumber":"615","addr:postcode":"78550","addr:city":"Harlingen","phone":"+1-956-296-2701","website":"https://uthealthrgv.org/locations/uthealthrgv-surgical-specialty-harlingen/","opening_hours":"Mo-Fr 08:00-17:00"}},
+{"lat":26.16762,"lon":-97.66605,"t":{"name":"Mammos On the Move","amenity":"clinic","addr:street":"US 77 Sunshine Strip","addr:housenumber":"2815","addr:city":"Harlingen"}},
+{"lat":26.17103,"lon":-97.66731,"t":{"name":"VA Health Care Center at Harlingen","amenity":"clinic","addr:street":"Veterans Drive","addr:housenumber":"2601","addr:postcode":"78550","addr:city":"Harlingen"}},
+{"lat":26.17194,"lon":-97.66759,"t":{"name":"Su Clinica Familiar","amenity":"clinic","addr:street":"Treasure Hills Boulevard","addr:housenumber":"1706","addr:postcode":"78550","addr:city":"Harlingen"}},
+{"lat":26.17428,"lon":-97.66519,"t":{"name":"UT Health RGV Multispecialty","amenity":"doctors","healthcare:speciality":"primary_care;neurology","addr:street":"Treasure Hills Boulevard","addr:housenumber":"2106","addr:postcode":"78550","addr:city":"Harlingen","phone":"+1-956-296-1519","website":"https://uthealthrgv.org/locations/uthealthrgv-multi-specialty-at-harlingen/","opening_hours":"Mo-Fr 08:00-17:00"}},
+{"lat":26.17466,"lon":-97.99132,"t":{"name":"Agua Dental","amenity":"dentist","addr:street":"North Texas Boulevard","addr:housenumber":"1503","addr:postcode":"78599","addr:city":"Weslaco"}},
+{"lat":26.17503,"lon":-97.67271,"t":{"name":"Valley Baptist Emergency Center Harlingen","amenity":"clinic"}},
+{"lat":26.17716,"lon":-97.66754,"t":{"name":"Valley Baptist - RGV Women's Health Center","amenity":"clinic","addr:street":"Haine Drive","addr:housenumber":"2230","addr:postcode":"78550"}},
+{"lat":26.17716,"lon":-97.66754,"t":{"name":"Valley Baptist - RGV Women's Health Center","amenity":"clinic","addr:street":"Haine Drive","addr:housenumber":"2230","addr:postcode":"78550","phone":"+1 956-425-4901","website":"https://rgvwomenshealthcenter.com/","opening_hours":"Mo-Fr 08:30-17:00"}},
+{"lat":26.17907,"lon":-97.66902,"t":{"name":"South Heart Clinic","amenity":"clinic","healthcare:speciality":"cardiology"}},
+{"lat":26.18026,"lon":-97.71392,"t":{"name":"Action Behavior Centers - ABA Therapy for Autism","amenity":"clinic","healthcare:speciality":"psychiatry","addr:street":"South Expressway 83","addr:housenumber":"1208","addr:postcode":"78552","addr:city":"Harlingen","contact:phone":"+1-830-205-5822","website":"https://www.actionbehavior.com/location/texas/harlingen-victor-park","opening_hours":"Mo-Fr 08:00-17:00"}},
+{"lat":26.18077,"lon":-97.72124,"t":{"name":"Valley Day and Night Clinic","amenity":"clinic","phone":"+1-956-423-7000"}},
+{"lat":26.18098,"lon":-97.72183,"t":{"name":"Harlingen Family Dentistry","amenity":"dentist"}},
+{"lat":26.18457,"lon":-97.71517,"t":{"name":"Agua Dental","amenity":"dentist"}},
+{"lat":26.18778,"lon":-97.75911,"t":{"name":"Exceptional Emergency Room","amenity":"clinic","addr:street":"West Expressway 83","addr:housenumber":"6902","addr:postcode":"78552","addr:city":"Harlingen"}},
+{"lat":26.19155,"lon":-97.69574,"t":{"name":"Valley Family Dentistry","amenity":"dentist","addr:street":"South 1st Street","addr:housenumber":"202","addr:postcode":"78550","addr:city":"Harlingen","phone":"+1-956-423-0191","website":"http://valleyfamilydds.com/"}},
+{"lat":26.19842,"lon":-97.68091,"t":{"name":"Rodeo Dental","amenity":"dentist","healthcare:speciality":"dentist;orthodontics","addr:street":"North 77 Sunshine Strip","addr:housenumber":"601","addr:postcode":"78550","addr:city":"Harlingen","phone":"+1-956-370-3700","website":"https://www.rodeodentaltexas.com/locations/harlingen-tx/"}},
+{"lat":26.20164,"lon":-97.68405,"t":{"name":"U.S. Renal Care","amenity":"clinic","healthcare:speciality":"nephrology"}}
+]}

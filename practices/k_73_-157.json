@@ -1,0 +1,8 @@
+{"p":[
+{"lat":36.6667,"lon":-78.38786,"t":{"name":"PATHS Boydton Medical Center","amenity":"clinic","phone":"+1 434-738-6420","website":"https://www.pathsinc.org/contact-paths/departmental-director/21-medical-boydton"}},
+{"lat":36.7082,"lon":-78.10517,"t":{"name":"Affordable Dentures & Implants","amenity":"dentist","addr:street":"E Atlantic St","addr:housenumber":"1165","addr:postcode":"23970","addr:city":"South Hill","phone":"+1 434-233-0238","website":"https://www.affordabledentures.com/office/south-hill/"}},
+{"lat":36.72456,"lon":-78.13102,"t":{"name":"AmeriCare","amenity":"clinic","addr:street":"West Danville Street","addr:housenumber":"203","addr:postcode":"23970","addr:city":"South Hill"}},
+{"lat":36.72741,"lon":-78.13015,"t":{"name":"South Hill Wellness Center","amenity":"clinic"}},
+{"lat":36.9617,"lon":-78.267,"t":{"name":"Lunenburg County Health Clinic","amenity":"clinic","addr:street":"K-V Road","addr:housenumber":"1508","addr:city":"Victoria"}},
+{"lat":36.97012,"lon":-78.19852,"t":{"name":"Lunenburg Medical Center","amenity":"clinic","addr:street":"K-V Road","addr:housenumber":"1508","addr:postcode":"23974","addr:city":"Victoria","phone":"+1 434-696-2165","website":"https://sdhsinc.com/locations/lunenburg/","opening_hours":"Mo-Fr 08:00-17:00; Sa 08:00-12:00; Su off"}}
+]}

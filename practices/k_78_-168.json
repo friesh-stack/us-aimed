@@ -1,0 +1,14 @@
+{"p":[
+{"lat":39.01417,"lon":-83.80896,"t":{"name":"Mercy Health - Sardinia Family Medicine","amenity":"clinic","website":"https://www.mercy.com/locations/primary-care-family-medicine/cincinnati/mercy-health-sardinia-family-medicine"}},
+{"lat":39.03246,"lon":-83.94116,"t":{"name":"Heck Family Dentistry","amenity":"dentist","addr:street":"West Main Street","addr:housenumber":"518","addr:postcode":"45154","addr:city":"Mount Orab","website":"https://www.heckdentist.com/"}},
+{"lat":39.04316,"lon":-83.92316,"t":{"name":"Chiropractic Massage Therapy","amenity":"clinic","addr:street":"North Point Drive","addr:housenumber":"131","addr:postcode":"45154","addr:city":"Mount Orab","phone":"+1-937-444-1166","website":"http://www.mtorabchiropractic.com/","opening_hours":"Mo,We,Th 08:00-18:00; Tu 14:00-18:00"}},
+{"lat":39.04352,"lon":-83.92291,"t":{"name":"CareFirst Urgent Care","amenity":"clinic","addr:street":"North Point Drive","addr:housenumber":"151","addr:postcode":"45154","addr:city":"Mount Orab"}},
+{"lat":39.20228,"lon":-83.59729,"t":{"name":"FRS Counseling","amenity":"clinic","addr:street":"Chillicothe Avenue","addr:housenumber":"313","addr:postcode":"45133","addr:city":"Hillsboro"}},
+{"lat":39.20247,"lon":-83.6153,"t":{"name":"Urgent Care","amenity":"clinic","addr:street":"West Main Street","addr:housenumber":"231","addr:postcode":"45133","addr:city":"Hillsboro","phone":"+1-937-393-3300"}},
+{"lat":39.20264,"lon":-83.59887,"t":{"name":"West Chester Foot and Ankle Center","amenity":"doctors","healthcare:speciality":"podiatry","addr:street":"Chillicothe Avenue","addr:housenumber":"280","addr:postcode":"45133","addr:city":"Hillsboro","phone":"+1 937-840-0600"}},
+{"lat":39.20281,"lon":-83.61774,"t":{"name":"Colonial Animal Clinic","amenity":"veterinary","addr:street":"West Main Street","addr:housenumber":"321","addr:postcode":"45133","addr:city":"Hillsboro"}},
+{"lat":39.20568,"lon":-83.61128,"t":{"name":"Burwinkel Family Dentistry","amenity":"dentist","addr:street":"North High Street","addr:housenumber":"323","addr:postcode":"45133","addr:city":"Hillsboro","phone":"+1 937-393-1634","website":"http://www.burwinkeldentistry.com/"}},
+{"lat":39.29054,"lon":-83.99573,"t":{"name":"Jody Gundler Family Dentistry","amenity":"dentist","website":"http://www.jodygundlerdds.com/"}},
+{"lat":39.4474,"lon":-83.82814,"t":{"name":"Wagstaff Family Dental","amenity":"dentist","addr:street":"North South Street","addr:housenumber":"150","addr:postcode":"45177","addr:city":"Wilmington","phone":"+1-937-382-2041","website":"https://wagstaffdental.com/"}},
+{"lat":39.44842,"lon":-83.80235,"t":{"name":"Kettering Health Primary Care - Kettering Health Wilmington Health Center","amenity":"clinic","addr:street":"Rombach Avenue","addr:housenumber":"1500","addr:postcode":"45177","addr:city":"Wilmington","phone":"+19373820918"}}
+]}

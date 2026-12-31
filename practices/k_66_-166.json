@@ -1,0 +1,5 @@
+{"p":[
+{"lat":33.46003,"lon":-82.51241,"t":{"name":"Fresenius Kidney Care Thomso","amenity":"clinic","healthcare:speciality":"nephrology"}},
+{"lat":33.48204,"lon":-82.5049,"t":{"name":"Reese Veterinary Hospital","amenity":"veterinary"}},
+{"lat":33.48664,"lon":-82.50576,"t":{"name":"Urgent MD","amenity":"clinic","addr:street":"Washington Road","addr:housenumber":"1113","addr:postcode":"30824","addr:city":"Thomson"}}
+]}

@@ -1,0 +1,6 @@
+{"p":[
+{"lat":42.51939,"lon":-93.26594,"t":{"name":"McFarland Clinic","amenity":"clinic"}},
+{"lat":42.51982,"lon":-93.26886,"t":{"name":"Implant & Family Dentistry","amenity":"dentist"}},
+{"lat":42.76378,"lon":-93.36812,"t":{"name":"Franklin Medical Clinic - Latimer","amenity":"doctors","addr:street":"South Akir Street","addr:housenumber":"109","addr:postcode":"50452","addr:city":"Latimer","phone":"+1-641-579-6340","website":"http://www.franklingeneral.com/latimer","opening_hours":"Tu,Fr 09:00-16:30"}},
+{"lat":42.89217,"lon":-93.21385,"t":{"name":"Mercy Family Clinic - Sheffield","amenity":"doctors","addr:street":"South 2nd Street","addr:housenumber":"203","addr:postcode":"50475","addr:city":"Sheffield","phone":"+1-641-892-4495","website":"http://www.mercynorthiowa.com/sheffield","opening_hours":"Mo-Th 08:00-17:00; Fr 08:00-12:00"}}
+]}

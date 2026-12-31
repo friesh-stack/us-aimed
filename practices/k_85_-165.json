@@ -1,0 +1,8 @@
+{"p":[
+{"lat":42.71778,"lon":-82.49139,"t":{"name":"Marine City Dental","amenity":"dentist","addr:street":"South Water Street","addr:housenumber":"162","addr:postcode":"48039","addr:city":"Marine City","phone":"+1-810-765-4055","contact:website":"https://marinecitydental.wixsite.com/marinecitydentist"}},
+{"lat":42.91092,"lon":-82.49867,"t":{"name":"Marysville Community Health Centre","amenity":"doctors"}},
+{"lat":42.91613,"lon":-82.48448,"t":{"name":"Mercy Family Care Marysville","amenity":"doctors"}},
+{"lat":42.91756,"lon":-82.47966,"t":{"name":"Karen M. Walsh, DPM, PC","amenity":"doctors","addr:street":"Michigan Avenue","addr:housenumber":"845","addr:postcode":"48040","addr:city":"Marysville","opening_hours":"Tu-Th 09:00-16:00"}},
+{"lat":42.942,"lon":-82.4605,"t":{"name":"People's Clinic for Better Health","amenity":"doctors"}},
+{"lat":42.99526,"lon":-82.42856,"t":{"name":"Periodontic Associates of Port Huron","amenity":"dentist","healthcare:speciality":"periodontics","addr:street":"Thomas Edison Drive","addr:housenumber":"1175","addr:postcode":"48060","addr:city":"Port Huron","phone":"+1-810-987-1400","website":"https://www.phperio.com"}}
+]}

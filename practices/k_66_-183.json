@@ -1,0 +1,8 @@
+{"p":[
+{"lat":33.10763,"lon":-91.26282,"t":{"name":"Elite Medical Services","amenity":"doctors"}},
+{"lat":33.34816,"lon":-91.04319,"t":{"name":"Dental Group of Greenville","amenity":"dentist","addr:street":"Rayner Rd","addr:housenumber":"637","addr:postcode":"38701-8135","addr:city":"Greenville","website":"https://dentalgroupofgreenville.com/"}},
+{"lat":33.38183,"lon":-91.0291,"t":{"name":"The Greenville Clinic","amenity":"clinic","healthcare:speciality":"paediatrics;cardiology","addr:street":"South Colorado Street","addr:housenumber":"1502","addr:postcode":"38703","addr:city":"Greenville","opening_hours":"Mo-Fr 09:00-17:00"}},
+{"lat":33.38191,"lon":-91.02915,"t":{"name":"The Greenville Clinic","amenity":"clinic","healthcare:speciality":"internal;paediatrics;cardiology","addr:street":"South Colorado Street","addr:housenumber":"1502","addr:postcode":"38703","addr:city":"Greenville","opening_hours":"Mo-Fr 09:00-17:00"}},
+{"lat":33.38425,"lon":-91.03949,"t":{"name":"Fast Pace Health","amenity":"clinic","healthcare:speciality":"urgent_care","addr:street":"MS-1","addr:housenumber":"1417","addr:postcode":"38701","addr:city":"Greenville","opening_hours":"Mo-Fr 08:00-20:00"}},
+{"lat":33.40625,"lon":-91.03057,"t":{"name":"Michelle Seard-Higgins DMD PLLC","amenity":"dentist","addr:street":"East Alexander Street","addr:housenumber":"1737","addr:postcode":"38703","addr:city":"Greenville","phone":"+1-662-335-7129","website":"https://michelleseard-higginsdmdpllc.com","opening_hours":"Mo-Th 08:30-16:30"}}
+]}

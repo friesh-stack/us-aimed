@@ -1,0 +1,6 @@
+{"p":[
+{"lat":37.9862,"lon":-103.5478,"t":{"name":"Young at Hear Kids Dental Vision Braces","amenity":"dentist","addr:street":"West 3rd Street","addr:housenumber":"313","addr:postcode":"81050","addr:city":"La Junta","contact:website":"http://www.youngatheartkids.com/"}},
+{"lat":37.98621,"lon":-103.54803,"t":{"name":"Smile High Dentistry","amenity":"dentist","addr:street":"West 3rd Street","addr:housenumber":"313","addr:postcode":"81050","addr:city":"La Junta","contact:phone":"+17193848703","contact:website":"http://smilehighdentistry.com/"}},
+{"lat":37.98773,"lon":-103.53703,"t":{"name":"Krugman Small Aminal Clinic","amenity":"veterinary"}},
+{"lat":37.99912,"lon":-103.59002,"t":{"name":"Ark Valley Animal Hospital","amenity":"veterinary","addr:street":"Rogers Road","addr:housenumber":"3","addr:postcode":"81050","addr:city":"La Junta","phone":"+1 719 383 2824","website":"https://www.arkvalleyanimalhospital.com/","opening_hours":"Mo-We 08:00-17:30; Fr 08:00-17:30; Sa 08:00-12:00"}}
+]}

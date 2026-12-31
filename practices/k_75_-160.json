@@ -1,0 +1,6 @@
+{"p":[
+{"lat":37.63421,"lon":-79.52734,"t":{"name":"Natural Bridge Animal Hospital","amenity":"veterinary","addr:street":"Buck Hill Road","addr:housenumber":"466","addr:postcode":"24579","addr:city":"Natural Bridge Station"}},
+{"lat":37.77187,"lon":-79.96835,"t":{"name":"Fresenius Kidney Care","amenity":"clinic","healthcare:speciality":"nephrology","addr:street":"Mall Road","addr:housenumber":"117","addr:postcode":"24426","addr:city":"Covington","website":"https://www.freseniuskidneycare.com/dialysis-centers/virginia/100307","opening_hours":"Mo,We,Fr 05:30-17:00"}},
+{"lat":37.78187,"lon":-79.99085,"t":{"name":"EZCare Walk-In Medical Center","amenity":"clinic","healthcare:speciality":"general","addr:street":"South Craig Avenue","addr:housenumber":"919","addr:postcode":"24426","addr:city":"Covington","phone":"+1-540-960-2231","website":"https://www.facebook.com/EZCareCovington","opening_hours":"Mo-Fr 08:00-17:00; Sa 09:00-17:45"}},
+{"lat":37.78477,"lon":-79.9857,"t":{"name":"Allegheny Health Clinic","amenity":"clinic","addr:street":"East Beech Street","addr:housenumber":"321"}}
+]}

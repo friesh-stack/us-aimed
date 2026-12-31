@@ -1,0 +1,6 @@
+{"p":[
+{"lat":40.77602,"lon":-119.1987,"t":{"name":"Black Rock City Emergency Services Department (ESD)","amenity":"clinic","addr:street":"3:00 & C","opening_hours":"24/7"}},
+{"lat":40.77675,"lon":-119.21144,"t":{"name":"Survivor Advocate center","amenity":"doctors","healthcare:speciality":"psychiatry","website":"https://esd.burningman.org/brcesdhome/what-we-do/crisis-intervention/"}},
+{"lat":40.77679,"lon":-119.2114,"t":{"name":"Black Rock City Emergency Services Department (ESD)","amenity":"clinic","addr:street":"5:15 & Esplanade","opening_hours":"24/7"}},
+{"lat":40.7903,"lon":-119.21679,"t":{"name":"Black Rock City Emergency Services Department (ESD)","amenity":"clinic","addr:street":"9:00 & C","opening_hours":"24/7"}}
+]}

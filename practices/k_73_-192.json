@@ -1,0 +1,8 @@
+{"p":[
+{"lat":36.71793,"lon":-95.95845,"t":{"name":"Campus Health Office","amenity":"clinic"}},
+{"lat":36.73356,"lon":-95.93591,"t":{"name":"Axis Healthcare","amenity":"clinic","healthcare:speciality":"general;psychiatry;palliative"}},
+{"lat":36.7371,"lon":-95.93471,"t":{"name":"My Dentist","amenity":"dentist","addr:street":"Southeast Washington Boulevard","addr:housenumber":"1224","addr:postcode":"74006","addr:city":"Bartlesville"}},
+{"lat":36.7453,"lon":-95.9324,"t":{"name":"Manley Animal Hospital","amenity":"veterinary","addr:street":"Southeast Adams Road","addr:housenumber":"3812","addr:postcode":"74006","addr:city":"Bartlesville","phone":"+1-918-333-7286"}},
+{"lat":36.7496,"lon":-95.93631,"t":{"name":"Warren Clinic Urgent Care","amenity":"clinic","addr:street":"Southeast Washington Boulevard","addr:housenumber":"505","addr:postcode":"74006","addr:city":"Bartlesville","phone":"+1 918 524 9760","website":"https://www.saintfrancis.com/location/warren-clinic-urgent-care-bartlesville","opening_hours":"PH 10:00-16:00; Sa-Su 08:00-16:00; Mo-Fr 08:00-20:00"}},
+{"lat":36.77542,"lon":-95.93602,"t":{"name":"Bartlesville Animal Hospital","amenity":"veterinary","addr:street":"Northeast Washington Boulevard","addr:housenumber":"1055","addr:postcode":"74006","addr:city":"Bartlesville"}}
+]}

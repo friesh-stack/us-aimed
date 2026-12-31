@@ -1,0 +1,10 @@
+{"p":[
+{"lat":38.07952,"lon":-120.55652,"t":{"name":"Angels Camp Medical Clinic","amenity":"clinic","addr:street":"South Main Street","addr:housenumber":"222","addr:postcode":"95222","addr:city":"Angels Camp","phone":"+1 209 736 0813","website":"https://locations.dignityhealth.org/angels-camp-medical-clinic-angels-camp-ca","opening_hours":"Mo-Fr 08:00-17:00"}},
+{"lat":38.34258,"lon":-120.7676,"t":{"name":"Jackson Creek Dental Group","amenity":"dentist","addr:street":"French Bar Road","addr:housenumber":"100","addr:postcode":"95642"}},
+{"lat":38.36949,"lon":-120.79548,"t":{"name":"Jackson Creek Veterinary Clinic","amenity":"veterinary"}},
+{"lat":38.36982,"lon":-120.7951,"t":{"name":"Tri County Wildlife Care","amenity":"veterinary"}},
+{"lat":38.37181,"lon":-120.80112,"t":{"name":"WellSpace Health","amenity":"clinic","healthcare:speciality":"community","addr:street":"Prospect Drive","addr:housenumber":"11333","addr:postcode":"95642","addr:city":"Jackson"}},
+{"lat":38.3916,"lon":-120.80239,"t":{"name":"South Main Veterinary Hospital","amenity":"veterinary","addr:street":"Main Street","addr:housenumber":"6"}},
+{"lat":38.39809,"lon":-120.80693,"t":{"name":"Amador Equine","amenity":"veterinary","addr:street":"Hanford Street","addr:housenumber":"206","addr:postcode":"95685","addr:city":"Sutter Creek","website":"https://amadorequine.com/"}},
+{"lat":38.41327,"lon":-120.65696,"t":{"name":"Pine Grove Veterinary","amenity":"veterinary"}}
+]}

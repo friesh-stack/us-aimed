@@ -1,0 +1,16 @@
+{"p":[
+{"lat":30.09886,"lon":-96.07906,"t":{"name":"Hempstead Dental","amenity":"dentist"}},
+{"lat":30.10976,"lon":-96.0493,"t":{"name":"DaVita Dialysis","amenity":"clinic","healthcare:speciality":"dialysis"}},
+{"lat":30.13911,"lon":-96.39386,"t":{"name":"DaVita Dialysis","amenity":"clinic","healthcare:speciality":"dialysis"}},
+{"lat":30.13929,"lon":-96.31669,"t":{"name":"Philips Veterinary Hospital","amenity":"veterinary"}},
+{"lat":30.14169,"lon":-96.38381,"t":{"name":"Aspen Dental","amenity":"dentist","healthcare:speciality":"general","addr:street":"US Highway 290 East","addr:housenumber":"802","addr:postcode":"77833","addr:city":"Brenham","phone":"+1-979-353-3027","website":"https://www.aspendental.com/dentist/tx/brenham/802-hwy-290-e","opening_hours":"Mo 09:00-19:00, Tu-Th 08:00-17:00, Fr 08:00-14:00"}},
+{"lat":30.14327,"lon":-96.39091,"t":{"name":"St Joseph Health Primary Care Brenham","amenity":"clinic","healthcare:speciality":"general","addr:street":"US Highway 290 West","addr:housenumber":"110","addr:postcode":"77833","addr:city":"Brenham","website":"https://stjoseph.stlukeshealth.org/locations/primary-care-brenham","opening_hours":"Mo-Fr 08:15-12:00,13:00-17:00"}},
+{"lat":30.14328,"lon":-96.394,"t":{"name":"Smile Keepers","amenity":"dentist","phone":"+1 979-830-5022"}},
+{"lat":30.14424,"lon":-96.39933,"t":{"name":"Baylor Scott & White Clinic - Brenham Hwy 290","amenity":"clinic","addr:street":"US Highway 290 West","addr:housenumber":"604","addr:postcode":"77833","addr:city":"Brenham","phone":"+1-979-337-5400","website":"https://www.bswhealth.com/locations/brenham-hwy-290-clinic"}},
+{"lat":30.14669,"lon":-96.38913,"t":{"name":"Dr. Garral Tiaden, OD","amenity":"clinic","addr:street":"Becker Drive","addr:housenumber":"2448","addr:postcode":"77833","addr:city":"Brenham","phone":"+1-979-836-3597","website":"https://www.facebook.com/people/Dr-Garral-Tiaden-OD/100066594147179/"}},
+{"lat":30.15784,"lon":-96.37442,"t":{"name":"DermSurgery Associates","amenity":"clinic","healthcare:speciality":"dermatology","addr:street":"Niebuhr Street","addr:housenumber":"1910","addr:postcode":"77833","addr:city":"Brenham","phone":"+1-979-353-4267","website":"https://www.dermsurgery.org/locations/brenham-texas/","opening_hours":"Mo-Th 08:00-17:00; Fr 07:30-13:00"}},
+{"lat":30.15902,"lon":-96.40454,"t":{"name":"Health Clinic","amenity":"clinic","addr:city":"Brenham"}},
+{"lat":30.17094,"lon":-96.39819,"t":{"name":"Baylor Scott & White Brenham Clinic","amenity":"clinic","healthcare:speciality":"general"}},
+{"lat":30.18246,"lon":-96.38096,"t":{"name":"Creekside Veterinary Hospital","amenity":"veterinary"}},
+{"lat":30.18605,"lon":-96.41319,"t":{"name":"Washington Animal Clinic","amenity":"veterinary"}}
+]}

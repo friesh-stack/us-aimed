@@ -1,0 +1,4 @@
+{"p":[
+{"lat":31.75739,"lon":-97.56173,"t":{"name":"Clifton Veterinary Clinic","amenity":"veterinary","addr:street":"TX 6","addr:housenumber":"4117","addr:postcode":"76634","addr:city":"Clifton","phone":"+1-254-675-8925","website":"https://www.cliftonvetclinic.com/","opening_hours":"Mo-We, Fr 07:30-17:30; Th 07:30-12:00, 13:30-17:30"}},
+{"lat":31.92251,"lon":-97.65675,"t":{"name":"Mustang Dental Care","amenity":"dentist","addr:street":"River Street","addr:housenumber":"101","addr:postcode":"76665","addr:city":"Meridian","phone":"+1-254-435-6002","opening_hours":"Mo-Th 09:00-17:00"}}
+]}

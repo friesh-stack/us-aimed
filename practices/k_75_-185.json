@@ -1,0 +1,7 @@
+{"p":[
+{"lat":37.80836,"lon":-92.22559,"t":{"name":"Kitten Division","amenity":"veterinary","addr:street":"Ichord Avenue","addr:housenumber":"320","addr:postcode":"65583","phone":"+1-573-336-3939","website":"https://kittendivision.com/","opening_hours":"Mo-Fr 11:00-17:00; Sa-Su 11:00-16:00"}},
+{"lat":37.80924,"lon":-92.21675,"t":{"name":"VA Clinic","amenity":"clinic"}},
+{"lat":37.81441,"lon":-92.22065,"t":{"name":"R Veterinary at Cross Creek","amenity":"veterinary","addr:street":"US HIstoric Rt 66 West","addr:housenumber":"1135","addr:postcode":"65583","addr:city":"Waynesville","opening_hours":"Mo-Fr 08:00-17:00"}},
+{"lat":37.82246,"lon":-92.16051,"t":{"name":"Mercy","amenity":"doctors"}},
+{"lat":37.823,"lon":-92.16105,"t":{"name":"Mercy Clinic Orthopedics - St. Robert","amenity":"doctors"}}
+]}

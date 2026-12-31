@@ -1,0 +1,12 @@
+{"p":[
+{"lat":37.55988,"lon":-85.28439,"t":{"name":"Rhonda Brady DVM - Ridgeview Animal Clinic PLLC","amenity":"veterinary","addr:street":"Scenic Hill Drive","addr:housenumber":"100","addr:postcode":"40033","addr:city":"Lebanon","opening_hours":"Mo-Fr 07:30-17:00; Sa 08:00-12:00"}},
+{"lat":37.56783,"lon":-85.26208,"t":{"name":"All Paws Veterinary Services","amenity":"veterinary","addr:street":"West Walnut Street","addr:housenumber":"445","addr:postcode":"40033","addr:city":"Lebanon","phone":"+1-270-692-1729"}},
+{"lat":37.59701,"lon":-85.24859,"t":{"name":"Preferred Veterinary Care","amenity":"veterinary","addr:street":"Springfield Road","addr:housenumber":"1955","addr:postcode":"40033","addr:city":"Lebanon","phone":"+1-270-692-6787"}},
+{"lat":37.80962,"lon":-85.46825,"t":{"name":"Bluegrass Oral Surgery & Dental Implant Center","amenity":"dentist","addr:street":"West Stephen Foster Avenue","addr:housenumber":"120","addr:postcode":"40004","addr:city":"Bardstown"}},
+{"lat":37.8244,"lon":-85.47071,"t":{"name":"Associates in Dermatology","amenity":"clinic","addr:street":"Portland Avenue","addr:housenumber":"700","addr:postcode":"40004"}},
+{"lat":37.82445,"lon":-85.45571,"t":{"name":"KentuckyOne Primary Care","amenity":"doctors","addr:street":"South Salem Drive","addr:housenumber":"110","addr:postcode":"40004","addr:city":"Bardstown","phone":"+1 502 350 5081","website":"https://www.kentuckyonehealth.org/flaget-primary-care","opening_hours":"Mo-Th 08:00-19:00, Fr 08:00-12:00"}},
+{"lat":37.82447,"lon":-85.45487,"t":{"name":"Bardstown Animal Clinic","amenity":"veterinary","addr:street":"Cardinal Drive","addr:housenumber":"1299","addr:city":"Bardstown"}},
+{"lat":37.82461,"lon":-85.46976,"t":{"name":"Hedgespeth Family Dental","amenity":"dentist","addr:street":"Portland Avenue","addr:housenumber":"798","addr:postcode":"40004","addr:city":"Bardstown"}},
+{"lat":37.82719,"lon":-85.47365,"t":{"name":"Essential Health Care","amenity":"doctors","addr:street":"Morton Avenue","addr:housenumber":"809","addr:postcode":"40004","addr:city":"Bardstown","opening_hours":"Mo-Tu 08:00-17:00; Th-Fr 08:00-17:00"}},
+{"lat":37.83315,"lon":-85.46129,"t":{"name":"Bardstown Vetrinary Clinic","amenity":"veterinary","addr:street":"North 3rd Street","addr:housenumber":"1210","addr:postcode":"40004","addr:city":"Bardstown","website":"https://www.bardstownvet.com/"}}
+]}

@@ -1,0 +1,10 @@
+{"p":[
+{"lat":32.40898,"lon":-81.76537,"t":{"name":"Cotton Ridge Medical Plaza","amenity":"clinic","addr:street":"Fair Road","addr:housenumber":"1601","addr:postcode":"30458","addr:city":"Statesboro"}},
+{"lat":32.4098,"lon":-81.76664,"t":{"name":"Ankle & Foot Associates","amenity":"doctors","healthcare:speciality":"podiatrist","addr:street":"Grady Johnson Road","addr:housenumber":"17","addr:postcode":"30458","addr:city":"Statesboro","website":"https://www.anklesandfeet.com/statesboro-office"}},
+{"lat":32.41139,"lon":-81.76671,"t":{"name":"Statesboro OB/GYN Specialists","amenity":"doctors","addr:street":"Fair Road","addr:housenumber":"1523","addr:postcode":"30458","addr:city":"Statesboro"}},
+{"lat":32.41555,"lon":-81.77033,"t":{"name":"East Georgia Medical Office Building","amenity":"clinic","addr:street":"Fair Road","addr:housenumber":"1499","addr:postcode":"30458","addr:city":"Statesboro"}},
+{"lat":32.43509,"lon":-81.76937,"t":{"name":"Peachtree Immediate Care","amenity":"clinic","addr:street":"Brannen Street","addr:postcode":"30458","addr:city":"statesboro"}},
+{"lat":32.44072,"lon":-81.76821,"t":{"name":"Southern Family Dental Group","amenity":"dentist","addr:street":"Gentilly Rd","addr:housenumber":"108"}},
+{"lat":32.44134,"lon":-81.76187,"t":{"name":"Bray, DMD and Young, DMD","amenity":"dentist","addr:street":"Lester Road","addr:housenumber":"2","addr:postcode":"30458","addr:city":"Statesboro"}},
+{"lat":32.44193,"lon":-81.76202,"t":{"name":"Victoria Family Practice Walk-In Clinid","amenity":"doctors","addr:street":"Lester Road","addr:housenumber":"23","addr:postcode":"30458","addr:city":"Statesboro"}}
+]}

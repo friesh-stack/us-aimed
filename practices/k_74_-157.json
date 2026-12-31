@@ -1,0 +1,20 @@
+{"p":[
+{"lat":37.03866,"lon":-78.4798,"t":{"name":"Centra Medical Group - Keysville","amenity":"doctors","addr:street":"King Street","addr:housenumber":"312","addr:postcode":"23947","addr:city":"Keysville"}},
+{"lat":37.03891,"lon":-78.48304,"t":{"name":"Keysville Pediatrics","amenity":"doctors","healthcare:speciality":"paediatrics","addr:street":"J Street","addr:housenumber":"130","addr:postcode":"23947","addr:city":"Keysville"}},
+{"lat":37.03924,"lon":-78.48289,"t":{"name":"Campbell & Rutherford","amenity":"dentist","healthcare:speciality":"general","addr:street":"J Street","addr:housenumber":"126","addr:postcode":"23947","addr:city":"Keysville"}},
+{"lat":37.12929,"lon":-78.07909,"t":{"name":"Nottoway County Health Department","amenity":"clinic","addr:street":"West Courthouse Road","addr:housenumber":"207","addr:postcode":"23955","addr:city":"Nottoway Courthouse"}},
+{"lat":37.28378,"lon":-78.3929,"t":{"name":"Centra PACE","amenity":"clinic","addr:street":"South Main Street","addr:housenumber":"1530","addr:postcode":"23901","addr:city":"Farmville"}},
+{"lat":37.28557,"lon":-78.37039,"t":{"name":"Ridge Animal Hospital","amenity":"veterinary"}},
+{"lat":37.28936,"lon":-78.3987,"t":{"name":"UVA Dialysis Farmville","amenity":"clinic","healthcare:speciality":"nephrology"}},
+{"lat":37.28973,"lon":-78.39874,"t":{"name":"Centra-Southside clinic","amenity":"clinic"}},
+{"lat":37.29999,"lon":-78.39023,"t":{"name":"Daniel Kingsley","amenity":"doctors","healthcare:speciality":"ophthalmology"}},
+{"lat":37.30025,"lon":-78.39286,"t":{"name":"Longwood Health Services","amenity":"clinic","opening_hours":"Mo-Fr 08:00-17:00"}},
+{"lat":37.30128,"lon":-78.39186,"t":{"name":"Prince Edward Health Clinic","amenity":"clinic"}},
+{"lat":37.30152,"lon":-78.38912,"t":{"name":"Farmville Pediatric Clinic","amenity":"clinic","healthcare:speciality":"paediatrics"}},
+{"lat":37.30422,"lon":-78.39892,"t":{"name":"Dr. Adkins","amenity":"dentist"}},
+{"lat":37.30423,"lon":-78.40418,"t":{"name":"The Cardiovascular Group","amenity":"doctors","addr:housenumber":"900"}},
+{"lat":37.30493,"lon":-78.4146,"t":{"name":"OrthoVirginia","amenity":"doctors","addr:street":"West Third Street","addr:housenumber":"1509","addr:postcode":"23901"}},
+{"lat":37.30546,"lon":-78.41512,"t":{"name":"Southside Optical Center","amenity":"doctors","addr:street":"West Third Street","addr:housenumber":"1511","addr:postcode":"23901"}},
+{"lat":37.47588,"lon":-78.28019,"t":{"name":"Cumberland Animal Hospital","amenity":"veterinary","addr:street":"Hillcrest Road","addr:housenumber":"24","addr:postcode":"23040","addr:city":"Cumberland"}},
+{"lat":37.49734,"lon":-78.24581,"t":{"name":"Cumberland Health Clinic","amenity":"clinic"}}
+]}

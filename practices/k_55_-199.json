@@ -1,0 +1,13 @@
+{"p":[
+{"lat":27.50819,"lon":-99.48851,"t":{"name":"Nueva Vida Maternity Clinic","amenity":"clinic","healthcare:speciality":"fertility"}},
+{"lat":27.50869,"lon":-99.4874,"t":{"name":"Laredo Family Health Clinic","amenity":"clinic"}},
+{"lat":27.53727,"lon":-99.47496,"t":{"name":"Department of Veterans Affairs Laredo VA Outpatient Clinic","amenity":"clinic","addr:street":"Bartlett Avenue","addr:housenumber":"4602","addr:postcode":"78042","addr:city":"Laredo"}},
+{"lat":27.54145,"lon":-99.48834,"t":{"name":"Ahh Smile Family Dentistry","amenity":"dentist","healthcare:speciality":"family_dentistry","addr:street":"East Calton Road","addr:housenumber":"707","addr:postcode":"78041","addr:city":"Laredo","phone":"+1 956-723-5533","website":"https://www.ahhsmile.com","opening_hours":"Mo-Th 08:30-17:30"}},
+{"lat":27.54737,"lon":-99.49486,"t":{"name":"Dr. Marissa Gonzalez, MD","amenity":"doctors","addr:street":"West Hillside Road","addr:housenumber":"220","addr:postcode":"78041","addr:city":"Laredo"}},
+{"lat":27.56533,"lon":-99.4725,"t":{"name":"McPherson Medical Center","amenity":"clinic"}},
+{"lat":27.56632,"lon":-99.47213,"t":{"name":"Northtown Professional Plaza","amenity":"clinic"}},
+{"lat":27.57243,"lon":-99.47309,"t":{"name":"Laredo Emergency Room","amenity":"doctors"}},
+{"lat":27.57324,"lon":-99.47401,"t":{"name":"Menta Dentistry","amenity":"dentist"}},
+{"lat":27.59906,"lon":-99.47965,"t":{"name":"Laredo Emergency Room","amenity":"doctors"}},
+{"lat":27.60603,"lon":-99.47997,"t":{"name":"Laredo Physicians Group","amenity":"doctors","website":"https://laredophysiciansgroup.com/"}}
+]}

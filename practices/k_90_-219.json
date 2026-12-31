@@ -1,0 +1,5 @@
+{"p":[
+{"lat":45.18554,"lon":-109.24713,"t":{"name":"Dr. Larry D. Erpenbach","amenity":"doctors","opening_hours":"We 08:00-17:00"}},
+{"lat":45.19958,"lon":-109.2472,"t":{"name":"SVP Mountainview Clinic","amenity":"doctors","addr:street":"Robinson Lane","addr:housenumber":"10","addr:postcode":"59068","addr:city":"Red Lodge","phone":"+1 406 446 3800","website":"https://www.sclhealth.org/locations/mountain-view-family-medicine/"}},
+{"lat":45.21554,"lon":-109.24271,"t":{"name":"Grizzly Peak Animal Hospital","amenity":"veterinary","addr:street":"Highway 212","addr:housenumber":"7165","addr:postcode":"59041","addr:city":"Red Lodge"}}
+]}

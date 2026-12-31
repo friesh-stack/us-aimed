@@ -1,0 +1,6 @@
+{"p":[
+{"lat":44.00771,"lon":-90.50686,"t":{"name":"Gundersen Tomah Clinic","amenity":"clinic","addr:street":"North Superior Avenue","addr:housenumber":"1330","addr:postcode":"54660","addr:city":"Tomah","phone":"+1 608 372 4111","website":"https://www.gundersenhealth.org/locations/medical-clinics/tomah/"}},
+{"lat":44.12363,"lon":-90.53546,"t":{"name":"Warrens Walk-in Clinic","amenity":"doctors","addr:street":"Unity Drive","addr:housenumber":"101","addr:postcode":"54666","addr:city":"Warrens","phone":"+1 608 374 6671","website":"https://www.tomahhospital.org/services/warrens-clinic","opening_hours":"09:00-18:00; PH off"}},
+{"lat":44.30183,"lon":-90.85393,"t":{"name":"Krohn Clinic","amenity":"clinic","addr:street":"West Adams Street","addr:housenumber":"610","addr:postcode":"54615","addr:city":"Black River Falls","phone":"+1-715-284-4311","website":"https://www.krohnclinic.com/","opening_hours":"Mo-Fr 08:00-17:00"}},
+{"lat":44.30867,"lon":-90.8061,"t":{"name":"Marshfield Clinic Black River Falls Dental center","amenity":"dentist","addr:street":"Lumberjack Guy Road","addr:housenumber":"N6571","addr:postcode":"54615","addr:city":"Black River Falls"}}
+]}

@@ -1,0 +1,9 @@
+{"p":[
+{"lat":36.11437,"lon":-97.8994,"t":{"name":"Healthy Families","amenity":"doctors","addr:street":"North Main Street","addr:housenumber":"500","addr:postcode":"73742","addr:city":"Hennessey"}},
+{"lat":36.33718,"lon":-97.89914,"t":{"name":"Vance AFB Clinic","amenity":"clinic"}},
+{"lat":36.39257,"lon":-97.87423,"t":{"name":"INTEGRIS Health Jim Thorpe Outpatient Rehabilitation Enid","amenity":"clinic","healthcare:speciality":"physiatry","addr:street":"South 3rd Street","addr:housenumber":"401","addr:postcode":"73701","addr:city":"Enid"}},
+{"lat":36.39423,"lon":-97.92722,"t":{"name":"The Cat Clinic","amenity":"veterinary"}},
+{"lat":36.40572,"lon":-97.90958,"t":{"name":"Rose Rock Orthodontics","amenity":"dentist","addr:street":"West Chestnut Avenue","addr:housenumber":"2510","addr:postcode":"73703","addr:city":"Enid"}},
+{"lat":36.42844,"lon":-97.88917,"t":{"name":"Dr. Robi P. Chatterji","amenity":"doctors","healthcare:speciality":"general","addr:street":"North Van Buren Street","addr:housenumber":"3201","addr:postcode":"73703","addr:city":"Enid","phone":"+1-580-237-1877","website":"https://integrishealth.org/doctors/robi-chatterji"}},
+{"lat":36.43443,"lon":-97.72748,"t":{"name":"Steinert Vetinary Clinic","amenity":"veterinary"}}
+]}

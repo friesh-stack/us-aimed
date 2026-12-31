@@ -1,0 +1,6 @@
+{"p":[
+{"lat":39.51358,"lon":-80.24952,"t":{"name":"Manchin Clinic","amenity":"clinic"}},
+{"lat":39.64758,"lon":-80.0025,"t":{"name":"Coliseum Chiropractic","amenity":"clinic"}},
+{"lat":39.64984,"lon":-80.00218,"t":{"name":"Aspen Dental","amenity":"dentist","healthcare:speciality":"dental_oral_maxillo_facial_surgery;dentistry","addr:street":"University Town Centre Drive","addr:housenumber":"3891","addr:postcode":"26501","addr:city":"Morgantown","contact:phone":"+1 681 867-0200","opening_hours":"Mo,We,Th 08:00-17:00; Tu 08:00-19:00; Fr 08:00-13:00 || \"by appointment\""}},
+{"lat":39.71954,"lon":-80.20723,"t":{"name":"Clay-Battelle Community Health Center","amenity":"clinic","addr:street":"Mason Dixon Highway","addr:housenumber":"5861","addr:postcode":"26521","addr:city":"Blacksville","phone":"+13044328211","website":"https://cbhealthwv.org/locations/blacksville/"}}
+]}

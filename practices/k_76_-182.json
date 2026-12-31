@@ -1,0 +1,10 @@
+{"p":[
+{"lat":38.41312,"lon":-90.57992,"t":{"name":"DaVita Dialysis","amenity":"clinic","healthcare:speciality":"nephrology","addr:street":"Walters Drive","addr:housenumber":"40","addr:postcode":"63051","addr:city":"House Springs","website":"https://www.davita.com/locations/MO/HouseSprings/40WaltersPl--11616"}},
+{"lat":38.41345,"lon":-90.57964,"t":{"name":"Ivan Animal Hospital","amenity":"veterinary","addr:street":"Walters Drive","addr:housenumber":"30","addr:postcode":"63051","addr:city":"House Springs"}},
+{"lat":38.4302,"lon":-90.97087,"t":{"name":"Mercy Medical Building","amenity":"clinic","healthcare:speciality":"family_medicine;general","addr:street":"Prairie Dell Road","addr:housenumber":"1935","addr:postcode":"63084","addr:city":"Union","phone":"+1-636-583-2508","website":"https://www.mercy.net/"}},
+{"lat":38.43338,"lon":-90.97562,"t":{"name":"East Central Animal Hospital","amenity":"veterinary","addr:street":"Silo Drive","addr:housenumber":"51","addr:postcode":"63084","addr:city":"Union","phone":"+1-636-744-8387"}},
+{"lat":38.46399,"lon":-90.52281,"t":{"name":"Timber Ridge Dentistry","amenity":"dentist"}},
+{"lat":38.47469,"lon":-90.86772,"t":{"name":"Homestead Veterinary Hospital","amenity":"veterinary","addr:street":"Whispering Hope Drive","addr:housenumber":"105","addr:postcode":"63089","addr:city":"Villa Ridge","website":"https://homesteadvet.net/"}},
+{"lat":38.48529,"lon":-90.77555,"t":{"name":"Pacific Animal Hospital","amenity":"veterinary","addr:street":"West Flier Drive","addr:housenumber":"450","addr:postcode":"63069","addr:city":"Pacific","phone":"+1-636-257-2100","website":"https://pacificvets.com/"}},
+{"lat":38.49567,"lon":-90.62708,"t":{"name":"Mercy Urgent Care and Radiology","amenity":"clinic","healthcare:speciality":"urgent"}}
+]}

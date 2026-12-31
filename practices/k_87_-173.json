@@ -1,0 +1,9 @@
+{"p":[
+{"lat":43.68961,"lon":-86.37854,"t":{"name":"Spectrum Health Ludington Hospital Family Medicine - Hart","amenity":"doctors","addr:street":"North 72nd Avenue","addr:housenumber":"2481","addr:postcode":"49420","addr:city":"Hart","phone":"+1-231-873-2163","website":"https://www.spectrumhealth.org/body.cfm?id=2660&action=detail&ref=20"}},
+{"lat":43.7019,"lon":-86.35655,"t":{"name":"Hart Family Medical","amenity":"clinic","addr:street":"East Main Street","addr:housenumber":"611","addr:postcode":"49420","addr:city":"Hart","phone":"+1-231-873-5675","website":"https://www.mercyhealthphysicianpartners.com/location/Hart_Family_Medical_202"}},
+{"lat":43.78747,"lon":-86.43265,"t":{"name":"Spectrum Health Ludington Hospital Family Medicine - Pentwater","amenity":"doctors","addr:street":"North Hancock Street","addr:housenumber":"500","addr:postcode":"49449","addr:city":"Ludington","phone":"+1-231-869-7051","website":"https://www.spectrumhealth.org/body.cfm?id=2660&action=detail&ref=19"}},
+{"lat":43.95454,"lon":-86.29985,"t":{"name":"Third Coast Family Practice Clinic","amenity":"clinic","addr:street":"West State Street"}},
+{"lat":43.95537,"lon":-86.44299,"t":{"name":"Burgardt Family Dentistry","amenity":"dentist","addr:street":"East Ludington Avenue","addr:housenumber":"410","addr:postcode":"49431","addr:city":"Ludington","phone":"+1-231-843-9810","opening_hours":"Mo-Th08:00-17:00"}},
+{"lat":43.95689,"lon":-86.42138,"t":{"name":"Mercy Health Urgent Care","amenity":"clinic"}},
+{"lat":43.96222,"lon":-86.41889,"t":{"name":"Foot and Ankle Clinic","amenity":"doctors"}}
+]}

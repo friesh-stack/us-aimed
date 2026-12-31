@@ -1,0 +1,20 @@
+{"p":[
+{"lat":45.50942,"lon":-93.00069,"t":{"name":"M Health Fairview Clinic - North Branch","amenity":"clinic","addr:street":"386th Street","addr:housenumber":"5366","addr:postcode":"55056","addr:city":"North Branch"}},
+{"lat":45.56787,"lon":-93.22354,"t":{"name":"Melissa Hutchens DDS","amenity":"dentist"}},
+{"lat":45.57087,"lon":-93.22379,"t":{"name":"Central Lakes Oral and Facial Surgery","amenity":"dentist"}},
+{"lat":45.57131,"lon":-93.20417,"t":{"name":"Cambridge Dental Center","amenity":"dentist"}},
+{"lat":45.57156,"lon":-93.22322,"t":{"name":"Dr. Brian R. Anderson: Family Dentistry","amenity":"dentist"}},
+{"lat":45.57159,"lon":-93.20183,"t":{"name":"VetCare Clinic","amenity":"veterinary"}},
+{"lat":45.57194,"lon":-93.20183,"t":{"name":"iSmile Orthodontics","amenity":"dentist"}},
+{"lat":45.57199,"lon":-93.22254,"t":{"name":"Dental Office","amenity":"dentist"}},
+{"lat":45.57211,"lon":-93.20323,"t":{"name":"Aspen Dental","amenity":"dentist"}},
+{"lat":45.57302,"lon":-93.22588,"t":{"name":"Cambridge Pine City Orthodontics","amenity":"dentist"}},
+{"lat":45.57323,"lon":-93.22589,"t":{"name":"Winkley Orthotics & Prosthetics","amenity":"dentist"}},
+{"lat":45.57327,"lon":-93.20565,"t":{"name":"Embrace Orthodontics","amenity":"dentist","healthcare:speciality":"orthodontics","addr:street":"McKinley Street North","addr:housenumber":"125","addr:postcode":"55008","addr:city":"Cambridge","phone":"+1-763-689-3134","website":"https://embracemn.com","opening_hours":"Mo-Fr 08:00-17:00"}},
+{"lat":45.57346,"lon":-93.20526,"t":{"name":"OMS Specialists","amenity":"dentist","phone":"+1 763-691-8827"}},
+{"lat":45.57414,"lon":-93.20528,"t":{"name":"Cambridge Family Dental","amenity":"dentist"}},
+{"lat":45.57428,"lon":-93.20528,"t":{"name":"Minnesota Sedation Dental","amenity":"dentist"}},
+{"lat":45.58069,"lon":-93.21857,"t":{"name":"East Central Veterinarians","amenity":"veterinary"}},
+{"lat":45.58164,"lon":-93.21944,"t":{"name":"Nystrom & Associates, Ltd.","amenity":"clinic"}},
+{"lat":45.72707,"lon":-93.17092,"t":{"name":"Braham Family Dental","amenity":"dentist","addr:street":"Main Avenue North","addr:housenumber":"302","addr:postcode":"55006","addr:city":"Braham","phone":"+1-320-396-4417","website":"https://www.brahamfamilydental.com/"}}
+]}

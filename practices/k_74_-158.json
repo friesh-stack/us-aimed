@@ -1,0 +1,9 @@
+{"p":[
+{"lat":37.05294,"lon":-78.63559,"t":{"name":"Corban Veterniary Services","amenity":"veterinary","addr:street":"Legrande Avenue","addr:housenumber":"315","addr:postcode":"23923","addr:city":"Charlotte Court House"}},
+{"lat":37.05454,"lon":-78.63643,"t":{"name":"CVHS - Charlotte","amenity":"doctors","healthcare:speciality":"general;stomatology","addr:street":"Legrande Avenue","addr:housenumber":"165","addr:postcode":"23923","addr:city":"Charlotte Court House"}},
+{"lat":37.35733,"lon":-78.82972,"t":{"name":"Appomattox Health Clinic","amenity":"clinic","addr:street":"Court Street","addr:housenumber":"475","addr:city":"Appomattox"}},
+{"lat":37.35868,"lon":-78.83024,"t":{"name":"Paul D. Harvey D.D.S. Family Dentistry","amenity":"dentist","addr:street":"Court Street","addr:housenumber":"589"}},
+{"lat":37.35922,"lon":-78.88742,"t":{"name":"Appomattox Animal Hospital","amenity":"veterinary","addr:street":"Richmond Highway","addr:housenumber":"5399","addr:postcode":"24522","addr:city":"Appomattox"}},
+{"lat":37.36299,"lon":-78.83202,"t":{"name":"Central VA Family Practice","amenity":"clinic","addr:street":"Jones Street","addr:housenumber":"131","addr:postcode":"24522","addr:city":"Appomattox","phone":"+1 434-352-8235","website":"https://www.cvfp.net","opening_hours":"Mo-Fr 08:00-17:00"}},
+{"lat":37.39004,"lon":-78.63998,"t":{"name":"Health Clinic","amenity":"clinic","opening_hours":"\"Open during camp hours.\""}}
+]}

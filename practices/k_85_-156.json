@@ -1,0 +1,22 @@
+{"p":[
+{"lat":42.55261,"lon":-77.69588,"t":{"name":"Tri County Family Medicine","amenity":"clinic"}},
+{"lat":42.55442,"lon":-77.6975,"t":{"name":"Dansville Dental Professionals","amenity":"dentist","addr:street":"Red Jacket Street","addr:housenumber":"25","addr:postcode":"14437","addr:city":"Dansville"}},
+{"lat":42.5593,"lon":-77.69394,"t":{"name":"Internal Medicine","amenity":"doctors"}},
+{"lat":42.55946,"lon":-77.69362,"t":{"name":"Livingston County Reproductive Health Center","amenity":"clinic"}},
+{"lat":42.71786,"lon":-77.99588,"t":{"name":"UR Primary Care","amenity":"doctors","healthcare:speciality":"general","addr:street":"Handley Street","addr:housenumber":"3","addr:postcode":"14530","addr:city":"Perry"}},
+{"lat":42.72376,"lon":-77.87329,"t":{"name":"PRC of the Valleys","amenity":"clinic","healthcare:speciality":"abortion","addr:street":"Main Street","addr:housenumber":"118","addr:postcode":"14510","addr:city":"Mount Morris","website":"https://be-prcv.org/"}},
+{"lat":42.7937,"lon":-77.79936,"t":{"name":"UR Medicine Urgent Care","amenity":"clinic","healthcare:speciality":"urgent","addr:street":"East South Street","addr:housenumber":"50","addr:postcode":"14454","addr:city":"Geneseo","phone":"+1 585-243-9595","website":"https://www.urmc.rochester.edu/locations/urgent-care-geneseo"}},
+{"lat":42.79528,"lon":-77.79226,"t":{"name":"Summit Family Dental Care","amenity":"dentist","addr:street":"Lakeville Road","addr:housenumber":"4186","addr:postcode":"14454","addr:city":"Geneseo","phone":"+15852434867"}},
+{"lat":42.79553,"lon":-77.81672,"t":{"name":"Calm Dental, P.C.","amenity":"dentist","addr:street":"Main Street","addr:housenumber":"109","addr:postcode":"14454","addr:city":"Geneseo"}},
+{"lat":42.79767,"lon":-77.79152,"t":{"name":"UR Medicine Noyes Health – Kidney Disease & Dialysis Center","amenity":"clinic","addr:street":"Millennium Drive","addr:housenumber":"4616","addr:postcode":"14454","addr:city":"Geneseo"}},
+{"lat":42.79896,"lon":-77.82004,"t":{"name":"Lauderdale Health Center","amenity":"clinic","addr:street":"University Drive","addr:housenumber":"60","addr:postcode":"14454","addr:city":"Geneseo","website":"https://www.geneseo.edu/health"}},
+{"lat":42.8003,"lon":-77.78425,"t":{"name":"Rochester Regional Health Urgent Care","amenity":"clinic","healthcare:speciality":"urgent","addr:street":"Gateway Drive","addr:housenumber":"4302","addr:postcode":"14454","addr:city":"Geneseo","phone":"+1 585-295-6760","website":"https://www.rochesterregional.org/locations/geneseo-campus/urgent-care"}},
+{"lat":42.83205,"lon":-77.69222,"t":{"name":"Lakeview Dental","amenity":"dentist","addr:street":"Big Tree Road","addr:housenumber":"6003","addr:postcode":"14480","addr:city":"Lakeville"}},
+{"lat":42.83242,"lon":-77.69202,"t":{"name":"Livonia Veterinary Hospital","amenity":"veterinary","addr:street":"Big Tree Road","addr:housenumber":"6005","addr:postcode":"14480","addr:city":"Lakeville"}},
+{"lat":42.95094,"lon":-77.59519,"t":{"name":"Kloc Family Dental","amenity":"dentist","healthcare:speciality":"dental_oral_maxillo_facial_surgery","addr:street":"West Main Street","addr:housenumber":"67","addr:postcode":"14472","addr:city":"Honeoye Falls","phone":"+1-585-624-2910","website":"http://www.klocfamilydental.com/","opening_hours":"Mo-Th 08:00-17:00"}},
+{"lat":42.95102,"lon":-77.59125,"t":{"name":"Honeoye Falls Family Practice","amenity":"doctors","addr:street":"Ontario Street","addr:housenumber":"23","addr:postcode":"14472","addr:city":"Honeoye Falls"}},
+{"lat":42.95189,"lon":-77.59418,"t":{"name":"Sullivan Orthodontics","amenity":"dentist","healthcare:speciality":"orthodontics","addr:street":"Norton Street","addr:housenumber":"6","addr:postcode":"14472","addr:city":"Honeoye Falls","phone":"+15856244260","website":"http://www.smileswithsullivan.com/","opening_hours":"Mo-Th 08:00-17:00"}},
+{"lat":42.95224,"lon":-77.59411,"t":{"name":"Thera-Vet Acres","amenity":"veterinary","addr:street":"Norton Street","addr:housenumber":"8","addr:postcode":"14472","addr:city":"Honeoye Falls","phone":"+15858723791","website":"http://thera-vet.com/"}},
+{"lat":42.96064,"lon":-77.61633,"t":{"name":"Honeoye Falls Veterinary","amenity":"veterinary","addr:street":"Monroe Street","addr:housenumber":"383","addr:postcode":"14472","addr:city":"Honeoye Falls"}},
+{"lat":42.99887,"lon":-77.50448,"t":{"name":"Mendon Village Animal Hospital","amenity":"veterinary","addr:street":"Pittsford-Mendon Road","addr:housenumber":"1380","addr:postcode":"14506","addr:city":"Mendon"}}
+]}

@@ -1,0 +1,6 @@
+{"p":[
+{"lat":31.68426,"lon":-98.99808,"t":{"name":"Kevin D. Clardy, D.D.S.","amenity":"dentist","healthcare:speciality":"dentistry","addr:street":"Crockett Drive","addr:housenumber":"2221","addr:postcode":"76801","addr:city":"Brownwood","phone":"+1-325-643-6323","website":"https://www.brownwooddentist.com","opening_hours":"Mo-Th 08:00-17:30"}},
+{"lat":31.70115,"lon":-98.98741,"t":{"name":"Coggin Avenue Medical Park","amenity":"clinic"}},
+{"lat":31.72727,"lon":-98.9792,"t":{"name":"Small Animal Medical Center","amenity":"veterinary","addr:street":"North Fisk Avenue","addr:housenumber":"1001-A","addr:postcode":"76801","addr:city":"Brownwood","opening_hours":"Mo-Fr 08:00-17:30"}},
+{"lat":31.73103,"lon":-98.97527,"t":{"name":"Hendrick Health Urgent Care","amenity":"clinic","addr:street":"East Commerce Street","addr:housenumber":"400","addr:postcode":"76801","addr:city":"Brownwood"}}
+]}

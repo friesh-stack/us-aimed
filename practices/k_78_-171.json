@@ -1,0 +1,9 @@
+{"p":[
+{"lat":39.06108,"lon":-85.18951,"t":{"name":"Laughery Valley Veterinary Hospital","amenity":"veterinary","addr:street":"East United States Highway 50","addr:housenumber":"3908","addr:postcode":"47018","addr:city":"Dillsboro","phone":"+1-812-689-6984","website":"https://laugheryvalleyvet.com"}},
+{"lat":39.12976,"lon":-85.29123,"t":{"name":"Osgood Primary Care","amenity":"clinic"}},
+{"lat":39.31004,"lon":-85.21595,"t":{"name":"AccuDoc Urgent Care","amenity":"clinic"}},
+{"lat":39.31269,"lon":-85.20519,"t":{"name":"Margaret Mary Physician Center","amenity":"doctors"}},
+{"lat":39.31289,"lon":-85.20642,"t":{"name":"Margaret Mary Outpatient & Cancer Center","amenity":"clinic"}},
+{"lat":39.35577,"lon":-85.48358,"t":{"name":"Gentle Dentist","amenity":"dentist"}},
+{"lat":39.35925,"lon":-85.48046,"t":{"name":"Accudoc Urgent Care","amenity":"clinic"}}
+]}

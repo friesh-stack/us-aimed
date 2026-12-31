@@ -1,0 +1,4 @@
+{"p":[
+{"lat":31.68232,"lon":-96.48353,"t":{"name":"Gonzalez Family Dentistry","amenity":"dentist","addr:street":"North Sherman Street","addr:housenumber":"300","addr:city":"Mexia","phone":"+1-254-562-5347","website":"https://gonzalezfamilydentist.com/","opening_hours":"Mo-Th 08:00-17:00; Fr 08:00-12:00"}},
+{"lat":31.68434,"lon":-96.48167,"t":{"name":"Tejas Urgent Care","amenity":"clinic","addr:street":"East Milam Street","addr:housenumber":"401","addr:postcode":"76667","addr:city":"Mexia","phone":"+1-254-562 2500","website":"https://tejasurgentcare.com/","opening_hours":"Su 12:00-18:00; Mo-Fr 08:00-19:00; Sa 08:00-18:00"}}
+]}

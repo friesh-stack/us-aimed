@@ -1,0 +1,9 @@
+{"p":[
+{"lat":36.09918,"lon":-119.57239,"t":{"name":"Kings County Health Clinic","amenity":"doctors","addr:street":"Dairy Avenue","addr:housenumber":"1002","addr:postcode":"93212","addr:city":"Corcoran","phone":"+1 800 649 5399","website":"https://www.countyofkings.com/departments/public-health/mcah/clinic-schedules"}},
+{"lat":36.18993,"lon":-119.82294,"t":{"name":"ARIA Community Health Center","amenity":"clinic","addr:street":"Main Street","addr:housenumber":"20326","addr:postcode":"93266","addr:city":"Stratford","phone":"+1-559-947-3505"}},
+{"lat":36.29772,"lon":-119.80079,"t":{"name":"DaVita Dialysis","amenity":"clinic","healthcare:speciality":"nephrology","addr:street":"West Bush Street","addr:housenumber":"1345","addr:postcode":"93245","addr:city":"Lemoore","website":"https://www.davita.com/locations/ca/lemoore/1345-w-bush-st--4450"}},
+{"lat":36.32439,"lon":-119.66675,"t":{"name":"Hanford Medical Pavilion","amenity":"clinic","addr:street":"Mall Drive","addr:housenumber":"115","addr:postcode":"93230","addr:city":"Hanford","phone":"+1-559-582-9000"}},
+{"lat":36.32845,"lon":-119.66908,"t":{"name":"Lacey Medical Plaza","amenity":"clinic"}},
+{"lat":36.32856,"lon":-119.66911,"t":{"name":"Adventist Health Rapid Care","amenity":"clinic","healthcare:speciality":"family_medicine"}},
+{"lat":36.33613,"lon":-119.64561,"t":{"name":"Adventist Health Medical Offices - Hanford","amenity":"clinic","addr:street":"North Douty Street","addr:housenumber":"1025","addr:postcode":"93230","addr:city":"Hanford","phone":"+1 559-583-2100","website":"http://www.ahmedicaloffices.com/"}}
+]}

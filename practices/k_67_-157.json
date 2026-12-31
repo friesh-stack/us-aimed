@@ -1,0 +1,6 @@
+{"p":[
+{"lat":33.90912,"lon":-78.08231,"t":{"name":"Coastal Cosmetic Family Dentistry","amenity":"dentist"}},
+{"lat":33.92851,"lon":-78.02237,"t":{"name":"Dosher Medical","amenity":"clinic"}},
+{"lat":33.95088,"lon":-78.03981,"t":{"name":"Wilmington Eye","amenity":"clinic","healthcare:speciality":"ophthalmology"}},
+{"lat":33.96471,"lon":-78.39704,"t":{"name":"Atlantic Dental Associates","amenity":"dentist","healthcare:speciality":"dentistry","addr:street":"Main Street","addr:housenumber":"5080","addr:postcode":"28470","addr:city":"Shallotte"}}
+]}

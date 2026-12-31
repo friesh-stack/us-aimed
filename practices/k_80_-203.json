@@ -1,0 +1,5 @@
+{"p":[
+{"lat":40.15373,"lon":-101.22621,"t":{"name":"Stratton Medical Clinic","amenity":"doctors"}},
+{"lat":40.17594,"lon":-101.01137,"t":{"name":"Trenton Medical Clinic","amenity":"clinic","addr:street":"East 1st Street","addr:housenumber":"406","addr:postcode":"69044","addr:city":"Trenton","phone":"+1 308 334 5155","website":"https://chmccook.org/hospital-services/clinics-specialists/trenton-medical-clinic"}},
+{"lat":40.41964,"lon":-101.37168,"t":{"name":"Chase County Clinic","amenity":"doctors","addr:street":"North Tecumseh Avenue","addr:housenumber":"308","addr:postcode":"69045","addr:city":"Wauneta","phone":"+1 308 394 5593","website":"https://www.chasecountyhospital.com/about/hours-and-location.html","opening_hours":"Mo,Tu,Th 08:00-12:00,13:00-16:30; Fr 08:00-12:00"}}
+]}

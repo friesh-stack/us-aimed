@@ -1,0 +1,15 @@
+{"p":[
+{"lat":39.05233,"lon":-86.43129,"t":{"name":"Health Lodge","amenity":"clinic","healthcare:speciality":"general","opening_hours":"24/7"}},
+{"lat":39.15497,"lon":-86.49046,"t":{"name":"IU Health Primary Care - Bloomington East","amenity":"doctors","addr:street":"South Clarizz Boulevard","addr:housenumber":"995","addr:postcode":"47401","phone":"+1 812-353-3060","website":"https://iuhealth.org/find-locations/iu-health-primary-care-995-s-clarizz-blvd-bloomington-east","opening_hours":"Mo-Fr 07:00-17:00"}},
+{"lat":39.15598,"lon":-86.49552,"t":{"name":"Furry Friends Veterinary Hospital","amenity":"veterinary","addr:street":"South College Mall Road","addr:housenumber":"857","addr:postcode":"47401","addr:city":"Bloomington"}},
+{"lat":39.15992,"lon":-86.49032,"t":{"name":"Riley Pediatric Primary Care","amenity":"doctors","healthcare:speciality":"paediatrics","addr:street":"South Clarizz Boulevard","addr:housenumber":"651","addr:postcode":"47401","addr:city":"Bloomington","phone":"+1-812-333-2304","website":"https://www.rileychildrens.org/practice-location/riley-pediatric-primary-care-651-s-clarizz-blvd-bloomington"}},
+{"lat":39.1631,"lon":-86.47581,"t":{"name":"Wendy Kinsey Corning","amenity":"doctors","addr:street":"S Park Ridge Rd","addr:housenumber":"383","addr:postcode":"47401","addr:city":"Bloomington","phone":"+1-812-330-5250","website":"https://www.wendycorningmd.com/"}},
+{"lat":39.16503,"lon":-86.47335,"t":{"name":"College Mall Veterinary Hospital","amenity":"veterinary","addr:street":"East Morningside Drive","addr:housenumber":"4517","addr:postcode":"47408","addr:city":"Bloomington","phone":"+1-812-334-1400","website":"https://www.collegemallvet.com/","opening_hours":"Mo-Fr 08:00-18:00"}},
+{"lat":39.16724,"lon":-86.48184,"t":{"name":"Bloomington Veterinary Hospital","amenity":"veterinary","addr:street":"North Smith Road","addr:housenumber":"115","addr:postcode":"47408","addr:city":"Bloomington","phone":"+1-812-339-6115","website":"https://bloomingtonvh.com","opening_hours":"Mo-Fr 07:30-18:00; Sa 08:00-14:00"}},
+{"lat":39.36337,"lon":-86.03231,"t":{"name":"Wakeman VA Clinic Building 1012","amenity":"clinic"}},
+{"lat":39.36337,"lon":-86.03191,"t":{"name":"Wakeman VA Clinic Building 1010","amenity":"clinic"}},
+{"lat":39.4054,"lon":-86.44083,"t":{"name":"Wells Marvel & Hall Family Dentistry","amenity":"dentist"}},
+{"lat":39.40858,"lon":-86.42569,"t":{"name":"Martinsville Family & Internal Medicine","amenity":"clinic","addr:street":"Bill's Boulevard","addr:housenumber":"49","addr:postcode":"46151","addr:city":"Martinsville","phone":"+1-765-349-3627"}},
+{"lat":39.41114,"lon":-86.424,"t":{"name":"Martinsville Dental Clinic","amenity":"dentist","addr:street":"South Ohio Street","addr:housenumber":"1690","addr:postcode":"46151","addr:city":"Martinsville"}},
+{"lat":39.41628,"lon":-86.40877,"t":{"name":"Fast Pace Health","amenity":"clinic","addr:street":"Grand Valley Boulevard","addr:housenumber":"293","addr:postcode":"46151","website":"https://fastpacehealth.com/location/martinsville-in/","opening_hours":"Mo-Sa 08:00-20:00; Su 13:00-17:00"}}
+]}

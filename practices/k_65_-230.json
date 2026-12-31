@@ -1,0 +1,20 @@
+{"p":[
+{"lat":32.50127,"lon":-114.7857,"t":{"name":"San Luis Urgent Care","amenity":"clinic"}},
+{"lat":32.59625,"lon":-114.70169,"t":{"name":"The Pet Clinic","amenity":"veterinary","addr:street":"East Main Street","addr:housenumber":"725","addr:postcode":"85350","addr:city":"Somerton","phone":"+1-928-315-6600","website":"https://www.thepetclinic.vet","opening_hours":"Mo-Fr 08:00-17:00"}},
+{"lat":32.59687,"lon":-114.71154,"t":{"name":"Regional Center for Border Health","amenity":"clinic","addr:street":"South Oak Avenue","addr:housenumber":"151","addr:postcode":"85349","addr:city":"San Luis","website":"https://www.rcfbh.org/"}},
+{"lat":32.59824,"lon":-114.72573,"t":{"name":"Sunset Health","amenity":"clinic"}},
+{"lat":32.6727,"lon":-114.623,"t":{"name":"VA Clinic","amenity":"clinic","addr:street":"South 4th Avenue","addr:postcode":"85364","addr:city":"Yuma","opening_hours":"Mo-Fr 08:00-16:30"}},
+{"lat":32.67331,"lon":-114.62676,"t":{"name":"Red Sea Heart Center","amenity":"doctors","addr:street":"West Catalina Drive","addr:housenumber":"610","addr:postcode":"85364","phone":"+1-928-344-9300"}},
+{"lat":32.67583,"lon":-114.62556,"t":{"name":"Yuma Dentistry 4 Kids","amenity":"dentist"}},
+{"lat":32.67609,"lon":-114.64824,"t":{"name":"Cook Orthodontics","amenity":"dentist","healthcare:speciality":"orthodontics","addr:street":"South Avenue B","addr:housenumber":"2851","addr:postcode":"85364","addr:city":"Yuma","phone":"+1-928-267-1967","website":"https://www.drjeffcook.com/central-yuma-office","opening_hours":"Mo-Fr 08:30-16:30"}},
+{"lat":32.67634,"lon":-114.64645,"t":{"name":"Comprehensive Integrated Care","amenity":"clinic","addr:street":"West 28th Street","addr:housenumber":"2145","addr:postcode":"85364","addr:city":"Yuma"}},
+{"lat":32.67895,"lon":-114.65118,"t":{"name":"Onvida Health Ear, Nose and Throat","amenity":"doctors","healthcare:speciality":"otolaryngology"}},
+{"lat":32.68283,"lon":-114.64526,"t":{"name":"Southwestern Eye Center","amenity":"doctors","addr:street":"West 24th Street","addr:housenumber":"2149","addr:postcode":"85364","phone":"+1-928-726-4120","website":"https://sweye.com/","opening_hours":"Mo-Fr 08:00-17:00"}},
+{"lat":32.68492,"lon":-114.64524,"t":{"name":"Mitch Freeman, M.D.","amenity":"doctors","addr:street":"West 24th Street","addr:housenumber":"2120","addr:postcode":"85364","phone":"+1-928-314-1695"}},
+{"lat":32.68614,"lon":-114.63362,"t":{"name":"Harvest Dental","amenity":"dentist","addr:street":"South Avenue A","addr:housenumber":"suite 1","addr:postcode":"85364","website":"http://dentistyuma.com","opening_hours":"Mo-Fr 07:00-17:00"}},
+{"lat":32.68728,"lon":-114.63277,"t":{"name":"ABC Orthodontics","amenity":"dentist","addr:street":"South Avenue A","addr:housenumber":"2201","addr:postcode":"85364","addr:city":"Yuma"}},
+{"lat":32.69817,"lon":-114.63379,"t":{"name":"Family Dentistry & Orthodontics","amenity":"dentist","healthcare:speciality":"orthodontics"}},
+{"lat":32.69879,"lon":-114.62672,"t":{"name":"PrimeCare urgent care","amenity":"clinic","addr:street":"South 6th Avenue","addr:housenumber":"1581","addr:postcode":"85364"}},
+{"lat":32.6988,"lon":-114.63723,"t":{"name":"NextCare Urgent Care","amenity":"clinic","addr:street":"West 16th Street","addr:housenumber":"1394","addr:postcode":"85364","addr:city":"Yuma","website":"https://nextcare.com/locations/az/yuma/"}},
+{"lat":32.69896,"lon":-114.63609,"t":{"name":"Yuma Regional Medical Center - Gastroenterology","amenity":"doctors","healthcare:speciality":"gastroenterology","opening_hours":"Mo-Fr 07:00-17:00"}}
+]}

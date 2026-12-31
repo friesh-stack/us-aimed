@@ -1,0 +1,7 @@
+{"p":[
+{"lat":37.46841,"lon":-105.87391,"t":{"name":"Convenient Care Community Clinic","amenity":"doctors","healthcare:speciality":"general","addr:street":"Main Street","addr:housenumber":"1131","addr:postcode":"81101","addr:city":"Alamosa","phone":"+1-719-589-2562","website":"https://valley-widehealth.org/valleywide-locations/convenient-care-community-clinic","opening_hours":"Mo-Fr 07:00-19:00; Sa-Su 07:00-17:00; PH off"}},
+{"lat":37.47234,"lon":-105.86848,"t":{"name":"Blanca Peak Dental Center- Dr. Sarah Nazeri","amenity":"dentist","addr:street":"Edison Avenue","addr:housenumber":"100","addr:postcode":"81101","addr:city":"Alamosa"}},
+{"lat":37.47317,"lon":-105.90005,"t":{"name":"Dr. Sowards","amenity":"doctors"}},
+{"lat":37.47478,"lon":-105.89052,"t":{"name":"Valley-Wide Health Systems, Inc.","amenity":"clinic","addr:street":"Market Street","addr:housenumber":"128","addr:city":"Alamosa"}},
+{"lat":37.47755,"lon":-105.89239,"t":{"name":"Cottonwood Dental Center","amenity":"dentist"}}
+]}

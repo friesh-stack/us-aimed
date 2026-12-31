@@ -1,0 +1,16 @@
+{"p":[
+{"lat":39.34609,"lon":-74.46267,"t":{"name":"Foot & Ankle Center","amenity":"clinic","healthcare:speciality":"podiatry","addr:street":"Atlantic Ave","addr:housenumber":"4503","addr:postcode":"08401","addr:city":"Atlantic City","phone":"+1 609-344-3900"}},
+{"lat":39.34791,"lon":-74.46252,"t":{"name":"Act On Women's Health","amenity":"doctors","healthcare:speciality":"OB/GYN"}},
+{"lat":39.34792,"lon":-74.46248,"t":{"name":"Village Medical Primary Care","amenity":"doctors","phone":"+16093186990"}},
+{"lat":39.34852,"lon":-74.46158,"t":{"name":"Atlantic Smiles","amenity":"dentist","healthcare:speciality":"dentistry;orthodontics;paediatrics","addr:street":"Ventnor Avenue","addr:housenumber":"4301","addr:postcode":"08401","addr:city":"Atlantic City","phone":"+1 609-344-1900","website":"http://www.atlanticsmiles.com/atlantic-city-location.html","opening_hours":"Mo-Th 09:00-17:00, Fr 08:00-13:00"}},
+{"lat":39.35092,"lon":-74.45643,"t":{"name":"Affordable Teeth Care","amenity":"dentist","addr:street":"Ventnor Avenue","addr:housenumber":"3805","addr:postcode":"08401","addr:city":"Atlantic City"}},
+{"lat":39.35191,"lon":-74.48098,"t":{"name":"Mark P. Alexander, MD","amenity":"doctors","addr:street":"Wellington Avenue","addr:housenumber":"5301","phone":"+1 609-823-0555","website":"https://www.medamericagroup.com/"}},
+{"lat":39.352,"lon":-74.47704,"t":{"name":"Community Dental","amenity":"dentist","addr:street":"Wellington Avenue","addr:housenumber":"5030","addr:postcode":"08406","addr:city":"Ventnor City"}},
+{"lat":39.35723,"lon":-74.43933,"t":{"name":"Atlantic Health Center P.C.","amenity":"doctors","addr:street":"Atlantic Avenue","addr:housenumber":"2300","addr:postcode":"08401","addr:city":"Atlantic City"}},
+{"lat":39.36257,"lon":-74.42918,"t":{"name":"AtlantiCare Health Plex","amenity":"clinic"}},
+{"lat":39.3635,"lon":-74.42524,"t":{"name":"Southern Jersey Family Medical Centers","amenity":"clinic","addr:street":"Atlantic Avenue","addr:housenumber":"1125","addr:postcode":"08401","addr:city":"Atlantic City","phone":"+1-800-486-0131","website":"https://www.sjfmc.org/women-and-childrens-health-pavilion/","opening_hours":"Mo-We 07:30-16:30; Th 07:30-20:00; Fr 07:30-16:30; Sa off; Su off"}},
+{"lat":39.39266,"lon":-74.39572,"t":{"name":"Medical One","amenity":"clinic"}},
+{"lat":39.39412,"lon":-74.38636,"t":{"name":"Brigantine Animal Hospital","amenity":"veterinary"}},
+{"lat":39.39449,"lon":-74.38921,"t":{"name":"AtlantiCare Primary Physician Group","amenity":"doctors","healthcare:speciality":"general"}},
+{"lat":39.39589,"lon":-74.38651,"t":{"name":"Bayside Dental","amenity":"dentist"}}
+]}

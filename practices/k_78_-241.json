@@ -1,0 +1,6 @@
+{"p":[
+{"lat":39.19637,"lon":-120.23469,"t":{"name":"Urgent Care - Olympic Valley","amenity":"clinic","healthcare:speciality":"emergency","addr:street":"Village South Rd","addr:housenumber":"1885","addr:city":"Olympic Valley"}},
+{"lat":39.27487,"lon":-120.11946,"t":{"name":"Urgent Care","amenity":"clinic"}},
+{"lat":39.32547,"lon":-120.20227,"t":{"name":"Tahoe Forest Orthopedics and Sports Medicine","amenity":"doctors","addr:street":"Lake Ave","addr:housenumber":"10051","phone":"+1-530-587-7461","website":"https://www.tahoeorthopedicsandsports.com"}},
+{"lat":39.3258,"lon":-120.20399,"t":{"name":"Urgent Care","amenity":"doctors"}}
+]}

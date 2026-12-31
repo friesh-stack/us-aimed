@@ -1,0 +1,8 @@
+{"p":[
+{"lat":41.62472,"lon":-74.59602,"t":{"name":"Catskill Veterinary Services","amenity":"veterinary","addr:street":"Rock Hill Drive","addr:housenumber":"230","addr:postcode":"12775-6617","addr:city":"Rock Hill","phone":"+18457965919","website":"https://www.catskillvetservices.com/"}},
+{"lat":41.67362,"lon":-74.83203,"t":{"name":"Bethel Medical","amenity":"doctors"}},
+{"lat":41.78548,"lon":-74.72829,"t":{"name":"Sun River Health","amenity":"clinic"}},
+{"lat":41.78974,"lon":-74.7314,"t":{"name":"Great Expressions Dental","amenity":"dentist","addr:street":"Triangle Road","addr:housenumber":"37","addr:postcode":"12754","addr:city":"Liberty"}},
+{"lat":41.96092,"lon":-74.7633,"t":{"name":"F.A.S.T.","amenity":"doctors"}},
+{"lat":41.96368,"lon":-74.75471,"t":{"name":"Health Lodge","amenity":"clinic"}}
+]}

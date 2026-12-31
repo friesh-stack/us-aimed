@@ -1,0 +1,13 @@
+{"p":[
+{"lat":46.0322,"lon":-118.37915,"t":{"name":"Aspen Dental","amenity":"dentist"}},
+{"lat":46.04277,"lon":-118.36511,"t":{"name":"Denture Design Studio","amenity":"dentist"}},
+{"lat":46.04476,"lon":-118.36082,"t":{"name":"Blue Mountain Dental Care","amenity":"dentist","addr:street":"Business One Circle","addr:housenumber":"1545","addr:postcode":"99362","addr:city":"Walla Walla"}},
+{"lat":46.04807,"lon":-118.34677,"t":{"name":"Sunrise Dental","amenity":"dentist"}},
+{"lat":46.04841,"lon":-118.33151,"t":{"name":"Walla Walla Clinic","amenity":"clinic"}},
+{"lat":46.04901,"lon":-118.33087,"t":{"name":"Walla Walla Clinic","amenity":"clinic"}},
+{"lat":46.04913,"lon":-118.3317,"t":{"name":"Walla Walla Clinic","amenity":"clinic"}},
+{"lat":46.05115,"lon":-118.38823,"t":{"name":"David Royer Dentistry","amenity":"dentist","addr:street":"North College Avenue","addr:housenumber":"100","addr:postcode":"99324","addr:city":"College Place"}},
+{"lat":46.05864,"lon":-118.36825,"t":{"name":"Associated Veterinary Medical Center","amenity":"veterinary","addr:street":"Wildwood Street","addr:housenumber":"208","addr:postcode":"99362","addr:city":"Walla Walla","phone":"+1-509-525-2502","website":"https://avmcww.com/"}},
+{"lat":46.06201,"lon":-118.35604,"t":{"name":"Family Medical Center","amenity":"clinic","addr:street":"West Rose Street","addr:housenumber":"1120","addr:postcode":"99362","addr:city":"Walla Walla","contact:website":"https://www.yvfwc.com/locations/family-medical-center/"}},
+{"lat":46.26935,"lon":-118.15465,"t":{"name":"Waitsburg Clinic","amenity":"clinic"}}
+]}

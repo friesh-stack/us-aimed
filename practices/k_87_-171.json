@@ -1,0 +1,5 @@
+{"p":[
+{"lat":43.69088,"lon":-85.4973,"t":{"name":"Baldwin Family Health Care","amenity":"doctors","addr:street":"Water Tower Road","addr:housenumber":"730","addr:postcode":"49307","addr:city":"Big Rapids"}},
+{"lat":43.90095,"lon":-85.26672,"t":{"name":"Evart Chiropractic Clinic","amenity":"clinic"}},
+{"lat":43.90123,"lon":-85.27577,"t":{"name":"Spectrum Health Evart Clinic","amenity":"clinic","addr:street":"95th Avenue","addr:housenumber":"5991","addr:postcode":"49631","addr:city":"Evart","phone":"+1-231-832-8700"}}
+]}

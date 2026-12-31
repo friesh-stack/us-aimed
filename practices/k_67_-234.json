@@ -1,0 +1,19 @@
+{"p":[
+{"lat":33.65304,"lon":-116.59191,"t":{"name":"Minute Clinic","amenity":"clinic"}},
+{"lat":33.72671,"lon":-116.97188,"t":{"name":"Formica Family Dental","amenity":"dentist"}},
+{"lat":33.72887,"lon":-116.97549,"t":{"name":"Stetson Family Dental Office","amenity":"dentist"}},
+{"lat":33.73154,"lon":-116.972,"t":{"name":"Hemet Smiles","amenity":"dentist"}},
+{"lat":33.74114,"lon":-116.72101,"t":{"name":"Nurse","amenity":"clinic","addr:housenumber":"47"}},
+{"lat":33.74563,"lon":-116.71688,"t":{"name":"Idyllwild Health Clinic","amenity":"clinic"}},
+{"lat":33.75233,"lon":-116.70674,"t":{"name":"Fern Creek Medical Center","amenity":"clinic"}},
+{"lat":33.75356,"lon":-116.95829,"t":{"name":"SJ Medical Group Primary Care","amenity":"doctors","healthcare:speciality":"general","addr:street":"North San Jacinto Street","addr:housenumber":"422","addr:postcode":"92543","addr:city":"Hemet","phone":"+1-951-665-1100","website":"https://www.sjmedicalgroup.com/"}},
+{"lat":33.78189,"lon":-116.93665,"t":{"name":"Soboba Indian Health Clinic","amenity":"clinic"}},
+{"lat":33.81744,"lon":-116.54713,"t":{"name":"Eisenhower Health Center","amenity":"doctors"}},
+{"lat":33.82171,"lon":-116.52865,"t":{"name":"Eisenhower Health Center at Sunrise","amenity":"clinic","addr:street":"South Sunrise Way","addr:housenumber":"151","addr:postcode":"92262","addr:city":"Palm Springs","phone":"+1-760-969-7780"}},
+{"lat":33.82287,"lon":-116.52746,"t":{"name":"VIP Urgent Care","amenity":"clinic","addr:street":"S Sunrise Way","addr:housenumber":"100","addr:postcode":"92262","addr:city":"Palm Springs","phone":"+1-760-969-5999","website":"https://www.vipurgentcares.com/"}},
+{"lat":33.83729,"lon":-116.54151,"t":{"name":"Dreams Fertility","amenity":"clinic","healthcare:speciality":"clinic","addr:street":"E Tachevah Dr Suite 3W-101 -","addr:housenumber":"555","addr:postcode":"92262","addr:city":"Palm Springs","phone":"+1-760-537-3267","website":"https://dreamsfertility.com/","opening_hours":"Mo-Sa 07:00-19:00"}},
+{"lat":33.84127,"lon":-116.5471,"t":{"name":"D Reddy Narayan","amenity":"doctors","addr:street":"North Palm Canyon Drive","addr:housenumber":"1401","addr:postcode":"92262","addr:city":"Palm Springs"}},
+{"lat":33.91934,"lon":-116.94786,"t":{"name":"Beaver Beaumont Urgent Care Center","amenity":"clinic"}},
+{"lat":33.92699,"lon":-116.91636,"t":{"name":"Banning Veterinary Hospital","amenity":"veterinary","addr:street":"West Ramsey Street","addr:housenumber":"3559","addr:postcode":"92220","addr:city":"Banning","phone":"+1-951-849-3864","website":"https://banningvet.com/","opening_hours":"Mo-Fr 08:00-17:00; Sa 08:00-12:00"}},
+{"lat":33.92871,"lon":-116.9707,"t":{"name":"Apex Urgent Care","amenity":"clinic","healthcare:speciality":"Urgent_Care","addr:street":"East 6th Street","addr:housenumber":"851","addr:postcode":"92223","addr:city":"Beaumont","phone":"+1-951-845-2294","website":"www.apexurgentcare.com","opening_hours":"Mo-Fr 09:00-18:00, Sa 09:00-16:00, Su 09:00-14:00"}}
+]}

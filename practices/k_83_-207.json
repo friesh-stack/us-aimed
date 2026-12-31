@@ -1,0 +1,4 @@
+{"p":[
+{"lat":41.66173,"lon":-103.09227,"t":{"name":"Morrill County Hospital Clinic","amenity":"doctors"}},
+{"lat":41.75402,"lon":-103.32403,"t":{"name":"Chimney Rock Medical Center","amenity":"doctors","addr:street":"Main Street","addr:housenumber":"320","addr:postcode":"69334","addr:city":"Bayard","phone":"+1 308 586 1717","website":"http://www.morrillcountyhospital.org/chimney_rock_medical_center.htm","opening_hours":"Mo-Fr 08:00-17:00"}}
+]}

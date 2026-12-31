@@ -1,0 +1,15 @@
+{"p":[
+{"lat":36.54214,"lon":-119.39214,"t":{"name":"Aria Community Health Center","amenity":"clinic","website":"https://ariachc.org"}},
+{"lat":36.54417,"lon":-119.40475,"t":{"name":"Kaweah Health Dinuba Clinic","amenity":"clinic","healthcare:speciality":"general;paediatrics;behavior;gynaecology;cardiology;dermatology;endocrinology;podiatry","addr:street":"Monte Vista Drive","addr:housenumber":"355","addr:postcode":"93618","addr:city":"Dinuba","phone":"+1 559-595-7650","opening_hours":"Mo-Fr 08:00-17:00"}},
+{"lat":36.54592,"lon":-119.37975,"t":{"name":"Adventist Health Medical Office - Dinuba","amenity":"clinic","addr:street":"East El Monte Way","addr:housenumber":"1451","addr:postcode":"93618","addr:city":"Dinuba","phone":"+1 559 591 3342","website":"https://www.adventisthealth.org/pages/oham/orgunitdetails.aspx?OrganizationalUnitId=2942","opening_hours":"Mo-Fr 08:00-18:00"}},
+{"lat":36.54619,"lon":-119.39697,"t":{"name":"Western Dental","amenity":"dentist"}},
+{"lat":36.59716,"lon":-119.44947,"t":{"name":"Cynthia L. Young, MA","amenity":"doctors"}},
+{"lat":36.59842,"lon":-119.44983,"t":{"name":"California KiDDS Pediatric Dentistry","amenity":"dentist"}},
+{"lat":36.60115,"lon":-119.44516,"t":{"name":"Javier Amu Sierra","amenity":"doctors","healthcare:speciality":"paediatrics"}},
+{"lat":36.60333,"lon":-119.44032,"t":{"name":"Adventist Health Medical Office - Reedley","amenity":"clinic","addr:street":"East 11th Street","addr:housenumber":"811","addr:postcode":"93654","addr:city":"Reedley","phone":"+1 559 391 3120","website":"https://www.adventisthealth.org/central-valley/pages/oham/orgunitdetails.aspx?OrganizationalUnitId=2969","opening_hours":"Mo-Fr 07:30-18:00; Sa,Su 09:00-18:00"}},
+{"lat":36.60434,"lon":-119.43616,"t":{"name":"Permabella Permanent Makeup","amenity":"doctors","healthcare:speciality":"plastic_surgery"}},
+{"lat":36.60825,"lon":-119.45379,"t":{"name":"Adventist Health Medical Office - Reedley Women's Health","amenity":"clinic"}},
+{"lat":36.60834,"lon":-119.45168,"t":{"name":"Adventist Health Medical Office - Reedley Cypress","amenity":"clinic"}},
+{"lat":36.60907,"lon":-119.45367,"t":{"name":"Adventist Health Medical Office - Reedley Children's Health","amenity":"clinic"}},
+{"lat":36.74134,"lon":-119.24569,"t":{"name":"Family Healthcare Network","amenity":"clinic","addr:street":"East Kings Canyon Road","addr:housenumber":"30924","phone":"+1 877-960-3426","website":"https://www.fhcn.org/locate/squaw-valley/"}}
+]}

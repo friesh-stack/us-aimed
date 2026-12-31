@@ -1,0 +1,10 @@
+{"p":[
+{"lat":37.10058,"lon":-81.11665,"t":{"name":"Bland Health Clinic","amenity":"clinic","addr:street":"Jackson Street","addr:housenumber":"209","addr:city":"Bland"}},
+{"lat":37.12491,"lon":-81.49273,"t":{"name":"Tazewell County Health Clinic","amenity":"clinic"}},
+{"lat":37.238,"lon":-81.25549,"t":{"name":"MedExpress","amenity":"clinic"}},
+{"lat":37.25742,"lon":-81.21741,"t":{"name":"Shady Spring Dental Care - Bluefield, WV","amenity":"dentist","healthcare:speciality":"dental_oral_maxillo_facial_surgery","addr:street":"Bland Street","addr:housenumber":"2010","addr:postcode":"24701","addr:city":"Bluefield","phone":"+1-304-325-2155","website":"https://www.shadyspringdentalcare.com/our-location-Bluefield-wv/","opening_hours":"Mo-Th 08:00-16:00"}},
+{"lat":37.26341,"lon":-81.18636,"t":{"name":"Veterinary Associates","amenity":"veterinary","addr:street":"East Cumberland Road","addr:housenumber":"4019","addr:postcode":"24701","phone":"+1-304-327-8554","website":"http://vetassoc.com","opening_hours":"Mo-Fr 08:00-17:30; Sa 09:00-12:00"}},
+{"lat":37.26379,"lon":-81.23716,"t":{"name":"Fresenius Kidney Care Two Virginias","amenity":"clinic","healthcare:speciality":"nephrology"}},
+{"lat":37.30567,"lon":-81.14426,"t":{"name":"Mercer County Health Center","amenity":"doctors"}},
+{"lat":37.36255,"lon":-81.11533,"t":{"name":"Southern Highlands Community Mental Health Center","amenity":"clinic"}}
+]}

@@ -1,0 +1,7 @@
+{"p":[
+{"lat":19.56872,"lon":-155.94145,"t":{"name":"Hawai‘i Island Humane Society","amenity":"veterinary","addr:street":"Mamalahoa Highway","addr:housenumber":"78 6767","addr:postcode":"96725","addr:city":"Holualoa"}},
+{"lat":19.57039,"lon":-155.96209,"t":{"name":"Ocean Paws","amenity":"veterinary","phone":"+1-808-990-7297"}},
+{"lat":19.63298,"lon":-155.9786,"t":{"name":"ALII VETERINARY HOSPITAL","amenity":"veterinary","addr:street":"Hualalai Road","addr:housenumber":"75-349","addr:postcode":"96740","addr:city":"Kailua-Kona"}},
+{"lat":19.64655,"lon":-155.98857,"t":{"name":"Crossroads Medical Center","amenity":"clinic","addr:street":"Henry Street","addr:housenumber":"75-1028","addr:postcode":"96740","addr:city":"Kailua Kona"}},
+{"lat":19.6661,"lon":-155.99408,"t":{"name":"West Hawaii Community Health Center - Kealakehe","amenity":"clinic"}}
+]}

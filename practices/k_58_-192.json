@@ -1,0 +1,4 @@
+{"p":[
+{"lat":29.00991,"lon":-95.97443,"t":{"name":"Bay City Imaging","amenity":"clinic","healthcare:speciality":"radiology","addr:street":"Avenue F","addr:housenumber":"720","addr:city":"Bay City","phone":"+1-979-488-4397","website":"https://midcoasthealthsystem.org/service/imaging-centers//","opening_hours":"Mo-Fr 08:00-17:00"}},
+{"lat":29.35522,"lon":-95.6639,"t":{"name":"Veterinarian","amenity":"veterinary"}}
+]}

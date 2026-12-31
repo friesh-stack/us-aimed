@@ -1,0 +1,8 @@
+{"p":[
+{"lat":36.68988,"lon":-101.47807,"t":{"name":"Speciality Clinics of St. Anne","amenity":"clinic","healthcare:speciality":"internal","addr:street":"Northeast 12th Street","addr:housenumber":"350"}},
+{"lat":36.6905,"lon":-101.47849,"t":{"name":"Richard Bohlander DDS","amenity":"dentist","addr:street":"Medical Drive","addr:housenumber":"309"}},
+{"lat":36.69168,"lon":-101.48239,"t":{"name":"Panhandle Veterinary Clinic","amenity":"veterinary","addr:street":"Northwest 14th Street","addr:housenumber":"115","addr:postcode":"73942","addr:city":"Guymon","phone":"+1-580-338-6723","website":"http://www.panhandlevetclinic.com","opening_hours":"Mo,Tu,Th,Fr 07:30-17:30; We 07:30-14:00; Sa,Su closed"}},
+{"lat":36.69222,"lon":-101.47507,"t":{"name":"Texas County Health Center","amenity":"clinic","addr:street":"North East Street","addr:housenumber":"1410"}},
+{"lat":36.6974,"lon":-101.48516,"t":{"name":"High Plains Clinic","amenity":"clinic","addr:street":"North Roosevelt Street","addr:housenumber":"1753"}},
+{"lat":36.69757,"lon":-101.48514,"t":{"name":"Panhandle Pediatrics","amenity":"doctors","healthcare:speciality":"paediatrics","addr:street":"North Roosevelt Street","addr:housenumber":"1753"}}
+]}

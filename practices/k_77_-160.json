@@ -1,0 +1,17 @@
+{"p":[
+{"lat":38.72971,"lon":-79.97007,"t":{"name":"Valley Health Care","amenity":"clinic","addr:street":"Town Center Plaza","addr:housenumber":"46","addr:postcode":"26280","addr:city":"Mill Creek","phone":"+1 304 335 2050","website":"https://vhcwv.org/","opening_hours":"Mo,Tu,Th,Fr 08:00-17:00; We 08:00-20:00"}},
+{"lat":38.89476,"lon":-79.84676,"t":{"name":"Express Care","amenity":"clinic"}},
+{"lat":38.89602,"lon":-79.84377,"t":{"name":"Jeremiah Shelton, DDS","amenity":"doctors"}},
+{"lat":38.91172,"lon":-79.84431,"t":{"name":"Rescare Homecare","amenity":"clinic"}},
+{"lat":38.91497,"lon":-79.84567,"t":{"name":"Frank L. Mams, DDS","amenity":"doctors"}},
+{"lat":38.92395,"lon":-79.84947,"t":{"name":"Rescare Homecare","amenity":"clinic"}},
+{"lat":38.92536,"lon":-79.85048,"t":{"name":"Elkins Dental Laboratory","amenity":"clinic"}},
+{"lat":38.9259,"lon":-79.85429,"t":{"name":"Lab Corporation of America","amenity":"doctors"}},
+{"lat":38.92637,"lon":-79.85355,"t":{"name":"Fresenius Kidney Care","amenity":"clinic","healthcare:speciality":"dialysis"}},
+{"lat":38.92737,"lon":-79.85806,"t":{"name":"Youth Health Services","amenity":"clinic"}},
+{"lat":38.92841,"lon":-79.85325,"t":{"name":"Women's Healthcare","amenity":"clinic"}},
+{"lat":38.9288,"lon":-79.85357,"t":{"name":"Davis Memorial Cancer Car Center","amenity":"clinic"}},
+{"lat":38.93197,"lon":-79.86592,"t":{"name":"Select in Home Services, Onc.","amenity":"clinic"}},
+{"lat":38.93228,"lon":-79.86676,"t":{"name":"Tygart Valley Orthopedics","amenity":"clinic"}},
+{"lat":38.93329,"lon":-79.86829,"t":{"name":"Wilson Martino Dental Associates","amenity":"doctors"}}
+]}

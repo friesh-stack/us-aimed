@@ -1,0 +1,5 @@
+{"p":[
+{"lat":41.82668,"lon":-79.11953,"t":{"name":"Kinzua Veterinary Clinic","amenity":"veterinary","addr:street":"Pennsylvania Avenue East","addr:housenumber":"2029","addr:postcode":"16365","website":"https://kinzuavetclinic.com/"}},
+{"lat":41.84165,"lon":-79.13965,"t":{"name":"Mint Dental","amenity":"dentist"}},
+{"lat":41.84289,"lon":-79.1387,"t":{"name":"Warren Dental","amenity":"dentist","addr:street":"Pennsylvania Avenue East","addr:housenumber":"128","addr:postcode":"16365","addr:city":"Warren"}}
+]}

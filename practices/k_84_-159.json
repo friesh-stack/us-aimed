@@ -1,0 +1,22 @@
+{"p":[
+{"lat":42.07083,"lon":-79.22407,"t":{"name":"Southern Tier Pediatrics Practice","amenity":"doctors","addr:street":"Foote Avenue Extension","addr:housenumber":"1684","addr:postcode":"14701","addr:city":"Jamestown"}},
+{"lat":42.08707,"lon":-79.23234,"t":{"name":"Lane Women’s Health Group","amenity":"doctors","healthcare:speciality":"gynaecology","addr:street":"Foote Avenue","addr:housenumber":"400","addr:postcode":"14701","addr:city":"Jamestown"}},
+{"lat":42.09377,"lon":-79.23662,"t":{"name":"WellNow Urgent Care","amenity":"clinic"}},
+{"lat":42.09408,"lon":-79.23707,"t":{"name":"Riverwalk Medical Center","amenity":"clinic","addr:street":"South Main Street","addr:housenumber":"15","addr:postcode":"14701","addr:city":"Jamestown"}},
+{"lat":42.09529,"lon":-79.25034,"t":{"name":"Options Care Center","amenity":"clinic","healthcare:speciality":"abortion","addr:street":"West 3rd Street","addr:housenumber":"560","addr:postcode":"14701","addr:city":"Jamestown","website":"https://optionscarecenter.com"}},
+{"lat":42.09669,"lon":-79.27439,"t":{"name":"Pet Animal Hospital Inc","amenity":"doctors","healthcare:speciality":"pathology","addr:street":"Glidden Avenue","addr:housenumber":"9","addr:postcode":"14701","addr:city":"Jamestown"}},
+{"lat":42.09772,"lon":-79.2849,"t":{"name":"Jamestown Pediatric Associates","amenity":"doctors","healthcare:speciality":"paediatrics","addr:street":"Fairmount Avenue","addr:housenumber":"816","addr:postcode":"14701","addr:city":"Jamestown"}},
+{"lat":42.0978,"lon":-79.2876,"t":{"name":"Southern Tier Family Dentistry","amenity":"dentist","addr:street":"Fairmount Avenue","addr:housenumber":"870","addr:postcode":"14701","addr:city":"Jamestown"}},
+{"lat":42.09787,"lon":-79.29722,"t":{"name":"WellNow Urgent Care","amenity":"clinic","addr:street":"East Fairmount Avenue","addr:housenumber":"390","addr:postcode":"14750","addr:city":"Lakewood"}},
+{"lat":42.09791,"lon":-79.29737,"t":{"name":"Aspen Dental","amenity":"dentist","addr:street":"East Fairmount Avenue","addr:housenumber":"386","addr:postcode":"14750","addr:city":"Lakewood"}},
+{"lat":42.11371,"lon":-79.24106,"t":{"name":"Peppy Dental","amenity":"dentist","addr:street":"North Main Street","addr:housenumber":"1237","addr:postcode":"14701","addr:city":"Jamestown"}},
+{"lat":42.11541,"lon":-79.25034,"t":{"name":"Jamestown Veterinary Hospital","amenity":"veterinary","addr:street":"Fluvanna Avenue","addr:housenumber":"236","addr:postcode":"14701","addr:city":"Jamestown"}},
+{"lat":42.13785,"lon":-79.24254,"t":{"name":"Moonbrook Veterinary Hospital","amenity":"veterinary","addr:street":"North Main Street Extension","addr:housenumber":"3201","addr:postcode":"14701","addr:city":"Jamestown"}},
+{"lat":42.15463,"lon":-79.40611,"t":{"name":"Chautauqua Veterinary Services","amenity":"veterinary","addr:street":"Stow Ferry Road","addr:housenumber":"5273","addr:postcode":"14710","addr:city":"Ashville"}},
+{"lat":42.20898,"lon":-79.46469,"t":{"name":"Chautauqua Primary Care Clinic","amenity":"doctors","addr:street":"Roberts Avenue","addr:housenumber":"21","addr:postcode":"14722","addr:city":"Chautauqua"}},
+{"lat":42.25081,"lon":-79.49967,"t":{"name":"Chautauqua Lake Dental","amenity":"dentist","phone":"+1-716-753-7612","website":"https://chautauqualakedental.com/"}},
+{"lat":42.44181,"lon":-79.33378,"t":{"name":"Temple Street Dental","amenity":"dentist","addr:street":"Temple Street","addr:housenumber":"53","addr:postcode":"14063","addr:city":"Fredonia","phone":"+1 716 672 5191"}},
+{"lat":42.45926,"lon":-79.31324,"t":{"name":"Aspen Dental","amenity":"dentist","addr:street":"Vineyard Drive","addr:housenumber":"3874","addr:postcode":"14048","addr:city":"Dunkirk"}},
+{"lat":42.46866,"lon":-79.17718,"t":{"name":"Forestville Animal Hospital","amenity":"veterinary","addr:street":"Main Street","addr:housenumber":"27","addr:postcode":"14062","addr:city":"Forestville"}},
+{"lat":42.49238,"lon":-79.32074,"t":{"name":"St. Gianna Pregnancy Outreach Center","amenity":"clinic","healthcare:speciality":"abortion","addr:street":"North Pangolin Street","addr:housenumber":"12","addr:postcode":"14048","addr:city":"Dunkirk"}}
+]}

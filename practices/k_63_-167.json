@@ -1,0 +1,5 @@
+{"p":[
+{"lat":31.59471,"lon":-83.25566,"t":{"name":"Irwin County Health Department","amenity":"doctors","addr:street":"West 4th Street","addr:housenumber":"407","addr:postcode":"31774","addr:city":"Ocilla","phone":"+1 229 468 5003","website":"https://southhealthdistrict.com/county-health-departments/irwin-county-health-department/"}},
+{"lat":31.60174,"lon":-83.25078,"t":{"name":"Urgent Care","amenity":"clinic","addr:street":"North Irwin Avenue","addr:city":"Ocilla"}},
+{"lat":31.95003,"lon":-83.4505,"t":{"name":"Wilcox County Health Department","amenity":"clinic"}}
+]}

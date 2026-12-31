@@ -1,0 +1,13 @@
+{"p":[
+{"lat":48.19527,"lon":-101.33173,"t":{"name":"Minot Smiles Dental Co.","amenity":"dentist","addr:street":"Crossing St SW","addr:housenumber":"3725","addr:postcode":"58701","addr:city":"Minot"}},
+{"lat":48.19892,"lon":-101.29508,"t":{"name":"Aspen Dental","amenity":"dentist"}},
+{"lat":48.2036,"lon":-101.30385,"t":{"name":"Core Animal Clinic","amenity":"veterinary","addr:street":"7th Street Southwest","addr:housenumber":"2910","addr:postcode":"58701","addr:city":"Minot","phone":"+1 701 837 5600","website":"https://coreanimalclinic.com/","opening_hours":"Mo-Fr 08:00-17:30"}},
+{"lat":48.20959,"lon":-101.28154,"t":{"name":"Sanford Highway 2","amenity":"clinic"}},
+{"lat":48.2116,"lon":-101.31251,"t":{"name":"Legacy Health Clinic","amenity":"clinic","healthcare:speciality":"general;iv_therapy;primary_care","addr:street":"20th Avenue Southwest","addr:housenumber":"1324","addr:postcode":"58701","addr:city":"Minot","phone":"+1 701-838-6000","website":"https://www.legacyhealthclinic.org"}},
+{"lat":48.22516,"lon":-101.3103,"t":{"name":"Center For Family Medicine - Minot","amenity":"clinic","addr:street":"11th Avenue Southwest","addr:housenumber":"1201","addr:postcode":"58701-4207","addr:city":"Minot","phone":"+1 701-858-6700"}},
+{"lat":48.25869,"lon":-101.29674,"t":{"name":"Pinkerton Animal Hospital","amenity":"veterinary","addr:street":"North Broadway","addr:housenumber":"2105","addr:postcode":"58703","addr:city":"Minot","phone":"+1 701-852-3055","website":"https://pinkertonanimalhospital.com/","opening_hours":"Mo-Fr 08:00-17:30"}},
+{"lat":48.259,"lon":-101.31852,"t":{"name":"Sanford Northwest Clinic","amenity":"clinic","healthcare:speciality":"general","addr:housenumber":"1500 21st Ave NW","addr:postcode":"58703","addr:city":"Minot","opening_hours":"Mo-Fr 08:00-17:00"}},
+{"lat":48.26952,"lon":-101.2987,"t":{"name":"Community Medical Services","amenity":"clinic","addr:street":"30th Avenue Northwest","addr:housenumber":"300","addr:postcode":"58703","addr:city":"Minot","phone":"+1 701-858-1801","website":"https://communitymedicalservices.org/locations/nd-minot/","opening_hours":"Mo-Fr 06:00-13:00; Sa 07:00-09:00; Su off"}},
+{"lat":48.41714,"lon":-101.3022,"t":{"name":"5th Medical Group - Minot Airforce Base Medical Facility","amenity":"clinic","addr:street":"Missile Avenue","addr:housenumber":"194","addr:postcode":"58705-5024","addr:city":"Minot Afb","website":"https://minot.tricare.mil"}},
+{"lat":48.42146,"lon":-101.32865,"t":{"name":"Minot AFB Veterinary Clinic","amenity":"veterinary"}}
+]}

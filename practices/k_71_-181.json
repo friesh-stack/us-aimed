@@ -1,0 +1,9 @@
+{"p":[
+{"lat":35.53028,"lon":-90.42084,"t":{"name":"Riverside Emergency Medical Service, Incorporated","amenity":"doctors"}},
+{"lat":35.53162,"lon":-90.42262,"t":{"name":"Poinsett County Health Unit","amenity":"clinic"}},
+{"lat":35.61011,"lon":-90.33805,"t":{"name":"Landry and Family Orthodontics","amenity":"dentist","healthcare:speciality":"general"}},
+{"lat":35.61371,"lon":-90.33144,"t":{"name":"East Poinsett Family Health Center","amenity":"doctors"}},
+{"lat":35.87927,"lon":-90.1666,"t":{"name":"E.A. Shaneyfelt","amenity":"clinic","addr:street":"Baltimore Avenue","addr:housenumber":"105","addr:postcode":"72442","addr:city":"Manila"}},
+{"lat":35.8979,"lon":-90.33734,"t":{"name":"Buffalo Island Emergency Medical Services","amenity":"doctors"}},
+{"lat":35.93725,"lon":-90.25839,"t":{"name":"Buffalo Island Medical Clinic","amenity":"clinic","addr:street":"South Main Street","addr:housenumber":"111","addr:postcode":"72438","addr:city":"Leachville"}}
+]}

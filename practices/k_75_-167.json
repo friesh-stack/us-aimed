@@ -1,0 +1,9 @@
+{"p":[
+{"lat":37.55101,"lon":-83.35892,"t":{"name":"Mercy Clinic","amenity":"clinic"}},
+{"lat":37.55208,"lon":-83.35957,"t":{"name":"Jackson Recovery Center","amenity":"clinic"}},
+{"lat":37.55215,"lon":-83.35855,"t":{"name":"Fresenius Kidney Care","amenity":"clinic","healthcare:speciality":"nephrology"}},
+{"lat":37.55878,"lon":-83.39363,"t":{"name":"West Liberty Veterinary Clinic","amenity":"veterinary","addr:street":"KY-15","addr:housenumber":"665","addr:city":"Jackson","website":"https://www.westlibertyvetclinic.com/"}},
+{"lat":37.73294,"lon":-83.06047,"t":{"name":"Mountain Comprehensive Care Center","amenity":"clinic","healthcare:speciality":"mental_health;substance_abuse;addiction","addr:street":"Lakeville Road","addr:housenumber":"28","addr:postcode":"41465","addr:city":"Salyersville","phone":"+1-606-349-3115","website":"https://www.mtcomp.org/magoffin-county-complex","opening_hours":"Mo-Fr 08:00-17:00"}},
+{"lat":37.74226,"lon":-83.04597,"t":{"name":"ARH Medical and Specialty Associates","amenity":"clinic","healthcare:speciality":"general;surgery","addr:street":"Breanna Blvd","addr:housenumber":"186","addr:postcode":"41465","addr:city":"Salyersville","phone":"+1-606-349-6500","website":"https://www.arh.org","opening_hours":"Mo-Fr 08:00-16:30"}},
+{"lat":37.74413,"lon":-83.0565,"t":{"name":"Hope Family Medical Center","amenity":"clinic","addr:street":"Parkway Drive","addr:housenumber":"940","addr:postcode":"41465","addr:city":"Salyersville","phone":"+1-606-349-5126"}}
+]}

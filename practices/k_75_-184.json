@@ -1,0 +1,11 @@
+{"p":[
+{"lat":37.63541,"lon":-91.55036,"t":{"name":"Phelps Health - Salem","amenity":"clinic","healthcare:speciality":"general","addr:street":"Scenic River Blvd","addr:housenumber":"1415","addr:postcode":"65560","addr:city":"Salem","website":"https://phelpshealth.org/locations/phelps-health-salem"}},
+{"lat":37.636,"lon":-91.52439,"t":{"name":"Dent Medical Clinic","amenity":"clinic","healthcare:speciality":"general"}},
+{"lat":37.65957,"lon":-91.5694,"t":{"name":"SMDH Family Medicine","amenity":"clinic"}},
+{"lat":37.66022,"lon":-91.56992,"t":{"name":"SMDH Physician's Office Building 1 (Salem VA and Visiting Clinic)","amenity":"clinic"}},
+{"lat":37.66076,"lon":-91.57025,"t":{"name":"SMDH POB 2 (Physicial Therapy and Air Evac)","amenity":"clinic"}},
+{"lat":37.89792,"lon":-91.78494,"t":{"name":"Carol House Quick Fix","amenity":"veterinary","addr:street":"S US Highway 63","addr:housenumber":"13651","addr:postcode":"65401","phone":"+1-573-465-3099","website":"https://stlspayneuter.org/rolla/","opening_hours":"Tu-Fr 07:30-17:00; Mo 10:30-14:00"}},
+{"lat":37.94028,"lon":-91.79712,"t":{"name":"Mercy","amenity":"clinic","addr:street":"Martin Springs Drive","addr:housenumber":"1605","addr:postcode":"65401","addr:city":"Rolla","website":"https://www.mercy.net/"}},
+{"lat":37.95182,"lon":-91.78108,"t":{"name":"Student Health Complex","amenity":"clinic","addr:street":"West 10th Street","addr:housenumber":"910","addr:postcode":"65409","addr:city":"Rolla","phone":"+1-573-341-4284","website":"https://studenthealth.mst.edu/"}},
+{"lat":37.95206,"lon":-91.74416,"t":{"name":"DaVita Rolla Dialysis","amenity":"clinic","healthcare:speciality":"nephrology"}}
+]}

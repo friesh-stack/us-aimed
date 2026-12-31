@@ -1,0 +1,5 @@
+{"p":[
+{"lat":34.61679,"lon":-89.18724,"t":{"name":"Hickory Flat Clinic","amenity":"doctors","healthcare:speciality":"general","addr:street":"Oak Street","addr:housenumber":"250","addr:postcode":"38633","addr:city":"Hickory Flat","website":"https://hickoryflatclinic.com/"}},
+{"lat":34.75112,"lon":-89.4546,"t":{"name":"Holly Springs VA Clinic","amenity":"doctors","addr:street":"Crescent Meadow Drive","addr:housenumber":"1700","addr:postcode":"38635","addr:city":"Holly Springs","phone":"+1 662 252 2552","website":"https://www.memphis.va.gov/locations/Holly_Springs.asp","opening_hours":"Mo-Fr 07:30-17:00"}},
+{"lat":34.76501,"lon":-89.44692,"t":{"name":"Marshall County Health Department","amenity":"doctors","addr:street":"South Market Street","addr:housenumber":"255","addr:postcode":"38635","addr:city":"Holly Springs","phone":"+1 662 252 4621","website":"https://msdh.ms.gov/msdhsite/_static/19,806,166.html","opening_hours":"Tu,We,Th 08:00-17:00"}}
+]}

@@ -1,0 +1,12 @@
+{"p":[
+{"lat":40.02467,"lon":-79.05263,"t":{"name":"Brown Equine Hospital","amenity":"veterinary","addr:street":"Stoystown Road","addr:housenumber":"876","addr:city":"Somerset"}},
+{"lat":40.24436,"lon":-79.2368,"t":{"name":"excela health","amenity":"clinic"}},
+{"lat":40.28644,"lon":-79.38273,"t":{"name":"MedExpress Urgent Care","amenity":"clinic","addr:street":"Route 30","addr:housenumber":"3876","addr:postcode":"15650","addr:city":"Latrobe","opening_hours":"Mo-Su 08:00-20:00"}},
+{"lat":40.29281,"lon":-79.46143,"t":{"name":"Mountain View Medical Park","amenity":"clinic","addr:street":"Village Drive","addr:housenumber":"200","addr:postcode":"15601","addr:city":"Greensburg","website":"https://www.excelahealth.org/Patients-and-Visitors/Excela-Health-Facilities/Medical-Parks/Mountain-View-Medical-Park"}},
+{"lat":40.29313,"lon":-79.46294,"t":{"name":"Mountain Vierw Dental","amenity":"dentist"}},
+{"lat":40.29886,"lon":-79.49306,"t":{"name":"Willowbrook Dental Associates","amenity":"dentist"}},
+{"lat":40.30434,"lon":-79.49762,"t":{"name":"Planned Parenthood","amenity":"clinic"}},
+{"lat":40.31561,"lon":-79.38388,"t":{"name":"Latrobe Dental Arts","amenity":"dentist"}},
+{"lat":40.44239,"lon":-79.22188,"t":{"name":"Indiana Regional Medical Center at Chestnut Ridge","amenity":"clinic","addr:street":"Colony Boulevard","addr:housenumber":"25","addr:postcode":"15717","addr:city":"Blairsville","phone":"+1 724 459 4762","website":"https://www.indianarmc.org/"}},
+{"lat":40.44272,"lon":-79.22481,"t":{"name":"Blairsville Medical Park","amenity":"clinic","addr:street":"Club Lane","addr:housenumber":"56","addr:postcode":"15717","addr:city":"Blairsville","website":"https://www.independence.health/locations/blairsville-medical-park/"}}
+]}

@@ -1,0 +1,7 @@
+{"p":[
+{"lat":37.83765,"lon":-120.23149,"t":{"name":"Adventist Health","amenity":"doctors"}},
+{"lat":37.8388,"lon":-120.23017,"t":{"name":"Groveland veterinary clinic","amenity":"veterinary","phone":"+1-209-962-7058"}},
+{"lat":37.94315,"lon":-120.43039,"t":{"name":"Jamestown Veterinary Hospital","amenity":"veterinary"}},
+{"lat":37.95492,"lon":-120.42465,"t":{"name":"Satellite Healthcare","amenity":"clinic","healthcare:speciality":"dialysis","addr:street":"State Highway 108","addr:housenumber":"18330"}},
+{"lat":37.96532,"lon":-120.24037,"t":{"name":"Tuolumne MeWuk Indian Health Center","amenity":"clinic","healthcare:speciality":"general","phone":"+1-209-928-5400"}}
+]}

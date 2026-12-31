@@ -1,0 +1,5 @@
+{"p":[
+{"lat":32.71938,"lon":-99.29874,"t":{"name":"Salt Creek Veterinary Hospital","amenity":"veterinary","phone":"+1-325-762-6090","website":"http://www.albanypethospital.com/"}},
+{"lat":32.72939,"lon":-99.2934,"t":{"name":"Fambro Veterinary Clinic","amenity":"veterinary","phone":"+1-325-762-2923"}},
+{"lat":32.73258,"lon":-99.28757,"t":{"name":"Shackelford County Health Clinic","amenity":"doctors","healthcare:speciality":"general","addr:street":"Kenshalo Street","addr:housenumber":"450","addr:postcode":"76430","addr:city":"Albany","phone":"+1-325-762-3661"}}
+]}

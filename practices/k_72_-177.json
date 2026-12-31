@@ -1,0 +1,6 @@
+{"p":[
+{"lat":36.13631,"lon":-88.48916,"t":{"name":"Hometown Health Clinic","amenity":"clinic"}},
+{"lat":36.13646,"lon":-88.4885,"t":{"name":"Hometown Health Clinic Pediatrics","amenity":"clinic"}},
+{"lat":36.28502,"lon":-88.30396,"t":{"name":"Mineral Wells Animal Clinic","amenity":"veterinary","addr:street":"Volunteer Drive","addr:housenumber":"1116","addr:postcode":"38242","addr:city":"Paris"}},
+{"lat":36.30343,"lon":-88.32514,"t":{"name":"Fletcher Dental","amenity":"dentist"}}
+]}

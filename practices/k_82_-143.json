@@ -1,0 +1,6 @@
+{"p":[
+{"lat":41.43761,"lon":-71.48472,"t":{"name":"Village Medical","amenity":"doctors","healthcare:speciality":"general","addr:street":"Kingstown Road","addr:housenumber":"481","addr:postcode":"02879","addr:city":"Wakefield","phone":"+1 401-789-0283","website":"https://www.villagemedical.com/locations/rhode-island/481-kingstown-road-wakefield-ri-02879","opening_hours":"Mo-Fr 08:00-17:00; Sa 09:00-13:00"}},
+{"lat":41.44155,"lon":-71.4967,"t":{"name":"Thundermist Health Center of South County","amenity":"clinic","addr:street":"River Street","addr:housenumber":"1","addr:postcode":"02879","addr:city":"Wakefield","phone":"+1 401 783 0523","website":"http://www.thundermisthealth.org/Locations/SouthCounty.aspx"}},
+{"lat":41.49523,"lon":-71.37583,"t":{"name":"Jamestown Family Practice","amenity":"clinic","addr:street":"Southwest Avenue","addr:housenumber":"20","addr:postcode":"02835","addr:city":"Jamestown"}},
+{"lat":41.49649,"lon":-71.36942,"t":{"name":"Jamesteown Animal Clinic","amenity":"veterinary","addr:street":"Narragansett Avenue","addr:housenumber":"30","addr:postcode":"02835","addr:city":"Jamestown"}}
+]}

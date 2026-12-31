@@ -1,0 +1,13 @@
+{"p":[
+{"lat":43.10721,"lon":-72.42755,"t":{"name":"Bowman Dental","amenity":"dentist"}},
+{"lat":43.12674,"lon":-72.44453,"t":{"name":"Rockingham Medical Group Health Center at Bellows Falls","amenity":"doctors","addr:street":"Hospital Court","addr:housenumber":"1","addr:postcode":"05101","addr:city":"Bellows Falls","phone":"+1 802 463 9000","website":"https://springfieldmed.org/CommunityHealthCenterNetwork/Locations/RockinghamMedicalGroup.aspx"}},
+{"lat":43.29545,"lon":-72.4799,"t":{"name":"Larkin Philip J D.DS..","amenity":"dentist","addr:street":"Main Street","addr:housenumber":"148","addr:postcode":"05156","addr:city":"Springfield","phone":"+1 802 885 4140"}},
+{"lat":43.30069,"lon":-72.49495,"t":{"name":"Springfield Family Dental","amenity":"dentist","addr:street":"Old Chester Road","addr:housenumber":"17","addr:postcode":"05156","addr:city":"Springfield","phone":"+1 802 289 0344","website":"https://dentistryspringfieldvt.com/","opening_hours":"Mo-Th 08:00-17:00"}},
+{"lat":43.30175,"lon":-72.4866,"t":{"name":"Springfield Health Center","amenity":"clinic","healthcare:speciality":"general","addr:street":"River Street","addr:housenumber":"100","addr:postcode":"05156","addr:city":"Springfield","phone":"+1 802 886 8900","website":"http://www.springfieldhealthcenter.org/","opening_hours":"Mo-Fr 08:00-18:00"}},
+{"lat":43.33588,"lon":-72.36686,"t":{"name":"Claremont Animal Hospital","amenity":"veterinary"}},
+{"lat":43.36083,"lon":-72.17598,"t":{"name":"Newport Health Center","amenity":"clinic","addr:street":"John Stark Highway","addr:housenumber":"11","addr:postcode":"03773","addr:city":"Newport","phone":"+1 603 863 4100","website":"https://www.newlondonhospital.org/services/newport_health_center/"}},
+{"lat":43.36438,"lon":-72.11951,"t":{"name":"Wendell Veterinary Clinic","amenity":"veterinary","addr:street":"State Route 103","addr:housenumber":"131","addr:postcode":"03782","addr:city":"Sunapee","phone":"+1-603-863-3631","website":"https://www.wendellveterinaryclinic.com/","opening_hours":"Mo-Sa 08:00-17:00"}},
+{"lat":43.37268,"lon":-72.33733,"t":{"name":"Community Dental Care","amenity":"dentist"}},
+{"lat":43.42054,"lon":-72.00146,"t":{"name":"New London Express Care","amenity":"clinic","healthcare:speciality":"general","addr:street":"County Road","addr:housenumber":"273","addr:postcode":"03257","addr:city":"New London","phone":"+1-603-526-5155","opening_hours":"Mo-Fr 09:00-19:00; Sa 09:00-17:00; Su 09:00-15:00"}},
+{"lat":43.4979,"lon":-72.13566,"t":{"name":"Sugar River Animal Hospital","amenity":"veterinary","addr:street":"Yankee Barn Road","addr:housenumber":"15","addr:postcode":"03753","addr:city":"Grantham","phone":"+1603-287-1181","website":"https://www.sugarriveranimalhospital.com/"}}
+]}

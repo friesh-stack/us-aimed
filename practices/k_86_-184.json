@@ -1,0 +1,9 @@
+{"p":[
+{"lat":43.08535,"lon":-91.5701,"t":{"name":"Gunderson Postville Clinic","amenity":"doctors","addr:street":"South Reynolds Street","addr:housenumber":"107","addr:postcode":"52162","addr:city":"Postville","phone":"+1-563-864-7512","website":"https://www.gundersenhealth.org/palmer/clinic-locations/postville/","opening_hours":"Mo,We,Th 08:00-17:00; Tu 08:00-19:30; Fr 07:30-17:00"}},
+{"lat":43.08637,"lon":-91.56903,"t":{"name":"Postville Medical Clinic","amenity":"doctors"}},
+{"lat":43.18277,"lon":-91.8642,"t":{"name":"Gundersen Calmar Clinic","amenity":"doctors","addr:street":"East Main Street","addr:housenumber":"106","addr:postcode":"52132","addr:city":"Calmar","phone":"+1-563-562-3211","website":"https://www.gundersenhealth.org/locations/medical-clinics/calmar-clinic/","opening_hours":"Mo 07:30-17:30; Tu,We,Th 08:00-17:00; Fr 08:00-16:00"}},
+{"lat":43.29032,"lon":-91.75804,"t":{"name":"Gundersen Decorah Clinic","amenity":"clinic","addr:street":"State Highway 9","addr:housenumber":"1830","addr:postcode":"52101","addr:city":"Decorah","phone":"+1 563 382 3140","website":"https://www.gundersenhealth.org/locations/medical-clinics/decorah/"}},
+{"lat":43.29348,"lon":-91.79461,"t":{"name":"Decorah Veterinary Clinic","amenity":"veterinary","addr:street":"Short Street","addr:housenumber":"806","addr:postcode":"52101","addr:city":"Decorah","opening_hours":"Mo-Fr 07:00-17:00"}},
+{"lat":43.29535,"lon":-91.79126,"t":{"name":"Dental Associates of Decorah","amenity":"dentist","addr:street":"Sanford Street","addr:housenumber":"501","addr:postcode":"52101","addr:city":"Decorah","phone":"+1-563-382-2441","website":"https://dentalassociatesdecorah.com/","opening_hours":"Mo-Fr 07:00-17:00"}},
+{"lat":43.31032,"lon":-91.80544,"t":{"name":"Luther Clinic","amenity":"clinic","phone":"+1-563-387-5400","website":"https://www.winmedical.org/location/luther-clinic/","opening_hours":"Mo-Fr 08:00-17:00"}}
+]}

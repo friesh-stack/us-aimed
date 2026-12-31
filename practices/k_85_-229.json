@@ -1,0 +1,20 @@
+{"p":[
+{"lat":42.53351,"lon":-114.3749,"t":{"name":"Infinity Dental PLLC","amenity":"dentist","addr:street":"Center Street West","addr:housenumber":"901","addr:postcode":"83341","phone":"+1-208-423-5001","website":"https://infinitydental.net/","opening_hours":"We-Th 08:00-17:00; Fr 08:00-14:00; Mo 09:00-18:00"}},
+{"lat":42.55157,"lon":-114.46454,"t":{"name":"Magic Valley Veterinarian Hospital","amenity":"veterinary"}},
+{"lat":42.55481,"lon":-114.46696,"t":{"name":"VA Clinic","amenity":"clinic","opening_hours":"Mo-Fr 08:00-17:30"}},
+{"lat":42.55791,"lon":-114.43978,"t":{"name":"Comfort Care Dental","amenity":"dentist","addr:street":"Eastland Drive North","addr:housenumber":"788","addr:postcode":"83301","addr:city":"Twin Falls"}},
+{"lat":42.55922,"lon":-114.46956,"t":{"name":"Pocock Family Dental","amenity":"dentist","healthcare:speciality":"dentist","addr:street":"Village Park Ave","addr:housenumber":"2167","addr:postcode":"83301","addr:city":"Twin Falls","phone":"+1 208-733-2471","website":"https://www.pocockfamilydental.com/","opening_hours":"Mo-Th 08:00-17:00"}},
+{"lat":42.57739,"lon":-114.47643,"t":{"name":"Physicians Immediate Care Center","amenity":"doctors","addr:street":"Falls Avenue","addr:housenumber":"260","addr:postcode":"83301","addr:city":"Twin Falls","phone":"+1-208-736-7422","website":"https://picctf.com/","opening_hours":"08:00-19:00"}},
+{"lat":42.57753,"lon":-114.48065,"t":{"name":"Sawtooth Surgery Center","amenity":"clinic","healthcare:speciality":"surgery","addr:street":"Falls Avenue West","addr:housenumber":"115","addr:postcode":"83301","addr:city":"Twin Falls","phone":"+1-208-733-1662","website":"http://sawtoothsurgery.com/","opening_hours":"Mo-Fr 05:30-17:00"}},
+{"lat":42.58692,"lon":-114.465,"t":{"name":"Innovative Family Medicine","amenity":"clinic","addr:street":"Fillmore Street","addr:housenumber":"1411","addr:postcode":"83301","addr:city":"Twin Falls"}},
+{"lat":42.58723,"lon":-114.46497,"t":{"name":"Braces R Us Orthodontics - Dr. Troy Williams Twin Falls","amenity":"dentist","healthcare:speciality":"orthodontics","addr:street":"Fillmore Street","addr:housenumber":"1421","addr:postcode":"83301","addr:city":"Twin Falls","opening_hours":"Mo-Fr 08:00-17:00"}},
+{"lat":42.59112,"lon":-114.46758,"t":{"name":"DaVita Dialysis","amenity":"clinic","healthcare:speciality":"nephrology","addr:street":"Pole Line Road East","addr:housenumber":"582"}},
+{"lat":42.59117,"lon":-114.46952,"t":{"name":"Innovative Family Medicine;Innovative Medical Imaging","amenity":"doctors","healthcare:speciality":"radiology","addr:street":"Pole Line Road West","addr:housenumber":"512","addr:postcode":"83301","addr:city":"Twin Falls","opening_hours":"Mo-Fr 08:00-17:00"}},
+{"lat":42.59146,"lon":-114.44192,"t":{"name":"North Canyon Twin Falls Clinic","amenity":"clinic","healthcare:speciality":"orthopaedics;surgery;family_medicine;gastroenterology;physiatry","addr:street":"Canyon Plaza Drive","addr:housenumber":"1674","addr:postcode":"83301","addr:city":"Twin Falls","website":"https://northcanyon.org/locations/twin-falls/twin-falls-clinic/","opening_hours":"Mo-Fr 08:00-17:00"}},
+{"lat":42.59154,"lon":-114.46874,"t":{"name":"Aspen Dental","amenity":"dentist"}},
+{"lat":42.59293,"lon":-114.46973,"t":{"name":"Milan Laser Hair Removal","amenity":"clinic"}},
+{"lat":42.59439,"lon":-114.47279,"t":{"name":"St Luke's Clinic","amenity":"clinic","healthcare:speciality":"neurology","opening_hours":"Mo-Th 08:00-17:00; Fr 08:00-12:00"}},
+{"lat":42.5964,"lon":-114.47525,"t":{"name":"Summit Dental Care","amenity":"dentist","addr:street":"Canyon Crest Drive","addr:housenumber":"285","addr:postcode":"83301","addr:city":"Twin Falls","phone":"+1 208-733-9999","opening_hours":"Mo-Th 08:30-17:00; 09:00-17:00; PH closed"}},
+{"lat":42.65195,"lon":-114.44963,"t":{"name":"North Canyon Jerome Clinic","amenity":"clinic","addr:street":"Heritage Drive","addr:housenumber":"491","addr:postcode":"83338","phone":"+1-208-644-7510","website":"https://northcanyon.org/","opening_hours":"Mo-Fr 08:00-17:00"}},
+{"lat":42.94036,"lon":-114.40464,"t":{"name":"Shoshone Veterinary Hospital","amenity":"veterinary"}}
+]}

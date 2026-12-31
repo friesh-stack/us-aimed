@@ -1,0 +1,9 @@
+{"p":[
+{"lat":40.01743,"lon":-98.04717,"t":{"name":"Superior Animal Hospital","amenity":"veterinary"}},
+{"lat":40.018,"lon":-98.01885,"t":{"name":"Kyle Veterinary Clinic","amenity":"veterinary"}},
+{"lat":40.01974,"lon":-98.07116,"t":{"name":"Superior Vision","amenity":"doctors","addr:street":"North Central Avenue","addr:housenumber":"358","addr:postcode":"68978","addr:city":"Superior","phone":"+1 402 879 3233","website":"https://visionsource-superiorvision.com/"}},
+{"lat":40.02699,"lon":-98.06511,"t":{"name":"Superior Family Medical Center","amenity":"clinic","addr:street":"East 11th Street","addr:housenumber":"525","addr:postcode":"68978","addr:city":"Superior","phone":"+1 402 879 4781","website":"https://www.brodstonehospital.org/clinic/","opening_hours":"Mo-Fr 08:00-17:00; Sa 08:00-12:00"}},
+{"lat":40.1979,"lon":-98.06837,"t":{"name":"Nelson Family Medical Center","amenity":"doctors","addr:street":"West 8th Street","addr:housenumber":"78","addr:postcode":"68961","addr:city":"Nelson","phone":"+1 402 225 2375","website":"https://www.brodstonehospital.org/clinic/","opening_hours":"Mo,We,Th 08:00-12:00; Tu,Fr 13:30-17:00"}},
+{"lat":40.2029,"lon":-98.06769,"t":{"name":"Nelson Dental Clinic","amenity":"dentist","addr:street":"South Main Street","addr:housenumber":"270","addr:postcode":"68961","addr:city":"Nelson","phone":"+1 402 225 2828","website":"https://www.nelsondentalclinic.com/"}},
+{"lat":40.33282,"lon":-98.44757,"t":{"name":"Blue Hill Clinic","amenity":"doctors","addr:street":"North Pine Street","addr:housenumber":"102","addr:postcode":"68930","addr:city":"Blue Hill","phone":"+1 402 756 2141","website":"https://marylanning.org/medical-clinics/blue-hill-medical-clinic/","opening_hours":"Mo-Fr 08:30-12:00,13:00-17:30"}}
+]}

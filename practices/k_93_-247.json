@@ -1,0 +1,7 @@
+{"p":[
+{"lat":46.57275,"lon":-123.2974,"t":{"name":"Valley View Health Clinic","amenity":"clinic"}},
+{"lat":46.81369,"lon":-123.17048,"t":{"name":"Chehalis Tribal Wellness Center","amenity":"clinic"}},
+{"lat":46.82129,"lon":-123.0861,"t":{"name":"Providence","amenity":"clinic","addr:street":"Paulson Street Southwest","addr:housenumber":"18313","addr:postcode":"98579","addr:city":"Rochester","phone":"+1-360-827-8400","website":"https://washington.providence.org/clinics/rochester-family-medicine/","opening_hours":"Mo-Fr 08:00-17:00"}},
+{"lat":46.82132,"lon":-123.08637,"t":{"name":"Northwest Pediatric Center","amenity":"clinic","addr:street":"Paulson Street Southwest","addr:housenumber":"18313","addr:postcode":"98579","addr:city":"Rochester","phone":"+1-360-736-6778","website":"https://nwpeds.com/","opening_hours":"Mo-Fr 09:00-17:00"}},
+{"lat":46.8224,"lon":-123.03894,"t":{"name":"Scatter Creek Animal Clinic","amenity":"veterinary"}}
+]}

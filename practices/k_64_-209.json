@@ -1,0 +1,9 @@
+{"p":[
+{"lat":32.37314,"lon":-104.23157,"t":{"name":"Pecos Valley Urgent Care","amenity":"clinic"}},
+{"lat":32.42108,"lon":-104.22922,"t":{"name":"Harris Dental","amenity":"dentist"}},
+{"lat":32.4319,"lon":-104.22602,"t":{"name":"Carlsbad Animal Clinic","amenity":"veterinary"}},
+{"lat":32.43541,"lon":-104.2341,"t":{"name":"La Cueva Pet Care Center","amenity":"veterinary","addr:street":"West Pierce Street","phone":"+1-575-885-0021","website":"https://lacuevapetcare.com/"}},
+{"lat":32.43648,"lon":-104.23678,"t":{"name":"Fresenius Medical Care","amenity":"clinic","healthcare:speciality":"nephrology"}},
+{"lat":32.43898,"lon":-104.25561,"t":{"name":"Intrepid Wellness Center","amenity":"doctors"}},
+{"lat":32.44379,"lon":-104.26032,"t":{"name":"Sanders Orthopedic","amenity":"clinic","addr:street":"West Pierce Street","addr:housenumber":"2522"}}
+]}

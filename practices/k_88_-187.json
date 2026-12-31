@@ -1,0 +1,22 @@
+{"p":[
+{"lat":44.07565,"lon":-93.22749,"t":{"name":"Free Clinic of Steele County","amenity":"clinic"}},
+{"lat":44.11177,"lon":-93.24965,"t":{"name":"Mayo Clinic Health Systems","amenity":"clinic","addr:street":"Northwest 26th Street","addr:housenumber":"2200","addr:postcode":"55060","phone":"+1-507-451-1120","opening_hours":"Mo-Fr 06:45-19:00; Sa-Su 08:30-17:00"}},
+{"lat":44.29232,"lon":-93.2692,"t":{"name":"Mark Swingen Dental Laboratory","amenity":"dentist","addr:street":"2nd Street Northwest","addr:housenumber":"21"}},
+{"lat":44.42783,"lon":-93.19938,"t":{"name":"Fresenius Medical Care - Cannon Valley Dialysis","amenity":"clinic","healthcare:speciality":"nephrology"}},
+{"lat":44.43153,"lon":-93.19555,"t":{"name":"Countryside Animal Clinic","amenity":"veterinary"}},
+{"lat":44.43713,"lon":-93.18266,"t":{"name":"Minnesota Orthodontics","amenity":"dentist","addr:street":"Jefferson Road","addr:housenumber":"2019","addr:postcode":"55057","addr:city":"Northfield","phone":"+1 507 645 4222","website":"https://www.minnesotaorthodontics.com/northfield-office"}},
+{"lat":44.4372,"lon":-93.18278,"t":{"name":"River Valley Eye Professionals","amenity":"doctors","healthcare:speciality":"optometry","addr:street":"Jefferson Road","addr:housenumber":"2019","addr:postcode":"55057","addr:city":"Northfield","phone":"+1 507 645 9202","website":"https://rvep.com/"}},
+{"lat":44.43779,"lon":-93.1819,"t":{"name":"Heritage Dental Care","amenity":"dentist","addr:street":"Jefferson Road","addr:housenumber":"211","addr:postcode":"55057","addr:city":"Northfield","phone":"+1 507 645 9543","website":"https://www.heritagedentalcare.net/"}},
+{"lat":44.44315,"lon":-93.17592,"t":{"name":"South Suburban Oral & Maxillofacial Surgeons","amenity":"dentist"}},
+{"lat":44.44378,"lon":-93.17502,"t":{"name":"Professional Dental","amenity":"dentist"}},
+{"lat":44.4447,"lon":-93.17106,"t":{"name":"Orthopedic & Fracture Clinic","amenity":"doctors","healthcare:speciality":"orthopaedics","addr:street":"Jefferson Drive","addr:housenumber":"1381","addr:postcode":"55057","addr:city":"Northfield","phone":"+1 507 646 8900","website":"https://www.northfieldhospital.org/orthopedic-fracture-clinic-northfield"}},
+{"lat":44.44525,"lon":-93.17433,"t":{"name":"Allina Clinic","amenity":"clinic"}},
+{"lat":44.44753,"lon":-93.17453,"t":{"name":"Cannon Valley Veterinary Clinic","amenity":"veterinary"}},
+{"lat":44.44867,"lon":-93.16907,"t":{"name":"Professional Drive Dental","amenity":"dentist"}},
+{"lat":44.44896,"lon":-93.16686,"t":{"name":"Johnson Dental","amenity":"dentist"}},
+{"lat":44.45217,"lon":-93.16047,"t":{"name":"Richie Eye Clinic","amenity":"clinic","addr:street":"Division Street","addr:housenumber":"710","addr:postcode":"55057","addr:city":"Northfield","phone":"+1-507-645-2261"}},
+{"lat":44.45544,"lon":-93.16,"t":{"name":"Corbett Chiropractic","amenity":"doctors"}},
+{"lat":44.47087,"lon":-93.18668,"t":{"name":"Mayo Clinic Radiation Therapy","amenity":"doctors","healthcare:speciality":"radiology","addr:street":"North Avenue","addr:housenumber":"1821","addr:postcode":"55057","addr:city":"Northfield"}},
+{"lat":44.47983,"lon":-93.42885,"t":{"name":"Windmill Animal Rescue Shop","amenity":"veterinary","addr:street":"South Main Street","addr:housenumber":"135","addr:postcode":"55046","addr:city":"Lonsdale","phone":"+1-507-210-0118"}},
+{"lat":44.48019,"lon":-93.43266,"t":{"name":"Lonsdale Family Dental Clinic","amenity":"dentist","phone":"+1 507 744-2359","website":"https://www.lonsdalefamilydental.com/"}}
+]}

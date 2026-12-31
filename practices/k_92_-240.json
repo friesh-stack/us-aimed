@@ -1,0 +1,16 @@
+{"p":[
+{"lat":46.20735,"lon":-119.76315,"t":{"name":"Valley Vista Medical Group","amenity":"clinic","addr:street":"Memorial Street","addr:housenumber":"820","addr:postcode":"99350","addr:city":"Prosser","contact:website":"https://www.yvfwc.com/locations/valley-vista-medical-group/"}},
+{"lat":46.20959,"lon":-119.76287,"t":{"name":"Highland Family Dentistry","amenity":"dentist","addr:street":"Highland Drive","addr:housenumber":"1710","addr:city":"Prosser","phone":"+1-509-786-1881"}},
+{"lat":46.21799,"lon":-119.78747,"t":{"name":"Chardonnay Dental","amenity":"dentist","addr:street":"Chardonnay Avenue","addr:housenumber":"250","addr:city":"Prosser"}},
+{"lat":46.25403,"lon":-119.90219,"t":{"name":"Mountainview Women’s Health Center","amenity":"clinic","addr:street":"Division Street","addr:housenumber":"240","addr:postcode":"98930","addr:city":"Grandview","contact:website":"https://www.yvfwc.com/locations/mountainview-womens-health-center/"}},
+{"lat":46.25465,"lon":-119.89801,"t":{"name":"Valley Family Dentistry","amenity":"dentist","healthcare:speciality":"dentistry","addr:street":"East 2nd Street","addr:housenumber":"310","addr:postcode":"98930","addr:city":"Grandview"}},
+{"lat":46.25951,"lon":-119.91617,"t":{"name":"Grandview Medical Center","amenity":"clinic"}},
+{"lat":46.26612,"lon":-119.92248,"t":{"name":"Grandview Medical-Dental Clinic","amenity":"clinic","addr:street":"Wallace Way","addr:housenumber":"1000","addr:postcode":"98930","addr:city":"Grandview","contact:website":"https://www.yvfwc.com/locations/grandview-medical-dental-clinic/"}},
+{"lat":46.31565,"lon":-119.99695,"t":{"name":"Community Dental Care","amenity":"dentist","healthcare:speciality":"general","addr:street":"E Lincoln Ave","addr:housenumber":"1721","addr:postcode":"98944","addr:city":"Sunnyside"}},
+{"lat":46.31626,"lon":-119.99691,"t":{"name":"Rodriguez Dental Center","amenity":"dentist","healthcare:speciality":"general","addr:street":"E Lincoln Ave","addr:housenumber":"1723","addr:postcode":"98944","addr:city":"Sunnyside"}},
+{"lat":46.31628,"lon":-119.99631,"t":{"name":"Sunny Smile Orthodontics","amenity":"dentist","healthcare:speciality":"orthodontics","addr:street":"E Lincoln Ave","addr:housenumber":"1725","addr:postcode":"98944","addr:city":"Sunnyside"}},
+{"lat":46.31639,"lon":-119.98745,"t":{"name":"Neighborhood Health Sunnyside","amenity":"clinic"}},
+{"lat":46.31646,"lon":-119.98506,"t":{"name":"Orthopedics","amenity":"doctors"}},
+{"lat":46.3179,"lon":-119.98461,"t":{"name":"Sunnyside Immediate Care","amenity":"clinic","addr:street":"Yakima Valley Highway","addr:housenumber":"2680","addr:postcode":"98944","addr:city":"Sunnyside","contact:website":"https://www.yvfwc.com/locations/sunnyside-immediate-care/"}},
+{"lat":46.32417,"lon":-119.99117,"t":{"name":"Pet Health Clinic","amenity":"veterinary","addr:street":"East Edison Road","addr:housenumber":"2210","addr:postcode":"98944","addr:city":"Sunnyside"}}
+]}

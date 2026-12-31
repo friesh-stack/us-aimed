@@ -1,0 +1,18 @@
+{"p":[
+{"lat":33.85734,"lon":-98.54992,"t":{"name":"ER Now","amenity":"clinic","healthcare:speciality":"emergency","addr:street":"Southwest Parkway","addr:housenumber":"4121","addr:postcode":"76308","addr:city":"Wichita Falls","phone":"+1 940-264-3766"}},
+{"lat":33.85734,"lon":-98.54184,"t":{"name":"North Texas Surgical Group","amenity":"doctors","healthcare:speciality":"surgery","addr:street":"Southwest Parkway","addr:housenumber":"2945","addr:postcode":"76308","addr:city":"Wichita Falls","phone":"+1-940-687-8000","website":"https://www.northtexassurgicalgroup.com/"}},
+{"lat":33.85893,"lon":-98.53272,"t":{"name":"Live Oak Oral Surgery","amenity":"doctors","healthcare:speciality":"dental_oral_maxillo_facial_surgery"}},
+{"lat":33.86801,"lon":-98.57872,"t":{"name":"The Women's Clinic","amenity":"clinic","addr:street":"Burnside Drive","addr:housenumber":"6","addr:postcode":"76310","addr:city":"Wichita Falls"}},
+{"lat":33.86876,"lon":-98.58144,"t":{"name":"Momentum Specialty Surgery & Stay Suites","amenity":"doctors","healthcare:speciality":"surgery","addr:street":"Burnside Drive","addr:housenumber":"4","addr:postcode":"76310","addr:city":"Wichita Falls","phone":"+1-940-400-6400"}},
+{"lat":33.87352,"lon":-98.57531,"t":{"name":"Orthopedic Associates","amenity":"doctors","addr:street":"West Medical Court","addr:housenumber":"1","addr:postcode":"76310","addr:city":"Wichita Falls"}},
+{"lat":33.87531,"lon":-98.53694,"t":{"name":"Spearmint Dental","amenity":"dentist","addr:street":"Lawrence Road","addr:housenumber":"3201","addr:postcode":"76308","addr:city":"Wichita Falls"}},
+{"lat":33.88387,"lon":-98.53054,"t":{"name":"Rains Dental Care","amenity":"dentist","addr:street":"Kell East Boulevard","addr:housenumber":"2715","addr:postcode":"76308","addr:city":"Wichita Falls"}},
+{"lat":33.90109,"lon":-98.50288,"t":{"name":"Heart Clinic","amenity":"doctors","addr:street":"11th Street","addr:housenumber":"1631","addr:postcode":"76301","addr:city":"Wichita Falls","phone":"+1-940-687-5000","opening_hours":"unknown"}},
+{"lat":33.91048,"lon":-98.53492,"t":{"name":"Simmons and Harlan Veterinary Clinic","amenity":"veterinary","addr:street":"Loop 11","addr:housenumber":"202","addr:postcode":"76306","addr:city":"Wichita Falls"}},
+{"lat":33.92235,"lon":-98.50012,"t":{"name":"Dental Planet","amenity":"dentist","addr:street":"North Scott Avenue","addr:housenumber":"707","addr:postcode":"76306","addr:city":"Wichita Falls"}},
+{"lat":33.95115,"lon":-98.52693,"t":{"name":"Value Smiles","amenity":"dentist","addr:street":"Central Freeway","addr:housenumber":"2710","addr:postcode":"76306","addr:city":"Wichita Falls"}},
+{"lat":33.95369,"lon":-98.51372,"t":{"name":"A Caring Heart","amenity":"veterinary","addr:street":"Sheppard Access Road","addr:housenumber":"3115","addr:postcode":"76306","addr:city":"Wichita Falls"}},
+{"lat":33.95388,"lon":-98.52618,"t":{"name":"Animal Health International","amenity":"veterinary","addr:street":"Central Freeway","addr:housenumber":"2921","addr:postcode":"76306","addr:city":"Wichita Falls"}},
+{"lat":33.95485,"lon":-98.52665,"t":{"name":"P.E.T.S. Clinic","amenity":"veterinary","addr:street":"Central Freeway","addr:housenumber":"3001","addr:postcode":"76306","addr:city":"Wichita Falls"}},
+{"lat":33.96455,"lon":-98.69098,"t":{"name":"Iowa Park Dental","amenity":"dentist","addr:street":"Johnson Road","addr:housenumber":"1400","addr:postcode":"76367","addr:city":"Iowa Park"}}
+]}

@@ -1,0 +1,12 @@
+{"p":[
+{"lat":39.80466,"lon":-88.87865,"t":{"name":"Family Medicine - Mt. Zion","amenity":"clinic","addr:street":"East Lost Bridge Road","addr:housenumber":"4965","addr:postcode":"62521","addr:city":"Decatur","phone":"+1-217-864-5531"}},
+{"lat":39.8211,"lon":-88.88708,"t":{"name":"Fresenius Medical Care","amenity":"clinic","healthcare:speciality":"dialysis","addr:street":"South 44th Street","addr:housenumber":"1830","addr:postcode":"62521","addr:city":"Decatur","phone":"+1-217-423-6760","website":"http://www.ultracare-dialysis.com/"}},
+{"lat":39.82197,"lon":-88.88452,"t":{"name":"Memorial Care Urgent Care on US 36 East","amenity":"clinic","addr:street":"US Route 36 East","addr:housenumber":"4455","addr:postcode":"62521","website":"https://memorial.health/memorial-care-urgent-care-on-us-36-east/overview/","opening_hours":"Mo-Su 08:00-19:30"}},
+{"lat":39.8226,"lon":-88.96113,"t":{"name":"South Shores Medical Center","amenity":"clinic","addr:street":"Southland Drive","addr:housenumber":"550","addr:postcode":"62521","addr:city":"Decatur","website":"https://www.dmhcares.com/location/south-shores-medical-center/"}},
+{"lat":39.82435,"lon":-88.97219,"t":{"name":"Fairview Hospital for Animals","amenity":"veterinary","addr:street":"West South Side Drive","addr:housenumber":"1090","addr:postcode":"62521","addr:city":"Decatur","phone":"+1-217-428-7709","website":"https://fairviewpetvet.com"}},
+{"lat":39.86967,"lon":-88.9718,"t":{"name":"DaVita Dialysis","amenity":"clinic","healthcare:speciality":"nephrology"}},
+{"lat":39.91727,"lon":-88.95367,"t":{"name":"St. Mary's Health Center","amenity":"clinic"}},
+{"lat":39.918,"lon":-88.95356,"t":{"name":"The Back Institute","amenity":"clinic"}},
+{"lat":39.91891,"lon":-88.95461,"t":{"name":"Aspen Dental","amenity":"dentist"}},
+{"lat":39.92186,"lon":-88.95914,"t":{"name":"Gailey Eye Clinic","amenity":"clinic","addr:housenumber":"646","addr:postcode":"62526","addr:city":"Decatur"}}
+]}

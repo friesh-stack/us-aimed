@@ -1,0 +1,5 @@
+{"p":[
+{"lat":36.10336,"lon":-84.59087,"t":{"name":"Wartburg Eye Center","amenity":"doctors","healthcare:speciality":"ophthalmology","addr:street":"Main Street","addr:housenumber":"940","addr:postcode":"37887","addr:city":"Wartburg"}},
+{"lat":36.10403,"lon":-84.58031,"t":{"name":"Family Medicine West","amenity":"clinic","healthcare:speciality":"surgery;general;pharmacy","addr:street":"Knoxville Highway","addr:housenumber":"1236","addr:postcode":"37887","addr:city":"Wartburg"}},
+{"lat":36.10431,"lon":-84.5864,"t":{"name":"Morgan County Health Department","amenity":"clinic","addr:street":"Knoxville Highway","addr:housenumber":"1103","addr:postcode":"37887","addr:city":"Wartburg","opening_hours":"Mo-Fr 08:00-16:30"}}
+]}

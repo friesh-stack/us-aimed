@@ -1,0 +1,8 @@
+{"p":[
+{"lat":35.06109,"lon":-89.40515,"t":{"name":"Moscow Family Medical","amenity":"clinic"}},
+{"lat":35.24275,"lon":-89.32949,"t":{"name":"Middlecoff Dental Group","amenity":"dentist"}},
+{"lat":35.24504,"lon":-89.3642,"t":{"name":"Elite Pediatric and Adolescent Medicine","amenity":"doctors","healthcare:speciality":"paediatrics"}},
+{"lat":35.24587,"lon":-89.36429,"t":{"name":"Somerville Dental Associates","amenity":"dentist"}},
+{"lat":35.26032,"lon":-89.00831,"t":{"name":"Fast Pace Primary Care","amenity":"clinic"}},
+{"lat":35.27848,"lon":-89.02823,"t":{"name":"Hardeman County Health Department","amenity":"clinic"}}
+]}

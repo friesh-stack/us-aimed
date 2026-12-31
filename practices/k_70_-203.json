@@ -1,0 +1,6 @@
+{"p":[
+{"lat":35.1091,"lon":-101.36075,"t":{"name":"Claude Family Medical Clinic","amenity":"clinic","addr:street":"South Parks Street","addr:housenumber":"201","addr:postcode":"79019","addr:city":"Claude"}},
+{"lat":35.11502,"lon":-101.37088,"t":{"name":"Claude Veterinary Hospital","amenity":"veterinary","addr:street":"North Wilson Street","addr:housenumber":"400","addr:postcode":"79019","addr:city":"Claude"}},
+{"lat":35.33242,"lon":-101.39441,"t":{"name":"Carson County Veterinary Clinic","amenity":"veterinary","addr:street":"United States Highway 60","addr:housenumber":"1329","addr:postcode":"79068","addr:city":"Panhandle","phone":"+1 806-537-3522","website":"https://carsoncountyvet.com/","opening_hours":"Mo-Fr 08:00-18:00"}},
+{"lat":35.33898,"lon":-101.37685,"t":{"name":"Family Care Clinic of Panhandle","amenity":"clinic","addr:street":"West US Highway 60","addr:housenumber":"102","addr:postcode":"79068","addr:city":"Panhandle"}}
+]}

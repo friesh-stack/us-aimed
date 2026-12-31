@@ -1,0 +1,5 @@
+{"p":[
+{"lat":44.63622,"lon":-88.74393,"t":{"name":"We Care Animal Hospital","amenity":"veterinary","addr:street":"Industrial Avenue","addr:housenumber":"421","addr:postcode":"54929","addr:city":"Clintonville","phone":"+1 715-823-8387"}},
+{"lat":44.78111,"lon":-88.5765,"t":{"name":"Prevea Shawano Health Center","amenity":"clinic","addr:street":"East Green Bay Street","addr:housenumber":"1300","addr:postcode":"54166","addr:city":"Shawano"}},
+{"lat":44.88421,"lon":-88.65167,"t":{"name":"Menominee Tribal Clinic","amenity":"clinic","addr:street":"Wolf River Drive","addr:housenumber":"W3275","addr:city":"Keshena"}}
+]}

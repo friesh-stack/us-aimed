@@ -1,0 +1,11 @@
+{"p":[
+{"lat":37.59385,"lon":-93.40103,"t":{"name":"CMH Walk In Clinc","amenity":"clinic"}},
+{"lat":37.61453,"lon":-93.41219,"t":{"name":"Blue Cedar Dentistry","amenity":"dentist","addr:street":"North Main Avenue","addr:housenumber":"121","addr:postcode":"65613","addr:city":"Bolivar","website":"https://bluecedardentistry.com/"}},
+{"lat":37.61458,"lon":-93.41068,"t":{"name":"Bolivar Dental Clinic","amenity":"dentist","addr:street":"East Broadway Street","addr:housenumber":"203","addr:postcode":"65613","addr:city":"Bolivar","website":"https://ozarkschc.com/locations/bolivar-dental-clinic/"}},
+{"lat":37.62623,"lon":-93.10559,"t":{"name":"Moore","amenity":"veterinary","addr:street":"S Ash St","addr:postcode":"65622","addr:city":"Buffalo"}},
+{"lat":37.64243,"lon":-93.0931,"t":{"name":"Restoring Hope Excel Program","amenity":"clinic"}},
+{"lat":37.64353,"lon":-93.10478,"t":{"name":"CMH","amenity":"clinic","addr:street":"Ash St","addr:postcode":"65622","addr:city":"Buffalo"}},
+{"lat":37.64418,"lon":-93.09266,"t":{"name":"Applewood Lane","amenity":"clinic"}},
+{"lat":37.64501,"lon":-93.10479,"t":{"name":"Cox Health","amenity":"clinic","addr:street":"N Ash St","addr:housenumber":"119","addr:postcode":"65622","addr:city":"Buffalo"}},
+{"lat":37.64773,"lon":-93.47394,"t":{"name":"Countryside Veterinary","amenity":"veterinary"}}
+]}

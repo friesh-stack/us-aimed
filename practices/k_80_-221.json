@@ -1,0 +1,4 @@
+{"p":[
+{"lat":40.3018,"lon":-110.00029,"t":{"name":"Larsen-Haslem Dental","amenity":"dentist","healthcare:speciality":"dentistry","addr:street":"West 200 North","addr:housenumber":"481","addr:postcode":"84066","addr:city":"Roosevelt"}},
+{"lat":40.3597,"lon":-110.28578,"t":{"name":"The Clinic","amenity":"clinic","addr:city":"Altamont","opening_hours":"Tu 10:00-16:00"}}
+]}

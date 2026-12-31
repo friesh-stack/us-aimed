@@ -1,0 +1,18 @@
+{"p":[
+{"lat":41.79159,"lon":-80.9478,"t":{"name":"Geneva Family Health Center","amenity":"clinic","addr:street":"South Broadway","addr:housenumber":"1028","addr:postcode":"44041","addr:city":"Geneva"}},
+{"lat":41.8039,"lon":-80.94809,"t":{"name":"Hergenroeder Orthopedic Clinic","amenity":"clinic","addr:street":"South Broadway","addr:housenumber":"96","addr:postcode":"44041","addr:city":"Geneva"}},
+{"lat":41.80651,"lon":-80.94397,"t":{"name":"Dr. Cooper Owens","amenity":"dentist","addr:street":"East Main Street","addr:housenumber":"220","addr:postcode":"44041","addr:city":"Geneva"}},
+{"lat":41.86666,"lon":-80.78139,"t":{"name":"Dental Specialists of Ashtabula","amenity":"dentist","addr:street":"Main Avenue","addr:housenumber":"4430","addr:postcode":"44004","addr:city":"Ashtabula"}},
+{"lat":41.87009,"lon":-80.78466,"t":{"name":"Prospect Urgent Care","amenity":"clinic","addr:street":"West Prospect Road","addr:housenumber":"417","addr:postcode":"44004","addr:city":"Ashtabula"}},
+{"lat":41.87776,"lon":-80.75859,"t":{"name":"William S. Mirando Dermatology","amenity":"clinic","addr:street":"North Ridge Road East","addr:housenumber":"2885","addr:postcode":"44004","addr:city":"Ashtabula"}},
+{"lat":41.87848,"lon":-80.75318,"t":{"name":"Aspen Dental","amenity":"dentist","addr:street":"North Ridge Road East","addr:housenumber":"3228","addr:postcode":"44004","addr:city":"Ashtabula"}},
+{"lat":41.88117,"lon":-80.79865,"t":{"name":"Ashtabula Family Health Center","amenity":"clinic","addr:street":"Lake Avenue","addr:housenumber":"2259","addr:postcode":"44004","addr:city":"Ashtabula"}},
+{"lat":41.88203,"lon":-80.79986,"t":{"name":"Cleveland Dental Institute","amenity":"dentist","addr:street":"Lake Avenue","addr:housenumber":"2203","addr:postcode":"44004","addr:city":"Ashtabula"}},
+{"lat":41.88241,"lon":-80.80017,"t":{"name":"Ashtabula Dialysis Center","amenity":"clinic","addr:street":"Lake Avenue","addr:housenumber":"2117","addr:postcode":"44004","addr:city":"Ashtabula"}},
+{"lat":41.88306,"lon":-80.75328,"t":{"name":"University Hospitals","amenity":"clinic","addr:street":"Ashtabula Mall Boulevard","addr:housenumber":"500","addr:postcode":"44004","addr:city":"Ashtabula"}},
+{"lat":41.8881,"lon":-80.80428,"t":{"name":"Harbor Veterinary Clinic","amenity":"veterinary","addr:street":"Lake Avenue","addr:housenumber":"1230","addr:postcode":"44004","addr:city":"Ashtabula"}},
+{"lat":41.88901,"lon":-80.80428,"t":{"name":"University Hospitals","amenity":"clinic","addr:street":"Lake Avenue","addr:housenumber":"1184","addr:postcode":"44004","addr:city":"Ashtabula"}},
+{"lat":41.9319,"lon":-80.60495,"t":{"name":"University Hospitals","amenity":"clinic","addr:street":"West Main Road","addr:housenumber":"384","addr:postcode":"44030","addr:city":"Conneaut"}},
+{"lat":41.93212,"lon":-80.60438,"t":{"name":"Conneaut Creek Veterinary Clinic","amenity":"veterinary","addr:street":"West Main Road","addr:housenumber":"382","addr:postcode":"44030","addr:city":"Conneaut"}},
+{"lat":41.93365,"lon":-80.60442,"t":{"name":"Conneaut Family Health Center","amenity":"clinic","addr:street":"West Main Road","addr:housenumber":"354","addr:postcode":"44030","addr:city":"Conneaut"}}
+]}

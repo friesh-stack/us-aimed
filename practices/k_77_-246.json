@@ -1,0 +1,10 @@
+{"p":[
+{"lat":38.61087,"lon":-122.8685,"t":{"name":"Redwood Empire Dermatology Inc","amenity":"doctors","healthcare:speciality":"dermatology","addr:street":"East Street","addr:housenumber":"301","addr:city":"Healdsburg","phone":"+1-707-433-4239","website":"https://www.sonomaderm.com/"}},
+{"lat":38.63777,"lon":-122.87448,"t":{"name":"Animal Center Healdsburg","amenity":"veterinary"}},
+{"lat":38.75425,"lon":-122.61385,"t":{"name":"Happy Smiles Dental Pratice","amenity":"dentist"}},
+{"lat":38.94939,"lon":-122.6286,"t":{"name":"San Francisco Veterans Affairs Hospital Outpatient Clinic","amenity":"clinic","addr:street":"Lakeshore Drive","addr:housenumber":"15145","addr:postcode":"95422","addr:city":"Clearlake"}},
+{"lat":38.95019,"lon":-122.62935,"t":{"name":"Simon Lee D.D.S.","amenity":"dentist","healthcare:speciality":"dentistry","addr:street":"Lakeshore Drive","addr:housenumber":"15135","addr:postcode":"95422","addr:city":"Clearlake","phone":"+1707994600"}},
+{"lat":38.95048,"lon":-122.62874,"t":{"name":"Adventist Health Clear Lake Medical Office - Clearlake, Live Well Program","amenity":"clinic","healthcare:speciality":"psychiatry;dentistry;vaccination;chiropractic","addr:street":"Lakeshore Drive","addr:housenumber":"15230","addr:postcode":"95422","addr:city":"Clearlake","phone":"+1-707-995-4545","website":"https://www.adventisthealth.org/locations/adventist-health-clear-lake-medical-office-clear2/","opening_hours":"Mo-Fr 08:00-18:00; PH off"}},
+{"lat":38.96098,"lon":-122.63069,"t":{"name":"Clearlake Dental","amenity":"dentist","addr:street":"Old Highway 53","addr:housenumber":"3560","addr:postcode":"95422","addr:city":"Clearlake","contact:phone":"+1 707-994-9414","website":"https://kinseldental.com/","opening_hours":"Mo-Fr 08:30-16:30; Sa-Su off"}},
+{"lat":38.9624,"lon":-122.64081,"t":{"name":"Lake County Tribal Health Southshore Clinic","amenity":"clinic","addr:street":"Olympic Drive","addr:housenumber":"14440","addr:postcode":"95422","addr:city":"Clearlake","website":"https://www.lcthc.com/locations/southshore/"}}
+]}

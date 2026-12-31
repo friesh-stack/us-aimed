@@ -1,0 +1,9 @@
+{"p":[
+{"lat":45.6922,"lon":-87.52638,"t":{"name":"OSF Saint Francis Medical Group - Powers Clinic","amenity":"clinic","addr:street":"Main Street","addr:housenumber":"N15995","addr:postcode":"49874","addr:city":"Spalding"}},
+{"lat":45.6926,"lon":-87.51665,"t":{"name":"Ron Mueller Family Dentistry","amenity":"dentist","addr:street":"US 2","addr:housenumber":"W3911","addr:postcode":"49874","addr:city":"Powers","phone":"+1-906-497-5844"}},
+{"lat":45.69467,"lon":-87.50005,"t":{"name":"Northern Menominee Health Center","amenity":"clinic","addr:street":"Balsam Lane","addr:housenumber":"N16088","addr:postcode":"49886","addr:city":"Spalding","phone":"+1-906-497-5263","website":"https://www.upruralhealth.org/menominee_north.aspx"}},
+{"lat":45.77856,"lon":-87.91022,"t":{"name":"Dickinson Family Practice Center","amenity":"clinic","addr:street":"US 8","addr:housenumber":"N1667","addr:postcode":"49870","addr:city":"Norway","phone":"+1-906-563-7323","website":"https://www.dchs.org/family-practice-center-norway.html"}},
+{"lat":45.78417,"lon":-87.90707,"t":{"name":"Anderson Medical Center","amenity":"clinic","addr:street":"Main Street","addr:housenumber":"400","addr:postcode":"49870","addr:city":"Norway"}},
+{"lat":45.78811,"lon":-87.91676,"t":{"name":"Family Health Center","amenity":"clinic"}},
+{"lat":45.99619,"lon":-87.82954,"t":{"name":"Nordic Medical Center","amenity":"doctors","addr:street":"State Highway 69","addr:housenumber":"W4243","addr:postcode":"49831","addr:city":"Felch","phone":"+1-906-246-3800","website":"https://www.dchs.org/nordic-medical-center.html"}}
+]}

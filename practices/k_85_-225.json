@@ -1,0 +1,14 @@
+{"p":[
+{"lat":42.85804,"lon":-112.45604,"t":{"name":"Christa Santos-Smith, LPC","amenity":"doctors"}},
+{"lat":42.86384,"lon":-112.453,"t":{"name":"Russell Colene K","amenity":"doctors"}},
+{"lat":42.8686,"lon":-112.41913,"t":{"name":"Pocatello Children's Clinic","amenity":"doctors","healthcare:speciality":"paediatrics","addr:street":"Hospital Way","addr:housenumber":"1151","addr:postcode":"83201","addr:city":"Pocatello"}},
+{"lat":42.86973,"lon":-112.41693,"t":{"name":"Family Dentistry","amenity":"dentist","addr:street":"Birdie Thompson Drive","addr:housenumber":"1980","addr:postcode":"83201","addr:city":"Pocatello","phone":"+1 208-233-8750","website":"http://www.valleyviewdentistry.com/","opening_hours":"Mo-Th 08:00-17:00; Fr 08:00-13:00"}},
+{"lat":42.87007,"lon":-112.41648,"t":{"name":"Mountain View Family Medicine","amenity":"doctors","addr:street":"Birdie Thompson Drive","addr:housenumber":"2006","addr:postcode":"83201","addr:city":"Pocatello","phone":"+1 208-232-1132","website":"https://mvfamilymed.com/","opening_hours":"Mo-Th 09:00-12:00, 13:00-17:00; Fr 09:00-13:00"}},
+{"lat":42.87788,"lon":-112.42145,"t":{"name":"OrthoIdaho","amenity":"doctors","healthcare:speciality":"orthopaedics","addr:street":"E Center St","addr:housenumber":"2240","addr:postcode":"83201","addr:city":"Pocatello"}},
+{"lat":42.90367,"lon":-112.43333,"t":{"name":"Center for Dental Excellence","amenity":"dentist","opening_hours":"Tu,We 08:30-17:00; Th 07:00-15:00; Mo 08:30-18:00; Sa,Su off"}},
+{"lat":42.9084,"lon":-112.46679,"t":{"name":"Aspen Dentist","amenity":"dentist","addr:street":"Yellowstone Avenue","addr:housenumber":"4165","addr:postcode":"83202","addr:city":"Chubbuck"}},
+{"lat":42.91167,"lon":-112.46376,"t":{"name":"Just 4 Kids Urgent Care","amenity":"doctors","healthcare:speciality":"paediatrics","addr:street":"Bullock Street","addr:housenumber":"190","addr:postcode":"83202","addr:city":"Pocatello","phone":"+1-208-992-5109","website":"https://just4kidshealth.com/locations/pocatello-urgent-care/","opening_hours":"Mo-Su 10:00-22:00"}},
+{"lat":42.91752,"lon":-112.46169,"t":{"name":"Alpine Animal Hospital","amenity":"veterinary"}},
+{"lat":42.92037,"lon":-112.45983,"t":{"name":"Idaho Orthodontics","amenity":"dentist","addr:street":"East Chubbuck Road"}},
+{"lat":42.92644,"lon":-112.4279,"t":{"name":"Portneuf Urgent Care – Northgate","amenity":"clinic","healthcare:speciality":"urgent","addr:street":"Olympus Drive","addr:housenumber":"2850","addr:city":"Pocatello","phone":"+1-208-239-2273","opening_hours":"Mo-Fr 08:00-20:00; Sa-Su 08:00-18:00"}}
+]}

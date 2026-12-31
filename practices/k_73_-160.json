@@ -1,0 +1,11 @@
+{"p":[
+{"lat":36.50193,"lon":-79.75897,"t":{"name":"Rockingham County Humanine Society","amenity":"veterinary"}},
+{"lat":36.50843,"lon":-79.73978,"t":{"name":"Beavers Dermatology & Skin Srg","amenity":"doctors","addr:street":"East Meadow Road","addr:housenumber":"207","addr:postcode":"27288","addr:city":"Eden","phone":"+13366273194"}},
+{"lat":36.60559,"lon":-79.52681,"t":{"name":"Crossroads Treatment Center","amenity":"clinic","healthcare:speciality":"suboxone;addiction;rehabilitation","addr:street":"Meadowview Drive","addr:housenumber":"1555","addr:postcode":"2541-7352","addr:city":"Danville","website":"https://www.crossroadstreatmentcenters.com/center/crossroads-of-danville-va-suboxone-clinic/","opening_hours":"Mo 09:30-13:30; Tu 08:30-17:00; We 08:30-12:00; Fr 13:00-17:00"}},
+{"lat":36.65277,"lon":-79.87603,"t":{"name":"LifePoint Hospitals","amenity":"clinic"}},
+{"lat":36.67777,"lon":-79.84938,"t":{"name":"Martinsville Pediatrics","amenity":"doctors","healthcare:speciality":"paediatrics","addr:street":"Brookdale Street","addr:housenumber":"1109","addr:postcode":"24112","addr:city":"Martinsville","phone":"+1-276-666-7545"}},
+{"lat":36.69065,"lon":-79.87316,"t":{"name":"DaVita Martinsville Dialysis","amenity":"clinic","healthcare:speciality":"nephrology","addr:street":"Bridge Street South","addr:housenumber":"33","addr:postcode":"24112-6214","addr:city":"Martinsville","phone":"+1 833-373-2077","website":"https://davita.com/locations/4058"}},
+{"lat":36.69117,"lon":-79.84088,"t":{"name":"Kids First Dental","amenity":"dentist","healthcare:speciality":"dentist;dentistry;dental_clinic","addr:street":"E Church St","addr:housenumber":"1152","addr:postcode":"24112","addr:city":"Martinsville"}},
+{"lat":36.69656,"lon":-79.88811,"t":{"name":"Henry County Health Clinic","amenity":"clinic"}},
+{"lat":36.69663,"lon":-79.63532,"t":{"name":"Sandy River Medical Center","amenity":"clinic"}}
+]}

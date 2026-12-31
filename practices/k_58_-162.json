@@ -1,0 +1,18 @@
+{"p":[
+{"lat":29.01545,"lon":-80.9446,"t":{"name":"New Smyrna Beach Urgent Care","amenity":"clinic"}},
+{"lat":29.02151,"lon":-80.92511,"t":{"name":"Volusia Pediatrics","amenity":"doctors","addr:street":"South Dixie Freeway","addr:housenumber":"317","addr:postcode":"32168","addr:city":"New Smyrna Beach"}},
+{"lat":29.0242,"lon":-80.92514,"t":{"name":"Curitec","amenity":"doctors"}},
+{"lat":29.13557,"lon":-80.98436,"t":{"name":"Dr. Helen Mate, D.P.M. Foot Care","amenity":"doctors","addr:street":"Ridgewood Avenue","addr:postcode":"32127","addr:city":"Port Orange","phone":"+1 386 767 1000"}},
+{"lat":29.13563,"lon":-80.98417,"t":{"name":"Primary Care Center Port Orange Jon C. Jackson, M.D. Family Practice","amenity":"doctors","addr:street":"Ridgewood Avenue","addr:postcode":"32127","addr:city":"Port Orange","phone":"+1 386 761 0050"}},
+{"lat":29.13808,"lon":-80.98518,"t":{"name":"Quick Care Meducal Trauma Centers","amenity":"doctors","addr:street":"Ridgewood Avenue","addr:housenumber":"4530","addr:postcode":"32127","addr:city":"Port Orange"}},
+{"lat":29.1394,"lon":-80.98493,"t":{"name":"Jack A. Dermatology","amenity":"doctors","addr:street":"Ridgewood Avenue","addr:postcode":"32127","addr:city":"Port Orange"}},
+{"lat":29.13999,"lon":-80.9853,"t":{"name":"Pamela D. Bratton, PH.D.","amenity":"doctors","addr:street":"Ridgewood Avenue","addr:postcode":"32127","addr:city":"Port Orange"}},
+{"lat":29.14081,"lon":-80.98571,"t":{"name":"Dentistry","amenity":"dentist","addr:postcode":"32127","addr:city":"Port Orange"}},
+{"lat":29.15336,"lon":-80.99299,"t":{"name":"Family Care Physicians","amenity":"doctors"}},
+{"lat":29.15688,"lon":-80.99397,"t":{"name":"All Creatures Veterinary Clinic","amenity":"veterinary","addr:street":"Ridgewood Avenue","addr:postcode":"32119","addr:city":"South Daytona","phone":"+1 386 788 1990","website":"AllCreaturesVC.com"}},
+{"lat":29.16131,"lon":-80.99703,"t":{"name":"Dennis Knack, DDs Cosmetic & Family Dentistry","amenity":"dentist","phone":"+1 386 761 5883"}},
+{"lat":29.16632,"lon":-80.97769,"t":{"name":"Erlanger Express Care","amenity":"clinic","addr:street":"South Atlantic Avenue","addr:housenumber":"3048","addr:postcode":"32118","addr:city":"Daytona Beach","phone":"+1-423-994-2878"}},
+{"lat":29.16705,"lon":-80.99991,"t":{"name":"Allied Veterinary Specialists","amenity":"veterinary","addr:street":"South Ridgewood Avenue","addr:housenumber":"2300","addr:postcode":"32119","addr:city":"South Daytona","phone":"+1-386-287-6500","website":"https://alliedveterinaryspecialists.com/","opening_hours":"Mo-Th 08:00-18:00, Fr 08:00-12:00"}},
+{"lat":29.18466,"lon":-80.98777,"t":{"name":"Full Dental","amenity":"dentist","addr:street":"South Atlantic Avenue","addr:housenumber":"5822","addr:postcode":"32119","addr:city":"Daytona Beach Shores"}},
+{"lat":29.18866,"lon":-80.98967,"t":{"name":"Doglas R. Denison General Dentistry","amenity":"dentist","addr:street":"South Atlantic Avenue","addr:postcode":"32118","addr:city":"Daytona Beach"}}
+]}

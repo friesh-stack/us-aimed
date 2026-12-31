@@ -1,0 +1,6 @@
+{"p":[
+{"lat":34.52026,"lon":-90.63722,"t":{"name":"Delta Regional Animal Hospital","amenity":"veterinary"}},
+{"lat":34.52791,"lon":-90.58961,"t":{"name":"Helena Family Health Center","amenity":"doctors","addr:street":"Porter Street","addr:housenumber":"513","addr:postcode":"72342","addr:city":"Helena","phone":"+1 870 817 0122","website":"https://www.eafhc.org/MeetTheProviders/HelenaFamilyHealthCenter.aspx"}},
+{"lat":34.77127,"lon":-90.77594,"t":{"name":"Lee County Cooperative Clinic","amenity":"doctors","healthcare:speciality":"family_medicine","addr:street":"West Atkins Boulevard","addr:housenumber":"530","addr:postcode":"72360","addr:city":"Marianna","phone":"+1 870 295 5225","website":"http://www.leecountycooperativeclinic.com/","opening_hours":"Mo,Tu,Th 08:00-17:30; We 08:00-19:00; Fr 08:00-17:00"}},
+{"lat":34.77244,"lon":-90.75644,"t":{"name":"Pafford Emergency Medical Services","amenity":"doctors"}}
+]}

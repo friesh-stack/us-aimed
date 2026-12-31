@@ -1,0 +1,8 @@
+{"p":[
+{"lat":34.14738,"lon":-114.30206,"t":{"name":"Parker Indian Health Center","amenity":"clinic","addr:street":"West Agency Avenue","addr:housenumber":"12033","addr:postcode":"85344","addr:city":"Parker","phone":"+1 928 669 2137","website":"https://www.ihs.gov/phoenix/healthcarefacilities/coloradoriver/"}},
+{"lat":34.15154,"lon":-114.28543,"t":{"name":"Parker Walk-in Clinic","amenity":"clinic","addr:street":"Riverside Drive","addr:housenumber":"601","addr:postcode":"85344","addr:city":"Parker / 'Amat Kuhwely"}},
+{"lat":34.15255,"lon":-114.28295,"t":{"name":"Parker Urgent Care","amenity":"clinic","addr:street":"West Riverside Drive","addr:housenumber":"401","addr:postcode":"85344","addr:city":"Parker","website":"https://www.lapazhospital.org/getpage.php?name=urgent_care"}},
+{"lat":34.45797,"lon":-114.28296,"t":{"name":"McGuire Veterinary Services","amenity":"veterinary","addr:street":"Maricopa Avenue","addr:housenumber":"3181","addr:city":"Lake Havasu City"}},
+{"lat":34.46334,"lon":-114.33592,"t":{"name":"VA Clinic","amenity":"clinic","addr:street":"Park Avenue","addr:housenumber":"145","phone":"+1-928-505-7100","website":"https://www.va.gov/northern-arizona-health-care/locations/lake-havasu-city-va-clinic/","opening_hours":"Mo-Fr 07:00-17:30"}},
+{"lat":34.46575,"lon":-114.33587,"t":{"name":"Lakeview Family Dental","amenity":"dentist","addr:street":"South Lake Havasu Avenue","addr:housenumber":"371","website":"https://lakeviewfamilydental.com/","opening_hours":"Mo-Tu, Th-Fr 08:00-17:00; We 09:00-17:00"}}
+]}

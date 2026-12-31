@@ -1,0 +1,14 @@
+{"p":[
+{"lat":30.50436,"lon":-84.26023,"t":{"name":"M. Darrh Bryant, DMD Restorative and Cosmetic Dentistry","amenity":"dentist","addr:street":"Timberlane Road","addr:housenumber":"1234","addr:city":"Tallahassee"}},
+{"lat":30.50436,"lon":-84.25367,"t":{"name":"Sanitas Medical Center","amenity":"doctors","addr:street":"Timberlane Road","addr:housenumber":"1415","addr:postcode":"32312","addr:city":"Tallahassee","website":"https://www.mysanitas.com/en/fl/sanitas-killearn","opening_hours":"Mo-Fr 09:00-18:00"}},
+{"lat":30.50641,"lon":-84.25081,"t":{"name":"Patients First","amenity":"doctors","addr:street":"Thomasville Road","addr:housenumber":"3446","addr:postcode":"32309","addr:city":"Tallahassee","phone":"+1-850-386-2266","website":"https://patientsfirst.com/location/market-street/","opening_hours":"08:00-20:00"}},
+{"lat":30.50709,"lon":-84.25126,"t":{"name":"Dermatology Specialists of Florida","amenity":"doctors","healthcare:speciality":"dermatology"}},
+{"lat":30.51165,"lon":-84.25208,"t":{"name":"Preventive Cardiology & Internal Medicine","amenity":"doctors","healthcare:speciality":"cardiology;internal","addr:street":"Maclay Boulevard","addr:housenumber":"3606","addr:postcode":"32312","addr:city":"Tallahassee"}},
+{"lat":30.5377,"lon":-84.23255,"t":{"name":"Ox Bottom Animal Hospital","amenity":"veterinary","addr:street":"Ox Bottom Road","addr:housenumber":"2728","addr:postcode":"32312","addr:city":"Tallahassee","phone":"+1-850-329-7340","website":"https://www.oxbottomah.com/","opening_hours":"Mo-Fr 07:00-18:00"}},
+{"lat":30.54275,"lon":-84.22516,"t":{"name":"Northampton Animal Clinic","amenity":"veterinary","addr:street":"Kerry Forest Parkway","addr:housenumber":"2910","addr:postcode":"32309","addr:city":"Tallahassee","phone":"+1-850-668-8031","website":"https://northamptonanimalclinic.com/","opening_hours":"Mo-Fr 08:00-13:00,14:00-17:30"}},
+{"lat":30.58661,"lon":-84.25055,"t":{"name":"Bannerman Pet Care","amenity":"veterinary","addr:street":"Bannerman Road","addr:housenumber":"1580","addr:postcode":"32312","addr:city":"Tallahassee","website":"https://www.bannermanpetcare.net"}},
+{"lat":30.70191,"lon":-84.1456,"t":{"name":"Beachton Denture Clinic","amenity":"dentist","addr:street":"Highway 319 South","addr:housenumber":"2515","addr:postcode":"31792","addr:city":"Thomasville","phone":"+1-229-377-6588","website":"https://beachtondental.com/"}},
+{"lat":30.78057,"lon":-84.06519,"t":{"name":"Dog Hospital","amenity":"veterinary"}},
+{"lat":30.87674,"lon":-84.17242,"t":{"name":"Lonnie Harrison Family & Cosmetic Dentistry","amenity":"dentist"}},
+{"lat":30.88304,"lon":-84.20199,"t":{"name":"MainStreet Family Care","amenity":"clinic","addr:street":"US-84 East","addr:housenumber":"440","addr:postcode":"39828","addr:city":"Cairo","phone":"+1-229-307-2075","website":"https://www.mainstreetfamilycare.com/locations/cairo/","opening_hours":"Mo-Fr 08:00-20:00, Sa-Su 09:00-16:00"}}
+]}

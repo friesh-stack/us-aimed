@@ -1,0 +1,9 @@
+{"p":[
+{"lat":26.32265,"lon":-81.43835,"t":{"name":"DeVita Dialysis","amenity":"clinic","healthcare:speciality":"nephrology"}},
+{"lat":26.33603,"lon":-81.43753,"t":{"name":"Cadenza Medical Clinic","amenity":"clinic"}},
+{"lat":26.33656,"lon":-81.43424,"t":{"name":"Faithful Friends Animal Hospital","amenity":"veterinary","addr:street":"Pope John Paul II Boulevard","addr:housenumber":"5052","phone":"+1-239-324-4999","website":"https://www.avemariavet.com/"}},
+{"lat":26.33732,"lon":-81.4368,"t":{"name":"Ave Maria Dentistry","amenity":"dentist"}},
+{"lat":26.41767,"lon":-81.4281,"t":{"name":"Immokalee Dental","amenity":"dentist","addr:street":"West Main Street","addr:housenumber":"1013","addr:postcode":"34142","phone":"+1-239-657-7007","website":"https://immokaleedental.com","opening_hours":"Mo-Fr 09:00-18:00"}},
+{"lat":26.42502,"lon":-81.41851,"t":{"name":"Collier County Health Department","amenity":"clinic"}},
+{"lat":26.44433,"lon":-81.43247,"t":{"name":"Florida State University Immokalee Health Education","amenity":"clinic"}}
+]}

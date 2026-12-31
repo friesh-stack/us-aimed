@@ -1,0 +1,18 @@
+{"p":[
+{"lat":36.09626,"lon":-86.14139,"t":{"name":"Moses Animal Clinic","amenity":"veterinary","addr:street":"Sparta Pike","addr:housenumber":"8500","addr:postcode":"37184","addr:city":"Watertown","phone":"+1 615-697-2207","website":"https://www.mosesanimal.com/","opening_hours":"Mo-Th 07:00-17:00, Fr 07:00-12:00,14:00-17:00"}},
+{"lat":36.09782,"lon":-86.13236,"t":{"name":"FastPace Health","amenity":"clinic","addr:street":"Sparta Pike","addr:housenumber":"9002","addr:postcode":"37184","opening_hours":"Mo-Fr 08:00-17:00"}},
+{"lat":36.098,"lon":-86.16234,"t":{"name":"Cherry Valley Family Care","amenity":"clinic","healthcare:speciality":"general","addr:street":"Sparta Pike","addr:housenumber":"7297","addr:postcode":"37184","addr:city":"Watertown","phone":"+1-615-237-0015","website":"http://cvfamilycare.com/","opening_hours":"Mo-Fr 08:00-17:00"}},
+{"lat":36.09988,"lon":-86.13498,"t":{"name":"Dentist","amenity":"dentist","phone":"+16152373631"}},
+{"lat":36.18894,"lon":-86.29647,"t":{"name":"Anycare 24","amenity":"clinic","addr:street":"South Cumberland Street","addr:housenumber":"702","addr:postcode":"37087","addr:city":"Lebanon","opening_hours":"Mo-Su 07:00-20:00"}},
+{"lat":36.18896,"lon":-86.29647,"t":{"name":"Anycare 24","amenity":"clinic","addr:street":"South Cumberland Street","addr:housenumber":"702","addr:postcode":"37087","addr:city":"Lebanon","opening_hours":"Mo-Su 07:00-20:00"}},
+{"lat":36.19322,"lon":-86.29445,"t":{"name":"Aspen Dental","amenity":"dentist"}},
+{"lat":36.2058,"lon":-86.29778,"t":{"name":"Health Services","amenity":"clinic","addr:postcode":"37087","addr:city":"Lebanon"}},
+{"lat":36.22055,"lon":-86.34393,"t":{"name":"Vanderbilt Eye Institute","amenity":"doctors","healthcare:speciality":"ophthalmology","addr:street":"West Main Street","addr:housenumber":"1670","addr:postcode":"37087","addr:city":"Lebanon","website":"https://search.vanderbilthealth.com/locations/vanderbilt-eye-institute-lebanon","opening_hours":"Mo-Fr 08:00-17:00"}},
+{"lat":36.22215,"lon":-86.34544,"t":{"name":"Lebanon Dental Care","amenity":"dentist"}},
+{"lat":36.2224,"lon":-86.32589,"t":{"name":"Dialysis Clinic","amenity":"clinic","healthcare:speciality":"nephrology"}},
+{"lat":36.3156,"lon":-86.46241,"t":{"name":"Health Lodge","amenity":"clinic"}},
+{"lat":36.37913,"lon":-86.17274,"t":{"name":"Trousdale County Emergency Services","amenity":"clinic","healthcare:speciality":"emergency","addr:street":"River Valley Drive","addr:housenumber":"95","addr:postcode":"37074","addr:city":"Hartsville","phone":"+1-615-374-9503","website":"https://www.trousdalecountytn.gov/government/county_departments/ambulance_service.php","opening_hours":"24/7"}},
+{"lat":36.38469,"lon":-86.45825,"t":{"name":"Critter Clinic","amenity":"veterinary"}},
+{"lat":36.38637,"lon":-86.44537,"t":{"name":"South Water Animal Hospital","amenity":"veterinary"}},
+{"lat":36.40669,"lon":-86.44391,"t":{"name":"Sumner County Health Department","amenity":"doctors","addr:street":"Union School","addr:housenumber":"1005","addr:postcode":"37066","addr:city":"Gallatin","phone":"+1 615 206 1100","website":"https://www.sumnertn.org/offices/health","opening_hours":"Mo-Fr 08:00-16:30"}}
+]}

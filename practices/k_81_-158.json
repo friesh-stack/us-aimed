@@ -1,0 +1,11 @@
+{"p":[
+{"lat":40.9412,"lon":-78.98122,"t":{"name":"Penn Highlands Healthcare","amenity":"clinic","website":"https://www.phhealthcare.org/location?category=primary-care-providers"}},
+{"lat":40.94252,"lon":-78.97048,"t":{"name":"Nathan C. Stebbins O.D.","amenity":"doctors","healthcare:speciality":"ophthalmology","website":"http://www.punxsutawneyeyecare.com/"}},
+{"lat":40.9431,"lon":-78.97511,"t":{"name":"Michael Vancheri","amenity":"dentist","healthcare:speciality":"orthodontics"}},
+{"lat":40.94353,"lon":-78.9717,"t":{"name":"Core","amenity":"doctors","healthcare:speciality":"psychiatry","website":"https://core-psych.com/"}},
+{"lat":40.94435,"lon":-78.96974,"t":{"name":"Martin L. Chambers","amenity":"doctors","healthcare:speciality":"internal"}},
+{"lat":40.9452,"lon":-78.97174,"t":{"name":"Dr. Dawn Y. Stein","amenity":"doctors","healthcare:speciality":"podiatry"}},
+{"lat":40.96813,"lon":-78.52393,"t":{"name":"Dr. Matthew McKissick, DDS","amenity":"dentist","healthcare:speciality":"dentistry","addr:street":"Susquehanna Avenue","addr:housenumber":"490","addr:postcode":"16833","addr:city":"Curwensville"}},
+{"lat":40.97684,"lon":-78.52837,"t":{"name":"F.O.R.E Family Doctor","amenity":"doctors","addr:street":"Walnut Street","addr:housenumber":"404","addr:city":"Curwensville"}},
+{"lat":40.97734,"lon":-78.53121,"t":{"name":"Jordan & Miller Dentist","amenity":"dentist","addr:street":"State Street","addr:housenumber":"816","addr:postcode":"16833","addr:city":"Curwensville"}}
+]}

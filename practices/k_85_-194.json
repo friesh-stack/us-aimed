@@ -1,0 +1,8 @@
+{"p":[
+{"lat":42.56362,"lon":-96.7045,"t":{"name":"Ponca Medical Clinic","amenity":"doctors","addr:street":"East 2nd Street","addr:housenumber":"111","addr:postcode":"68770","addr:city":"Ponca","phone":"+1 402 755 2231","website":"http://www.mercysiouxcity.com/ponca"}},
+{"lat":42.56372,"lon":-96.70412,"t":{"name":"Gentle Dental Care","amenity":"dentist","addr:street":"North East Street","addr:housenumber":"213","addr:postcode":"68770","addr:city":"Ponca"}},
+{"lat":42.77862,"lon":-96.93268,"t":{"name":"Vermillion Dental Health","amenity":"dentist","addr:street":"Court Street","addr:housenumber":"11","addr:postcode":"57069","addr:city":"Vermillion"}},
+{"lat":42.77962,"lon":-96.93126,"t":{"name":"Wagner Kuntz & Grabouski Orthodontist","amenity":"dentist","addr:street":"East Main Street","addr:housenumber":"14","addr:postcode":"57069","addr:city":"Vermillion"}},
+{"lat":42.78884,"lon":-96.90971,"t":{"name":"Vermillion Veterinary Clinic","amenity":"veterinary","addr:street":"North Norbeck Street","addr:housenumber":"825","addr:postcode":"57069","addr:city":"Vermillion"}},
+{"lat":42.82974,"lon":-96.55764,"t":{"name":"Akron Mercy Medical Clinic","amenity":"doctors","addr:street":"Mill Street","addr:housenumber":"321","addr:postcode":"51001","addr:city":"Akron","phone":"+1-712-568-2411","website":"http://www.mercysiouxcity.com/akron","opening_hours":"Mo-Fr 08:00-17:00"}}
+]}

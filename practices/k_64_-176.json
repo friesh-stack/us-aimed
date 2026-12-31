@@ -1,0 +1,4 @@
+{"p":[
+{"lat":32.49039,"lon":-87.86079,"t":{"name":"Demopolis Animal Clinic","amenity":"veterinary","addr:street":"US-80 W","addr:housenumber":"1624","addr:postcode":"36732","addr:city":"Demopolis","phone":"+1-334-289-1839","opening_hours":"Mo-Su 08:00-12:00,13:00-17:00; PH off"}},
+{"lat":32.49776,"lon":-87.84623,"t":{"name":"Expercare","amenity":"clinic","healthcare:speciality":"general;emergency","addr:street":"US-80 W","addr:housenumber":"705","addr:postcode":"36731","addr:city":"Demopolis","phone":"+1-334-289-0225","opening_hours":"Mo-Fr 08:30-18:00; Sa-Su 09:00-17:00"}}
+]}

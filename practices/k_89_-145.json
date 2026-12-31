@@ -1,0 +1,6 @@
+{"p":[
+{"lat":44.50642,"lon":-72.36482,"t":{"name":"Northern Counties Dental Center","amenity":"dentist","addr:street":"North Main Street","addr:housenumber":"151","addr:postcode":"05843","addr:city":"Hardwick","phone":"+1-802-472-2260","website":"https://www.nchcvt.org/locations-providers/northern-counties-dental-center/"}},
+{"lat":44.53558,"lon":-72.00552,"t":{"name":"Scott T. Bedell Dental Associates PC","amenity":"dentist","healthcare:speciality":"dentist","addr:street":"Maple Street","addr:housenumber":"35","addr:postcode":"05851","addr:city":"Lyndonville","phone":"+1 802-427-3235"}},
+{"lat":44.80998,"lon":-72.19866,"t":{"name":"Orleans Dental Clinic","amenity":"dentist","addr:street":"Union Street","addr:housenumber":"11","addr:postcode":"05860","addr:city":"Orleans","website":"https://www.nchcvt.org/locations-providers/orleans-dental-center/","opening_hours":"Mo-Fr 07:30-17:00"}},
+{"lat":44.95889,"lon":-72.12751,"t":{"name":"Derby Pond Animal Hospital","amenity":"veterinary","addr:street":"U.S. Route 5","addr:housenumber":"2757","addr:postcode":"05829","addr:city":"Derby"}}
+]}

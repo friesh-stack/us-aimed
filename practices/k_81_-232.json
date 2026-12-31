@@ -1,0 +1,8 @@
+{"p":[
+{"lat":40.74729,"lon":-115.59472,"t":{"name":"Aspen Quick Care","amenity":"clinic"}},
+{"lat":40.8216,"lon":-115.73047,"t":{"name":"Golden Health Clinic","amenity":"clinic"}},
+{"lat":40.82422,"lon":-115.73061,"t":{"name":"Regional Cancer Center","amenity":"doctors","healthcare:speciality":"oncology"}},
+{"lat":40.83265,"lon":-115.73464,"t":{"name":"Rob Brownlee, MD","amenity":"doctors","healthcare:speciality":"surgery;vascular_surgery"}},
+{"lat":40.83881,"lon":-115.79098,"t":{"name":"Elko Dental Care","amenity":"dentist"}},
+{"lat":40.84458,"lon":-115.74929,"t":{"name":"Elko Dermatology - Gross Keith Mark, MD","amenity":"doctors","healthcare:speciality":"dermatology","addr:street":"Idaho Street","addr:housenumber":"1900","addr:postcode":"89801","addr:city":"Elko","opening_hours":"Mo-We 08:30-16:00, Th 09:00-15:00, Fr 09:00-12:00"}}
+]}

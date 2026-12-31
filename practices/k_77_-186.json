@@ -1,0 +1,6 @@
+{"p":[
+{"lat":38.87411,"lon":-92.9133,"t":{"name":"Pilot Grove Rural Health Clinic","amenity":"clinic"}},
+{"lat":38.9469,"lon":-92.74035,"t":{"name":"Dialysis Clinic","amenity":"clinic","healthcare:speciality":"nephrology"}},
+{"lat":38.94922,"lon":-92.76799,"t":{"name":"Great Impression Dental","amenity":"dentist","addr:street":"West Ashley Road","addr:housenumber":"1480","addr:postcode":"65233","addr:city":"Boonville"}},
+{"lat":38.9754,"lon":-92.74184,"t":{"name":"Boone Health Primary Care","amenity":"doctors","healthcare:speciality":"general"}}
+]}

@@ -1,0 +1,6 @@
+{"p":[
+{"lat":35.55075,"lon":-87.56167,"t":{"name":"Lewis Health Center","amenity":"clinic","addr:street":"West Main Street","addr:housenumber":"617","addr:postcode":"38462","addr:city":"Hohenwald","phone":"+1 931 796 4901","website":"https://www.mauryregional.com/locations/community-health-centers/lewis-health-center/lewis-health-center","opening_hours":"08:00-22:00"}},
+{"lat":35.61054,"lon":-87.83768,"t":{"name":"Perry County Medical Center","amenity":"doctors","healthcare:speciality":"general","addr:street":"East Brooklyn Street","addr:housenumber":"115","addr:postcode":"37096","addr:city":"Linden","phone":"+1 931 589 2104","website":"https://3riverscommunityhealth.com/","opening_hours":"Mo,We,Th,Fr 08:00-16:30; Tu 08:00-18:00"}},
+{"lat":35.61729,"lon":-87.84599,"t":{"name":"Linden Animal Clinic","amenity":"veterinary","addr:street":"West Main Street","addr:housenumber":"240","addr:postcode":"37096","phone":"+1-931-589-5116","opening_hours":"Tu, Th, Sa 08:00-12:00"}},
+{"lat":35.6708,"lon":-87.66997,"t":{"name":"Urgent Care","amenity":"clinic"}}
+]}

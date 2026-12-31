@@ -1,0 +1,6 @@
+{"p":[
+{"lat":21.50154,"lon":-158.02624,"t":{"name":"Veterinarian Wahiawa Pet Hospital","amenity":"veterinary","addr:street":"North Cane Street","addr:housenumber":"319","addr:postcode":"96786","addr:city":"Wahiawa"}},
+{"lat":21.57388,"lon":-158.12149,"t":{"name":"North Shore Veterinary Clinic","amenity":"veterinary","addr:street":"Goodale Avenue","addr:housenumber":"67-292","addr:postcode":"96791","addr:city":"Waialua","phone":"+1-808-637-6202","website":"https://northshorevetclinic.com/"}},
+{"lat":21.58716,"lon":-158.10299,"t":{"name":"Sunahara Dental","amenity":"dentist","addr:street":"Kamehameha Highway","addr:housenumber":"66-230","addr:postcode":"96712","addr:city":"Haleʻiwa"}},
+{"lat":21.58983,"lon":-158.10357,"t":{"name":"Haleiwa Family Dental Center","amenity":"dentist","addr:street":"Kamehameha Highway","addr:housenumber":"66-125","addr:postcode":"96712","addr:city":"Haleʻiwa"}}
+]}

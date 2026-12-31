@@ -1,0 +1,11 @@
+{"p":[
+{"lat":41.02794,"lon":-93.30197,"t":{"name":"Chariton Clinic","amenity":"doctors","addr:street":"North 7th Street","addr:housenumber":"1200","addr:postcode":"50049","addr:city":"Chariton","phone":"+1-641-774-8103","website":"https://www.lchcia.com/lchc-medical-clinic.aspx","opening_hours":"Mo-Fr 07:00-17:00; Sa 08:00-12:00; Su 11:00-15:00"}},
+{"lat":41.22475,"lon":-93.24211,"t":{"name":"E. J. McKeever Medical Clinic","amenity":"clinic"}},
+{"lat":41.31108,"lon":-93.11143,"t":{"name":"The Iowa Clinic","amenity":"doctors","addr:street":"South Lincoln Street","addr:housenumber":"1002","addr:postcode":"50138","addr:city":"Knoxville","website":"https://www.iowaclinic.com/location/knoxville-hospital-clinics/"}},
+{"lat":41.31776,"lon":-93.09741,"t":{"name":"Knoxville Dental Center","amenity":"dentist","addr:street":"South 2nd Street","addr:housenumber":"211","addr:postcode":"50138","addr:city":"Knoxville","phone":"+1-641-828-7777","website":"https://www.knoxville-dental-center.com/","opening_hours":"Mo,Tu,We 08:00-17:00; Th 07:30-16:00"}},
+{"lat":41.31916,"lon":-93.09798,"t":{"name":"Whylie Eye Care Center","amenity":"doctors","healthcare:speciality":"optometry","addr:street":"East Main Street","addr:housenumber":"123","addr:postcode":"50138","addr:city":"Knoxville","contact:phone":"+1 515 263 3560","contact:website":"http://whylies.com/","opening_hours":"Mo-Fr 08:30-17:00; Sa 08:30-12:00"}},
+{"lat":41.38739,"lon":-93.26951,"t":{"name":"Pleasantville Clinic","amenity":"doctors","addr:street":"North Washington Street","addr:housenumber":"104","addr:postcode":"50225","addr:city":"Pleasantville","phone":"+1-515-848-3113","website":"https://knoxvillehospital.org/clinics/pleasantville-clinic/"}},
+{"lat":41.49402,"lon":-93.48826,"t":{"name":"Carlisle Dental Office","amenity":"dentist"}},
+{"lat":41.49823,"lon":-93.49506,"t":{"name":"Dental Professionals","amenity":"dentist","addr:street":"School Street","addr:housenumber":"65","addr:postcode":"50047","addr:city":"Carlisle","phone":"+1-515-989-3180","website":"https://www.dentalprofessionalsplc.com/","opening_hours":"Mo,Th,Fr 08:00-12:00; Tu,We 08:00-17:00"}},
+{"lat":41.49875,"lon":-93.48604,"t":{"name":"Des Moines River Dental Care","amenity":"dentist","addr:street":"School Street","addr:housenumber":"65","addr:postcode":"50047","addr:city":"Carlisle","phone":"+1-515-989-3180"}}
+]}

@@ -1,0 +1,7 @@
+{"p":[
+{"lat":45.07334,"lon":-123.61293,"t":{"name":"Grand Ronde Health & Wellness Center","amenity":"clinic"}},
+{"lat":45.4507,"lon":-123.84428,"t":{"name":"Sand Creek Dental","amenity":"dentist","addr:street":"Main Avenue","addr:housenumber":"1010","addr:postcode":"97141","addr:city":"Tillamook","phone":"+1 503 842 7788","opening_hours":"Mo 09:00-17:00; Tu-Th 08:00-17:00; Fr 08:00-15:00"}},
+{"lat":45.45238,"lon":-123.84373,"t":{"name":"Pioneer Veterinary Hospital","amenity":"veterinary","addr:street":"Main Avenue","addr:housenumber":"801","addr:postcode":"97141","addr:city":"Tillamook","phone":"+1 503 842 8411","website":"https://pioneerveterinaryhospital.com/","opening_hours":"Mo-Fr 08:00-17:00"}},
+{"lat":45.45462,"lon":-123.84284,"t":{"name":"Tillamook Vision Center","amenity":"doctors","healthcare:speciality":"ophthalmology","addr:street":"5th Street","addr:housenumber":"2101","addr:postcode":"97141","addr:city":"Tillamook","phone":"+1 503 842 5568","website":"https://tillamookvision.com/"}},
+{"lat":45.46401,"lon":-123.84406,"t":{"name":"Tillamook Veterinary Hospital","amenity":"veterinary","addr:street":"North Main Avenue","addr:housenumber":"1095","addr:postcode":"97141","addr:city":"Tillamook","phone":"+1 503 842 7552","opening_hours":"Mo-Fr 08:00-17:00"}}
+]}

@@ -1,0 +1,10 @@
+{"p":[
+{"lat":36.00664,"lon":-106.08817,"t":{"name":"PMS Espanola Wellness Center","amenity":"doctors","healthcare:speciality":"family_medicine;general"}},
+{"lat":36.00871,"lon":-106.0923,"t":{"name":"Espanola Family Care","amenity":"doctors","healthcare:speciality":"general","addr:street":"Calle de la Merced","addr:housenumber":"1302","addr:city":"Espanola"}},
+{"lat":36.01023,"lon":-106.09314,"t":{"name":"Fresenius Medical Care","amenity":"clinic","healthcare:speciality":"nephrology","addr:street":"Calle de la Merced","addr:housenumber":"1420","addr:city":"Espanola"}},
+{"lat":36.01425,"lon":-106.06508,"t":{"name":"Familio Dental","amenity":"dentist","addr:street":"North Riverside Drive","addr:housenumber":"1508","addr:postcode":"87532","addr:city":"Española"}},
+{"lat":36.20821,"lon":-106.31066,"t":{"name":"Las Clinicas Del Norte: Abiquiu","amenity":"clinic","addr:street":"US-84","addr:housenumber":"21124","addr:postcode":"87510","addr:city":"Abiquiu","phone":"+1 505 685-4479","website":"http://www.lcdn.org","opening_hours":"Mo-Fr 08:00-18:30"}},
+{"lat":36.30057,"lon":-106.04748,"t":{"name":"Las Clinicas Del Norte: Ojo Caliente","amenity":"clinic","addr:street":"US-285","addr:housenumber":"35282","addr:postcode":"87549","addr:city":"Ojo Caliente","phone":"+1 505 583-2191","website":"http://www.lcdn.org","opening_hours":"Tu-Fr 08:00-18:30"}},
+{"lat":36.33076,"lon":-106.18554,"t":{"name":"Las Clinicas Del Norte: El Rito","amenity":"clinic","healthcare:speciality":"general","addr:street":"New Mexico State Highway 571","addr:housenumber":"28","addr:postcode":"87530","addr:city":"El Rito","phone":"+1-575-581-4728","website":"https://lcdn.org/","opening_hours":"Mo-Fr 07:30-17:00; Sa 07:30-15:30"}},
+{"lat":36.49634,"lon":-106.49175,"t":{"name":"Rincon Blanco Vet","amenity":"veterinary","addr:street":"US 84","addr:housenumber":"24003","addr:postcode":"87510","addr:city":"Canjilon","phone":"+1-575-684-2242"}}
+]}

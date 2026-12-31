@@ -1,0 +1,5 @@
+{"p":[
+{"lat":37.04769,"lon":-112.5323,"t":{"name":"Coral Hills Family Dental","amenity":"dentist","addr:street":"West Center Street","addr:housenumber":"181","addr:postcode":"84741","addr:city":"Kanab City","contact:website":"http://coralhillsdental.com"}},
+{"lat":37.0477,"lon":-112.5323,"t":{"name":"Coral Hills Family Dental","amenity":"dentist","addr:street":"Center Street","addr:housenumber":"181","addr:postcode":"84741","addr:city":"Kanab"}},
+{"lat":37.14462,"lon":-112.55885,"t":{"name":"Best Friends Animal Clinic","amenity":"veterinary"}}
+]}

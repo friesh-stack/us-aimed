@@ -1,0 +1,5 @@
+{"p":[
+{"lat":34.39167,"lon":-110.52805,"t":{"name":"Summit Healthcare","amenity":"clinic"}},
+{"lat":34.41426,"lon":-110.57144,"t":{"name":"Harmony Rural Heathcare","amenity":"clinic","addr:street":"AZ-260","addr:housenumber":"2947","addr:postcode":"85933","addr:city":"Overgaard","phone":"+1-928-535-5525","website":"www.harmonyruralhealthcare.com/"}},
+{"lat":34.42743,"lon":-110.58612,"t":{"name":"Canyon Rim Dental Heber","amenity":"dentist","addr:street":"Sawmill Point Road","addr:housenumber":"3387","addr:postcode":"85928","addr:city":"Heber"}}
+]}

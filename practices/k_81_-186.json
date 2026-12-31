@@ -1,0 +1,5 @@
+{"p":[
+{"lat":40.72819,"lon":-92.87357,"t":{"name":"Chariton Valley Medical Center","amenity":"doctors","addr:street":"South Main Street","addr:housenumber":"707","addr:postcode":"52544","addr:city":"Centerville","phone":"+1-641-437-4344"}},
+{"lat":40.73224,"lon":-92.87575,"t":{"name":"Centerville Family Care Center","amenity":"doctors","addr:street":"West Maple Street","addr:housenumber":"236","addr:postcode":"52544","addr:city":"Centerville","phone":"+1-641-856-5578"}},
+{"lat":40.75581,"lon":-92.85723,"t":{"name":"Centerville Medical Clinic","amenity":"doctors"}}
+]}

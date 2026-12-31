@@ -1,0 +1,6 @@
+{"p":[
+{"lat":42.06585,"lon":-78.16893,"t":{"name":"Medical Office","amenity":"doctors","addr:street":"1st Street","addr:housenumber":"120","addr:postcode":"14715","addr:city":"Bolivar"}},
+{"lat":42.07717,"lon":-78.46478,"t":{"name":"Aspen Dental","amenity":"dentist","addr:street":"Route 417","addr:housenumber":"3022","addr:postcode":"14760","addr:city":"Olean"}},
+{"lat":42.21792,"lon":-78.28289,"t":{"name":"Amy Mount, DVM","amenity":"veterinary","addr:street":"Water Street","addr:housenumber":"31","addr:postcode":"14727","addr:city":"Cuba","phone":"+1-585-209-4008"}},
+{"lat":42.38729,"lon":-78.24062,"t":{"name":"Lakewood","amenity":"veterinary","addr:street":"State Route 243","addr:housenumber":"8840","addr:postcode":"14744","addr:city":"Houghton"}}
+]}

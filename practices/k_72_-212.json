@@ -1,0 +1,14 @@
+{"p":[
+{"lat":36.04335,"lon":-105.80804,"t":{"name":"Truchas Medical Clinic","amenity":"doctors","healthcare:speciality":"general;clinic;family_medicine;family","addr:street":"County Road 75","addr:housenumber":"58","addr:postcode":"87578","addr:city":"Truchas","phone":"+1 505 689 2461","website":"http://www.ecfh.org/index.php?option=com_content&view=article&id=187:truchas-medical-clinic&catid=85&Itemid=647","opening_hours":"Tu,Th 08:00-17:00"}},
+{"lat":36.17218,"lon":-105.68383,"t":{"name":"Peñasco Medical Clinic","amenity":"doctors","addr:street":"State Road 75","addr:housenumber":"15136","addr:postcode":"87553","addr:city":"Peñasco","phone":"+1 575 587 2205","website":"https://ecfh.org/index.php?option=com_content&view=article&id=182:penasco-medical-clinic&catid=89&Itemid=650","opening_hours":"Mo-Fr 08:00-17:00"}},
+{"lat":36.21112,"lon":-105.90582,"t":{"name":"Embudo Medical Clinic","amenity":"doctors","addr:street":"Highway 68","addr:housenumber":"2243","addr:postcode":"87531","addr:city":"Embudo","phone":"+1 505 579 4255","website":"http://www.ecfh.org/index.php?option=com_content&view=article&id=175:embudo-medical-clinic&catid=85&Itemid=647","opening_hours":"Mo-Fr 08:00-17:00"}},
+{"lat":36.21623,"lon":-105.87909,"t":{"name":"Embudo Clinic","amenity":"doctors","addr:street":"NM-68","addr:housenumber":"2227","addr:postcode":"87527","addr:city":"Dixon"}},
+{"lat":36.37296,"lon":-105.59022,"t":{"name":"El Centro Family Health Taos Clinic","amenity":"doctors"}},
+{"lat":36.37378,"lon":-105.59285,"t":{"name":"Taos VA Clinic","amenity":"clinic","healthcare:speciality":"veterans;veteran;physiatry;general","addr:street":"Paseo del Pueblo Sur","addr:housenumber":"1353","addr:postcode":"87571","addr:city":"Taos"}},
+{"lat":36.38394,"lon":-105.59474,"t":{"name":"Salazar Veterinary","amenity":"veterinary","addr:street":"Salazar Road","addr:city":"Taos"}},
+{"lat":36.40055,"lon":-105.57666,"t":{"name":"NextCare Urgent Care","amenity":"doctors","addr:street":"Paseo del Pueblo Sur","addr:housenumber":"330","addr:postcode":"87571","addr:city":"Taos"}},
+{"lat":36.40058,"lon":-105.57644,"t":{"name":"High Road Dermatology","amenity":"doctors"}},
+{"lat":36.40085,"lon":-105.57671,"t":{"name":"Holy Cross Cardiology","amenity":"clinic","addr:street":"Paseo del Pueblo Sur","addr:housenumber":"330","addr:postcode":"87571","addr:city":"Taos"}},
+{"lat":36.41314,"lon":-105.55958,"t":{"name":"Taos-Picuris Indian Health Center","amenity":"clinic","healthcare:speciality":"general","addr:street":"Goat Springs Road","addr:housenumber":"1090","addr:postcode":"87571","addr:city":"Taos Pueblo"}},
+{"lat":36.45433,"lon":-105.59884,"t":{"name":"Don Flory, Ph.D.","amenity":"doctors","addr:street":"Catalina Ct","addr:housenumber":"11","addr:postcode":"87529","addr:city":"El Prado","phone":"+1-575-751-3848","website":"https://drdonintaos.com/"}}
+]}

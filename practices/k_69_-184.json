@@ -1,0 +1,6 @@
+{"p":[
+{"lat":34.54594,"lon":-91.96973,"t":{"name":"Emergency Ambulance Service - England","amenity":"doctors"}},
+{"lat":34.54688,"lon":-91.96961,"t":{"name":"Baptist Health Family Clinic-England","amenity":"doctors","healthcare:speciality":"family_medicine","addr:street":"Northeast 2nd Street","addr:housenumber":"221","addr:postcode":"72046","addr:city":"England","phone":"+1 501 842 3819","website":"https://www.baptist-health.com/location/baptist-health-family-clinic-england-service-baptist-health-medical-center-stuttgart"}},
+{"lat":34.79126,"lon":-91.90056,"t":{"name":"Metropolitan Emergency Medical Service - Lonoke","amenity":"doctors"}},
+{"lat":34.7938,"lon":-91.89707,"t":{"name":"Lonoke Animal Hospital","amenity":"veterinary"}}
+]}

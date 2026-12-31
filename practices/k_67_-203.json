@@ -1,0 +1,5 @@
+{"p":[
+{"lat":33.97736,"lon":-101.34974,"t":{"name":"Cogdell Clinic","amenity":"clinic","addr:street":"West Crockett Street","addr:housenumber":"901","addr:postcode":"79235","addr:city":"Floydada"}},
+{"lat":33.98019,"lon":-101.34143,"t":{"name":"Canyon Ridge Family Dentistry","amenity":"dentist","addr:street":"South 2nd Street","addr:housenumber":"508","addr:postcode":"79235","addr:city":"Floydada"}},
+{"lat":33.98236,"lon":-101.33455,"t":{"name":"Floydada WIC Clinic","amenity":"clinic","addr:street":"South Main Street","addr:housenumber":"319","addr:postcode":"79235","addr:city":"Floydada"}}
+]}

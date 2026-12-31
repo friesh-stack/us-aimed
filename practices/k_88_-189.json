@@ -1,0 +1,8 @@
+{"p":[
+{"lat":44.16131,"lon":-94.01058,"t":{"name":"Schugel Family Chiropractic","amenity":"doctors","addr:street":"South Front Street","addr:housenumber":"816","addr:postcode":"56001","opening_hours":"Mo, We 12:00-17:00; Tu 08:00-13:00; Th 11:00-17:00; Fr 08:00-12:00"}},
+{"lat":44.16725,"lon":-94.00155,"t":{"name":"PrairieCare","amenity":"clinic","addr:street":"East Main Street","addr:housenumber":"120","addr:postcode":"56001","addr:city":"Mankato"}},
+{"lat":44.27665,"lon":-94.18183,"t":{"name":"Nicollet Veterinary Clinic","amenity":"veterinary"}},
+{"lat":44.29261,"lon":-94.44187,"t":{"name":"Woodview Dental Clinic","amenity":"doctors","addr:street":"South Broadway","addr:housenumber":"2000","addr:postcode":"56073","phone":"+1-507-354-2324","website":"https://www.woodviewdentalclinic.com/","opening_hours":"Mo-Th 08:00-17:00; Fr 08:00-15:00"}},
+{"lat":44.29564,"lon":-94.43784,"t":{"name":"Prairie Family Counseling","amenity":"doctors","addr:street":"20th South Street","addr:housenumber":"210","phone":"+1 507 766 7685","website":"https://www.prairiefamilycounseling.net/"}},
+{"lat":44.3143,"lon":-94.4624,"t":{"name":"New Ulm Dental Clinic","amenity":"dentist"}}
+]}

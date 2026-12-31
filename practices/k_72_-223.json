@@ -1,0 +1,6 @@
+{"p":[
+{"lat":36.13017,"lon":-111.23373,"t":{"name":"Tuba City Dialysis","amenity":"clinic","healthcare:speciality":"dialysis"}},
+{"lat":36.13018,"lon":-111.23375,"t":{"name":"DaVita Tuba City Dialysis","amenity":"clinic","healthcare:speciality":"nephrology","addr:street":"Edgewater Drive","addr:housenumber":"500","addr:postcode":"86045","addr:city":"Tuba City"}},
+{"lat":36.13474,"lon":-111.23576,"t":{"name":"Physical Rehabilitation Center","amenity":"clinic","healthcare:speciality":"physiatry"}},
+{"lat":36.13879,"lon":-111.24008,"t":{"name":"House of Hope Radiation Exposure Screening and Education Program","amenity":"clinic","addr:street":"Main Street","addr:housenumber":"39","addr:postcode":"86045","addr:city":"Tuba City"}}
+]}

@@ -1,0 +1,17 @@
+{"p":[
+{"lat":32.1522,"lon":-98.29423,"t":{"name":"Green's Creek Veterinary Hospital","amenity":"veterinary","addr:street":"South US Highway 377","addr:housenumber":"11860","addr:postcode":"76446","addr:city":"Dublin"}},
+{"lat":32.20346,"lon":-98.2424,"t":{"name":"Integrity Urgent Care - Stephenville","amenity":"clinic","healthcare:speciality":"emergency","addr:street":"West Washington Street","addr:housenumber":"2857","addr:postcode":"76401","addr:city":"Stephenville","phone":"+12549185842","website":"https://integrityuc.com/locations/stephenville-tx","opening_hours":"Mo-Sa 08:00-19:00; Su 10:00-16:00"}},
+{"lat":32.2079,"lon":-98.22784,"t":{"name":"Lakeside Physicians - Family Medicine & Express Care","amenity":"doctors","addr:street":"West South Loop","addr:housenumber":"2275","addr:postcode":"76401","addr:city":"Stephenville"}},
+{"lat":32.20837,"lon":-98.22782,"t":{"name":"Convenient Care Family Medicine","amenity":"doctors"}},
+{"lat":32.21579,"lon":-98.24337,"t":{"name":"Lakeside Physicians","amenity":"doctors","addr:street":"Bluebonnet Street","addr:housenumber":"950","addr:postcode":"76401","addr:city":"Stephenville","website":"https://www.lakesidephysicians.com"}},
+{"lat":32.21626,"lon":-98.24411,"t":{"name":"US Renal Care Premiere Stephenville","amenity":"clinic","healthcare:speciality":"nephrology","addr:street":"Bluebonnet Street","addr:housenumber":"946","addr:postcode":"76401","addr:city":"Stephenville","phone":"+12544885003","website":"https://www.usrenalcare.com/"}},
+{"lat":32.21772,"lon":-98.24031,"t":{"name":"Elite Dental","amenity":"dentist","addr:street":"Senator Robert J. Glasgow Loop","addr:housenumber":"2591","addr:postcode":"76401","addr:city":"Stephenville","phone":"+12549687505"}},
+{"lat":32.21882,"lon":-98.23792,"t":{"name":"Hubbard Orthodontics","amenity":"dentist","healthcare:speciality":"orthodontics","addr:street":"Senator Robert J. Glasgow Loop","addr:housenumber":"2500","addr:postcode":"76401","addr:city":"Stephenville","phone":"+12549686392","website":"https://www.drhubbard.com/"}},
+{"lat":32.22206,"lon":-98.23597,"t":{"name":"Cross Timbers Family Dentistry","amenity":"dentist","addr:street":"Senator Robert J. Glasgow Loop","addr:housenumber":"2299","addr:postcode":"76401","addr:city":"Stephenville"}},
+{"lat":32.22226,"lon":-98.23569,"t":{"name":"Lake Shore Ent/facial Plastic","amenity":"doctors","healthcare:speciality":"otolaryngology","addr:street":"Senator Robert J. Glasgow Loop","addr:housenumber":"2291","addr:postcode":"76401","addr:city":"Stephenville","phone":"+18175736673"}},
+{"lat":32.22576,"lon":-98.20524,"t":{"name":"Heflin Family Practice","amenity":"doctors"}},
+{"lat":32.22762,"lon":-98.20627,"t":{"name":"MIller Pediatrics","amenity":"doctors"}},
+{"lat":32.2287,"lon":-98.23264,"t":{"name":"Stephenville Medical and Surgical Clinic","amenity":"clinic"}},
+{"lat":32.22952,"lon":-98.23237,"t":{"name":"Stephenville Community Health Clinic","amenity":"clinic"}},
+{"lat":32.37964,"lon":-98.17266,"t":{"name":"Signature Equine Hospital","amenity":"veterinary"}}
+]}

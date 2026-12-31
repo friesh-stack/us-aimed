@@ -1,0 +1,21 @@
+{"p":[
+{"lat":33.41778,"lon":-117.6028,"t":{"name":"San Clemente Veterinary Hospital","amenity":"veterinary","addr:street":"South El Camino Real","addr:housenumber":"1833","addr:city":"San Clemente"}},
+{"lat":33.41954,"lon":-117.60647,"t":{"name":"Shoreline Dental Studio","amenity":"dentist","addr:street":"South El Camino Real","addr:housenumber":"1409","addr:postcode":"92672","addr:city":"San Clemente"}},
+{"lat":33.41955,"lon":-117.60736,"t":{"name":"Dand Chiropractic","amenity":"doctors","healthcare:speciality":"chiropractic"}},
+{"lat":33.42373,"lon":-117.55222,"t":{"name":"3/5 BAS","amenity":"clinic"}},
+{"lat":33.42582,"lon":-117.61564,"t":{"name":"City Dentistry","amenity":"dentist"}},
+{"lat":33.43012,"lon":-117.62255,"t":{"name":"Dr. Eckl Family Dentistry","amenity":"dentist","addr:street":"West el Portal","addr:housenumber":"130","addr:postcode":"92672","addr:city":"San Clemente"}},
+{"lat":33.43228,"lon":-117.62597,"t":{"name":"Avenida Animal Hospital","amenity":"veterinary"}},
+{"lat":33.43728,"lon":-117.62483,"t":{"name":"Pico Veterinary Clinic","amenity":"veterinary"}},
+{"lat":33.44907,"lon":-117.65028,"t":{"name":"Capistrano Beach Care Center","amenity":"clinic","addr:street":"Del Rey","addr:housenumber":"35410","addr:postcode":"92624","addr:city":"Dana Point"}},
+{"lat":33.45476,"lon":-117.6074,"t":{"name":"San Clemente Dental Group","amenity":"dentist"}},
+{"lat":33.45612,"lon":-117.6581,"t":{"name":"Smile Design Dental Group","amenity":"dentist","phone":"+1 949 481 2000","website":"https://smiledesigndentalgroup.com/"}},
+{"lat":33.45623,"lon":-117.60216,"t":{"name":"Talega Animal Hospital","amenity":"veterinary","addr:street":"Avenida Pico","addr:housenumber":"995","addr:postcode":"92673","addr:city":"San Clemente"}},
+{"lat":33.45733,"lon":-117.64733,"t":{"name":"Seascape Cosmetic and Implant Dentistry - San Clemente","amenity":"dentist","addr:street":"Camino De Los Mares Ste 304","addr:housenumber":"675","addr:postcode":"92673","addr:city":"San Clemente"}},
+{"lat":33.45802,"lon":-117.65274,"t":{"name":"Memorial Care Health Group","amenity":"clinic","addr:street":"Camino de Los Mares","addr:housenumber":"638","addr:postcode":"92673","addr:city":"San Clemente"}},
+{"lat":33.46363,"lon":-117.69466,"t":{"name":"Ryan Goerig","amenity":"doctors","healthcare:speciality":"dermatology","addr:street":"Dana Point Harbor Drive","addr:housenumber":"24941","addr:postcode":"92629","addr:city":"Dana Point","phone":"+1-949-276-2600","website":"https://www.skinbumpgone.com/","opening_hours":"Mo-Fr 08:00-16:00"}},
+{"lat":33.464,"lon":-117.60556,"t":{"name":"Target Clinic","amenity":"doctors"}},
+{"lat":33.48883,"lon":-117.70924,"t":{"name":"Laguna-Dana Urgent Care","amenity":"clinic"}},
+{"lat":33.48945,"lon":-117.69906,"t":{"name":"Ocean Ranch Chiropractic","amenity":"doctors"}},
+{"lat":33.49255,"lon":-117.65948,"t":{"name":"San Juan Animal Hospital","amenity":"veterinary","addr:street":"San Juan Creek Road","addr:housenumber":"32391","addr:postcode":"92675","addr:city":"San Juan Capistrano"}}
+]}

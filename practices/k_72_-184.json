@@ -1,0 +1,5 @@
+{"p":[
+{"lat":36.25922,"lon":-91.56124,"t":{"name":"All About Smiles Family Dental","amenity":"dentist"}},
+{"lat":36.25972,"lon":-91.55973,"t":{"name":"Hardy Medical Clinic","amenity":"doctors","healthcare:speciality":"family_medicine","addr:street":"Hospital Drive","addr:housenumber":"195","addr:postcode":"72542","addr:city":"Cherokee Village","phone":"+1 870 257 6060","opening_hours":"Mo-Fr 07:00-17:30"}},
+{"lat":36.36507,"lon":-91.81767,"t":{"name":"First Choice Healthcare - Salem","amenity":"doctors"}}
+]}

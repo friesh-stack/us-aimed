@@ -1,0 +1,4 @@
+{"p":[
+{"lat":46.64961,"lon":-118.86263,"t":{"name":"Connell Clinic","amenity":"clinic","addr:street":"South Columbia Avenue","addr:housenumber":"1051","addr:city":"Connell","opening_hours":"Mo-Fr 08:00-17:30"}},
+{"lat":46.66073,"lon":-118.86161,"t":{"name":"JD Mundall Family Practice","amenity":"doctors","addr:street":"North Columbia Avenue","addr:housenumber":"111","addr:city":"Connell"}}
+]}

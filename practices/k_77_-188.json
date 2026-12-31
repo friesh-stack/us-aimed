@@ -1,0 +1,8 @@
+{"p":[
+{"lat":38.53296,"lon":-93.52334,"t":{"name":"Windsor Clinic","amenity":"clinic","addr:street":"South Tebo Street","addr:housenumber":"100","addr:postcode":"65360","addr:city":"Windsor","website":"https://www.gvmh.org/location/windsor-clinic/"}},
+{"lat":38.71778,"lon":-93.99908,"t":{"name":"Holden Animal Clinic","amenity":"veterinary"}},
+{"lat":38.72803,"lon":-93.57209,"t":{"name":"509th Medical Group","amenity":"clinic","addr:street":"Sijan Avenue","addr:housenumber":"331","addr:postcode":"65305-5001","addr:city":"Whitman Airforce Base","phone":"+1 660 687 2188","website":"https://whiteman.tricare.mil"}},
+{"lat":38.75624,"lon":-93.73979,"t":{"name":"University Health Center","amenity":"clinic"}},
+{"lat":38.76401,"lon":-93.72523,"t":{"name":"Gillis Family Dentistry","amenity":"dentist","addr:street":"E Gay Street","addr:housenumber":"510","phone":"+1-660-747-7950","opening_hours":"Mo-Th 08:00-17:00"}},
+{"lat":38.76952,"lon":-93.5758,"t":{"name":"Peak Sports & Spine Physical Therapy","amenity":"clinic"}}
+]}

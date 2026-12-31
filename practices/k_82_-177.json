@@ -1,0 +1,9 @@
+{"p":[
+{"lat":41.05104,"lon":-88.09452,"t":{"name":"Arthur R Kremer, DDS","amenity":"dentist","addr:street":"East Tobey Drive","addr:housenumber":"5","addr:postcode":"60941","addr:city":"Herscher"}},
+{"lat":41.2939,"lon":-88.13705,"t":{"name":"Primary Care Joliet","amenity":"doctors","addr:street":"Robert P. Weidling Drive","addr:housenumber":"121","addr:postcode":"60481","addr:city":"Wilmington","phone":"+1 815 726 2200","website":"https://www.primarycarejoliet.com/","opening_hours":"Mo-Fr 09:00-17:00"}},
+{"lat":41.30487,"lon":-88.1536,"t":{"name":"Riverside Medical Center","amenity":"doctors"}},
+{"lat":41.42038,"lon":-88.26919,"t":{"name":"Morris Hospital Ridge Road Campus","amenity":"clinic","addr:street":"West Saxony Drive","addr:housenumber":"27240","addr:postcode":"60410","addr:city":"Channahon","phone":"+1 815 521 1500","website":"https://secure.morrishospital.org/services/ridge-road-campus/","opening_hours":"Mo-Fr 06:30-19:00; Sa,Su 08:00-14:00"}},
+{"lat":41.45609,"lon":-88.27051,"t":{"name":"Red & Ritchey Orthodontics","amenity":"dentist","healthcare:speciality":"orthodontics","addr:street":"Ridge Road","addr:housenumber":"104","website":"https://redandritcheyortho.com/minooka/"}},
+{"lat":41.48599,"lon":-88.08127,"t":{"name":"Primary Care Joliet","amenity":"doctors","addr:street":"South Chicago Street","addr:housenumber":"2025","addr:postcode":"60436","addr:city":"Joliet","phone":"+1 815 726 2200","website":"https://www.primarycarejoliet.com/","opening_hours":"Mo-Fr 08:00-19:00; Sa 09:00-13:00"}},
+{"lat":41.49912,"lon":-88.27156,"t":{"name":"Rusty Ridge Animal Center","amenity":"veterinary","addr:street":"Bell Road","addr:housenumber":"949","addr:postcode":"60447","addr:city":"Minooka"}}
+]}

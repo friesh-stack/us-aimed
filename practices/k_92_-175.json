@@ -1,0 +1,7 @@
+{"p":[
+{"lat":46.27546,"lon":-87.42215,"t":{"name":"Upper Great Lakes Family Health Center","amenity":"clinic","addr:street":"East M-35","addr:housenumber":"135","addr:postcode":"49841","addr:city":"Gwinn"}},
+{"lat":46.27549,"lon":-87.41464,"t":{"name":"Northern Trails Dental Clinic","amenity":"dentist","addr:street":"East M-35","addr:housenumber":"271","addr:postcode":"49841","addr:city":"Gwinn"}},
+{"lat":46.33447,"lon":-87.35885,"t":{"name":"Sawyer Medical Center","amenity":"clinic","addr:street":"Explorer Street","addr:housenumber":"301","addr:postcode":"49841","addr:city":"Gwinn"}},
+{"lat":46.33451,"lon":-87.3588,"t":{"name":"Sawyer Health Center","amenity":"clinic","addr:street":"Explorer Street","addr:housenumber":"301","addr:postcode":"49841","addr:city":"Gwinn","phone":"+1-906-346-9275","website":"https://www.uglhealth.org/SitePages/healthCenters.aspx"}},
+{"lat":46.49961,"lon":-87.36021,"t":{"name":"Bayshore Veterinary Hospital","amenity":"veterinary","phone":"+1 906-249-5667"}}
+]}

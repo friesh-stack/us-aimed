@@ -1,0 +1,11 @@
+{"p":[
+{"lat":34.12253,"lon":-83.22316,"t":{"name":"Madison Animal Hospital","amenity":"veterinary"}},
+{"lat":34.12396,"lon":-83.22144,"t":{"name":"MedLink","amenity":"clinic"}},
+{"lat":34.28366,"lon":-83.14967,"t":{"name":"Chandler Dental Partners","amenity":"dentist"}},
+{"lat":34.28408,"lon":-83.12514,"t":{"name":"Athens Orthopedic Surgeon","amenity":"doctors","healthcare:speciality":"orthopaedics"}},
+{"lat":34.28736,"lon":-83.11241,"t":{"name":"Reddy Urgent Care","amenity":"clinic"}},
+{"lat":34.43635,"lon":-83.10447,"t":{"name":"Dr. Dale L. Stone, DMD, Family Dentistry of Lavonia","amenity":"dentist","addr:street":"Vickery Street","addr:housenumber":"5771","addr:postcode":"30553","addr:city":"Lavonia"}},
+{"lat":34.43755,"lon":-83.10901,"t":{"name":"Georgia Center for Sight","amenity":"clinic"}},
+{"lat":34.43963,"lon":-83.13244,"t":{"name":"Cleaver Medical Dermatology","amenity":"doctors"}},
+{"lat":34.43968,"lon":-83.13236,"t":{"name":"University Cancer & Blood Center","amenity":"clinic","healthcare:speciality":"general","addr:street":"Clear Creek Parkway","addr:housenumber":"355","addr:postcode":"30553","addr:city":"Lavonia","contact:phone":"+1 706-356-2934","contact:website":"https://www.universitycancer.com/stores/lavonia-franklin-county","opening_hours":"Mo-Th 08:00-16:00; We off"}}
+]}

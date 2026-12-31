@@ -1,0 +1,4 @@
+{"p":[
+{"lat":48.11513,"lon":-105.19362,"t":{"name":"Verne E. Gibbs Indian Health Center-IHS","amenity":"clinic","addr:street":"H Street","addr:housenumber":"107","addr:postcode":"59255","addr:city":"Poplar","phone":"+1-406-768-3491","website":"https://www.ihs.gov/billings/healthcarefacilities/ftpeck/","opening_hours":"Mo,We,Th,Fr 08:00-16:30; Tu 10:00-16:30"}},
+{"lat":48.11528,"lon":-105.19307,"t":{"name":"Riverside Family Clinic","amenity":"clinic","addr:street":"H Street","addr:housenumber":"209 1/2","addr:postcode":"59255","addr:city":"Poplar","phone":"+1 406 768 5171","website":"https://www.nemhs.net/index.php/facilities/family-clinics/95-riverside-clinic","opening_hours":"Mo-Fr 08:00-12:00,13:00-17:00"}}
+]}

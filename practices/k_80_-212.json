@@ -1,0 +1,5 @@
+{"p":[
+{"lat":40.36882,"lon":-105.50368,"t":{"name":"Estes Park Dental","amenity":"dentist","addr:street":"South Saint Vrain Avenue","addr:housenumber":"600","addr:postcode":"80517","addr:city":"Estes Park","phone":"+1-970-586-9330","website":"https://www.estesparkdental.com/","opening_hours":"Mo-We 08:00-17:00; Th 08:00-15:00"}},
+{"lat":40.37149,"lon":-105.52641,"t":{"name":"Animal Hospital","amenity":"veterinary","website":"https://www.estesparkpetvet.com/"}},
+{"lat":40.38108,"lon":-105.5127,"t":{"name":"Estes Park Health Urgent Care Center","amenity":"clinic","healthcare:speciality":"emergency;physiotherapy","addr:street":"Steamer Drive","addr:housenumber":"420","addr:postcode":"80517","addr:city":"Estes Park","opening_hours":"Mo-Su 08:00-18:00"}}
+]}

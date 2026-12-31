@@ -1,0 +1,18 @@
+{"p":[
+{"lat":35.07161,"lon":-91.88535,"t":{"name":"Northstar Emergency Medical Service - Beebe Station","amenity":"doctors"}},
+{"lat":35.20702,"lon":-91.73456,"t":{"name":"White County Health Unit","amenity":"clinic"}},
+{"lat":35.22371,"lon":-91.73587,"t":{"name":"Central Arkansas Animal Hospital","amenity":"veterinary"}},
+{"lat":35.23925,"lon":-91.71743,"t":{"name":"Curtis Laser Clinic","amenity":"clinic","addr:street":"Santa Fe Drive","addr:housenumber":"702"}},
+{"lat":35.24492,"lon":-91.76623,"t":{"name":"Northstar Emergency Medical Service - Searcy Station 2","amenity":"doctors"}},
+{"lat":35.24546,"lon":-91.73579,"t":{"name":"Today’s Family Dentistry","amenity":"dentist","addr:street":"South Main Street","addr:housenumber":"400","phone":"+1 501-268-3223","website":"https://drcoxsmile.com/"}},
+{"lat":35.24566,"lon":-91.73579,"t":{"name":"PrimeCARE Medical Clinic","amenity":"clinic","addr:street":"South Main Street","addr:housenumber":"400","phone":"+1 501-279-9000","website":"https://pcmc-ar.com/","opening_hours":"Mo-Fr 08:00-20:00; Sa 10:00-17:00; Su 13:00-17:00"}},
+{"lat":35.24631,"lon":-91.76185,"t":{"name":"Scarborough Dentistry","amenity":"dentist"}},
+{"lat":35.24758,"lon":-91.73061,"t":{"name":"Harding University Student Health Services","amenity":"clinic","addr:street":"Remington Street","addr:housenumber":"115","addr:postcode":"72149","addr:city":"Searcy"}},
+{"lat":35.25047,"lon":-91.74312,"t":{"name":"Patterson Pediatric Dentistry","amenity":"dentist","healthcare:speciality":"paediatrics","addr:street":"West Arch Avenue","addr:housenumber":"600","addr:postcode":"72143","addr:city":"Searcy","phone":"+1-501-268-1101"}},
+{"lat":35.25057,"lon":-91.73602,"t":{"name":"Arkansas Heart Hospital Clinic","amenity":"clinic","healthcare:speciality":"cardiology","addr:street":"East Race Avenue","addr:housenumber":"205","addr:postcode":"72143","addr:city":"Searcy","phone":"+1 501-268-9869","website":"https://www.arheart.com/location/searcy-clinic/"}},
+{"lat":35.25107,"lon":-91.70056,"t":{"name":"Unity Health Rheumatology Clinic","amenity":"clinic","healthcare:speciality":"rheumatology","addr:street":"East Race Avenue","addr:housenumber":"2902","addr:postcode":"72143","addr:city":"Searcy","phone":"+1-501-236-0225"}},
+{"lat":35.25118,"lon":-91.70056,"t":{"name":"Unity Health Neurology Clinic","amenity":"clinic","healthcare:speciality":"neurology","addr:street":"East Race Avenue","addr:housenumber":"2902","addr:postcode":"72143","addr:city":"Searcy","phone":"+1-501-203-0660"}},
+{"lat":35.25228,"lon":-91.70364,"t":{"name":"Unity Health After Hours Clinic","amenity":"clinic","healthcare:speciality":"urgent","addr:street":"Hawkins Drive","addr:housenumber":"2900","addr:postcode":"72143","addr:city":"Searcy","phone":"+1-501-278-8350","opening_hours":"Su 12:00-16:00, Mo-Th 16:00-20:00, Fr 13:00-20:00, Sa 08:00-12:00"}},
+{"lat":35.25269,"lon":-91.70347,"t":{"name":"Searcy Medical Center","amenity":"clinic","addr:street":"Hawkins Drive","addr:housenumber":"2900","addr:postcode":"72143","addr:city":"Searcy","phone":"+1 501 278 2800","website":"https://unity-health.org/searcy-medical-center"}},
+{"lat":35.25343,"lon":-91.71875,"t":{"name":"Searcy Foot Clinic","amenity":"doctors","healthcare:speciality":"podiatry"}}
+]}

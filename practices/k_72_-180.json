@@ -1,0 +1,8 @@
+{"p":[
+{"lat":36.08236,"lon":-89.83105,"t":{"name":"Bootheel Primary Care Clinic","amenity":"clinic"}},
+{"lat":36.0855,"lon":-89.83078,"t":{"name":"Steele Family Clinic","amenity":"clinic","addr:street":"West Main Street","addr:housenumber":"216","addr:postcode":"63877","addr:city":"Steele"}},
+{"lat":36.18632,"lon":-89.659,"t":{"name":"Swinger, McKillip, & Culver","amenity":"clinic"}},
+{"lat":36.19062,"lon":-89.6555,"t":{"name":"Bootheel Outpatient Care","amenity":"clinic","healthcare:speciality":"psychiatry","addr:street":"Ward Avenue","addr:housenumber":"501","addr:postcode":"63830","addr:city":"Caruthersville","phone":"+1-573-479-3036; +1-573-922-5026","opening_hours":"Mo-Fr 08:30-16:30"}},
+{"lat":36.19067,"lon":-89.65477,"t":{"name":"Caruthersville Medical & Dental Center","amenity":"clinic","addr:street":"East 5th Street","addr:housenumber":"109","addr:postcode":"63830","addr:city":"Caruthersville"}},
+{"lat":36.45451,"lon":-89.91994,"t":{"name":"Gideon Medical Clinic","amenity":"clinic"}}
+]}

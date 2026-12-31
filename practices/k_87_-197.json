@@ -1,0 +1,9 @@
+{"p":[
+{"lat":43.68697,"lon":-98.03987,"t":{"name":"Creekside Veterinary Clinic","amenity":"veterinary","addr:street":"West Spruce Street","addr:housenumber":"1111","addr:postcode":"57301","addr:city":"Mitchell","website":"https://www.creeksidecares.com/"}},
+{"lat":43.68718,"lon":-98.01451,"t":{"name":"DaVita Dialysis","amenity":"clinic","healthcare:speciality":"nephrology"}},
+{"lat":43.69034,"lon":-98.02302,"t":{"name":"Avera Grassland Health Campus","amenity":"clinic"}},
+{"lat":43.70237,"lon":-98.05177,"t":{"name":"Lakeview Veterinary Clinic","amenity":"veterinary"}},
+{"lat":43.71396,"lon":-98.48498,"t":{"name":"Horizon Health Care Aurora County Clinic","amenity":"doctors","addr:street":"South Main Street","addr:housenumber":"106","addr:postcode":"57368","addr:city":"Plankinton","phone":"+1 605 942 7711","website":"https://www.horizonhealthcare.org/our-locations/aurora-county-community-health-center/","opening_hours":"Mo 08:30-18:30; Tu-Fr 08:30-17:00"}},
+{"lat":43.72779,"lon":-98.03509,"t":{"name":"Hart Dental","amenity":"dentist","website":"https://www.hart-dental.com/"}},
+{"lat":43.72914,"lon":-98.03359,"t":{"name":"Dental Designs","amenity":"dentist","addr:street":"North Minnesota Street","addr:housenumber":"2110","addr:postcode":"57301","addr:city":"Mitchell","website":"https://www.dentaldesignsmitchell.com/"}}
+]}

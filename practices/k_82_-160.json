@@ -1,0 +1,23 @@
+{"p":[
+{"lat":41.23496,"lon":-79.53703,"t":{"name":"Dr. Myers","amenity":"dentist"}},
+{"lat":41.23669,"lon":-79.53708,"t":{"name":"Houston's Family Practice","amenity":"doctors","addr:postcode":"16232","addr:city":"Knox"}},
+{"lat":41.34956,"lon":-79.71176,"t":{"name":"J.P. Zeitler","amenity":"dentist"}},
+{"lat":41.35185,"lon":-79.72115,"t":{"name":"VA Clinic","amenity":"clinic"}},
+{"lat":41.3529,"lon":-79.7206,"t":{"name":"UPMC Community Medicine","amenity":"clinic"}},
+{"lat":41.35881,"lon":-79.70797,"t":{"name":"Seneca Veterinary Clinic","amenity":"veterinary"}},
+{"lat":41.37024,"lon":-79.70416,"t":{"name":"Laurel Eye Clinic","amenity":"doctors"}},
+{"lat":41.3772,"lon":-79.70497,"t":{"name":"UPMC Northwest Seneca Place","amenity":"clinic"}},
+{"lat":41.37923,"lon":-79.70516,"t":{"name":"BHS Seneca Medical Center","amenity":"clinic","addr:street":"Park Way","addr:housenumber":"1","addr:postcode":"16346","addr:city":"Seneca","phone":"+1 814-676-5444","website":"https://www.butlerhealthsystem.org/"}},
+{"lat":41.37938,"lon":-79.70532,"t":{"name":"Workers Care","amenity":"clinic","addr:street":"Park Way","addr:housenumber":"1","addr:postcode":"16346","addr:city":"Seneca","phone":"+1 814-677-1768","website":"https://www.butlerhealthsystem.org/"}},
+{"lat":41.38337,"lon":-79.70246,"t":{"name":"NovaCare","amenity":"clinic"}},
+{"lat":41.38955,"lon":-79.70233,"t":{"name":"Healing Hands for ADHD","amenity":"clinic","healthcare:speciality":"neurology"}},
+{"lat":41.38961,"lon":-79.70241,"t":{"name":"Chest Medicine Associates, Dr. William H. Fee Jr, MD","amenity":"clinic","addr:street":"PA 257","addr:housenumber":"3512","addr:postcode":"16346","addr:city":"Seneca"}},
+{"lat":41.38968,"lon":-79.70235,"t":{"name":"UPMC Children's Community Pediatrics","amenity":"clinic","healthcare:speciality":"paediatrics"}},
+{"lat":41.39008,"lon":-79.70368,"t":{"name":"Seneca Primary Care","amenity":"doctors"}},
+{"lat":41.39277,"lon":-79.70368,"t":{"name":"Somers Dentistry","amenity":"dentist","phone":"+1 814 676 1849"}},
+{"lat":41.39392,"lon":-79.70292,"t":{"name":"Precious Paws","amenity":"veterinary","phone":"+1 814 676 8581"}},
+{"lat":41.39789,"lon":-79.83,"t":{"name":"Dentist","amenity":"dentist"}},
+{"lat":41.41255,"lon":-79.7566,"t":{"name":"Kulinski Dental","amenity":"dentist"}},
+{"lat":41.41429,"lon":-79.76099,"t":{"name":"UPMC Lab Services","amenity":"clinic","addr:street":"Allegheny Boulevard","addr:housenumber":"1671"}},
+{"lat":41.44083,"lon":-79.70721,"t":{"name":"UPMC Primary Care","amenity":"clinic","addr:street":"Memorial Drive","addr:housenumber":"1","addr:postcode":"16301","addr:city":"Oil City"}}
+]}

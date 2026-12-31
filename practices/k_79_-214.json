@@ -1,0 +1,9 @@
+{"p":[
+{"lat":39.62841,"lon":-106.50216,"t":{"name":"Comfort Dental","amenity":"dentist"}},
+{"lat":39.6339,"lon":-106.52045,"t":{"name":"Doctors On Call","amenity":"doctors","addr:street":"Beaver Creek Place","addr:housenumber":"142","addr:postcode":"81620","addr:city":"Avon","phone":"+1-970-949-5434","website":"https://doctorsoncallavon.com/"}},
+{"lat":39.63975,"lon":-106.52239,"t":{"name":"Buck Creek Medical Center","amenity":"clinic","addr:street":"Buck Creek Road","addr:housenumber":"50","addr:postcode":"81620","addr:city":"Avon","website":"https://www.vailhealth.org/locations/avon/"}},
+{"lat":39.6402,"lon":-106.83118,"t":{"name":"All Kids Dental","amenity":"dentist"}},
+{"lat":39.64345,"lon":-106.83678,"t":{"name":"Eagle Healthcare Center","amenity":"clinic","addr:street":"Sylvan Lake Road","addr:housenumber":"377","addr:postcode":"81631","addr:city":"Eagle","phone":"+1 970 328 6732","website":"https://www.vvmc.com/locations/eagle"}},
+{"lat":39.64502,"lon":-106.59667,"t":{"name":"Vail Valley Animal Hospital Edwards","amenity":"veterinary","addr:street":"Edwards Village Boulevard","addr:housenumber":"105","addr:postcode":"81632","website":"https://www.thrivepetcare.com"}},
+{"lat":39.65193,"lon":-106.59307,"t":{"name":"Shaw Cancer Center","amenity":"clinic","addr:street":"Beard Creek Road","addr:housenumber":"322","addr:postcode":"81632","website":"https://www.shawcancercenter.org/locations/edwards/"}}
+]}

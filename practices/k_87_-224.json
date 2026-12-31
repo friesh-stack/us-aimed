@@ -1,0 +1,18 @@
+{"p":[
+{"lat":43.6695,"lon":-111.9335,"t":{"name":"South Fork Aminal Clinic","amenity":"veterinary"}},
+{"lat":43.67035,"lon":-111.91316,"t":{"name":"Community Care","amenity":"doctors"}},
+{"lat":43.67036,"lon":-111.93833,"t":{"name":"Dansie Dental","amenity":"dentist"}},
+{"lat":43.6726,"lon":-111.91358,"t":{"name":"West Wind Dental","amenity":"dentist"}},
+{"lat":43.68542,"lon":-111.90616,"t":{"name":"Upper Valley Family Medicine","amenity":"doctors"}},
+{"lat":43.80747,"lon":-111.80499,"t":{"name":"North Fork Dental Care","amenity":"dentist","healthcare:speciality":"general","opening_hours":"Mo-Th 08:00-17:00; Fr 08:00-14:00"}},
+{"lat":43.80783,"lon":-111.8044,"t":{"name":"Peak Behavioral ABA Intervention Services for Children with Autism","amenity":"doctors","healthcare:speciality":"psychiatry"}},
+{"lat":43.80783,"lon":-111.80416,"t":{"name":"Cooper Norman","amenity":"doctors","healthcare:speciality":"psychiatry"}},
+{"lat":43.82416,"lon":-111.78216,"t":{"name":"Rexburg Vision Center","amenity":"doctors","addr:street":"East 1st South","addr:housenumber":"49","addr:postcode":"83440","addr:city":"Rexburg"}},
+{"lat":43.82491,"lon":-111.78415,"t":{"name":"Family Dentistry","amenity":"dentist"}},
+{"lat":43.82575,"lon":-111.78134,"t":{"name":"Community Care","amenity":"clinic","addr:street":"East Main Street","addr:housenumber":"72","addr:postcode":"83440","addr:city":"Rexburg"}},
+{"lat":43.83069,"lon":-111.77255,"t":{"name":"Rexburg Medical Madisonhealth","amenity":"clinic","healthcare:speciality":"paediatrics;emergency;urology;cardiothoracic_surgery"}},
+{"lat":43.83306,"lon":-111.77868,"t":{"name":"Madison Park Dental Center","amenity":"dentist","addr:street":"North 2nd East","addr:housenumber":"345","addr:postcode":"83440","addr:city":"Rexburg","phone":"+1 208-356-5601","website":"https://madisonparkdental.com/contact/"}},
+{"lat":43.83386,"lon":-111.77309,"t":{"name":"Rexburg Orthodontincs","amenity":"dentist","healthcare:speciality":"orthodontics"}},
+{"lat":43.84296,"lon":-111.77777,"t":{"name":"Upper Valley Veterinary Clinic","amenity":"veterinary","addr:street":"North 2nd East","addr:housenumber":"840","addr:postcode":"83440","addr:city":"Rexburg"}},
+{"lat":43.85114,"lon":-111.77715,"t":{"name":"Just 4 Kids Urgent Care","amenity":"doctors","healthcare:speciality":"paediatrics","addr:street":"Bond Avenue","addr:housenumber":"1218","addr:postcode":"83440","addr:city":"Rexburg","phone":"+1 208-747-0339","website":"https://just4kidshealth.com/locations/rexburg-urgent-care/","opening_hours":"Mo-Su 08:00-20:00"}}
+]}

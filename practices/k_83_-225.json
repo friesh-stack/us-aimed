@@ -1,0 +1,5 @@
+{"p":[
+{"lat":41.51717,"lon":-112.01619,"t":{"name":"Brigham City Dental","amenity":"dentist","healthcare:speciality":"dentistry","addr:street":"North Main Street","addr:housenumber":"305","addr:postcode":"84302","addr:city":"Brigham City","phone":"+14357342626","website":"https://www.brighamcitydental.org/","opening_hours":"Mo 09:30-16:30; Tu 12:00-18:00; We 08:30-14:00; Th 13:00-19:30; Fr 07:30-13:30"}},
+{"lat":41.71974,"lon":-112.17243,"t":{"name":"Bear River Community Health Center","amenity":"clinic","addr:street":"West 600 North","addr:housenumber":"440","addr:postcode":"84337","addr:city":"Tremonton","phone":"+1 844 248 4110","website":"https://www.chc-ut.org/home/locations/bear-river-community-health-center/"}},
+{"lat":41.72669,"lon":-112.16731,"t":{"name":"Bear River Medical Arts","amenity":"doctors","addr:street":"West 1400 South","addr:housenumber":"300","addr:postcode":"84312","addr:city":"Garland","phone":"+1 435 257 2469"}}
+]}

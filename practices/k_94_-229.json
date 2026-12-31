@@ -1,0 +1,5 @@
+{"p":[
+{"lat":47.01528,"lon":-114.23018,"t":{"name":"Frenchtown Clinic","amenity":"doctors","addr:street":"Beckwith Street","addr:housenumber":"16862","addr:postcode":"59834","addr:city":"Frenchtown","phone":"+1 406 327 4046","website":"https://communitymed.org/find-a-community-provider/clinics-and-offices/frenchtown-clinic","opening_hours":"Mo-Fr 08:00-17:00"}},
+{"lat":47.16846,"lon":-114.09049,"t":{"name":"Arlee Community Health Clinic","amenity":"clinic","addr:street":"Bitterroot Jim Road","addr:housenumber":"71972","addr:postcode":"59821","addr:city":"Arlee","phone":"+1-406-726-3224","website":"https://www.cskthealth.org/index.php/locations/arlee-health-center","opening_hours":"Mo-Fr 08:00-17:00"}},
+{"lat":47.32053,"lon":-114.09803,"t":{"name":"Saint Ignatius Clinic","amenity":"doctors","addr:street":"Six Tracts Way","addr:housenumber":"330","addr:postcode":"59865","addr:city":"Saint Ignatius","phone":"+1 406 745 2781","website":"https://www.stlukehealthcare.org/getpage.php?name=st_ignatius&sub=Clinics","opening_hours":"Mo-Fr 08:30-17:00"}}
+]}

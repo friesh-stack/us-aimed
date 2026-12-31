@@ -1,0 +1,12 @@
+{"p":[
+{"lat":30.5601,"lon":-84.59296,"t":{"name":"MainStreet Family Care","amenity":"clinic","addr:street":"Pat Thomas Parkway","addr:housenumber":"1730","addr:postcode":"32351","addr:city":"Quincy","contact:phone":"+1-850-662-0041","contact:website":"https://www.mainstreetfamilycare.com/locations/quincy/","opening_hours":"Mo-Fr 08:00-20:00; Sa-Su 09:00-16:00"}},
+{"lat":30.56592,"lon":-84.54949,"t":{"name":"Apalachee Behavioral Center","amenity":"clinic","addr:street":"Lasalle Path","addr:housenumber":"79","addr:city":"Quincy"}},
+{"lat":30.5663,"lon":-84.55599,"t":{"name":"NHC Healthcare","amenity":"clinic","addr:street":"Ralph Strong Road","addr:housenumber":"860","addr:city":"Quincy"}},
+{"lat":30.56655,"lon":-84.54884,"t":{"name":"Apalachee Behavioral Center","amenity":"clinic","addr:street":"Lasalle Path","addr:housenumber":"77","addr:city":"Quincy"}},
+{"lat":30.56663,"lon":-84.55552,"t":{"name":"Dialysis Center","amenity":"clinic","addr:street":"Ralph Strong Road","addr:housenumber":"878","addr:city":"Quincy"}},
+{"lat":30.56972,"lon":-84.55039,"t":{"name":"Quincy Family Medicine","amenity":"doctors","addr:street":"Lasalle Leffall Drive","addr:housenumber":"178","addr:city":"Quincy"}},
+{"lat":30.57083,"lon":-84.5517,"t":{"name":"Jessie Furlow Medical Center","amenity":"clinic","addr:street":"Ralph Strong Road","addr:housenumber":"1249","addr:city":"Quincy"}},
+{"lat":30.58784,"lon":-84.57308,"t":{"name":"Heart Center","amenity":"doctors"}},
+{"lat":30.88736,"lon":-84.56799,"t":{"name":"MainStreet Family Care","amenity":"clinic","addr:street":"Tallahassee Highway","addr:housenumber":"1408","addr:postcode":"39819","addr:city":"Bainbridge","phone":"+1-229-400-9033","website":"https://www.mainstreetfamilycare.com/locations/bainbridge/","opening_hours":"Mo-Fr 08:00-20:00, Sa-Su 09:00-16:00"}},
+{"lat":30.90506,"lon":-84.58117,"t":{"name":"Milestones Pediatric Therapy, LLC","amenity":"doctors","healthcare:speciality":"paediatrics"}}
+]}

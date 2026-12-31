@@ -1,0 +1,10 @@
+{"p":[
+{"lat":41.29163,"lon":-105.58729,"t":{"name":"Alpine Animal Hospital","amenity":"veterinary","addr:street":"Skyline Road","addr:housenumber":"830","addr:postcode":"82070","addr:city":"Laramie"}},
+{"lat":41.30597,"lon":-105.59386,"t":{"name":"Albany County Chiropractic Center","amenity":"clinic","addr:street":"South 3rd Street","addr:housenumber":"807","addr:postcode":"82070","addr:city":"Laramie","contact:website":"http://albanycountychiropractic.com/"}},
+{"lat":41.30782,"lon":-105.59495,"t":{"name":"Albany County Public Health","amenity":"clinic","addr:street":"South 2nd Street","addr:housenumber":"609","addr:postcode":"82070","addr:city":"Laramie","contact:website":"http://www.publichealthlaramie.org/"}},
+{"lat":41.30882,"lon":-105.59226,"t":{"name":"Dentist Debra Shevick","amenity":"dentist","addr:street":"East Custer Street","addr:housenumber":"402","addr:postcode":"82070","addr:city":"Laramie"}},
+{"lat":41.30944,"lon":-105.55841,"t":{"name":"Wyoming Health Fairs","amenity":"clinic"}},
+{"lat":41.31041,"lon":-105.58662,"t":{"name":"Grand Avenue Dental Center","amenity":"dentist","addr:street":"South 8th Street","addr:housenumber":"303","addr:postcode":"82070","addr:city":"Laramie"}},
+{"lat":41.3133,"lon":-105.59491,"t":{"name":"Laramie Orthodontics","amenity":"dentist","healthcare:speciality":"orthodontics","addr:street":"North 2nd Street","addr:housenumber":"154","addr:city":"Laramie"}},
+{"lat":41.32257,"lon":-105.57588,"t":{"name":"John R. McPherson D.D.S., P.C.","amenity":"dentist","addr:street":"North 15th Street","addr:housenumber":"1255","addr:postcode":"82072","addr:city":"Laramie","phone":"+1-307-742-2328","website":"https://johnrmcphersondds.com/"}}
+]}

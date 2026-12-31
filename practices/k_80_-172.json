@@ -1,0 +1,8 @@
+{"p":[
+{"lat":40.03614,"lon":-85.99709,"t":{"name":"Stony Creek Dentistry","amenity":"dentist","addr:street":"Clover Road","addr:housenumber":"17021","addr:postcode":"46060","addr:city":"Noblesville"}},
+{"lat":40.0407,"lon":-85.9977,"t":{"name":"Noble Creek Family Dentistry","amenity":"dentist","addr:street":"Noble Creek Drive","addr:housenumber":"485","addr:postcode":"46060","addr:city":"Noblesville"}},
+{"lat":40.04309,"lon":-85.99408,"t":{"name":"DentalWorks","amenity":"dentist","addr:street":"Terry Lee Crossing","addr:housenumber":"17535","addr:postcode":"46060","addr:city":"Noblesville"}},
+{"lat":40.06458,"lon":-85.6523,"t":{"name":"Ascension Medical Group","amenity":"clinic"}},
+{"lat":40.06501,"lon":-85.6523,"t":{"name":"Aspen Dental","amenity":"dentist"}},
+{"lat":40.09641,"lon":-85.6829,"t":{"name":"Anderson Center for Sight","amenity":"doctors","addr:street":"Brown Street","addr:housenumber":"1931"}}
+]}

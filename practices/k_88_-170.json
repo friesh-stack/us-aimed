@@ -1,0 +1,9 @@
+{"p":[
+{"lat":44.01715,"lon":-84.81102,"t":{"name":"Maureen Gierucki DDS","amenity":"dentist","addr:street":"West Spruce Street","addr:housenumber":"780","addr:postcode":"48625","addr:city":"Harrison","phone":"+1-989-539-2146","website":"https://mydoctorgdds.com/"}},
+{"lat":44.29909,"lon":-84.69344,"t":{"name":"Mercy Community Health Center Prudenville","amenity":"clinic","addr:street":"West Houghton Lake Drive","addr:housenumber":"2585","addr:postcode":"48651","addr:city":"Prudenville","phone":"+1-989-366-2900","website":"http://www.mercyhealthgrayling.com/primary-care-grayling"}},
+{"lat":44.31579,"lon":-84.6211,"t":{"name":"East Bay Medical Center","amenity":"clinic","addr:street":"Short Drive","addr:housenumber":"1401","addr:postcode":"48651","addr:city":"Prudenville","phone":"+1-989-366-1515","website":"http://www.eastbaymed.com/"}},
+{"lat":44.33476,"lon":-84.79781,"t":{"name":"MidMichigan Health Park","amenity":"clinic","addr:street":"West Lake City Road","addr:housenumber":"9249","addr:postcode":"48629","addr:city":"Houghton Lake","phone":"+1-989-422-5122","website":"https://www.midmichigan.org/Microsites/chs/hours-phone-location/midmichigan-health-park-houghton-lake/"}},
+{"lat":44.33506,"lon":-84.79776,"t":{"name":"Mid-Michigan Health Services","amenity":"doctors"}},
+{"lat":44.48932,"lon":-84.59762,"t":{"name":"MidMichigan Medical Offices - Roscommon","amenity":"clinic","addr:street":"Lake Street","addr:housenumber":"135","addr:postcode":"48653","addr:city":"Roscommon","phone":"+1-989-275-8931","website":"https://www.midmichigan.org/Microsites/chs/hours-phone-location/midmichigan-medical-offices-roscommon/"}},
+{"lat":44.49235,"lon":-84.59613,"t":{"name":"Mercy Community Health Center Roscommon","amenity":"clinic","addr:street":"Lake Street","addr:housenumber":"234","addr:postcode":"48653","addr:city":"Roscommon","phone":"+1-989-275-1200","website":"http://www.mercyhealthgrayling.com/primary-care-grayling"}}
+]}

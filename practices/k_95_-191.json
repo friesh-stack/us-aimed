@@ -1,0 +1,5 @@
+{"p":[
+{"lat":47.52101,"lon":-95.42134,"t":{"name":"Sanford Bagley Clinic","amenity":"clinic","addr:street":"Central Street West","addr:housenumber":"1656","addr:postcode":"56621","addr:city":"Bagley","contact:phone":"+1-218-694-2384","contact:website":"https://www.sanfordhealth.org/locations/sanford-bagley-clinic","opening_hours":"Mo-Fr 08:00-16:30"}},
+{"lat":47.52197,"lon":-95.39882,"t":{"name":"Bagley Dental","amenity":"dentist","addr:street":"Main Avenue North","addr:housenumber":"13","addr:postcode":"56621","addr:city":"Bagley"}},
+{"lat":47.52615,"lon":-95.40205,"t":{"name":"Sanford Medical Center","amenity":"clinic"}}
+]}

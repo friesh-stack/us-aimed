@@ -1,0 +1,6 @@
+{"p":[
+{"lat":55.1243,"lon":-131.57568,"t":{"name":"Annette Island Service Unit","amenity":"clinic","addr:postcode":"99926","addr:city":"Metlakatla","phone":"+1 907 886 4741"}},
+{"lat":55.35302,"lon":-131.68754,"t":{"name":"Calm Harbor","amenity":"clinic","phone":"+1-907-821-2256"}},
+{"lat":55.35417,"lon":-131.68739,"t":{"name":"PeaceHealth Medical Group","amenity":"clinic","addr:street":"Carlanna Lake Road","addr:housenumber":"212","addr:postcode":"99901"}},
+{"lat":55.35606,"lon":-131.69262,"t":{"name":"Island to Island Veterinary Clinic","amenity":"veterinary","addr:street":"Tongass Avenue","addr:housenumber":"3528","addr:postcode":"99901","addr:city":"Ketchikan","opening_hours":"24/7"}}
+]}

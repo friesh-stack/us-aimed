@@ -1,0 +1,6 @@
+{"p":[
+{"lat":48.58639,"lon":-93.43739,"t":{"name":"Essentia Health","amenity":"clinic"}},
+{"lat":48.59055,"lon":-93.43646,"t":{"name":"Shorewood Dental","amenity":"dentist"}},
+{"lat":48.59626,"lon":-93.40422,"t":{"name":"Rainy River Veterinary Hospital, Inc.","amenity":"veterinary","addr:street":"3rd Avenue","addr:housenumber":"900","addr:city":"International Falls"}},
+{"lat":48.60254,"lon":-93.40693,"t":{"name":"Lucachick Dental Office","amenity":"dentist"}}
+]}

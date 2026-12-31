@@ -1,0 +1,14 @@
+{"p":[
+{"lat":30.2811,"lon":-86.01822,"t":{"name":"Kindness Pet Hospital (East)","amenity":"veterinary"}},
+{"lat":30.3731,"lon":-86.21892,"t":{"name":"Cook Family Dentistry","amenity":"dentist","website":"https://www.cookfamilydentistry.com/"}},
+{"lat":30.37553,"lon":-86.26123,"t":{"name":"Smileology Santa Rosa Beach","amenity":"dentist","healthcare:speciality":"dentist","addr:street":"US Highway 98 W","addr:housenumber":"4942","addr:postcode":"32459","addr:city":"Santa Rosa Beach","phone":"+1-850-267-0777","opening_hours":"Mo-Th 08:00-15:00; Fr 09:00-12:00"}},
+{"lat":30.37807,"lon":-86.30255,"t":{"name":"Destin Hearing Associates","amenity":"doctors","addr:street":"Mack Bayou Loop","addr:housenumber":"141","addr:postcode":"32459","addr:city":"Santa Rosa","website":"https://www.hearinglife.com/destin"}},
+{"lat":30.38455,"lon":-86.37761,"t":{"name":"Smileology Miramar Beach","amenity":"dentist","healthcare:speciality":"dentist;ophthalmology","addr:street":"US-98","addr:housenumber":"12273","addr:postcode":"32550","addr:city":"Miramar Beach","phone":"+1-850-424-7887","website":"https://www.smileology.com","opening_hours":"Mo-We 07:00-15:00; Th,Fr 08:00-13:00"}},
+{"lat":30.38659,"lon":-86.4722,"t":{"name":"Aspen Dental","amenity":"dentist"}},
+{"lat":30.38775,"lon":-86.40573,"t":{"name":"Destin Vein Center","amenity":"clinic"}},
+{"lat":30.47815,"lon":-86.4084,"t":{"name":"Stubbs Orthodontics","amenity":"dentist"}},
+{"lat":30.48863,"lon":-86.42182,"t":{"name":"Smileology Bluewater Bay","amenity":"dentist","healthcare:speciality":"dentist;cosmetic_dentistry","addr:street":"E Hwy 20","addr:housenumber":"4400","addr:postcode":"32578","addr:city":"Niceville","website":"https://www.smileology.com","opening_hours":"Mo, We, Th 07:00-15:00; Tu 08:00-16:00; Fr-Su off"}},
+{"lat":30.492,"lon":-86.12203,"t":{"name":"Freeport Pet Clinic","amenity":"veterinary"}},
+{"lat":30.49619,"lon":-86.43553,"t":{"name":"White Wilson Medical Center","amenity":"clinic","healthcare:speciality":"general","addr:street":"John Sims Parkway","addr:housenumber":"2001"}},
+{"lat":30.49709,"lon":-86.43685,"t":{"name":"Fresenius Dialysis Care","amenity":"clinic","healthcare:speciality":"dialysis"}}
+]}

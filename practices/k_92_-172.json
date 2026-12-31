@@ -1,0 +1,5 @@
+{"p":[
+{"lat":46.11664,"lon":-85.57323,"t":{"name":"West Mackinac Health Clinic","amenity":"doctors","addr:street":"Mellville Street","addr:housenumber":"W14034","addr:postcode":"49827","addr:city":"Engadine","phone":"+1-906-477-6066","website":"http://www.hnjh.org/HNJHWebsite/Main.aspx?tid=230&mtid=219"}},
+{"lat":46.11668,"lon":-85.57311,"t":{"name":"West Mackinac Dental Clinic","amenity":"dentist","addr:street":"Mellville Street","addr:housenumber":"W14034","addr:postcode":"49827","addr:city":"Engadine","phone":"+1-906-477-6090","website":"https://www.upruralhealth.org/mackinac.aspx","opening_hours":"\"By Appointment\""}},
+{"lat":46.20625,"lon":-85.75724,"t":{"name":"Manistique Lake Family Clinic","amenity":"doctors","addr:street":"Main Street","addr:housenumber":"W17530","addr:postcode":"49820","addr:city":"Curtis","phone":"+1-906-586-3300","website":"http://www.hnjh.org/HNJHWebsite/Main.aspx?tid","opening_hours":"Mo-Th 09:00-16:00; Fr 09:00-12:00"}}
+]}

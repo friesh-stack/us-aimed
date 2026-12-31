@@ -1,0 +1,10 @@
+{"p":[
+{"lat":45.69443,"lon":-121.88156,"t":{"name":"Skamania Chiropratic","amenity":"doctors"}},
+{"lat":45.69497,"lon":-121.88013,"t":{"name":"Stevenson Dental Care","amenity":"dentist","addr:street":"2nd Street","addr:housenumber":"52"}},
+{"lat":45.69682,"lon":-121.88017,"t":{"name":"Stevenson Veterinary Clinic","amenity":"veterinary"}},
+{"lat":45.70441,"lon":-121.52652,"t":{"name":"Hood River Dental","amenity":"dentist","phone":"+1 541 386 2999","opening_hours":"Mo-Th 07:30-17:00"}},
+{"lat":45.70721,"lon":-121.51552,"t":{"name":"New Directions Wellness Care","amenity":"clinic","healthcare:speciality":"naturopathy","addr:street":"Sherman Avenue","addr:housenumber":"417","addr:postcode":"97031","addr:city":"Hood River","contact:phone":"+1 541 386-5505","contact:website":"http://drdreneewilson.com"}},
+{"lat":45.71123,"lon":-121.51031,"t":{"name":"Mid Columbia Medical Center","amenity":"clinic","website":"https://www.mcmc.net/"}},
+{"lat":45.71166,"lon":-121.54163,"t":{"name":"Arrowleaf Veterinary","amenity":"veterinary"}},
+{"lat":45.99699,"lon":-121.52789,"t":{"name":"Trout Lake Clinic","amenity":"clinic","addr:street":"State Route 141","addr:housenumber":"2384","addr:postcode":"98650","addr:city":"Trout Lake","phone":"+1-509-395-2134","website":"https://troutlakeclinic.com/"}}
+]}

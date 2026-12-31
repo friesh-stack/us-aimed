@@ -1,0 +1,22 @@
+{"p":[
+{"lat":30.37034,"lon":-88.54165,"t":{"name":"Pascagoula Urgent Care","amenity":"clinic","addr:street":"Denny Avenue","addr:housenumber":"2210"}},
+{"lat":30.37623,"lon":-88.53106,"t":{"name":"Singing River Medical Clinic","amenity":"clinic","addr:street":"Denny Avenue","addr:housenumber":"2819"}},
+{"lat":30.377,"lon":-88.53018,"t":{"name":"Singing River Medical Park","amenity":"clinic","addr:street":"Denny Avenue","addr:housenumber":"3101","addr:postcode":"39581","addr:city":"Pascagoula"}},
+{"lat":30.38315,"lon":-88.52006,"t":{"name":"Aspen Dental","amenity":"dentist","addr:street":"Denny Avenue","addr:housenumber":"4001"}},
+{"lat":30.38517,"lon":-88.51721,"t":{"name":"Cooper Family Medical Center","amenity":"doctors","addr:street":"Denny Avenue","addr:housenumber":"4305"}},
+{"lat":30.40316,"lon":-88.94322,"t":{"name":"Pure Smiles Dental of Biloxi","amenity":"dentist","healthcare:speciality":"dentist","addr:street":"Pass Road","addr:housenumber":"1764","addr:postcode":"39531","addr:city":"Biloxi"}},
+{"lat":30.41131,"lon":-88.76974,"t":{"name":"Mississippi Eye Associates","amenity":"doctors","healthcare:speciality":"ophthalmology","addr:street":"Bienville Boulevard","addr:housenumber":"3631","website":"https://www.mississippieyeassociates.com/"}},
+{"lat":30.4134,"lon":-88.78352,"t":{"name":"On Call Medical Center","amenity":"doctors","addr:street":"Bienville Boulevard","addr:housenumber":"3091"}},
+{"lat":30.41363,"lon":-88.78314,"t":{"name":"Ocean Springs Family Medical Clinic","amenity":"doctors","addr:street":"Bienville Boulevard","addr:housenumber":"3099"}},
+{"lat":30.41381,"lon":-88.82981,"t":{"name":"Ferrill Family Dentistry","amenity":"dentist","addr:street":"Jackson Avenue","addr:housenumber":"649","phone":"+1-228-875-1156","website":"https://ferrillfamilydentistry.com/"}},
+{"lat":30.4139,"lon":-88.80805,"t":{"name":"Family Dentistry","amenity":"dentist","addr:street":"Government Street","addr:housenumber":"2323"}},
+{"lat":30.41545,"lon":-88.77959,"t":{"name":"Bay Area ENT","amenity":"doctors","healthcare:speciality":"otolaryngology","contact:phone":"+1 228-875-8291","contact:website":"https://singingriverhealthsystem.com/locations/bay-area-ent/"}},
+{"lat":30.41559,"lon":-88.79693,"t":{"name":"Pure Smiles Dental of Ocean Springs","amenity":"dentist","addr:street":"Bienville Boulevard","addr:housenumber":"2693","addr:postcode":"39564","addr:city":"Ocean Springs"}},
+{"lat":30.41574,"lon":-88.81676,"t":{"name":"Bienville Animal Hospital","amenity":"veterinary","addr:street":"Bienville Boulevard","addr:housenumber":"1524"}},
+{"lat":30.41575,"lon":-88.81793,"t":{"name":"Urgent Care","amenity":"clinic","addr:street":"Bienville Boulevard","addr:housenumber":"1514"}},
+{"lat":30.43483,"lon":-88.8919,"t":{"name":"D'Iberville Veterinary Hospital","amenity":"veterinary","phone":"+1-228-392-3295"}},
+{"lat":30.43926,"lon":-88.83536,"t":{"name":"Chapman Family Dentistry","amenity":"dentist","healthcare:speciality":"Dentist","addr:street":"Washington Avenue","addr:housenumber":"6801","addr:postcode":"39564","addr:city":"Ocean Springs","phone":"+1- 228-875-3258","website":"https://www.achapmanfamilydentistry.com/","opening_hours":"Mo-Th 07:30-16:30; Fr-Su closed"}},
+{"lat":30.45692,"lon":-88.90378,"t":{"name":"Shearwater Dental","amenity":"dentist","healthcare:speciality":"dentistry"}},
+{"lat":30.45726,"lon":-88.90315,"t":{"name":"Care Plus","amenity":"doctors","addr:street":"Promenade Parkway A","addr:housenumber":"3920","addr:postcode":"39540","addr:city":"D'Iberville"}},
+{"lat":30.45941,"lon":-88.89394,"t":{"name":"Doctors Diet Program","amenity":"clinic","addr:street":"Sangani Boulevard","addr:housenumber":"3586","addr:postcode":"39532","addr:city":"D'Iberville","contact:phone":"+1 228-260-0123","opening_hours":"Tu 11:00-16:00; We 11:00-17:45"}}
+]}

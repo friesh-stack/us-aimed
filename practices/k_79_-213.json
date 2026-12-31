@@ -1,0 +1,16 @@
+{"p":[
+{"lat":39.50209,"lon":-106.15619,"t":{"name":"Copper Mountain Clinic","amenity":"doctors","phone":"+1-970-968-2330","website":"http://www.summitmedicalcenter.org/SMC/Specialties/mountain-clinics/","opening_hours":"08:30-16:30"}},
+{"lat":39.57022,"lon":-106.07602,"t":{"name":"Elevated Community Health – Frisco Dental Office","amenity":"dentist","healthcare:speciality":"dentist","addr:street":"Peak One Drive","addr:housenumber":"360","addr:postcode":"80443","addr:city":"Frisco","phone":"+1-970-668-0455","website":"https://elevatedch.org/care-services/dental-care/","opening_hours":"Mo-Tu 08:00-18:00; We 09:00-18:00; Th 08:00-18:00; Fr 08:00-17:00"}},
+{"lat":39.57555,"lon":-106.10814,"t":{"name":"The Barnett Clinic","amenity":"clinic","healthcare:speciality":"sports_medicine","addr:street":"West Main Street","addr:housenumber":"323","addr:postcode":"80443","addr:city":"Frisco","website":"https://www.thebarnettclinic.com","opening_hours":"Mo-Th 08:00-17:00"}},
+{"lat":39.58474,"lon":-106.09489,"t":{"name":"Frisco Animal Hospital","amenity":"veterinary","addr:street":"Summit Boulevard","addr:housenumber":"700","addr:postcode":"80443","addr:city":"Frisco","phone":"+1-970-668-5544","website":"https://www.friscoanimalhospital.com","opening_hours":"Mo-Tu 08:00-18:00; We-Fr 08:00-20:00; Sa 08:00-14:00"}},
+{"lat":39.58509,"lon":-106.09544,"t":{"name":"Axis Sports Medicine","amenity":"clinic"}},
+{"lat":39.58529,"lon":-106.09585,"t":{"name":"Elbert Family Clinic","amenity":"clinic"}},
+{"lat":39.58799,"lon":-106.09875,"t":{"name":"Howard Head Sports Medicine","amenity":"clinic","opening_hours":"Mo-Fr 08:00-18:00"}},
+{"lat":39.58822,"lon":-106.09666,"t":{"name":"Eagle-Summit Foot & Ankle","amenity":"clinic","healthcare:speciality":"podiatry","addr:street":"Summit Boulevard","addr:housenumber":"842","addr:postcode":"80443","addr:city":"Frisco"}},
+{"lat":39.5886,"lon":-106.09882,"t":{"name":"EyeTech Optometry, Inc.","amenity":"doctors","addr:street":"Lusher Court","addr:housenumber":"226","addr:postcode":"80443","addr:city":"Frisco","phone":"+1-970-262-9272","website":"https://eyetechfrisco.com","opening_hours":"Mo 10:00-19:30; Tu 09:00-17:30; We,Th 07:30-17:30; Fr 07:30-17:00"}},
+{"lat":39.5888,"lon":-106.09882,"t":{"name":"The Steadman Clinic & Steadman Philippon Research Institute","amenity":"clinic","opening_hours":"Mo-Fr 08:00-17:00"}},
+{"lat":39.62923,"lon":-106.05377,"t":{"name":"Innovative Family Dental - Dr. Stephanie Barnett","amenity":"dentist","addr:street":"Dillon Ridge Road","addr:housenumber":"330","addr:postcode":"80435","addr:city":"Dillon","phone":"+1-970-262-2002","website":"https://innovativefamilydental.com/","opening_hours":"Tu 09:00-18:00; We-Th 08:00-17:00; PH off"}},
+{"lat":39.63242,"lon":-106.41696,"t":{"name":"Elevated Dental","amenity":"dentist","website":"https://www.elevateddentalvail.com"}},
+{"lat":39.63295,"lon":-106.41474,"t":{"name":"Pure Dental Hygiene","amenity":"dentist","addr:street":"North Recreation Path","addr:housenumber":"2077","addr:postcode":"81657","addr:city":"Vail","phone":"+1-970-445-2100","website":"https://puredentalvail.com/"}},
+{"lat":39.64466,"lon":-106.07948,"t":{"name":"Axis Sports Medicine","amenity":"clinic","addr:street":"Blue River Parkway","addr:housenumber":"1281","addr:postcode":"80498","addr:city":"Silverthorne"}}
+]}

@@ -1,0 +1,7 @@
+{"p":[
+{"lat":31.60276,"lon":-81.90126,"t":{"name":"Savannah Vascular Institue","amenity":"doctors","addr:street":"Memorial Drive","addr:housenumber":"166","addr:postcode":"31545","addr:city":"Jesup"}},
+{"lat":31.60438,"lon":-81.90199,"t":{"name":"Georgia Dermatology & Skin Cancer Center","amenity":"doctors","healthcare:speciality":"dermatology","addr:street":"South 1st Street","addr:housenumber":"980","addr:postcode":"31545","addr:city":"Jesup"}},
+{"lat":31.82214,"lon":-81.6002,"t":{"name":"Aspen Dental","amenity":"dentist"}},
+{"lat":31.84957,"lon":-81.58933,"t":{"name":"Hinesville VA Outpatient Clinic","amenity":"clinic","addr:street":"E Oglethorpe Highway","addr:housenumber":"500","addr:postcode":"31313","addr:city":"Hinesville"}},
+{"lat":31.85441,"lon":-81.57672,"t":{"name":"Liberty Veternarian Clinic","amenity":"veterinary"}}
+]}

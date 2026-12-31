@@ -1,0 +1,6 @@
+{"p":[
+{"lat":30.00671,"lon":-91.79093,"t":{"name":"Charpentier Family Dentistry","amenity":"dentist","healthcare:speciality":"dentistry;cosmetic_dentistry","addr:street":"Rue de Onetta","addr:housenumber":"600","addr:postcode":"70563","addr:city":"New Iberia","phone":"+1-337-369-6587","website":"https://www.newiberiasmiles.com/","opening_hours":"Mo, Fr 08:30-16:30; Tu 08:30-18:00; We 09:00-18:00; Th 07:00-15:00"}},
+{"lat":30.01211,"lon":-91.8164,"t":{"name":"Iberia Pediatrics","amenity":"doctors"}},
+{"lat":30.14741,"lon":-91.96389,"t":{"name":"William S. Darr, DDS","amenity":"dentist","healthcare:speciality":"dentist","addr:street":"South Morgan Avenue","addr:housenumber":"107","addr:postcode":"70518","addr:city":"Broussard"}},
+{"lat":30.32412,"lon":-91.8261,"t":{"name":"Family Medicine","amenity":"clinic"}}
+]}

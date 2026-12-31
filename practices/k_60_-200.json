@@ -1,0 +1,5 @@
+{"p":[
+{"lat":30.488,"lon":-99.76775,"t":{"name":"General Dentistry & Orthodontics","amenity":"dentist","addr:street":"College Street","addr:housenumber":"701","addr:postcode":"76849","addr:city":"Junction","phone":"+1-325-446-2581"}},
+{"lat":30.4901,"lon":-99.76611,"t":{"name":"Running V Veterinary Clinic","amenity":"veterinary","addr:street":"Pecan Street","addr:housenumber":"515","addr:postcode":"76849","addr:city":"Junction"}},
+{"lat":30.49896,"lon":-99.7809,"t":{"name":"Junction Medical Clinic","amenity":"clinic","addr:street":"Reid Road","addr:housenumber":"109","addr:postcode":"76849","addr:city":"Junction"}}
+]}

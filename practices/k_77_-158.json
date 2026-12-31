@@ -1,0 +1,7 @@
+{"p":[
+{"lat":38.60602,"lon":-78.79857,"t":{"name":"Shenandoah Pain and Palliative Care Clinic","amenity":"doctors"}},
+{"lat":38.61329,"lon":-78.79861,"t":{"name":"Broadway Dentistry","amenity":"dentist","addr:street":"North Main Street","addr:housenumber":"109","addr:postcode":"22815"}},
+{"lat":38.65331,"lon":-78.66768,"t":{"name":"Valley Health Shenandoah Memorial Hospital Multispecialty Clinic","amenity":"clinic","website":"https://www.valleyhealthlink.com/our-locations/valley-health-shenandoah-memorial-hospital-multi2/"}},
+{"lat":38.86349,"lon":-78.51756,"t":{"name":"Shenandoah Optical","amenity":"doctors"}},
+{"lat":38.86792,"lon":-78.51583,"t":{"name":"Shenandoah Community Health Clinic","amenity":"clinic","addr:street":"Valley Vista Drive","addr:housenumber":"124","addr:postcode":"22664","addr:city":"Woodstock","website":"https://shenclinic.org/"}}
+]}

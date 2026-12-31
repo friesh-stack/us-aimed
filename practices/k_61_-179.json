@@ -1,0 +1,5 @@
+{"p":[
+{"lat":30.60776,"lon":-89.12773,"t":{"name":"Saucier Veterinary Hospital","amenity":"veterinary","addr:street":"Highway 49","addr:housenumber":"22146","addr:postcode":"39574","addr:city":"Saucier","phone":"+1 228 831 4660","website":"https://sauciervet.com/"}},
+{"lat":30.84507,"lon":-89.14167,"t":{"name":"Wiggins Primary Care","amenity":"doctors","healthcare:speciality":"general","addr:street":"Hall Street","addr:housenumber":"975","addr:postcode":"39577","addr:city":"Wiggins","website":"https://georgeregional.com/locations/wiggins-primary-care/","opening_hours":"Mo-Fr 08:00-19:00; Sa 09:00-12:00; Su 13:00-16:00"}},
+{"lat":30.99996,"lon":-89.45826,"t":{"name":"Lumberton Family Health Center","amenity":"doctors","healthcare:speciality":"general","addr:street":"West 11th Avenue","addr:housenumber":"598","addr:postcode":"39455","addr:city":"Lumberton","contact:phone":"+1 601 796 4215","contact:website":"http://www.semrhi.com/clinic/lumberton-family-health-center/","opening_hours":"Mo-Fr 08:00-17:30"}}
+]}

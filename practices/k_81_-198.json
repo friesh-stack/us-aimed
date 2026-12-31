@@ -1,0 +1,5 @@
+{"p":[
+{"lat":40.74863,"lon":-98.84464,"t":{"name":"Gibbon Dental Clinic","amenity":"dentist"}},
+{"lat":40.77778,"lon":-98.73421,"t":{"name":"Shelton Medical Clinic","amenity":"doctors","addr:street":"C Street","addr:housenumber":"302","addr:postcode":"68876","addr:city":"Shelton","phone":"+1 308 647 6992","website":"http://hansenmedicalpc.com/shelton-medical-clinic/1970045","opening_hours":"Th 13:30-17:30"}},
+{"lat":40.82077,"lon":-98.60139,"t":{"name":"Wood River Family Care","amenity":"doctors","addr:street":"Main Street","addr:housenumber":"905","addr:postcode":"68883","addr:city":"Wood River","phone":"+1 308 583 1060","website":"https://marylanning.org/medical-clinics/wood-river-family-care/","opening_hours":"Mo-Fr 08:00-12:00,13:00-17:00"}}
+]}

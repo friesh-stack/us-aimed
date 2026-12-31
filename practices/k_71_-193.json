@@ -1,0 +1,10 @@
+{"p":[
+{"lat":35.95863,"lon":-96.00233,"t":{"name":"Glenpool Dentistry","amenity":"dentist","addr:street":"East 141st Street South","addr:housenumber":"464","addr:postcode":"74033","addr:city":"Glenpool","phone":"+1 918 322 5553","opening_hours":"Mo-Th 08:00-17:00; Fr-Su off"}},
+{"lat":35.95963,"lon":-96.00498,"t":{"name":"W. Scott White, D.D.S., P.C","amenity":"dentist","healthcare:speciality":"dentist","addr:street":"East 141st Street South","addr:housenumber":"301","addr:postcode":"74033","addr:city":"Glenpool"}},
+{"lat":35.97975,"lon":-96.11244,"t":{"name":"Creoks Mental Health","amenity":"doctors","healthcare:speciality":"psychiatry","addr:street":"East Ross Avenue","addr:housenumber":"23","addr:postcode":"74066","addr:city":"Sapulpa"}},
+{"lat":35.9881,"lon":-96.11471,"t":{"name":"MedWise Urgent Care","amenity":"clinic"}},
+{"lat":35.98889,"lon":-96.10889,"t":{"name":"Petsense","amenity":"veterinary"}},
+{"lat":35.9889,"lon":-96.10934,"t":{"name":"Axis Healthcare","amenity":"clinic"}},
+{"lat":35.99152,"lon":-96.16279,"t":{"name":"Branscum Vet","amenity":"veterinary"}},
+{"lat":35.99246,"lon":-96.0974,"t":{"name":"Sapulpa Indian Health Center","amenity":"doctors","addr:street":"East Cleveland Avenue","addr:housenumber":"1125","addr:postcode":"74066","addr:city":"Sapulpa"}}
+]}

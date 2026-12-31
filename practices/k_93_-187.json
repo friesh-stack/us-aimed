@@ -1,0 +1,6 @@
+{"p":[
+{"lat":46.60708,"lon":-93.30831,"t":{"name":"Riverwood Healthcare Center","amenity":"clinic"}},
+{"lat":46.60731,"lon":-93.30845,"t":{"name":"McGregor Clinic","amenity":"clinic"}},
+{"lat":46.60978,"lon":-93.31441,"t":{"name":"McGregor Veterinary Clinic","amenity":"veterinary","phone":"+1 218-768-7601"}},
+{"lat":46.60979,"lon":-93.3152,"t":{"name":"McGregor Dental Clinic","amenity":"dentist","addr:street":"West Highway 210","addr:housenumber":"255","addr:postcode":"55760","addr:city":"McGregor"}}
+]}

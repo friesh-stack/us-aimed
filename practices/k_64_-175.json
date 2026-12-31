@@ -1,0 +1,7 @@
+{"p":[
+{"lat":32.4041,"lon":-87.05529,"t":{"name":"Optometrists","amenity":"doctors"}},
+{"lat":32.40612,"lon":-87.02281,"t":{"name":"Dr. Julie Sams, DMD","amenity":"dentist","addr:street":"Alabama Avenue","addr:housenumber":"724","addr:postcode":"36701","addr:city":"Selma"}},
+{"lat":32.42331,"lon":-87.04836,"t":{"name":"Selma Animal Control & Adoption","amenity":"veterinary"}},
+{"lat":32.42903,"lon":-87.05444,"t":{"name":"Cahaba Center for Mental Health","amenity":"doctors","healthcare:speciality":"psychiatry","addr:street":"Medical Center Parkway","addr:housenumber":"1017","addr:postcode":"36703","addr:city":"Selma","phone":"+1 334 875 2100","website":"https://cahabamentalhealth.com/"}},
+{"lat":32.4318,"lon":-87.01303,"t":{"name":"MainStreet Family Care","amenity":"clinic","healthcare:speciality":"emergency;general","addr:street":"East Highland Avenue","addr:housenumber":"1475","addr:postcode":"36703","addr:city":"Selma","contact:phone":"+1-334-526-3240","contact:website":"https://www.mainstreetfamilycare.com/locations/selma/","opening_hours":"Mo-Fr 08:00-20:00; Sa-Su 09:00-16:00"}}
+]}

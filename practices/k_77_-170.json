@@ -1,0 +1,18 @@
+{"p":[
+{"lat":38.85483,"lon":-84.62125,"t":{"name":"Patient First","amenity":"doctors","addr:street":"Service Road","addr:housenumber":"13260","addr:postcode":"41094","addr:city":"Walton"}},
+{"lat":38.93068,"lon":-84.54668,"t":{"name":"Bluegrass Urgent Care","amenity":"clinic"}},
+{"lat":38.94107,"lon":-84.54426,"t":{"name":"Independence Family Dentistry","amenity":"dentist"}},
+{"lat":38.9419,"lon":-84.54418,"t":{"name":"Independence Family Practice","amenity":"doctors","website":"https://independencefamilypractice.com/"}},
+{"lat":38.94749,"lon":-84.67436,"t":{"name":"Union Mount Zion Primary Care","amenity":"doctors","healthcare:speciality":"general","addr:street":"Bristow Drive","addr:housenumber":"1808","addr:postcode":"41091","addr:city":"Union","website":"https://www.stelizabethphysicians.com/location/details/union-mt-zion-primary-care"}},
+{"lat":38.95854,"lon":-84.62503,"t":{"name":"Middendorf Animal Hospital","amenity":"veterinary","addr:street":"Berberich Drive","addr:housenumber":"9930","addr:postcode":"41042","addr:city":"Florence","phone":"+1 859 647 2007","website":"https://middendorfanimalhospital.com/"}},
+{"lat":38.96244,"lon":-84.67866,"t":{"name":"Pacific Dental","amenity":"dentist"}},
+{"lat":38.96716,"lon":-84.67505,"t":{"name":"Saint Elizabeth Urgent Care","amenity":"clinic","website":"https://www.stelizabethphysicians.com/location/details/urgent-care-florence"}},
+{"lat":38.96887,"lon":-84.66712,"t":{"name":"Northern Kentucky Endodontics","amenity":"dentist","healthcare:speciality":"endodontics","addr:street":"US 42 Highway","addr:housenumber":"8729","addr:postcode":"41042","addr:city":"Florence"}},
+{"lat":38.96892,"lon":-84.66925,"t":{"name":"OrthoCincy","amenity":"doctors","healthcare:speciality":"orthopaedics"}},
+{"lat":38.9733,"lon":-84.6598,"t":{"name":"PetWow","amenity":"veterinary","opening_hours":"Mo-Fr 07:00-18:00; Sa 08:00-15:00; Su off"}},
+{"lat":38.98329,"lon":-84.64529,"t":{"name":"Dental Center of Florence","amenity":"dentist"}},
+{"lat":38.99426,"lon":-84.65388,"t":{"name":"Florence Modern Dentistry","amenity":"dentist"}},
+{"lat":38.99742,"lon":-84.62974,"t":{"name":"Commonwealth Dental PSC: J. Robert Foote Jr, DMD","amenity":"dentist","addr:street":"U.S. 42","addr:housenumber":"7348","addr:postcode":"41042","addr:city":"Florence","phone":"+1-859-283-1911","website":"http://yourcommonwealthdental.com/"}},
+{"lat":38.99754,"lon":-84.62812,"t":{"name":"Florence Family Dentistry","amenity":"dentist"}},
+{"lat":38.99901,"lon":-84.65288,"t":{"name":"Aspen Dental","amenity":"dentist"}}
+]}

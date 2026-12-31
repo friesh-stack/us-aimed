@@ -1,0 +1,7 @@
+{"p":[
+{"lat":38.00289,"lon":-91.61613,"t":{"name":"Saint James Veterans Affairs Clinic","amenity":"clinic","addr:street":"North Jefferson Street","addr:housenumber":"620","addr:postcode":"65559","addr:city":"Saint James","phone":"+1 573 265 0448","website":"https://www.columbiamo.va.gov/locations/Saint_James.asp"}},
+{"lat":38.00293,"lon":-91.61615,"t":{"name":"St James Veterans Affairs Clinic","amenity":"clinic"}},
+{"lat":38.17806,"lon":-91.94721,"t":{"name":"Barnhart Dental","amenity":"dentist","addr:street":"Hwy 63 S","addr:housenumber":"1406","addr:postcode":"65582","addr:city":"Vienna","phone":"+1 573 4223612"}},
+{"lat":38.1849,"lon":-91.94673,"t":{"name":"Vienna Ceterinary Clinic","amenity":"veterinary","addr:street":"South Main Street","addr:housenumber":"302","addr:postcode":"65582","addr:city":"Vienna","phone":"+1-573-422-3437"}},
+{"lat":38.47319,"lon":-91.83507,"t":{"name":"JCMG","amenity":"doctors"}}
+]}

@@ -1,0 +1,7 @@
+{"p":[
+{"lat":41.51049,"lon":-78.23567,"t":{"name":"Cameron County Ealth Care Center","amenity":"clinic"}},
+{"lat":41.51172,"lon":-78.21827,"t":{"name":"Emporium Healthcare Center","amenity":"clinic"}},
+{"lat":41.51212,"lon":-78.23745,"t":{"name":"Elk Regional Q Care","amenity":"clinic"}},
+{"lat":41.80704,"lon":-78.44052,"t":{"name":"Signature Smile Designs - Smethport","amenity":"dentist","healthcare:speciality":"dentistry","addr:street":"East Willow Street","addr:housenumber":"8","addr:postcode":"16749","addr:city":"Smethport","phone":"+1-814-887-2442","website":"https://www.signaturesmiledesigns.com/smethport-pa/","opening_hours":"Tu-Th 08:00-17:00"}},
+{"lat":41.80884,"lon":-78.4465,"t":{"name":"Dr. Rumsey Vet Clinic","amenity":"veterinary"}}
+]}

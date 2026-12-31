@@ -1,0 +1,13 @@
+{"p":[
+{"lat":32.57085,"lon":-85.50087,"t":{"name":"American Family Care South College St","amenity":"clinic","addr:street":"South College Street","addr:housenumber":"1902","addr:postcode":"36830","addr:city":"Auburn","phone":"+1 334-758-2020","website":"https://www.afcurgentcare.com/south-college-st/","opening_hours":"Mo-Fr 08:00-19:00; Sa-Su 08:00-18:00"}},
+{"lat":32.57362,"lon":-85.5005,"t":{"name":"PetVet Animal Health Center","amenity":"veterinary","addr:street":"West Longleaf Drive","addr:housenumber":"130","addr:postcode":"36832","addr:city":"Auburn"}},
+{"lat":32.58443,"lon":-85.50078,"t":{"name":"East Alabama Medical Center Freestanding Emergency Department","amenity":"clinic","healthcare:speciality":"emergency","addr:street":"Camp Auburn Road","addr:housenumber":"900","addr:postcode":"36832","addr:city":"Auburn","phone":"+1 334 364 3000"}},
+{"lat":32.5885,"lon":-85.51302,"t":{"name":"John Thomas Vaughan Large Animal Teaching Hospital","amenity":"veterinary","addr:street":"Wire Road","addr:housenumber":"1500","addr:postcode":"36849","addr:city":"Auburn"}},
+{"lat":32.58952,"lon":-85.51165,"t":{"name":"Wilford and Kate Bailey Small Animal Teaching Hospital","amenity":"veterinary","addr:street":"Wire Road","addr:housenumber":"1220","addr:postcode":"36849","addr:city":"Auburn"}},
+{"lat":32.59007,"lon":-85.51091,"t":{"name":"Auburn University Veterinary Clinic","amenity":"veterinary","addr:street":"Wire Road","addr:housenumber":"1180","addr:postcode":"36849","addr:city":"Auburn"}},
+{"lat":32.92091,"lon":-85.95456,"t":{"name":"Alex City Vet Clinic","amenity":"veterinary"}},
+{"lat":32.9307,"lon":-85.97141,"t":{"name":"Clark Holmes Smith Oral Facial Surgery","amenity":"dentist","healthcare:speciality":"dental_oral_maxillo_facial_surgery","addr:street":"Alison Drive","addr:housenumber":"125","addr:postcode":"35010","addr:city":"Alexander City","website":"https://www.clarkholmessmith.com/"}},
+{"lat":32.93571,"lon":-85.97099,"t":{"name":"Sara Schultz","amenity":"dentist"}},
+{"lat":32.93956,"lon":-85.97926,"t":{"name":"MainStreet Family Care","amenity":"clinic","addr:street":"Highway 280","addr:housenumber":"2508","addr:postcode":"35010","addr:city":"Alexander City","phone":"+1-256-414-3013","website":"https://www.mainstreetfamilycare.com/locations/alexander-city/","opening_hours":"Mo-Fr 08:00-20:00, Sa-Su 09:00-16:00"}},
+{"lat":32.94567,"lon":-85.95161,"t":{"name":"Lamberth & Lamberth","amenity":"dentist"}}
+]}

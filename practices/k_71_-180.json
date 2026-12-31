@@ -1,0 +1,20 @@
+{"p":[
+{"lat":35.54439,"lon":-89.66223,"t":{"name":"Fast Pace Health Urgent Care","amenity":"clinic"}},
+{"lat":35.58259,"lon":-89.64291,"t":{"name":"Reese Family Dentistry","amenity":"dentist"}},
+{"lat":35.74283,"lon":-89.53876,"t":{"name":"Ripley Clinic","amenity":"doctors"}},
+{"lat":35.74315,"lon":-89.55402,"t":{"name":"DaVita Dialysis","amenity":"clinic","healthcare:speciality":"nephrology"}},
+{"lat":35.92376,"lon":-89.9172,"t":{"name":"Great River Charitable Clinic","amenity":"clinic"}},
+{"lat":35.92702,"lon":-89.88888,"t":{"name":"Dixie Health Care","amenity":"clinic"}},
+{"lat":35.92794,"lon":-89.89494,"t":{"name":"Children's dental Group","amenity":"dentist"}},
+{"lat":35.92794,"lon":-89.88322,"t":{"name":"Access Medical Clinic: Blytheville","amenity":"clinic","addr:street":"East Main Street","addr:housenumber":"1000","addr:postcode":"72315","addr:city":"Blytheville"}},
+{"lat":35.9293,"lon":-89.8823,"t":{"name":"Fast Pace Health Urgent Care - Blytheville - AR","amenity":"clinic","addr:street":"East Hollywood Street","addr:housenumber":"1010","addr:postcode":"72315","addr:city":"Blytheville"}},
+{"lat":35.93071,"lon":-89.87023,"t":{"name":"Westrock Dental","amenity":"dentist"}},
+{"lat":35.93166,"lon":-89.90917,"t":{"name":"Van Parker, DDS","amenity":"dentist"}},
+{"lat":35.93248,"lon":-89.90495,"t":{"name":"Family Dentistry","amenity":"dentist","addr:street":"North 2nd Street","addr:housenumber":"525","addr:postcode":"72315","addr:city":"Blytheville"}},
+{"lat":35.93308,"lon":-89.9048,"t":{"name":"Internal Medicine Associates","amenity":"doctors"}},
+{"lat":35.93311,"lon":-89.91083,"t":{"name":"Pain Treatment Centers of Arkansas","amenity":"clinic"}},
+{"lat":35.93364,"lon":-89.73529,"t":{"name":"Nucor Medical Clinic","amenity":"clinic"}},
+{"lat":35.93567,"lon":-89.8787,"t":{"name":"Faithful Friends Animal Clinic","amenity":"veterinary"}},
+{"lat":35.93583,"lon":-89.88248,"t":{"name":"Fresenius Kidney Care","amenity":"clinic","healthcare:speciality":"nephrology"}},
+{"lat":35.93709,"lon":-89.91042,"t":{"name":"Wagner Medical Clinic","amenity":"clinic"}}
+]}

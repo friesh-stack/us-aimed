@@ -1,0 +1,17 @@
+{"p":[
+{"lat":33.68069,"lon":-80.21198,"t":{"name":"Santee Cooper Urgent Care","amenity":"clinic","phone":"+1 803-433-7425","opening_hours":"09:00-07:00"}},
+{"lat":33.68593,"lon":-80.21031,"t":{"name":"Manning Dental Associates","amenity":"dentist"}},
+{"lat":33.68624,"lon":-80.21247,"t":{"name":"Advanced Care Prosthetics & Orthotics","amenity":"clinic"}},
+{"lat":33.68813,"lon":-80.2108,"t":{"name":"Clarendon Cardiovascular Associates","amenity":"clinic","addr:street":"East Hospital Street","addr:housenumber":"21","addr:city":"Manning"}},
+{"lat":33.68853,"lon":-80.21325,"t":{"name":"Hope Health","amenity":"clinic"}},
+{"lat":33.69469,"lon":-80.20725,"t":{"name":"Clarendon Health System - Long Term Care","amenity":"clinic"}},
+{"lat":33.88997,"lon":-80.02203,"t":{"name":"East Clarendon Medical Center","amenity":"clinic"}},
+{"lat":33.9136,"lon":-80.38276,"t":{"name":"Animal Medical Clinic","amenity":"veterinary","addr:street":"Pinewood Road","addr:housenumber":"21","addr:postcode":"29150","addr:city":"Sumter","phone":"+1-803-773-1616","website":"https://animalmedicalsumter.com/"}},
+{"lat":33.93993,"lon":-80.42858,"t":{"name":"Ray Family & Cosmetic Dentistry","amenity":"dentist","healthcare:speciality":"dentistry;dental_oral_maxillo_facial_surgery;dental_care","addr:street":"Constitution Drive","addr:housenumber":"625","addr:postcode":"29154","addr:city":"Sumter","phone":"+1-803-773-5413","website":"https://rayfamilydentistrysumter.com/","opening_hours":"Mo-Th 08:30-16:30"}},
+{"lat":33.95151,"lon":-80.37956,"t":{"name":"Sunshine Dental","amenity":"dentist"}},
+{"lat":33.95557,"lon":-80.39837,"t":{"name":"The Urology Clinic","amenity":"clinic"}},
+{"lat":33.95741,"lon":-80.3858,"t":{"name":"Aspen Dental","amenity":"dentist"}},
+{"lat":33.96042,"lon":-80.39717,"t":{"name":"Hudson Veterinary Hospital","amenity":"veterinary"}},
+{"lat":33.96172,"lon":-80.42258,"t":{"name":"Palmetto Infusion","amenity":"clinic","addr:street":"Yampa Street","addr:housenumber":"3388","addr:postcode":"29150","addr:city":"Sumter","phone":"+1-800-809-1265","website":"https://www.palmettoinfusion.com/location/sumter/","opening_hours":"Mo-Fr 08:00-18:00; Sa-Su off"}},
+{"lat":33.96188,"lon":-80.42207,"t":{"name":"Patriot Paws Animal Hospital","amenity":"veterinary","addr:street":"Yampa Street","addr:housenumber":"3372","addr:postcode":"29150","addr:city":"Sumter","phone":"+1-803-239-5455","website":"https://patriotpawsanimalhospital.com/"}}
+]}

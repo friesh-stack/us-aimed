@@ -1,0 +1,6 @@
+{"p":[
+{"lat":29.50197,"lon":-89.71679,"t":{"name":"Emily LaCour, DDS","amenity":"dentist","addr:street":"LA 23","addr:housenumber":"27136","addr:postcode":"70083","addr:city":"Port Sulphur","phone":"+1-504-433-2092","website":"https://www.emilylacourdds.com/","opening_hours":"Mo,Fr 08:00-17:00"}},
+{"lat":29.85763,"lon":-89.9877,"t":{"name":"Belle Chasse Community Health Center","amenity":"clinic"}},
+{"lat":29.86007,"lon":-89.99355,"t":{"name":"Ivonne Castro, DDS","amenity":"dentist"}},
+{"lat":29.86424,"lon":-89.99897,"t":{"name":"Ochsner","amenity":"clinic"}}
+]}

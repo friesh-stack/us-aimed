@@ -1,0 +1,8 @@
+{"p":[
+{"lat":32.08071,"lon":-96.48688,"t":{"name":"Total Point Urgent Care","amenity":"clinic","addr:street":"West 7th Avenue","addr:housenumber":"2312","addr:postcode":"75110","addr:city":"Corsicana","phone":"+1 903-448-7611","website":"https://www.totalpointcare.com/locations/corsicana-texas/","opening_hours":"Tu-Fr 10:00-18:00; Sa 09:00-17:00"}},
+{"lat":32.08729,"lon":-96.4728,"t":{"name":"Corsicana Pediatric Dentistry","amenity":"dentist"}},
+{"lat":32.09028,"lon":-96.48078,"t":{"name":"Just Wright Dental and Implant Center","amenity":"dentist","addr:street":"West 2nd Avenue","addr:housenumber":"1430","addr:postcode":"75110","addr:city":"Corsicana","phone":"+1 903-872-8422","website":"https://justwrightdental.com/","opening_hours":"Mo-Th 08:00-17:00; Fr 08:00-15:00"}},
+{"lat":32.12585,"lon":-96.46661,"t":{"name":"Animal Care Clinic","amenity":"veterinary","addr:street":"North Business 45","addr:housenumber":"3000"}},
+{"lat":32.33132,"lon":-96.13309,"t":{"name":"Budget Dental","amenity":"dentist","addr:street":"West Main Street","addr:housenumber":"1116","addr:postcode":"75156","addr:city":"Gun Barrel City"}},
+{"lat":32.3314,"lon":-96.15251,"t":{"name":"Cedar Creek Clinic","amenity":"doctors","addr:street":"West Main Street","addr:housenumber":"2418","addr:postcode":"75156","addr:city":"Gun Barrel City","phone":"+1 903 713 2000","website":"https://www.cedarcreekclinic.com/","opening_hours":"Mo-Fr 07:00-17:00"}}
+]}

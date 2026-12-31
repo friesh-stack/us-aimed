@@ -1,0 +1,6 @@
+{"p":[
+{"lat":47.00201,"lon":-124.16114,"t":{"name":"Sea Mar Community Health Centers","amenity":"clinic"}},
+{"lat":47.01125,"lon":-124.16561,"t":{"name":"Ocean Shores Animal Hospital","amenity":"veterinary","addr:street":"Ocean Shores Boulevard Northwest","addr:housenumber":"800","addr:postcode":"98569","addr:city":"Ocean Shores","website":"http://www.oceanshoresvet.com/","opening_hours":"Mo-Fr 08:00-17:00"}},
+{"lat":47.01205,"lon":-124.16133,"t":{"name":"Ocean Shores Dental Clinic Inc","amenity":"dentist","addr:street":"Point Brown Avenue Northeast","addr:housenumber":"818","addr:postcode":"98569","addr:city":"Ocean Shores"}},
+{"lat":47.3393,"lon":-124.28105,"t":{"name":"Roger Saux Health Center","amenity":"clinic"}}
+]}

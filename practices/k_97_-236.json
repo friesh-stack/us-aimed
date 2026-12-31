@@ -1,0 +1,16 @@
+{"p":[
+{"lat":48.53345,"lon":-117.88962,"t":{"name":"Providence - Garden Homes","amenity":"clinic"}},
+{"lat":48.53349,"lon":-117.88846,"t":{"name":"Fresenius Kidney Care","amenity":"clinic","healthcare:speciality":"nephrology"}},
+{"lat":48.5384,"lon":-117.90907,"t":{"name":"Delta Dental of Washington","amenity":"dentist","addr:street":"South Washington Street","addr:housenumber":"720"}},
+{"lat":48.53936,"lon":-117.9062,"t":{"name":"Colville Animal Hospital","amenity":"veterinary","addr:street":"South Main Street","addr:housenumber":"572"}},
+{"lat":48.54379,"lon":-117.90322,"t":{"name":"Healing Arts Center","amenity":"clinic","addr:street":"South Elm Street","addr:housenumber":"150"}},
+{"lat":48.54421,"lon":-117.90493,"t":{"name":"Hardwick Family Dentistry","amenity":"dentist"}},
+{"lat":48.54427,"lon":-117.90327,"t":{"name":"DaBell & Paventy Orthodontics","amenity":"dentist","healthcare:speciality":"Orthodontics;Invisalign","addr:street":"East 1st Avenue","addr:housenumber":"266","addr:postcode":"99114","addr:city":"Colville","phone":"+1-509-381-4200","website":"https://www.dabellpaventyortho.com/","opening_hours":"Mo 07:00-16:00; Tu-We 08:00-17:00; Th 07:00-16:00"}},
+{"lat":48.54427,"lon":-117.90313,"t":{"name":"Colville Pediatric Dentistry","amenity":"dentist","addr:street":"East 1st Avenue","addr:housenumber":"266","addr:city":"Colville"}},
+{"lat":48.54468,"lon":-117.90469,"t":{"name":"Healthy Expressions Dental","amenity":"dentist"}},
+{"lat":48.54521,"lon":-117.90542,"t":{"name":"Holling Karl MD","amenity":"doctors"}},
+{"lat":48.54613,"lon":-117.90475,"t":{"name":"Colville Family Dentist","amenity":"dentist"}},
+{"lat":48.54731,"lon":-117.90479,"t":{"name":"Northeast Washington Health","amenity":"clinic"}},
+{"lat":48.54879,"lon":-117.90528,"t":{"name":"Inspire Advanced Dentistry","amenity":"dentist"}},
+{"lat":48.55824,"lon":-117.92307,"t":{"name":"DaVita Dialysis","amenity":"clinic","healthcare:speciality":"nephrology"}}
+]}

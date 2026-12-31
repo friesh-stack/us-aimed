@@ -1,0 +1,13 @@
+{"p":[
+{"lat":43.13212,"lon":-93.37133,"t":{"name":"Mercy Family Clinic - Clear Lake","amenity":"clinic","addr:street":"6th Avenue South","addr:housenumber":"1410","addr:postcode":"50428","addr:city":"Greene","phone":"+1-641-357-2191","website":"https://www.mercyone.org/location/mercyone-clear-lake-family-medicine","opening_hours":"Mo-Fr 08:00-17:00"}},
+{"lat":43.14571,"lon":-93.17021,"t":{"name":"Mercy Family Clinic - Regency","amenity":"doctors","addr:street":"South Illinois Avenue","addr:housenumber":"621","addr:postcode":"50401","addr:city":"Mason City","phone":"+1-641-428-6900","website":"http://www.mercynorthiowa.com/regency","opening_hours":"Mo-Fr 08:00-17:00"}},
+{"lat":43.14963,"lon":-93.21424,"t":{"name":"Mason City Surgery Center","amenity":"clinic","healthcare:speciality":"surgery","addr:street":"4th Street Southwest","addr:housenumber":"990","addr:postcode":"50401","addr:city":"Mason City","phone":"+1 641 494 2000","website":"https://mcsurgerycenter.com/"}},
+{"lat":43.1497,"lon":-93.21742,"t":{"name":"Forest Park Clinic","amenity":"clinic"}},
+{"lat":43.14974,"lon":-93.21571,"t":{"name":"Mason City Clinic","amenity":"clinic"}},
+{"lat":43.15067,"lon":-93.21765,"t":{"name":"MercyOne North Iowa Cancer Center","amenity":"clinic","addr:street":"4th st sw","addr:housenumber":"1000","addr:postcode":"50401","addr:city":"Mason City","phone":"+1-641-428-6300","website":"http://www.mercynorthiowa.com/cancercare","opening_hours":"Mo-Fr 07:30-17:00"}},
+{"lat":43.15214,"lon":-93.18175,"t":{"name":"Nettleton Dental Group","amenity":"dentist","addr:street":"East State Street","addr:housenumber":"946","addr:postcode":"50401","addr:city":"Mason City"}},
+{"lat":43.15255,"lon":-93.20082,"t":{"name":"Central Park Dentistry","amenity":"dentist","addr:street":"North Federal Avenue","addr:housenumber":"23","addr:postcode":"50401","addr:city":"Mason City"}},
+{"lat":43.15493,"lon":-93.26447,"t":{"name":"Pediatric and Adolescent Clinic","amenity":"doctors","healthcare:speciality":"paediatrics"}},
+{"lat":43.45396,"lon":-93.22012,"t":{"name":"Mercy Family Clinic - Northwood","amenity":"doctors","addr:street":"9th Avenue North","addr:housenumber":"803","addr:postcode":"50459","addr:city":"Northwood","phone":"+1-641-324-1221","website":"http://www.mercynorthiowa.com/northwood","opening_hours":"Mo-Th 08:00-17:00"}},
+{"lat":43.45458,"lon":-93.22025,"t":{"name":"Northwood Dental","amenity":"dentist","addr:street":"9th Avenue North","addr:housenumber":"802","addr:postcode":"50459","addr:city":"Northwood","phone":"+1-641-324-1364","website":"https://northwooddentistry.com/"}}
+]}

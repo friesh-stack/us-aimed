@@ -1,0 +1,7 @@
+{"p":[
+{"lat":28.62145,"lon":-96.63908,"t":{"name":"NextCare Urgent Care","amenity":"clinic","addr:street":"State Highway 35","addr:housenumber":"603","addr:postcode":"77979","addr:city":"Port Lavaca","opening_hours":"Mo-Fr 08:00-20:00; Sa-Su 08:00-16:00"}},
+{"lat":28.63383,"lon":-96.63019,"t":{"name":"Calhoun County Animal Hospital","amenity":"veterinary","addr:street":"State Highway 35","addr:housenumber":"1015","addr:postcode":"77979","addr:city":"Port Lavaca","opening_hours":"Mo 07:30-19:00; Tu-Fr 07:30-18:00"}},
+{"lat":28.81333,"lon":-96.98637,"t":{"name":"Victoria Heart and Vascular Center","amenity":"doctors","healthcare:speciality":"cardiology","addr:street":"Patterson Drive","addr:housenumber":"2104","addr:postcode":"77901","addr:city":"Victoria"}},
+{"lat":28.85415,"lon":-96.99557,"t":{"name":"The Surgery Center","amenity":"clinic","healthcare:speciality":"surgery","addr:street":"North Navarro Street","addr:housenumber":"6370","addr:postcode":"77940","addr:city":"Victoria","phone":"+1 361 570 8311","website":"http://www.victoriasc.com/"}},
+{"lat":28.86554,"lon":-96.99666,"t":{"name":"Aspen Dental","amenity":"dentist","addr:street":"North Navarro Street","addr:housenumber":"7506","addr:postcode":"77904","addr:city":"Victoria"}}
+]}

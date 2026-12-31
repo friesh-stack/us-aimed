@@ -1,0 +1,7 @@
+{"p":[
+{"lat":27.50304,"lon":-81.48985,"t":{"name":"Chen Dental","amenity":"dentist","addr:street":"US 27 North","addr:housenumber":"2190","addr:postcode":"33870","addr:city":"Sebring"}},
+{"lat":27.52661,"lon":-81.49857,"t":{"name":"Eye Specialists of Mid-Florida","amenity":"doctors","healthcare:speciality":"ophthalmology","addr:street":"US 27 North","addr:housenumber":"5030","addr:postcode":"33870","addr:city":"Sebring"}},
+{"lat":27.54233,"lon":-81.49558,"t":{"name":"Samaratin's Touch Care Center","amenity":"clinic","healthcare:speciality":"stomatology","addr:street":"Herring Avenue","addr:housenumber":"3015","addr:postcode":"33870","addr:city":"Sebring","contact:website":"https://www.samaritanstouch.org/","opening_hours":"Mo-Th 08:00-17:00"}},
+{"lat":27.59539,"lon":-81.49948,"t":{"name":"Dental Care of Mid Florida","amenity":"dentist"}},
+{"lat":27.59541,"lon":-81.49965,"t":{"name":"Steven M. Guelff, DMD","amenity":"dentist","healthcare:speciality":"orthodontics"}}
+]}

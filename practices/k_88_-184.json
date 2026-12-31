@@ -1,0 +1,9 @@
+{"p":[
+{"lat":44.02025,"lon":-91.61432,"t":{"name":"Robeson Family Vision Center","amenity":"doctors","healthcare:speciality":"ophthalmology"}},
+{"lat":44.03145,"lon":-91.62675,"t":{"name":"River Hills Dental","amenity":"dentist"}},
+{"lat":44.03229,"lon":-91.62325,"t":{"name":"Winona Clinic","amenity":"doctors","addr:street":"Mankato Avenue","addr:housenumber":"859","addr:postcode":"55987","addr:city":"Winona","phone":"+1 507 454 3680"}},
+{"lat":44.03374,"lon":-91.60683,"t":{"name":"Companion Animal Care Center","amenity":"veterinary","addr:street":"Innovation Drive","addr:housenumber":"640","addr:postcode":"55987","addr:city":"Winona","website":"https://www.caccwinona.com/","opening_hours":"Mo-Fr 07:30-17:30; Sa 08:00-12:00"}},
+{"lat":44.04038,"lon":-91.6313,"t":{"name":"Periodontal Specialists","amenity":"dentist","healthcare:speciality":"periodontics","addr:street":"East Sarnia Street","addr:housenumber":"420","addr:postcode":"55987","addr:city":"Winona","website":"https://www.periodontalspecialists.com/"}},
+{"lat":44.04585,"lon":-91.66636,"t":{"name":"Gundersen Winona Clinic","amenity":"clinic","addr:street":"West Highway 61","addr:housenumber":"1122","addr:postcode":"55987","addr:city":"Winona"}},
+{"lat":44.05206,"lon":-91.63608,"t":{"name":"Pet Medical Center","amenity":"veterinary","addr:street":"East 3rd Street","addr:housenumber":"57","phone":"+1 507-454-2600","website":"https://pmcwinona.com","opening_hours":"Mo-Fr 07:30-17:30; Sa 09:00-14:30; Su off"}}
+]}

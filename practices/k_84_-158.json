@@ -1,0 +1,6 @@
+{"p":[
+{"lat":42.15727,"lon":-78.73202,"t":{"name":"Universal Primary Care (Olean Medical Group)","amenity":"clinic","addr:street":"Broad Street","addr:housenumber":"445","addr:postcode":"14779","addr:city":"Salamanca"}},
+{"lat":42.15836,"lon":-78.75525,"t":{"name":"Lionel R. John Health Center","amenity":"clinic","addr:street":"RC Hoag Drive","addr:housenumber":"987","addr:postcode":"14779","addr:city":"Salamanca","website":"https://www.senecahealth.org/"}},
+{"lat":42.45899,"lon":-78.93154,"t":{"name":"Gowanda Urgent Care & Medical Center","amenity":"clinic","addr:street":"Commercial Street","addr:housenumber":"34","addr:postcode":"14070","addr:city":"Gowanda","phone":"+1 716 532 8100","website":"http://tlchealth.org/","opening_hours":"08:00-20:00"}},
+{"lat":42.46392,"lon":-78.93431,"t":{"name":"Dr. Suneil  Ninan","amenity":"clinic","healthcare:speciality":"chiropractic"}}
+]}

@@ -1,0 +1,6 @@
+{"p":[
+{"lat":38.0468,"lon":-93.70222,"t":{"name":"Golden Valley Memorial Healthcare - Osceola","amenity":"clinic","healthcare:speciality":"general;family;physical_Therapy;podiatry;obstetrics;gynecology;pediatrics;cardiac_rahab;laboratory;radiology;mammography;bone_density;pharmacy","addr:street":"3rd Street","addr:housenumber":"675","addr:postcode":"64776","addr:city":"Osceola","opening_hours":"Mo-Fr 08:00-17:00"}},
+{"lat":38.04686,"lon":-93.70219,"t":{"name":"Golden Valley Memorial Healthcare - Osceola","amenity":"clinic","healthcare:speciality":"general;family;physical_Therapy;podiatry;obstetrics;gynecology;pediatrics;cardiac_rahab;laboratory;radiology;mammography;bone_density;pharmacy","addr:street":"3rd Street","addr:housenumber":"675","addr:postcode":"64776","addr:city":"Osceola","opening_hours":"Mo-Fr 08:00-17:00"}},
+{"lat":38.09625,"lon":-93.55216,"t":{"name":"Cortes Health Lodge","amenity":"doctors"}},
+{"lat":38.36607,"lon":-93.75989,"t":{"name":"Celebrate Dental & Braces - Clinton","amenity":"dentist","healthcare:speciality":"orthodontics","addr:street":"East Ohio Street","addr:housenumber":"906","addr:postcode":"64735","addr:city":"Clinton","phone":"+1 660-885-6114","website":"https://celebratedental.com/location/missouri/clinton/","opening_hours":"Mo-Fr 08:00-17:00"}}
+]}

@@ -1,0 +1,5 @@
+{"p":[
+{"lat":43.45016,"lon":-76.53607,"t":{"name":"Associated Dental Arts","amenity":"dentist","addr:street":"West Seneca Street","addr:housenumber":"327","addr:postcode":"13126","addr:city":"Oswego","phone":"+1-315-343-2450","website":"https://www.associateddentalarts.com/","opening_hours":"Mo 07:00-16:00; Tu-Th 07:00-17:00; Fr 07:00-13:00"}},
+{"lat":43.45413,"lon":-76.50632,"t":{"name":"Aspen Dental","amenity":"dentist"}},
+{"lat":43.45575,"lon":-76.54292,"t":{"name":"Mary Walker Health Center","amenity":"doctors","addr:street":"Rudolph Road","addr:housenumber":"40","addr:postcode":"13126","addr:city":"Oswego","phone":"+1 315 312 4100","website":"https://www.oswego.edu/walker-health-center/"}}
+]}

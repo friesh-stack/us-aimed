@@ -1,0 +1,7 @@
+{"p":[
+{"lat":36.6078,"lon":-114.48491,"t":{"name":"Quick Care","amenity":"clinic","healthcare:speciality":"emergency","addr:street":"West Whipple Avenue","addr:housenumber":"1925","addr:postcode":"89021","addr:city":"Logandale","phone":"+1 702-398-3621","website":"https://mesaviewmedical.com/services/quick-care/","opening_hours":"Mo-Fr 08:00-13:00,14:00-17:00;Sa-Su off"}},
+{"lat":36.80698,"lon":-114.06433,"t":{"name":"Canyonlands Healthcare","amenity":"clinic","addr:street":"North Sandhill Boulevard","addr:housenumber":"210","addr:postcode":"89027","addr:city":"Mesquite"}},
+{"lat":36.81034,"lon":-114.09222,"t":{"name":"Burke & Beckstrom Orthodontics","amenity":"dentist","healthcare:speciality":"orthodontics","addr:street":"West Pioneer Boulevard","addr:housenumber":"760","addr:postcode":"89027","addr:city":"Mesquite"}},
+{"lat":36.81049,"lon":-114.09187,"t":{"name":"Virgin Valley Dental","amenity":"dentist","addr:street":"West Pioneer Boulevard","addr:housenumber":"760","addr:postcode":"89027","addr:city":"Mesquite"}},
+{"lat":36.81052,"lon":-114.06135,"t":{"name":"Mesa View Quick Care Mesquite","amenity":"clinic","healthcare:speciality":"general","addr:street":"Hillside Drive","addr:housenumber":"450","phone":"+1 702-398-3621","website":"https://mesaviewmedical.com/services/quick-care/","opening_hours":"Mo-Fr 08:00-17:00"}}
+]}

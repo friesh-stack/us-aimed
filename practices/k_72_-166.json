@@ -1,0 +1,18 @@
+{"p":[
+{"lat":36.15023,"lon":-82.84526,"t":{"name":"Takoma Medical Office","amenity":"doctors"}},
+{"lat":36.15125,"lon":-82.84398,"t":{"name":"Green Mountain Pediatrics","amenity":"doctors"}},
+{"lat":36.15207,"lon":-82.84619,"t":{"name":"Primary Care of Greeneville","amenity":"clinic","addr:street":"Coolidge Street","addr:housenumber":"1021","addr:postcode":"37743","addr:city":"Greeneville","opening_hours":"Mo-Fr 08:00-17:00"}},
+{"lat":36.16225,"lon":-82.83413,"t":{"name":"Scott Haden C DDS","amenity":"dentist","addr:street":"South Irish Street","addr:housenumber":"208","addr:postcode":"37745","addr:city":"Greeneville"}},
+{"lat":36.16249,"lon":-82.83149,"t":{"name":"Medtec","amenity":"doctors","addr:street":"South Main Street","addr:housenumber":"124","addr:postcode":"37743","addr:city":"Greeneville"}},
+{"lat":36.16416,"lon":-82.82963,"t":{"name":"The Doctors Office","amenity":"doctors","addr:street":"East Church Street","addr:housenumber":"109","addr:postcode":"37745","addr:city":"Greeneville"}},
+{"lat":36.16604,"lon":-82.8301,"t":{"name":"Greeneville Pediatric Clinic","amenity":"doctors","addr:street":"North Main Street","addr:housenumber":"221","addr:postcode":"37745","addr:city":"Greeneville"}},
+{"lat":36.16787,"lon":-82.81058,"t":{"name":"East View Eye Care, P.C.","amenity":"doctors","addr:street":"Tusculum Boulevard","addr:housenumber":"1000","addr:postcode":"37745","opening_hours":"Mo-Th 08:00-17:00; Fr 09:00-13:00"}},
+{"lat":36.16936,"lon":-82.80857,"t":{"name":"Dr. Leonard L. Hartman, DC","amenity":"doctors","addr:street":"Mason Street","addr:housenumber":"155","addr:postcode":"37745","addr:city":"Greeneville","phone":"+1-423-638-5361","website":"https://greenevillechiropractic.com/"}},
+{"lat":36.17197,"lon":-82.79974,"t":{"name":"Trinity Heart & Vascular Group","amenity":"clinic","addr:street":"Tusculum Boulevard","addr:housenumber":"1231","addr:postcode":"37745","phone":"+1-423-588-5660","website":"https://trinityheartandvasculargroup.com/"}},
+{"lat":36.17248,"lon":-82.79116,"t":{"name":"MOB 2","amenity":"doctors"}},
+{"lat":36.17271,"lon":-82.7917,"t":{"name":"MOB 3","amenity":"doctors"}},
+{"lat":36.17294,"lon":-82.79072,"t":{"name":"MOB 1","amenity":"doctors"}},
+{"lat":36.17981,"lon":-82.77394,"t":{"name":"Aspen Dental","amenity":"dentist"}},
+{"lat":36.18169,"lon":-82.78648,"t":{"name":"SoFHA OB/GYN Specialists","amenity":"clinic","healthcare:speciality":"gynaecology","addr:street":"Monarch Pointe","addr:housenumber":"5000","addr:postcode":"37745","addr:city":"Greeneville","phone":"+1-423-636-2770"}},
+{"lat":36.33041,"lon":-82.83837,"t":{"name":"Baileyton Community Health Clinic","amenity":"doctors","addr:street":"Van Hill Road","addr:postcode":"37745","addr:city":"Baileyton"}}
+]}

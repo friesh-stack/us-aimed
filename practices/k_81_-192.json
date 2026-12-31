@@ -1,0 +1,7 @@
+{"p":[
+{"lat":40.60592,"lon":-95.65736,"t":{"name":"Medical Clinic","amenity":"doctors","addr:street":"Main Street","addr:housenumber":"1219","addr:postcode":"51640","addr:city":"Hamburg","phone":"+1-712-382-2626","website":"http://medclinicpc.com/hamburg/","opening_hours":"Mo-Fr 09:00-16:00"}},
+{"lat":40.67646,"lon":-95.86044,"t":{"name":"Nebraska City Dental","amenity":"dentist","addr:street":"South 12th Street","addr:housenumber":"106","addr:postcode":"68410","addr:city":"Nebraska City","phone":"+1 402 873 6373","website":"http://nebraskacitydental.com/"}},
+{"lat":40.74196,"lon":-95.64661,"t":{"name":"Medical Clinic","amenity":"doctors","addr:street":"Main Street","addr:housenumber":"313","addr:postcode":"51640","addr:city":"Sidney","phone":"+1-712-374-2649","website":"http://medclinicpc.com/sidney/","opening_hours":"Mo-Fr 09:00-16:00"}},
+{"lat":40.74769,"lon":-95.64753,"t":{"name":"Shenandoah Medical Center - Sidney Clinic","amenity":"clinic"}},
+{"lat":40.89951,"lon":-95.67334,"t":{"name":"Medical Clinic","amenity":"doctors","addr:street":"Center Street","addr:housenumber":"710","addr:postcode":"51653","addr:city":"Tabor","phone":"+1-712-629-2975","website":"http://medclinicpc.com/tabor/","opening_hours":"Mo-Fr 09:00-16:00"}}
+]}

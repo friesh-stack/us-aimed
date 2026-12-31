@@ -1,0 +1,16 @@
+{"p":[
+{"lat":44.3697,"lon":-103.7301,"t":{"name":"Mountain Vista Dental","amenity":"dentist","addr:street":"Charles Street","addr:housenumber":"88","addr:postcode":"57732","addr:city":"Deadwood"}},
+{"lat":44.41365,"lon":-103.51391,"t":{"name":"Loftus Dental","amenity":"dentist","addr:street":"Lazelle Street","addr:housenumber":"866","addr:postcode":"57785","addr:city":"Sturgis","phone":"+16053478880","website":"https://www.loftusdental.com/","opening_hours":"Fr 07:30-12:00, Mo-Th 08:00-16:00"}},
+{"lat":44.41509,"lon":-103.50549,"t":{"name":"Loftus Dental","amenity":"dentist"}},
+{"lat":44.41624,"lon":-103.51087,"t":{"name":"Sturgis Chiropractic","amenity":"doctors","addr:street":"1st Street","addr:housenumber":"824","addr:postcode":"57785","addr:city":"Sturgis"}},
+{"lat":44.47112,"lon":-103.80887,"t":{"name":"Spearfish Animal Hospital","amenity":"veterinary","addr:street":"7th Avenue","addr:housenumber":"3010","addr:postcode":"57783","addr:city":"Spearfish","website":"https://www.spearfishanimalhospital.com/"}},
+{"lat":44.48318,"lon":-103.85015,"t":{"name":"Spearfish Regional Dermatology","amenity":"doctors","addr:street":"East Colorado Boulevard","addr:housenumber":"550","addr:postcode":"57783","addr:city":"Spearfish","phone":"+1-605-717-8860","website":"https://www.regionalhealth.com/Our-Locations/Clinics/Regional-Medical-Clinic/Clinics/Regional-Dermatology.aspx","opening_hours":"Mo,Th 07:00-18:00; Tu,We 08:00-17:00"}},
+{"lat":44.48336,"lon":-103.85125,"t":{"name":"Lincare","amenity":"clinic","addr:street":"East Colorado Boulevard","addr:postcode":"57783","addr:city":"Spearfish"}},
+{"lat":44.48776,"lon":-103.85767,"t":{"name":"Bella Pregnancy Resource Center","amenity":"clinic","addr:street":"East Grant Street","addr:postcode":"57783","addr:city":"Spearfish"}},
+{"lat":44.48851,"lon":-103.85817,"t":{"name":"Funke Counseling","amenity":"clinic"}},
+{"lat":44.49681,"lon":-103.86052,"t":{"name":"Dana Dental Arts","amenity":"dentist","addr:street":"North Main Street","addr:housenumber":"1306","addr:postcode":"57783","addr:city":"Spearfish"}},
+{"lat":44.49681,"lon":-103.85971,"t":{"name":"Ivory Family Dentistry","amenity":"dentist","addr:street":"North Avenue","addr:housenumber":"1310","addr:postcode":"57783","addr:city":"Spearfish","website":"https://www.ivoryfd.com/"}},
+{"lat":44.498,"lon":-103.85966,"t":{"name":"Foot & Ankle Clinic","amenity":"clinic"}},
+{"lat":44.49851,"lon":-103.85446,"t":{"name":"Queen City Regional Medical Clinic","amenity":"clinic","addr:street":"North 10th Street","addr:housenumber":"1420","addr:postcode":"57783","addr:city":"Spearfish","phone":"+1 605 717 8595","website":"https://www.regionalhealth.com/Our-Locations/Clinics/Regional-Medical-Clinic/Clinics/Queen-City-RMC.aspx","opening_hours":"Mo-Th 08:00-19:00; Fr 08:00-17:00; Sa 09:00-15:00"}},
+{"lat":44.49927,"lon":-103.85551,"t":{"name":"Dental Care Clinic","amenity":"dentist"}}
+]}

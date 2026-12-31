@@ -1,0 +1,13 @@
+{"p":[
+{"lat":40.05298,"lon":-84.23924,"t":{"name":"Dermatologists of Southwest Ohio","amenity":"doctors","healthcare:speciality":"dermatology","addr:street":"South Stanfield Road","addr:housenumber":"45","addr:postcode":"45373","addr:city":"Troy"}},
+{"lat":40.0563,"lon":-84.24294,"t":{"name":"Aspen Dental","amenity":"dentist"}},
+{"lat":40.1486,"lon":-84.27072,"t":{"name":"Wharton Dental","amenity":"dentist","healthcare:speciality":"dentist","addr:street":"High Street","addr:housenumber":"1718","addr:postcode":"45356","addr:city":"Piqua"}},
+{"lat":40.14953,"lon":-84.23794,"t":{"name":"Hometown Urgent Care","amenity":"clinic"}},
+{"lat":40.22293,"lon":-84.46564,"t":{"name":"Family Health Services of Darke County","amenity":"clinic","healthcare:speciality":"general;dentistry;ophthalmology","addr:street":"Kley Road","addr:housenumber":"10484","addr:postcode":"45380","addr:city":"Versailles","phone":"+1 937 526 3016","website":"https://www.familyhealthservices.org/versailles","opening_hours":"Mo-Fr 08:00-17:00"}},
+{"lat":40.22561,"lon":-84.4883,"t":{"name":"Bruns Animal Clinic","amenity":"veterinary"}},
+{"lat":40.2701,"lon":-84.17507,"t":{"name":"Alvetro Orthodontics","amenity":"dentist","healthcare:speciality":"orthodontics","addr:street":"Fairington Drive","addr:housenumber":"1102","addr:postcode":"45365","addr:city":"Sidney"}},
+{"lat":40.30239,"lon":-84.17844,"t":{"name":"Community Veterinary Clinic","amenity":"veterinary","addr:street":"West Russell Road","addr:housenumber":"1200","addr:postcode":"45365","addr:city":"Sidney"}},
+{"lat":40.4111,"lon":-84.37755,"t":{"name":"Minster Dental Care","amenity":"dentist","addr:street":"State Route 66","addr:housenumber":"4215","addr:postcode":"45865","phone":"+1 419 628 3380","website":"https://www.minsterdental.com/"}},
+{"lat":40.42454,"lon":-84.4892,"t":{"name":"Mercer Health Marion Campus","amenity":"doctors","healthcare:speciality":"general;gynaecology","addr:street":"Booster Drive","addr:housenumber":"8106","addr:postcode":"45860","addr:city":"Maria Stein"}},
+{"lat":40.43214,"lon":-84.17699,"t":{"name":"Tri-County Veterinarian Service","amenity":"veterinary","addr:street":"County Road 25A","addr:housenumber":"16200","addr:postcode":"45302","phone":"+1-937-693-2131","website":"https://www.tricountyvetservice.com/","opening_hours":"Mo 07:00-19:00; Tu-Fr 07:00-18:00; Sa 07:00-12:00"}}
+]}

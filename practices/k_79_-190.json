@@ -1,0 +1,11 @@
+{"p":[
+{"lat":39.76348,"lon":-94.7971,"t":{"name":"St. Joseph Advanced Dental Center","amenity":"dentist"}},
+{"lat":39.77266,"lon":-94.8048,"t":{"name":"Mosaic Life Care at St. Joseph - Family Care N 36th St","amenity":"clinic"}},
+{"lat":39.77368,"lon":-94.8049,"t":{"name":"Choice Orthodontics","amenity":"dentist","healthcare:speciality":"orthodontics"}},
+{"lat":39.77658,"lon":-94.80463,"t":{"name":"Advanced Diagnostic Imaging","amenity":"doctors","healthcare:speciality":"radiology"}},
+{"lat":39.77752,"lon":-94.79547,"t":{"name":"Celebrate Dental & Braces - St Joseph","amenity":"dentist","healthcare:speciality":"orthodontist;pediatric_dentist;periodontist;endodontist;oral_surgeon;cosmetic_dentist","addr:street":"Frederick Avenue","addr:housenumber":"4015","addr:postcode":"64506","addr:city":"Saint Joseph","phone":"+1-816-208-0000","website":"https://celebratedental.com/location/missouri/saint-joseph-missouri/","opening_hours":"Mo-Fr 08:00-19:00; Sa 08:00-13:00; Su off"}},
+{"lat":39.77757,"lon":-94.80257,"t":{"name":"Urgent Care at Saint Joseph","amenity":"clinic","addr:street":"North Belt Highway","addr:housenumber":"1115","addr:postcode":"64506","addr:city":"Saint Joseph","website":"https://www.mymlc.com/Main/Location/st-joseph-mo/Urgent-Care/"}},
+{"lat":39.79718,"lon":-94.81288,"t":{"name":"Green Hills Animal Hospital","amenity":"veterinary"}},
+{"lat":39.81033,"lon":-94.80292,"t":{"name":"Urgent Care Express","amenity":"clinic"}},
+{"lat":39.81134,"lon":-94.81449,"t":{"name":"Aspen Dental","amenity":"dentist"}}
+]}

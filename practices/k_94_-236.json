@@ -1,0 +1,9 @@
+{"p":[
+{"lat":47.25831,"lon":-117.81355,"t":{"name":"Swannack Veterinary Services","amenity":"veterinary","addr:street":"Cree Road","addr:housenumber":"1201","addr:city":"Lamont","phone":"+1-509-257-2230","website":"https://swannackvet.com"}},
+{"lat":47.48102,"lon":-117.58463,"t":{"name":"Blackhawk Veterinary Hospital","amenity":"veterinary","addr:street":"West 1st Street","addr:housenumber":"423","addr:city":"Cheney"}},
+{"lat":47.49254,"lon":-117.57763,"t":{"name":"Andrew Martinssen, D.D.S","amenity":"dentist","addr:housenumber":"625","phone":"+1-509-235-6137"}},
+{"lat":47.49312,"lon":-117.57769,"t":{"name":"MultiCare Rockwood Clinic - Cheney","amenity":"clinic","addr:street":"7th Street","addr:housenumber":"19","addr:city":"Cheney"}},
+{"lat":47.49692,"lon":-117.56433,"t":{"name":"Dr. Jacob Ridl DDS","amenity":"dentist","addr:street":"1st Street","addr:postcode":"99004","addr:city":"Cheney"}},
+{"lat":47.49747,"lon":-117.56559,"t":{"name":"CHAS","amenity":"clinic","addr:street":"2nd Street","addr:housenumber":"1720","addr:postcode":"99004","addr:city":"Cheney","website":"https://chas.org/location/cheney-health-center/"}},
+{"lat":47.49806,"lon":-117.56368,"t":{"name":"Redefine Fitness Physical Therapy","amenity":"doctors"}}
+]}

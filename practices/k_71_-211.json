@@ -1,0 +1,9 @@
+{"p":[
+{"lat":35.6015,"lon":-105.22305,"t":{"name":"Las Vegas Medical Clinic","amenity":"doctors","addr:street":"8th Street","addr:housenumber":"1235","addr:postcode":"87701","addr:city":"Las Vegas","phone":"+1 505 425 6788","website":"https://ecfh.org/index.php?option=com_content&view=article&id=180:las-vegas-medical-clinic&catid=84&Itemid=648","opening_hours":"Mo-Th 08:00-19:00; Fr 08:00-17:00"}},
+{"lat":35.60299,"lon":-105.22233,"t":{"name":"New Mexico Behavioral Health Institute","amenity":"clinic","healthcare:speciality":"psychiatry","addr:street":"Friedman Avenue","addr:housenumber":"700","addr:city":"Las Vegas"}},
+{"lat":35.61164,"lon":-105.22351,"t":{"name":"Collins Dental","amenity":"dentist","healthcare:speciality":"general","addr:street":"7th Street","addr:housenumber":"1900"}},
+{"lat":35.61877,"lon":-105.22321,"t":{"name":"Divine Dental","amenity":"dentist","addr:street":"7th Street","addr:housenumber":"2500","addr:postcode":"87701","addr:city":"Las Vegas","opening_hours":"Mo-Th 08:00-17:00; Fr 07:00-15:00"}},
+{"lat":35.63803,"lon":-105.42901,"t":{"name":"Blue Haven","amenity":"clinic","addr:street":"County Road A16B","addr:housenumber":"59","addr:postcode":"87701","addr:city":"Mineral Hill"}},
+{"lat":35.6403,"lon":-105.2264,"t":{"name":"LV SM Veterinary Hospital","amenity":"veterinary","addr:street":"NM 518","addr:housenumber":"84","addr:postcode":"87701","addr:city":"Las Vegas"}},
+{"lat":35.95541,"lon":-105.27817,"t":{"name":"Mora Valley Community Health Services","amenity":"doctors","addr:street":"Mora Valley Clinic Road","addr:housenumber":"3","addr:postcode":"87732","addr:city":"Mora","phone":"+1-575-387-5069","website":"https://www.mvchs.org/"}}
+]}

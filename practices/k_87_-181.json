@@ -1,0 +1,5 @@
+{"p":[
+{"lat":43.53363,"lon":-90.00766,"t":{"name":"Seeley Creek Healthcare","amenity":"clinic","addr:street":"2nd Street","addr:housenumber":"241","addr:postcode":"53959","addr:city":"Reedsburg"}},
+{"lat":43.80082,"lon":-90.05924,"t":{"name":"Family Health La Clinica","amenity":"dentist","addr:street":"Herriott Drive","addr:housenumber":"880","addr:postcode":"53948","addr:city":"Mauston"}},
+{"lat":43.87968,"lon":-90.17915,"t":{"name":"New Lisbon Family Medical Center","amenity":"clinic"}}
+]}

@@ -1,0 +1,5 @@
+{"p":[
+{"lat":36.67184,"lon":-93.88478,"t":{"name":"Cox Health Clinic","amenity":"clinic","healthcare:speciality":"general","addr:street":"Smithson Dr","addr:housenumber":"75","addr:postcode":"65625","addr:city":"Cassville"}},
+{"lat":36.68189,"lon":-93.86628,"t":{"name":"Free Market Physician - Cassville","amenity":"doctors","healthcare:speciality":"general","addr:street":"Main Street","addr:housenumber":"1101","addr:postcode":"65625","addr:city":"Cassville","website":"https://freemarketphysicianscassville.com/"}},
+{"lat":36.91337,"lon":-93.91463,"t":{"name":"Cox Health Ozarks Dialysis Service","amenity":"clinic","healthcare:speciality":"nephrology"}}
+]}

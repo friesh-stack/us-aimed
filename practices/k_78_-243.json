@@ -1,0 +1,11 @@
+{"p":[
+{"lat":39.11542,"lon":-121.34194,"t":{"name":"Beale AFB Clinic","amenity":"clinic"}},
+{"lat":39.19668,"lon":-121.06003,"t":{"name":"Hearts at Home","amenity":"veterinary","phone":"+1-530-444-4356","website":"https://heartsathomevet.com/","opening_hours":"Mo-Fr 08:00-20:00; Sa,Su 07:00-17:00"}},
+{"lat":39.2131,"lon":-121.06182,"t":{"name":"Grass Valley Extended Care","amenity":"doctors","addr:street":"South Auburn Street","addr:housenumber":"402","addr:postcode":"95945","addr:city":"Grass Valley","phone":"+1-530-388-6509"}},
+{"lat":39.21581,"lon":-121.05825,"t":{"name":"LHI COVID Testing","amenity":"clinic"}},
+{"lat":39.21908,"lon":-121.02697,"t":{"name":"Pine Hills Dentistry","amenity":"dentist","healthcare:speciality":"dentistry","addr:street":"Crown Point Court","addr:housenumber":"130","addr:postcode":"95945","addr:city":"Grass Valley","phone":"+1 530-272-6752","opening_hours":"Mo-Fr 08:00-16:00"}},
+{"lat":39.22213,"lon":-121.02919,"t":{"name":"Cater Galante Orthodontic Specialists - Grass Valley","amenity":"dentist","addr:street":"Whispering Pines Lane","addr:housenumber":"1364","addr:postcode":"95945","phone":"+1-530-274-4411","website":"https://luvmysmile.com/"}},
+{"lat":39.22885,"lon":-121.04889,"t":{"name":"Clove Wendell D DDS","amenity":"dentist","addr:street":"Catherine Lane","addr:housenumber":"152","addr:postcode":"95945","addr:city":"Grass Valley","phone":"+1-530-273-9111","opening_hours":"Mo-Th 08:00-17:00; Fr 08:00-12:00"}},
+{"lat":39.23461,"lon":-121.03795,"t":{"name":"Brunswick Veteran Clinic","amenity":"veterinary","addr:street":"Olympia Park Road","addr:housenumber":"131","addr:postcode":"95945","addr:city":"Grass Valley","opening_hours":"Mo-Fr 08:00-17:00; Sa 09:00-13:00"}},
+{"lat":39.23769,"lon":-121.03714,"t":{"name":"Yubadocs Urgent Care","amenity":"clinic"}}
+]}

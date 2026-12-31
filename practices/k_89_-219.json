@@ -1,0 +1,7 @@
+{"p":[
+{"lat":44.51233,"lon":-109.10815,"t":{"name":"Yellowstone Veterinary Hospital","amenity":"veterinary"}},
+{"lat":44.52235,"lon":-109.07336,"t":{"name":"Code Dental Excellence","amenity":"dentist"}},
+{"lat":44.52532,"lon":-109.05863,"t":{"name":"A Women's Place","amenity":"clinic"}},
+{"lat":44.52695,"lon":-109.06525,"t":{"name":"Taylor Dental","amenity":"dentist","addr:street":"Rumsey Avenue","addr:housenumber":"1114","addr:postcode":"82414","addr:city":"Cody","website":"https://taylordentalandassociates.com/"}},
+{"lat":44.53381,"lon":-109.03962,"t":{"name":"Lifetime Small Animal Hospital","amenity":"veterinary"}}
+]}

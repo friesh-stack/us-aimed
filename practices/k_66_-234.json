@@ -1,0 +1,8 @@
+{"p":[
+{"lat":33.00616,"lon":-116.81813,"t":{"name":"Ramona Oaks Family Medicine","amenity":"doctors","healthcare:speciality":"general","addr:street":"San Vicente Road","addr:housenumber":"23678","addr:postcode":"92065","addr:city":"Ramona"}},
+{"lat":33.04001,"lon":-116.87433,"t":{"name":"Urgent Care - Palomar Health Medical Group","amenity":"clinic","healthcare:speciality":"urgent_care","addr:street":"13th Street","addr:housenumber":"211","addr:postcode":"92065","addr:city":"Ramona","opening_hours":"Mo-Fr 10:30-19:00, Sa 09:00-16:00, Su closed"}},
+{"lat":33.04721,"lon":-116.8573,"t":{"name":"Ramona Dental Group","amenity":"dentist"}},
+{"lat":33.077,"lon":-116.60372,"t":{"name":"Julian Pet Clinic","amenity":"veterinary"}},
+{"lat":33.07805,"lon":-116.60269,"t":{"name":"Julian Family Medicine","amenity":"clinic","addr:street":"Washington Street","addr:housenumber":"2721","addr:postcode":"92036","addr:city":"Julian"}},
+{"lat":33.27808,"lon":-116.96178,"t":{"name":"Indian Health Council - Valley Center","amenity":"clinic"}}
+]}

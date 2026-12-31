@@ -1,0 +1,6 @@
+{"p":[
+{"lat":44.6696,"lon":-84.70724,"t":{"name":"Munson Grayling Community Health Center","amenity":"clinic","healthcare:speciality":"general;physiatry;gynaecology;pediatrics;urgent_care","addr:street":"East Michigan Avenue","addr:housenumber":"1250","addr:postcode":"49738","addr:city":"Grayling","phone":"+1-989-348-0550","website":"https://www.munsonhealthcare.org/?id=4218&sid=37"}},
+{"lat":44.67047,"lon":-84.71292,"t":{"name":"Grayling Family Practice Clinic","amenity":"clinic","addr:street":"North Down River Road","addr:housenumber":"1010","addr:postcode":"49738","addr:city":"Grayling","phone":"+1-989-348-7671","website":"http://www.graylingfamilypractice.com/"}},
+{"lat":44.6706,"lon":-84.7099,"t":{"name":"AuSable Free Clinic","amenity":"clinic","addr:street":"West North Down River Road","addr:housenumber":"1200","addr:postcode":"49738","addr:city":"Grayling","phone":"+1-989-348-0740","website":"http://ausablefreeclinic.org/"}},
+{"lat":44.6836,"lon":-84.71707,"t":{"name":"Ausable Medical Associates","amenity":"clinic","addr:street":"North I-75 Business Loop","addr:housenumber":"81","addr:postcode":"49738","addr:city":"Grayling","phone":"+1-989-348-7400","website":"http://ausableurgentcare.com/"}}
+]}

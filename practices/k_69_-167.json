@@ -1,0 +1,10 @@
+{"p":[
+{"lat":34.57864,"lon":-83.31648,"t":{"name":"Toccoa Clinic - Foothills Centre","amenity":"clinic","addr:street":"North Big A Road","addr:postcode":"30577","addr:city":"Toccoa","phone":"+1-706-282-4088","website":"http://www.toccoaclinic.com/","contact:website":"http://www.toccoaclinic.com/"}},
+{"lat":34.57997,"lon":-83.31822,"t":{"name":"Toccoa Clinic","amenity":"clinic","addr:street":"North Big A Road","addr:housenumber":"58","addr:postcode":"30577","addr:city":"Toccoa","phone":"+1-706-886-7537","website":"http://www.toccoaclinic.com/","contact:website":"http://www.toccoaclinic.com/","opening_hours":"Mo-Fr 08:00-21:00;Sa-Su 09:00-19:00"}},
+{"lat":34.65793,"lon":-83.08807,"t":{"name":"SC Cosmetic and Implant Dentistry","amenity":"dentist","addr:street":"West Oak Highway","addr:housenumber":"104","addr:postcode":"29693","addr:city":"Westminster"}},
+{"lat":34.66456,"lon":-83.09593,"t":{"name":"Finley Chiropractic Clinic","amenity":"clinic","addr:street":"East Windsor Street","addr:housenumber":"209","addr:postcode":"29693","addr:city":"Westminster"}},
+{"lat":34.66633,"lon":-83.09779,"t":{"name":"Foothills Family Medicine of Westminster","amenity":"doctors","addr:street":"West Main Street","addr:housenumber":"109","addr:postcode":"29693","addr:city":"Westminster","website":"https://ffmwestminster94176157.wordpress.com/"}},
+{"lat":34.66779,"lon":-83.09792,"t":{"name":"Magley Animal Hospital","amenity":"veterinary","addr:street":"West North Avenue","addr:housenumber":"200","addr:postcode":"29693","addr:city":"Westminster","website":"https://magleyanimalhospital.com/"}},
+{"lat":34.66979,"lon":-83.10034,"t":{"name":"Westminster Smiles","amenity":"dentist","addr:street":"Westminster Highway","addr:housenumber":"101","addr:postcode":"29693","addr:city":"Westminster"}},
+{"lat":34.76863,"lon":-83.06259,"t":{"name":"Lake Keowee Dental","amenity":"dentist","addr:street":"North Catherine Street","addr:housenumber":"304","addr:postcode":"29691","addr:city":"Walhalla","website":"https://lakekeoweedental.com/"}}
+]}

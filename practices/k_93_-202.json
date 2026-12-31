@@ -1,0 +1,13 @@
+{"p":[
+{"lat":46.78341,"lon":-100.77654,"t":{"name":"Sanford South Clinic","amenity":"clinic","addr:street":"Tacoma Avenue","addr:housenumber":"1040","addr:postcode":"58504"}},
+{"lat":46.7947,"lon":-100.78285,"t":{"name":"Bismarck Advanced Dental and Implants","amenity":"dentist","addr:street":"South 7th Street","addr:housenumber":"1004","addr:postcode":"58504","addr:city":"Bismarck","phone":"+1-701-390-1920","website":"https://www.dentalimplantsnorthdakota.com/","opening_hours":"Mo 08:00-19:00; Tu-Th 08:00-17:00; Fr 09:00-13:00"}},
+{"lat":46.80925,"lon":-100.78336,"t":{"name":"Feil Orthodontics","amenity":"dentist","healthcare:speciality":"orthodontics","addr:street":"North 6th Street","addr:housenumber":"416","addr:postcode":"58501","addr:city":"Bismarck","phone":"+1 701 222 8668","website":"https://bismarckbraces.com"}},
+{"lat":46.81187,"lon":-100.83434,"t":{"name":"Missouri Valley Vet","amenity":"veterinary"}},
+{"lat":46.82591,"lon":-100.81082,"t":{"name":"Hollevoet Orthodontics","amenity":"dentist","healthcare:speciality":"orthodontics"}},
+{"lat":46.82671,"lon":-100.81058,"t":{"name":"Warford Orthodontics","amenity":"dentist"}},
+{"lat":46.8329,"lon":-100.77433,"t":{"name":"Health Source Chiropractic","amenity":"doctors","healthcare:speciality":"chiropractic"}},
+{"lat":46.84801,"lon":-100.90773,"t":{"name":"CHI St. Alexius Mandan Clinic North","amenity":"clinic","addr:street":"Sunset Drive","addr:housenumber":"2500","addr:postcode":"58554","addr:city":"Mandan"}},
+{"lat":46.85323,"lon":-100.77976,"t":{"name":"Bismarck Dentistry","amenity":"dentist"}},
+{"lat":46.85344,"lon":-100.76434,"t":{"name":"Missouri River Dental","amenity":"dentist","healthcare:speciality":"dentistry","addr:street":"Uptown Lane","addr:housenumber":"1600","addr:postcode":"58503","addr:city":"Bismarck","phone":"+1-701-751-7177","website":"https://www.missouririverdental.com"}},
+{"lat":46.86112,"lon":-100.77116,"t":{"name":"Aspen Dental","amenity":"dentist"}}
+]}

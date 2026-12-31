@@ -1,0 +1,11 @@
+{"p":[
+{"lat":44.60794,"lon":-94.08196,"t":{"name":"Arlington Animal Clinic","amenity":"veterinary"}},
+{"lat":44.76989,"lon":-94.13375,"t":{"name":"Forever Smiles","amenity":"dentist","addr:street":"11th Street East","addr:housenumber":"2100","addr:postcode":"55336","addr:city":"Glencoe","website":"https://www.foreversmilesmn.com/","opening_hours":"Mo-Fr 07:30-16:00"}},
+{"lat":44.77065,"lon":-94.15215,"t":{"name":"DaVita Glencoe Dialysis","amenity":"clinic","healthcare:speciality":"nephrology","addr:street":"Hennepin Avenue North","addr:housenumber":"1123","addr:postcode":"55336","addr:city":"Glencoe","website":"https://davita.com/locations/mn/glencoe/1123-hennepin-ave-n--11119"}},
+{"lat":44.77069,"lon":-94.15005,"t":{"name":"Glencoe Family Dental","amenity":"dentist","addr:street":"Ives Avenue North","addr:housenumber":"1126","addr:postcode":"55336","addr:city":"Glencoe","phone":"+1-320-864-3215","website":"https://www.glencoefamilydental.com/"}},
+{"lat":44.77234,"lon":-94.16846,"t":{"name":"Glencoe Veterinary Clinuc","amenity":"veterinary","addr:street":"13th Street West","addr:housenumber":"605","addr:postcode":"55336","addr:city":"Glencoe","phone":"+1-320-864-3414","website":"https://glencoevet.com/"}},
+{"lat":44.87835,"lon":-94.37625,"t":{"name":"Aspen Dental","amenity":"dentist","addr:street":"Hwy 15 S","addr:housenumber":"964","addr:postcode":"55350","addr:city":"Hutchinson","phone":"+1-320-774-0135","website":"https://www.aspendental.com"}},
+{"lat":44.87983,"lon":-94.37225,"t":{"name":"Echo Family Dental","amenity":"dentist","addr:street":"Echo Dr SE","addr:housenumber":"945","addr:postcode":"55350","addr:city":"Hutchinson","phone":"+1-320-587-2769","website":"https://www.echofamilydental.com/"}},
+{"lat":44.89201,"lon":-94.37019,"t":{"name":"Hutchinson Family Dentistry","amenity":"dentist","addr:street":"Washington Avenue West","addr:housenumber":"36","addr:postcode":"55350","addr:city":"Hutchinson"}},
+{"lat":44.89204,"lon":-94.36958,"t":{"name":"Darabi Dermatology","amenity":"doctors","healthcare:speciality":"dermatology","addr:street":"Main Street South","addr:housenumber":"218","addr:postcode":"55350","addr:city":"Hutchinson","phone":"+1-952-395-6850","website":"https://darabidermatology.com/","opening_hours":"Tu-We 08:00-16:30"}}
+]}

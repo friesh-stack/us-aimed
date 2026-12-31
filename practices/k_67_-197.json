@@ -1,0 +1,7 @@
+{"p":[
+{"lat":33.87407,"lon":-98.48473,"t":{"name":"Encompass Health Rehabilitation Hospital of Wichita Falls","amenity":"clinic","addr:street":"Armory Road","addr:housenumber":"3901","addr:postcode":"76302","addr:city":"Wichita Falls"}},
+{"lat":33.90334,"lon":-98.4988,"t":{"name":"Fresenius Kidney Care","amenity":"clinic","healthcare:speciality":"nephrology","addr:street":"Holliday Street","addr:housenumber":"1104","addr:postcode":"76301","addr:city":"Wichita Falls"}},
+{"lat":33.9059,"lon":-98.4996,"t":{"name":"Stratos DPC","amenity":"clinic","addr:street":"9th Street","addr:housenumber":"1417","addr:postcode":"76301","addr:city":"Wichita Falls"}},
+{"lat":33.90604,"lon":-98.49937,"t":{"name":"Integrity Health & Counseling","amenity":"clinic","addr:street":"9th Street","addr:housenumber":"1411","addr:postcode":"76301","addr:city":"Wichita Falls"}},
+{"lat":33.92019,"lon":-98.4912,"t":{"name":"Community Healthcare Center","amenity":"clinic","addr:street":"Martin Luther King Jr. Boulevard","addr:housenumber":"200","addr:postcode":"76301","addr:city":"Wichita Falls"}}
+]}

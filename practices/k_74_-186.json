@@ -1,0 +1,10 @@
+{"p":[
+{"lat":37.14971,"lon":-92.7691,"t":{"name":"CoxHealth Seymour","amenity":"clinic"}},
+{"lat":37.15511,"lon":-92.7726,"t":{"name":"Mercy Clinic","amenity":"clinic"}},
+{"lat":37.16196,"lon":-92.92508,"t":{"name":"Fordland Clinic","amenity":"clinic"}},
+{"lat":37.17305,"lon":-92.84848,"t":{"name":"Marshfield Veterinary Clinic","amenity":"veterinary"}},
+{"lat":37.33542,"lon":-92.92173,"t":{"name":"Mercy","amenity":"clinic"}},
+{"lat":37.33764,"lon":-92.91716,"t":{"name":"The Crafted Clinic","amenity":"clinic"}},
+{"lat":37.34404,"lon":-92.93619,"t":{"name":"Marshfield Veterinary Clinic","amenity":"veterinary"}},
+{"lat":37.34669,"lon":-92.93075,"t":{"name":"Animal Medical Center","amenity":"veterinary"}}
+]}

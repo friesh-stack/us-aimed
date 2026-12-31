@@ -1,0 +1,6 @@
+{"p":[
+{"lat":46.30865,"lon":-124.04242,"t":{"name":"Ilwaco Medical Clinic","amenity":"clinic","addr:street":"Spruce Street East"}},
+{"lat":46.33007,"lon":-124.05531,"t":{"name":"Oceanside Animal Clinic","amenity":"veterinary","addr:street":"Pacific Way","addr:housenumber":"3805","phone":"+1-360-642-2232"}},
+{"lat":46.3445,"lon":-124.0532,"t":{"name":"Family Dentist","amenity":"dentist","addr:street":"12th Street Southeast","addr:housenumber":"205","phone":"+1-360-642-3751"}},
+{"lat":46.49169,"lon":-124.04982,"t":{"name":"Ocean Beach Medical Clinic","amenity":"clinic","addr:street":"Bay Avenue","addr:housenumber":"1501","addr:postcode":"98640","addr:city":"Ocean Park","phone":"+1-360-642-6387","opening_hours":"Mo-Fr 08:00-12:00,13:00-17:00"}}
+]}

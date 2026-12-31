@@ -1,0 +1,5 @@
+{"p":[
+{"lat":44.01181,"lon":-107.94891,"t":{"name":"Worland VA Clinic","amenity":"clinic","healthcare:speciality":"family_and_internal_medicine","addr:street":"South 15th Street","addr:housenumber":"510","addr:postcode":"82401","addr:city":"Worland","phone":"+1 877-483-0370","website":"https://www.va.gov/sheridan-health-care/locations/worland-va-clinic/","opening_hours":"Mo-We 08:00-16:30; Th 08:00-14:30; Fr-Su closed"}},
+{"lat":44.01182,"lon":-107.94996,"t":{"name":"Banner Health Clinic","amenity":"clinic","addr:street":"Howell Avenue","addr:housenumber":"1405","addr:postcode":"82401","addr:city":"Worland","opening_hours":"Mo-Fr 07:30-17:30"}},
+{"lat":44.01933,"lon":-107.95558,"t":{"name":"Big Horn Family Medicine","amenity":"doctors","addr:street":"North 10th Street","addr:housenumber":"316","addr:postcode":"82401","addr:city":"Worland"}}
+]}

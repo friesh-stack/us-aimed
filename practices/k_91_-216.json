@@ -1,0 +1,7 @@
+{"p":[
+{"lat":45.72891,"lon":-107.61648,"t":{"name":"Hardin Clinic","amenity":"doctors"}},
+{"lat":45.73174,"lon":-107.63405,"t":{"name":"Animal Care Center","amenity":"veterinary","addr:street":"Old Highway 87","addr:housenumber":"44493","addr:postcode":"59034","addr:city":"Hardin"}},
+{"lat":45.73763,"lon":-107.60459,"t":{"name":"Hardin Family Dental","amenity":"dentist","addr:street":"North Center Avenue","addr:housenumber":"837","addr:postcode":"59034","addr:city":"Hardin"}},
+{"lat":45.74161,"lon":-107.60578,"t":{"name":"One Health Bighorn- Campus Clinic","amenity":"clinic","healthcare:speciality":"general","opening_hours":"Mo-Fr 08:00-17:00"}},
+{"lat":45.75257,"lon":-107.6082,"t":{"name":"Sugar Factory Vet Clinic","amenity":"veterinary","addr:street":"Sugar Factory Road","addr:housenumber":"174","addr:postcode":"59034","addr:city":"Hardin","website":"https://sugarfactoryvetclinicmt.com/"}}
+]}

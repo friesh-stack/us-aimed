@@ -1,0 +1,15 @@
+{"p":[
+{"lat":35.1136,"lon":-83.10678,"t":{"name":"Cashiers Family Dental","amenity":"dentist","addr:street":"US 64","addr:housenumber":"324","addr:postcode":"28717","addr:city":"Cashiers","phone":"+1-828-743-5560"}},
+{"lat":35.17534,"lon":-83.37521,"t":{"name":"Franklin VA Clinic","amenity":"clinic","addr:street":"Wayah Street","addr:housenumber":"647","addr:postcode":"28734","opening_hours":"Mo-Fr 07:30-16:00"}},
+{"lat":35.17862,"lon":-83.3658,"t":{"name":"Ross D. Dodge, LCSW","amenity":"doctors","addr:street":"Thomas Heights Road","addr:housenumber":"102","addr:postcode":"28734","addr:city":"Franklin","phone":"+18285246342"}},
+{"lat":35.18456,"lon":-83.35578,"t":{"name":"Mountain Ear, Nose and Throat Associates, P.A.","amenity":"doctors","healthcare:speciality":"otolaryngology","addr:street":"Holly Springs Park Drive","addr:housenumber":"166","addr:postcode":"28734","addr:city":"Franklin","phone":"+1-828-524-5599","website":"https://mountainent.com","opening_hours":"Mo-Fr 09:00-17:00"}},
+{"lat":35.19623,"lon":-83.36054,"t":{"name":"Nantahala Physical Therapy","amenity":"clinic","addr:street":"Macon Center Drive","addr:housenumber":"96","addr:postcode":"28734","addr:city":"Franklin","phone":"+18283699103"}},
+{"lat":35.29095,"lon":-83.14714,"t":{"name":"Tuckaseegee Family Practice - Timothy L Johnston DO DBA","amenity":"doctors","addr:street":"Wike Cemetery Road","addr:housenumber":"315"}},
+{"lat":35.30357,"lon":-83.18288,"t":{"name":"First Aid","amenity":"clinic"}},
+{"lat":35.36225,"lon":-83.20407,"t":{"name":"Harris Regional Hospital - Urgent Care","amenity":"clinic"}},
+{"lat":35.36366,"lon":-83.20278,"t":{"name":"Cope Creek Animal Hospital","amenity":"veterinary","addr:street":"Connor Road","addr:housenumber":"8","addr:postcode":"28779","website":"https://copecreekah.com/","opening_hours":"Mo-Fr 08:00-17:00; Sa 08:00-12:00"}},
+{"lat":35.37226,"lon":-83.22259,"t":{"name":"Mountain View Dentistry","amenity":"dentist","addr:street":"King Street","addr:housenumber":"45","addr:postcode":"28779","addr:city":"Sylva"}},
+{"lat":35.38918,"lon":-83.20787,"t":{"name":"Mountain Ear, Nose and Throat Associates, P.A.","amenity":"doctors","healthcare:speciality":"otolaryngology","addr:street":"Mitchell Road","addr:housenumber":"40","addr:postcode":"28779","addr:city":"Sylva","phone":"+1-828-586-7474","website":"https://mountainent.com","opening_hours":"Mo-Fr 09:00-17:00"}},
+{"lat":35.39075,"lon":-83.20411,"t":{"name":"Jackson Medical Associates","amenity":"doctors","addr:street":"Skyland Drive","addr:housenumber":"1188","addr:postcode":"28779","addr:city":"Sylva"}},
+{"lat":35.42988,"lon":-83.45081,"t":{"name":"Bryson City Veterinary Hospital","amenity":"veterinary","addr:street":"Bryson Walk","addr:housenumber":"200","addr:postcode":"28713","addr:city":"Bryson City"}}
+]}

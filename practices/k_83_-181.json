@@ -1,0 +1,15 @@
+{"p":[
+{"lat":41.55396,"lon":-90.47565,"t":{"name":"Doyle Family Dentistry","amenity":"dentist","addr:street":"Ridge Point","addr:housenumber":"3205","addr:postcode":"52722","addr:city":"Bettendorf","website":"https://www.doylefamilydental.com"}},
+{"lat":41.56202,"lon":-90.48165,"t":{"name":"Bettendorf Medical Center","amenity":"clinic"}},
+{"lat":41.57339,"lon":-90.48416,"t":{"name":"Unity Point Clinic","amenity":"clinic"}},
+{"lat":41.57476,"lon":-90.4718,"t":{"name":"Unity Point","amenity":"clinic"}},
+{"lat":41.58627,"lon":-90.35857,"t":{"name":"River View Dental Specialists","amenity":"dentist","addr:street":"Canal Shore Drive Southwest","addr:housenumber":"1111","addr:postcode":"52753","addr:city":"Le Claire"}},
+{"lat":41.59638,"lon":-90.34395,"t":{"name":"Genesis Health Group, LeClaire Family Practice","amenity":"doctors","addr:street":"South Cody Road","addr:housenumber":"200","addr:postcode":"52753","addr:city":"Le Claire","phone":"+1 563 421 9740","website":"https://www.genesishealth.com/facilities/location-public-profile/?id=155"}},
+{"lat":41.59676,"lon":-90.34417,"t":{"name":"LeClaire Family Dentistry","amenity":"dentist","addr:street":"South Cody Road","addr:housenumber":"126","addr:postcode":"52753","addr:city":"Le Claire","phone":"+15632893249","website":"https://www.leclairefamilydentistry.com/"}},
+{"lat":41.83553,"lon":-90.19147,"t":{"name":"Community Health Care, Inc.","amenity":"doctors","addr:street":"South 4th Street","addr:housenumber":"925","addr:postcode":"52732","addr:city":"Clinton","website":"https://www.chcqca.org/"}},
+{"lat":41.83988,"lon":-90.21354,"t":{"name":"MercyOne","amenity":"clinic","addr:street":"South Bluff Boulevard","addr:housenumber":"638","addr:postcode":"52732","addr:city":"Clinton","phone":"+1 563 244 5555","website":"http://www.mercyclinton.com/"}},
+{"lat":41.85868,"lon":-90.20666,"t":{"name":"Medical Associates","amenity":"clinic","addr:street":"13th Avenue North","addr:housenumber":"915","addr:postcode":"52732","addr:city":"Clinton","phone":"+1 563 243 2511","website":"https://maclinton.com/"}},
+{"lat":41.86256,"lon":-90.14835,"t":{"name":"Fulton Family Health Clinic","amenity":"clinic","addr:street":"16th Avenue","addr:housenumber":"1705","addr:postcode":"61252","addr:city":"Fulton","phone":"+1-815-589-2121","website":"https://www.maclinton.com/"}},
+{"lat":41.86609,"lon":-90.14794,"t":{"name":"CGH Fulton Medical Center","amenity":"clinic","addr:street":"17th Street","addr:housenumber":"1130","addr:postcode":"61252","addr:city":"Fulton","phone":"+1-815-589-2005","website":"https://www.cghmc.com/"}},
+{"lat":41.87299,"lon":-90.18055,"t":{"name":"Genesis Health Group, Clinton Internal Medicine","amenity":"doctors","healthcare:speciality":"internal_medicine","addr:street":"Main Avenue","addr:housenumber":"221","addr:postcode":"52732","addr:city":"Clinton","contact:phone":"+1 563 242 7522","contact:website":"http://www.genesishealth.com/facilities/location-public-profile/?id=623","opening_hours":"Mo-Fr 08:00-17:00"}}
+]}

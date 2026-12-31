@@ -1,0 +1,4 @@
+{"p":[
+{"lat":30.2683,"lon":-82.11251,"t":{"name":"MainStreet Family Care","amenity":"clinic","addr:street":"South State Road 228","addr:housenumber":"9545","addr:postcode":"32063","addr:city":"Macclenny","contact:phone":"+1-904-774-1041","website":"https://www.mainstreetfamilycare.com/locations/macclenny/","opening_hours":"Mo-Fr 08:00-20:00; Sa,Su 09:00-16:00"}},
+{"lat":30.28614,"lon":-82.11906,"t":{"name":"Ackerman Cancer Center - Macclenny","amenity":"doctors","healthcare:speciality":"oncology","addr:street":"North 3rd Street","addr:housenumber":"159","addr:postcode":"32063","addr:city":"Macclenny","phone":"+1 904-880-5522","website":"https://ackermancancercenter.com/","opening_hours":"Th 09:00-16:00"}}
+]}

@@ -1,0 +1,6 @@
+{"p":[
+{"lat":43.18814,"lon":-84.13535,"t":{"name":"Bay Regional Heart & Vascular Center","amenity":"doctors"}},
+{"lat":43.40703,"lon":-84.48325,"t":{"name":"Cora Pavlik, MSN, FNP-BC","amenity":"doctors","healthcare:speciality":"general","addr:street":"West Chestnut Street","addr:housenumber":"302","addr:postcode":"48615","addr:city":"Breckenridge","phone":"+1 989-842-3118"}},
+{"lat":43.41356,"lon":-84.0144,"t":{"name":"Dr. Sheila Chan DDS","amenity":"dentist","healthcare:speciality":"general","addr:street":"S Center Rd","addr:housenumber":"235","addr:postcode":"48638","addr:city":"Saginaw"}},
+{"lat":43.48134,"lon":-84.00166,"t":{"name":"Andersen Eye Associates","amenity":"clinic","healthcare:speciality":"ophthalmology;optometry","addr:street":"Cardinal Park Drive","addr:housenumber":"5161","addr:postcode":"48604","addr:city":"Saginaw","phone":"+1 989 797 2400","website":"https://www.anderseneye.com/"}}
+]}

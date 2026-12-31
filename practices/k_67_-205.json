@@ -1,0 +1,10 @@
+{"p":[
+{"lat":33.50427,"lon":-102.00634,"t":{"name":"Frenship Vet Clinic","amenity":"veterinary","addr:street":"East Highway 62","addr:housenumber":"202","addr:postcode":"79382","addr:city":"Wolfforth"}},
+{"lat":33.57153,"lon":-102.37985,"t":{"name":"South Plains Rural Health","amenity":"doctors","addr:street":"FM 300","addr:housenumber":"1000","addr:postcode":"79336","addr:city":"Levelland"}},
+{"lat":33.58134,"lon":-102.37834,"t":{"name":"Jesus M. Rodriguez, DDS","amenity":"dentist","addr:street":"12th Street","addr:housenumber":"901","addr:postcode":"79336","addr:city":"Levelland"}},
+{"lat":33.58542,"lon":-102.37563,"t":{"name":"Dunn Family Dentistry","amenity":"dentist"}},
+{"lat":33.58887,"lon":-102.3771,"t":{"name":"Levelland Physical Therapy","amenity":"clinic","addr:street":"Avenue G","addr:housenumber":"410","addr:postcode":"79336","addr:city":"Levelland"}},
+{"lat":33.59132,"lon":-102.36795,"t":{"name":"College Avenue Animal Clinic","amenity":"veterinary","addr:street":"College Avenue","addr:housenumber":"200","addr:postcode":"79336","addr:city":"Levelland"}},
+{"lat":33.59378,"lon":-102.27914,"t":{"name":"West Plains Veterinary Hospital","amenity":"veterinary","addr:street":"East State Highway 114","addr:housenumber":"4931","addr:postcode":"79336","addr:city":"Levelland"}},
+{"lat":33.91174,"lon":-102.34441,"t":{"name":"Lamb Healthcare Center","amenity":"clinic","addr:street":"South Sunset Avenue","addr:housenumber":"1500","addr:postcode":"79339","addr:city":"Littlefield","phone":"+1 806 385 6411","website":"https://www.lambhc.org/","opening_hours":"Mo-Su 08:00-17:00"}}
+]}

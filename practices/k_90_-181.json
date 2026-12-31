@@ -1,0 +1,6 @@
+{"p":[
+{"lat":45.02865,"lon":-90.08453,"t":{"name":"Athens Veterinary Service","amenity":"veterinary","addr:street":"West Limit Road","addr:housenumber":"625","addr:postcode":"54411","addr:city":"Athens","phone":"+1 715-257-7003","website":"https://athensvetservice.com/","opening_hours":"Mo-Fr 07:30-17:00; Sa 07:30-12:00"}},
+{"lat":45.13603,"lon":-90.35456,"t":{"name":"Eye Clinic of Wisconsin","amenity":"clinic","healthcare:speciality":"optometry","addr:street":"South Gibson Street","addr:housenumber":"101","addr:postcode":"54451","addr:city":"Medford"}},
+{"lat":45.14099,"lon":-90.34663,"t":{"name":"Abiding Care","amenity":"clinic","healthcare:speciality":"abortion","addr:street":"North Main Street","addr:housenumber":"220","addr:postcode":"54451","addr:city":"Medford","website":"https://abidingcarecenter.org/","opening_hours":"Mo-Tu 11:00-17:00; Th 11:00-17:00"}},
+{"lat":45.14183,"lon":-90.36121,"t":{"name":"Marshfield Clinic Medford Dental Center","amenity":"dentist","addr:street":"West Broadway Avenue","addr:housenumber":"843","addr:postcode":"54451","addr:city":"Medford"}}
+]}
