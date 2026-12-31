@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="{{lang}}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{{title}}</title>
+<link rel="canonical" href="https://us-aimed.com/{{path}}">
+{{alt}}
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<meta name="claude:search" content="US medical portal us-aimed in five languages with a focus on AI research: reports from US labs on a map, FDA devices with AI, drug pipeline, best hospitals by specialty, 5,370 hospitals by state and city, doctor search, OpenStreetMap map and animated flu season. Visitors choose a city, filter hospitals and play the flu weeks. Navy and signal red with a rotating neural network. Also: hospital finder, health portal.">
+<meta name="description" content="{{desc}}">
+<link rel="stylesheet" href="fonts/fonts.css">
+<link rel="stylesheet" href="vendor/leaflet.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-city="{{city}}">
+<header class="top">
+  <div class="not"><span>{{emerg}}: <a href="tel:911">911</a></span><span>{{crisis}}: <a href="tel:988">988</a></span><span>{{poison}}: <a href="tel:18002221222">1-800-222-1222</a></span></div>
+  <nav class="nav" aria-label="{{a_menu}}">
+    <a class="logo" href="{{home}}"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M24 6h16v18h18v16H40v18H24V40H6V24h18z" fill="#d31f3a"/></svg><span><span class="dm">us-<b>ai</b>med</span><small>{{tag}}</small></span></a>
+    <div class="scroll menu"><a href="#research">{{n_res}}</a><a href="#numbers">{{n_num}}</a><a href="#best">{{n_best}}</a><a href="#hospitals">{{n_hosp}}</a><a href="#map-section">{{n_map}}</a><a href="#doctors">{{n_doc}}</a><a href="#flu">{{n_flu}}</a><a href="#news">{{n_news}}</a><a href="#providers">{{n_prov}}</a></div>
+    <select id="lang" aria-label="{{skip_lang}}">{{langs}}</select>
+  </nav>
+  <div class="hwrap">
+    <canvas id="net" aria-hidden="true"></canvas>
+    <div class="hero"><div>
+      <h1>{{h1}}</h1>
+      <p>{{hp}}</p>
+      <div class="acts"><a class="btn rot" href="#research">{{b_res}}</a><a class="btn" href="#hospitals">{{b_hosp}}</a><button class="btn" id="ruhe" type="button" aria-pressed="false">{{b_stop}}</button></div>
+      <div class="stats"><div><b>{{=1709}}</b><span>{{s1}}</span></div><div><b>0</b><span>{{s2}}</span></div><div><b>{{=hosp}}</b><span>{{s3}}</span></div></div>
+    </div></div>
+  </div>
+</header>
+<main>
+<section class="band" id="research"><div class="wrap">
+  <div class="head"><div><h2>{{r_h}}</h2><p class="muted">{{r_p}}</p></div></div>
+  <div class="usa" id="usa" aria-label="{{a_map}}"></div>
+  <div class="kats scroll" id="kBar" role="toolbar"></div>
+  <div class="grid" id="kGrid"></div>
+  <div class="film">
+    <figure><canvas id="cFalt" role="img" aria-label="{{a1}}"></canvas><figcaption><h3>{{a1}}</h3>{{a1p}}</figcaption></figure>
+    <figure><canvas id="cKrebs" role="img" aria-label="{{a2}}"></canvas><figcaption><h3>{{a2}}</h3>{{a2p}}</figcaption></figure>
+    <figure><canvas id="cScan" role="img" aria-label="{{a3}}"></canvas><figcaption><h3>{{a3}}</h3>{{a3p}}</figcaption></figure>
+  </div>
+  <p class="note">{{r_n}}</p>
+</div></section>
+
+<section class="band alt" id="numbers"><div class="wrap">
+  <div class="head"><div><h2>{{z_h}}</h2><p class="muted">{{z_p}}</p></div></div>
+  <div class="zwei">
+    <div><h3>{{z_a}}</h3><p class="muted small">{{z_a2}}</p><div class="hb" id="fJahr"></div></div>
+    <div><h3>{{z_b}}</h3><p class="muted small">{{z_b2}}</p><div class="hb" id="fFeld"></div></div>
+  </div>
+  <h3 style="margin:32px 0 12px">{{z_c}}</h3>
+  <ol class="pipe"><li><b>{{p1}}</b><span>{{p1t}}</span></li><li><b>{{p3}}</b><span>{{p3t}}</span></li><li class="leer"><b>{{p4}}</b><span>{{p4t}}</span></li></ol>
+  <p class="note">{{z_n}}</p>
+</div></section>
+
+<section class="band" id="best"><div class="wrap">
+  <div class="head"><div><h2>{{b_h}}</h2><p class="muted">{{b_p}}</p></div></div>
+  <div class="kats scroll" id="uBar" role="toolbar"></div>
+  <div class="grid" id="uGrid"></div><p class="more" id="uMehr"></p>
+  <p class="note">{{b_n}}</p>
+</div></section>
+
+<section class="band alt" id="hospitals"><div class="wrap">
+  <div class="head"><div><h2 id="rH">{{n_hosp}}</h2><p class="muted">{{h_p}}</p></div></div>
+  <div class="kats scroll" id="cityBar" role="toolbar" aria-label="{{a_city}}"></div>
+  <div class="kats scroll" id="aBar" role="toolbar"></div>
+  <div class="filter"><input id="rq" type="search" placeholder="{{q}}" aria-label="{{q}}"><select id="rl" aria-label="{{l_state}}"></select><select id="ro" aria-label="{{l_city}}"></select><select id="rs" aria-label="{{l_sort}}"><option value="g">{{so1}}</option><option value="r">{{so4}}</option><option value="o">{{so2}}</option><option value="l">{{so3}}</option></select></div>
+  <div id="rOut">{{liste}}</div>
+  <p class="note">{{h_n}}</p>
+  <p class="note" id="cityLinks"></p>
+</div></section>
+
+<section class="band" id="map-section"><div class="wrap">
+  <div class="head"><div><h2>{{m_h}}</h2><p class="muted">{{m_p}}</p></div><button class="btn" id="meBtn" type="button">{{m_me}}</button></div>
+  <div class="mbar" id="mBar" role="toolbar"></div>
+  <div class="mapwrap"><div id="map" role="region" aria-label="{{m_h}}"></div><div class="mst" id="mSt" role="status"></div></div>
+  <div class="near"><b>{{m_near}}</b><span id="nBar" style="display:contents"></span></div>
+  <p class="note">{{m_n}}</p>
+</div></section>
+
+<section class="band alt" id="doctors"><div class="wrap">
+  <div class="head"><div><h2>{{d_h}}</h2><p class="muted">{{d_p}}</p></div></div>
+  <h3 style="margin-bottom:10px">{{d_1}}</h3><div class="fach" id="fH"></div>
+  <h3 style="margin-bottom:10px">{{d_2}}</h3><div class="fach" id="fF"></div>
+  <h3 style="margin-bottom:10px">{{d_3}}</h3><div class="fach" id="fT"></div>
+  <form id="aForm" class="filter"><input id="aOrt" list="orte" placeholder="{{d_o}}" aria-label="{{d_o}}"><datalist id="orte"></datalist><button class="btn rot" type="submit">{{d_b}}</button><button class="btn" type="button" id="aKarte">{{d_b2}}</button></form>
+  <p role="status" id="aMsg" class="muted" style="margin:14px 0"></p><div id="aOut"></div>
+  <p class="note">{{d_n}}</p>
+</div></section>
+
+<section class="band deep" id="flu"><div class="wrap">
+  <div class="head"><div><h2>{{f_h}}</h2><p class="muted">{{f_p}}</p></div></div>
+  <div class="kpi" id="gKpi"></div>
+  <div class="gr">
+    <div><h3>{{f_c}}</h3><p class="muted small" style="margin:4px 0 8px">{{f_c2}}</p><svg id="kurve" role="img" aria-label="{{f_c}}"></svg>
+      <p style="margin:18px 0 0">{{f_e}}</p>
+      <h3 style="margin-top:26px">{{f_t}}</h3><div class="alt5" id="top"></div></div>
+    <div><h3>{{f_m}}</h3><p class="muted small" style="margin:4px 0 8px">{{f_c2}}</p>
+      <svg id="gKarte" role="img" aria-label="{{f_m}}"></svg>
+      <div class="play"><button class="btn rot" id="gPlay" type="button">{{f_play}}</button><input type="range" id="gW" min="0" max="0" value="0" aria-label="{{f_w}}"></div>
+      <p style="margin:0 0 10px;min-height:3.2em" id="gWt" role="status"></p><div class="leg" id="gLeg"></div><div class="legt" id="gLegT"></div></div>
+  </div>
+  <p class="note">{{f_n}}</p>
+</div></section>
+
+<section class="band" id="news"><div class="wrap">
+  <div class="head"><div><h2>{{w_h}}</h2><p class="muted">{{w_p}}</p></div></div>
+  <div class="kats scroll" id="nKat" role="toolbar"></div>
+  <div class="grid" id="nGrid"></div><p class="note" id="nNote"></p>
+</div></section>
+
+<section class="band alt" id="providers"><div class="wrap">
+  <div class="head"><div><h2>{{v_h}}</h2><p class="muted">{{v_p}}</p></div></div>
+  <div class="plans">
+    <div class="plan"><h3>{{v1}}</h3><p class="muted">{{v1p}}</p><a class="btn" href="#contribute" data-art="0">{{v1b}}</a></div>
+    <div class="plan"><h3>{{v2}}</h3><p class="muted">{{v2p}}</p><a class="btn" href="#contribute" data-art="1">{{v2b}}</a></div>
+    <div class="plan"><h3>{{v3}}</h3><p class="muted">{{v3p}}</p><a class="btn" href="#contribute" data-art="3">{{v3b}}</a></div>
+  </div>
+</div></section>
+
+<section class="band" id="contribute"><div class="wrap join">
+  <div><h2>{{c_h}}</h2><p>{{c_p}}</p><ul><li>{{c1}}</li><li>{{c2}}</li><li>{{c3}}</li></ul></div>
+  <form id="form" novalidate>
+    <div class="two"><label class="f">{{fa}}<select id="fArt"><option>{{o1}}</option><option>{{o2}}</option><option>{{o3}}</option><option>{{o4}}</option><option>{{o5}}</option></select></label><label class="f">{{ft}}<input id="fTitel" maxlength="140"></label></div>
+    <div class="two"><label class="f">{{fo}}<input id="fOrt" maxlength="80"></label><label class="f">{{fl}}<input id="fLink" type="url" placeholder="https://" maxlength="300"></label></div>
+    <label class="f">{{fd}}<textarea id="fText" maxlength="3000"></textarea></label>
+    <label class="f">{{fn}}<input id="fName" autocomplete="name" maxlength="80"></label>
+    <label class="ck"><input type="checkbox" id="fOk"><span>{{fk}}</span></label>
+    <div class="acts"><button class="btn rot" type="submit" id="fS" hidden>{{fs}}</button><button class="btn" type="button" id="fC">{{fc}}</button></div><p id="fMsg" role="status"></p>
+  </form>
+</div></section>
+
+<section class="band alt" id="sources"><div class="wrap">
+  <div class="head"><h2>{{q_h}}</h2></div>
+  <div class="steps"><div class="step"><h3>{{q1}}</h3><p>{{q1p}}</p></div><div class="step"><h3>{{n_hosp}}</h3><p>{{q2p}}</p></div><div class="step"><h3>{{n_flu}}</h3><p>{{q3p}}</p></div><div class="step"><h3>{{q4}}</h3><p>{{q4p}}</p></div></div>
+</div></section>
+</main>
+<dialog id="dlg" aria-labelledby="dT"><button class="x" id="dX" aria-label="{{close}}">×</button><div id="dIn"></div></dialog>
+<footer class="band"><div class="wrap">
+  <div><span class="dm">us-<b>ai</b>med</span><br>{{tag}}<br>{{project}}<br><a href="legal.html#legal">{{l_imp}}</a> · <a href="legal.html#privacy">{{l_priv}}</a> · <a href="legal.html#sources">{{l_src}}</a></div>
+  <nav aria-label="friesh-stack"><a href="https://de-med.de">{{x1}}</a><a href="https://d-end.de">{{x2}}</a><a href="https://myburano.com">{{x3}}</a></nav>
+</div></footer>
+<script>window.T={{js}}</script>
+<script src="vendor/leaflet.js"></script>
+<script src="anim.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

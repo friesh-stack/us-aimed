@@ -1,0 +1,41 @@
+name: Update medical data
+on:
+  schedule:
+    - cron: "41 9 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["scripts/**"]
+permissions:
+  contents: write
+concurrency: update
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 170
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python scripts/news.py
+        continue-on-error: true
+      - run: python scripts/flu.py
+        continue-on-error: true
+      - run: python scripts/build.py
+      - name: Save news, flu and pages
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add "*.json" "*.html" sitemap.xml robots.txt
+          git diff --cached --quiet || git commit -m "Medical data $(date +%F)"
+          git pull --rebase -q && git push
+      - name: Practices (monthly, by hand, or when missing)
+        continue-on-error: true
+        run: |
+          if [ "$(date +%d)" = "01" ] || [ "${{ github.event_name }}" = "workflow_dispatch" ] || [ ! -f practices/tiles.json ]; then
+            python scripts/practices.py
+            git add practices
+            git diff --cached --quiet || git commit -m "Practices $(date +%F)"
+            git pull --rebase -q && git push
+          fi

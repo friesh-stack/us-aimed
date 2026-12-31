@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>us-aimed : recherche en IA et hôpitaux aux États-Unis</title>
+<link rel="canonical" href="https://us-aimed.com/fr.html">
+<link rel="alternate" hreflang="en" href="https://us-aimed.com/">
+<link rel="alternate" hreflang="es" href="https://us-aimed.com/es.html">
+<link rel="alternate" hreflang="fr" href="https://us-aimed.com/fr.html">
+<link rel="alternate" hreflang="de" href="https://us-aimed.com/de.html">
+<link rel="alternate" hreflang="zh" href="https://us-aimed.com/zh.html">
+<link rel="alternate" hreflang="x-default" href="https://us-aimed.com/">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<meta name="claude:search" content="US medical portal us-aimed in five languages with a focus on AI research: reports from US labs on a map, FDA devices with AI, drug pipeline, best hospitals by specialty, 5,370 hospitals by state and city, doctor search, OpenStreetMap map and animated flu season. Visitors choose a city, filter hospitals and play the flu weeks. Navy and signal red with a rotating neural network. Also: hospital finder, health portal.">
+<meta name="description" content="La recherche en IA des laboratoires américains, les meilleurs hôpitaux par spécialité, 5 370 hôpitaux par État et ville, des médecins sur la carte et la saison de grippe.">
+<link rel="stylesheet" href="fonts/fonts.css">
+<link rel="stylesheet" href="vendor/leaflet.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-city="">
+<header class="top">
+  <div class="not"><span>Urgence: <a href="tel:911">911</a></span><span>Ligne de crise: <a href="tel:988">988</a></span><span>Centre antipoison: <a href="tel:18002221222">1-800-222-1222</a></span></div>
+  <nav class="nav" aria-label="Menu principal">
+    <a class="logo" href="fr.html"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M24 6h16v18h18v16H40v18H24V40H6V24h18z" fill="#d31f3a"/></svg><span><span class="dm">us-<b>ai</b>med</span><small>Recherche en IA et hôpitaux</small></span></a>
+    <div class="scroll menu"><a href="#research">Recherche en IA</a><a href="#numbers">L’IA en chiffres</a><a href="#best">Meilleurs hôpitaux</a><a href="#hospitals">Hôpitaux</a><a href="#map-section">Carte</a><a href="#doctors">Médecins</a><a href="#flu">Grippe</a><a href="#news">Actualités</a><a href="#providers">Pour les cabinets</a></div>
+    <select id="lang" aria-label="Choisir la langue"><option value="index.html">English</option><option value="es.html">Español</option><option value="fr.html" selected>Français</option><option value="de.html">Deutsch</option><option value="zh.html">中文</option></select>
+  </nav>
+  <div class="hwrap">
+    <canvas id="net" aria-hidden="true"></canvas>
+    <div class="hero"><div>
+      <h1>Ce que l’IA change dans la médecine américaine</h1>
+      <p>Les découvertes des laboratoires américains en mots simples, avec leur degré réel d’avancement. Et aussi les meilleurs hôpitaux par spécialité, les hôpitaux de chaque ville, médecins, vétérinaires et la grippe.</p>
+      <div class="acts"><a class="btn rot" href="#research">Voir la recherche</a><a class="btn" href="#hospitals">Trouver un hôpital</a><button class="btn" id="ruhe" type="button" aria-pressed="false">Arrêter l’animation</button></div>
+      <div class="stats"><div><b>1 709</b><span>dispositifs médicaux avec IA sur la liste de la FDA</span></div><div><b>0</b><span>médicament conçu par IA approuvé à ce jour</span></div><div><b>5 370</b><span>hôpitaux à consulter</span></div></div>
+    </div></div>
+  </div>
+</header>
+<main>
+<section class="band" id="research"><div class="wrap">
+  <div class="head"><div><h2>La recherche en IA d’une côte à l’autre</h2><p class="muted">Touchez un lieu sur la carte ou choisissez un thème. Chaque article précise si cela aide déjà les patients ou reste au laboratoire.</p></div></div>
+  <div class="usa" id="usa" aria-label="Carte des sites de recherche"></div>
+  <div class="kats scroll" id="kBar" role="toolbar"></div>
+  <div class="grid" id="kGrid"></div>
+  <div class="film">
+    <figure><canvas id="cFalt" role="img" aria-label="Une protéine se replie"></canvas><figcaption><h3>Une protéine se replie</h3>Une longue chaîne prend une forme stable, et cette forme décide du rôle de la protéine. L’IA la prédit et en crée de nouvelles.</figcaption></figure>
+    <figure><canvas id="cKrebs" role="img" aria-label="Cellules immunitaires contre le cancer"></canvas><figcaption><h3>Cellules immunitaires contre le cancer</h3>Des protéines sur mesure marquent la cellule cancéreuse. Les cellules immunitaires reconnaissent alors leur cible et attaquent.</figcaption></figure>
+    <figure><canvas id="cScan" role="img" aria-label="L’IA lit un échantillon de tissu"></canvas><figcaption><h3>L’IA lit un échantillon de tissu</h3>Le programme vérifie cellule par cellule et signale les zones suspectes. Le diagnostic revient au médecin.</figcaption></figure>
+  </div>
+  <p class="note">Les trois animations sont simplifiées. Les articles ont été choisis et résumés le 31 décembre 2026.</p>
+</div></section>
+
+<section class="band alt" id="numbers"><div class="wrap">
+  <div class="head"><div><h2>Là où l’IA sert déjà, et là où elle n’y est pas encore</h2><p class="muted">L’IA est courante en imagerie. Pour les médicaments, la grande preuve manque encore.</p></div></div>
+  <div class="zwei">
+    <div><h3>Nouveaux dispositifs avec IA sur la liste de la FDA par an</h3><p class="muted small">2026 ne compte que les décisions jusqu’au 30 septembre.</p><div class="hb" id="fJahr"></div></div>
+    <div><h3>Domaines médicaux de 1 614 dispositifs</h3><p class="muted small">État : juin 2026</p><div class="hb" id="fFeld"></div></div>
+  </div>
+  <h3 style="margin:32px 0 12px">Où en sont les médicaments conçus par IA ?</h3>
+  <ol class="pipe"><li><b>Phase 1 : sécurité</b><span>ABS-101 d’Absci, contre les maladies inflammatoires de l’intestin</span></li><li><b>Phase 3 : grand essai</b><span>Rentosertib d’Insilico contre la fibrose pulmonaire, GB-0895 de Generate:Biomedicines contre l’asthme sévère, et bexobrutideg</span></li><li class="leer"><b>Approuvé</b><span>Aucun à ce jour</span></li></ol>
+  <p class="note">Dispositifs : liste de la FDA avec 1 709 entrées, d’après <a href="https://medicalfuturist.com/fda">The Medical Futurist</a>, <a href="https://elzhen.com/blog/news/fda-authorized-ai-devices/">Elzhen</a> et Arca. La FDA précise que sa liste n’est pas complète. Médicaments : Junctura Research, au 17 novembre 2026, et State of AI Report 2026. Ce sont des exemples, pas une liste complète.</p>
+</div></section>
+
+<section class="band" id="best"><div class="wrap">
+  <div class="head"><div><h2>Les meilleurs hôpitaux par spécialité</h2><p class="muted">Choisissez une spécialité pour voir qui est en tête au niveau national.</p></div></div>
+  <div class="kats scroll" id="uBar" role="toolbar"></div>
+  <div class="grid" id="uGrid"></div><p class="more" id="uMehr"></p>
+  <p class="note">Rangs : U.S. News & World Report, Best Hospitals 2026–2027, d’après MedCentral et Advisory Board. Seuls les rangs 1 à 5 trouvés sont indiqués ; un rang absent ne signifie pas qu’un hôpital est faible dans ce domaine. Honor Roll : 20 hôpitaux, sans ordre. Centres de cancérologie : National Cancer Institute. Un classement ne prédit pas le résultat d’un traitement.</p>
+</div></section>
+
+<section class="band alt" id="hospitals"><div class="wrap">
+  <div class="head"><div><h2 id="rH">Hôpitaux</h2><p class="muted">Classés par taille. Choisissez une ville ou filtrez par État, type et note.</p></div></div>
+  <div class="kats scroll" id="cityBar" role="toolbar" aria-label="Choisir une ville"></div>
+  <div class="kats scroll" id="aBar" role="toolbar"></div>
+  <div class="filter"><input id="rq" type="search" placeholder="Chercher un nom ou une ville" aria-label="Chercher un nom ou une ville"><select id="rl" aria-label="État"></select><select id="ro" aria-label="Ville"></select><select id="rs" aria-label="Tri"><option value="g">Par taille</option><option value="r">Par étoiles Medicare</option><option value="o">Par ville, de A à Z</option><option value="l">Par État</option></select></div>
+  <div id="rOut"><ul><li><b>Mayo Clinic Hospital Rochester</b>, Rochester, MN: 2 059 lits</li><li><b>M Health Fairview University of Minnesota Med Ctr</b>, Minneapolis, MN: 1 700 lits</li><li><b>Methodist Hospitals of Memphis</b>, Memphis, TN: 1 593 lits</li><li><b>Jackson Health System</b>, Miami, FL: 1 547 lits</li><li><b>Yale-New Haven Hospital</b>, New Haven, CT: 1 541 lits</li><li><b>UPMC Presbyterian Shadyside</b>, Pittsburgh, PA: 1 504 lits</li><li><b>Ms State Hospital-Whitfield</b>, Whitfield, MS: 1 479 lits</li><li><b>Ascension Via Christi Hospitals Wichita</b>, Wichita, KS: 1 433 lits</li><li><b>Barnes Jewish Hospital</b>, Saint Louis, MO: 1 431 lits</li><li><b>Adventhealth Orlando</b>, Orlando, FL: 1 400 lits</li><li><b>Houston Methodist Hospital</b>, Houston, TX: 1 398 lits</li><li><b>Cleveland Clinic</b>, Cleveland, OH: 1 294 lits</li><li><b>Indiana University Health</b>, Indianapolis, IN: 1 244 lits</li><li><b>Ascension Saint Thomas Hospital</b>, Nashville, TN: 1 224 lits</li><li><b>Memorial Hermann - Texas Medical Center</b>, Houston, TX: 1 220 lits</li><li><b>Vanderbilt University Medical Center</b>, Nashville, TN: 1 175 lits</li><li><b>Riverside Methodist Hospital</b>, Columbus, OH: 1 173 lits</li><li><b>University of Alabama Hospital</b>, Birmingham, AL: 1 157 lits</li><li><b>Ohio State University State Health System</b>, Columbus, OH: 1 142 lits</li><li><b>Mount Sinai Hospital</b>, New York, NY: 1 139 lits</li><li><b>Northeast Florida State Hospital</b>, Macclenny, FL: 1 138 lits</li><li><b>The Johns Hopkins Hospital</b>, Baltimore, MD: 1 113 lits</li><li><b>Uh Cleveland Medical Center</b>, Cleveland, OH: 1 113 lits</li><li><b>University of Iowa Hospital &amp; Clinics</b>, Iowa City, IA: 1 103 lits</li><li><b>Beaumont Hospital Royal Oak</b>, Royal Oak, MI: 1 101 lits</li><li><b>Saint Francis Hospital</b>, Tulsa, OK: 1 088 lits</li><li><b>University of Kansas Hospital</b>, Kansas City, KS: 1 045 lits</li><li><b>Massachusetts General Hospital</b>, Boston, MA: 1 043 lits</li><li><b>Inova Fairfax Hospital</b>, Falls Church, VA: 1 043 lits</li><li><b>Tampa General Hospital</b>, Tampa, FL: 1 041 lits</li><li><b>University Health System</b>, San Antonio, TX: 1 034 lits</li><li><b>Carolinas Medical Center/Behav Health</b>, Charlotte, NC: 1 023 lits</li><li><b>Long Island Jewish Medical Center</b>, New Hyde Park, NY: 1 015 lits</li><li><b>UF Health Shands Hospital</b>, Gainesville, FL: 1 014 lits</li><li><b>Dept of State Hospitals - Metropolitan - Psy</b>, Norwalk, CA: 1 004 lits</li><li><b>University of Michigan Health</b>, Ann Arbor, MI: 1 000 lits</li><li><b>Methodist Hospital</b>, San Antonio, TX: 996 lits</li><li><b>Fmol Health | Our Lady of the Lake</b>, Baton Rouge, LA: 988 lits</li><li><b>Our Lady of the Lake Surgical Hospital</b>, Slidell, LA: 988 lits</li><li><b>Mary Washington Hospital</b>, Fredericksburg, VA: 981 lits</li></ul></div>
+  <p class="note">Liste et étoiles : Centers for Medicare & Medicaid Services, octobre 2026. Lits, niveaux de traumatologie et coordonnées : carte fédérale HIFLD, 2022, donc parfois dépassés. Les étoiles résument la sécurité, les réadmissions et les enquêtes auprès des patients. Il n’existe pas de liste publique des services des hôpitaux américains. Les territoires ne sont pas inclus.</p>
+  <p class="note" id="cityLinks"></p>
+</div></section>
+
+<section class="band" id="map-section"><div class="wrap">
+  <div class="head"><div><h2>La carte des hôpitaux</h2><p class="muted">Les hôpitaux classés brillent. Plus le point est grand, plus l’hôpital est grand.</p></div><button class="btn" id="meBtn" type="button">Ma position</button></div>
+  <div class="mbar" id="mBar" role="toolbar"></div>
+  <div class="mapwrap"><div id="map" role="region" aria-label="La carte des hôpitaux"></div><div class="mst" id="mSt" role="status"></div></div>
+  <div class="near"><b>Chercher dans cette zone :</b><span id="nBar" style="display:contents"></span></div>
+  <p class="note">Données © contributeurs OpenStreetMap (ODbL). Médecins et pharmacies apparaissent dès que vous zoomez suffisamment.</p>
+</div></section>
+
+<section class="band alt" id="doctors"><div class="wrap">
+  <div class="head"><div><h2>Trouver médecins, dentistes et vétérinaires</h2><p class="muted">Choisissez d’abord le type de médecin, puis la ville. Les résultats sont classés par code postal et affichés sur la carte.</p></div></div>
+  <h3 style="margin-bottom:10px">Premier contact</h3><div class="fach" id="fH"></div>
+  <h3 style="margin-bottom:10px">Spécialistes</h3><div class="fach" id="fF"></div>
+  <h3 style="margin-bottom:10px">Pour les animaux</h3><div class="fach" id="fT"></div>
+  <form id="aForm" class="filter"><input id="aOrt" list="orte" placeholder="Ville, par exemple Boston, MA" aria-label="Ville, par exemple Boston, MA"><datalist id="orte"></datalist><button class="btn rot" type="submit">Chercher</button><button class="btn" type="button" id="aKarte">Chercher sur la carte</button></form>
+  <p role="status" id="aMsg" class="muted" style="margin:14px 0"></p><div id="aOut"></div>
+  <p class="note">Les données viennent d’OpenStreetMap, tenu par des bénévoles. La liste n’est ni complète ni une recommandation. Demandez à votre assurance quels médecins font partie de son réseau. Recherches officielles : <a href="https://www.medicare.gov/care-compare/" target="_blank" rel="noopener">Medicare Care Compare</a> et, pour les centres de santé à bas coût, <a href="https://findahealthcenter.hrsa.gov/" target="_blank" rel="noopener">HRSA</a>. En cas d’urgence avec votre animal, appelez la clinique avant de partir.</p>
+</div></section>
+
+<section class="band deep" id="flu"><div class="wrap">
+  <div class="head"><div><h2>La saison de grippe</h2><p class="muted">La carte et la courbe montrent les personnes hospitalisées avec la grippe. Mise à jour chaque semaine.</p></div></div>
+  <div class="kpi" id="gKpi"></div>
+  <div class="gr">
+    <div><h3>Cet hiver comparé aux deux précédents</h3><p class="muted small" style="margin:4px 0 8px">Hospitalisations pour grippe pour 100 000 habitants par semaine</p><svg id="kurve" role="img" aria-label="Cet hiver comparé aux deux précédents"></svg>
+      <p style="margin:18px 0 0">Estimation des CDC pour cette saison jusqu’au 19 décembre 2026 : au moins 12 millions de malades, 170 000 hospitalisations et 9 700 décès.</p>
+      <h3 style="margin-top:26px">Les plus touchés en ce moment</h3><div class="alt5" id="top"></div></div>
+    <div><h3>Comment la grippe se propage</h3><p class="muted small" style="margin:4px 0 8px">Hospitalisations pour grippe pour 100 000 habitants par semaine</p>
+      <svg id="gKarte" role="img" aria-label="Comment la grippe se propage"></svg>
+      <div class="play"><button class="btn rot" id="gPlay" type="button">Lancer</button><input type="range" id="gW" min="0" max="0" value="0" aria-label="Semaine"></div>
+      <p style="margin:0 0 10px;min-height:3.2em" id="gWt" role="status"></p><div class="leg" id="gLeg"></div><div class="legt" id="gLegT"></div></div>
+  </div>
+  <p class="note">Données : CDC, National Healthcare Safety Network, via FluSight Forecast Hub (licence MIT). La dernière semaine évolue souvent encore. Conseils sur les vaccins et la protection : <a href="https://www.cdc.gov/flu/" target="_blank" rel="noopener">CDC</a>. En cas de gêne respiratoire, douleur à la poitrine ou confusion, appelez le 911.</p>
+</div></section>
+
+<section class="band" id="news"><div class="wrap">
+  <div class="head"><div><h2>Actualités médicales</h2><p class="muted">Titre, source et lien. L’article complet se lit sur le site d’origine. Les titres sont en anglais.</p></div></div>
+  <div class="kats scroll" id="nKat" role="toolbar"></div>
+  <div class="grid" id="nGrid"></div><p class="note" id="nNote"></p>
+</div></section>
+
+<section class="band alt" id="providers"><div class="wrap">
+  <div class="head"><div><h2>Pour les cabinets, hôpitaux et chercheurs</h2><p class="muted">Faites-vous connaître.</p></div></div>
+  <div class="plans">
+    <div class="plan"><h3>Présentez votre recherche</h3><p class="muted">Votre institut a publié du nouveau ? Envoyez-nous le lien et deux phrases simples.</p><a class="btn" href="#contribute" data-art="0">Envoyer un article</a></div>
+    <div class="plan"><h3>Ajoutez votre cabinet</h3><p class="muted">Nom, spécialité, adresse et horaires. Nous vérifions les données avant l’ajout.</p><a class="btn" href="#contribute" data-art="1">Signaler un cabinet</a></div>
+    <div class="plan"><h3>Complétez votre hôpital</h3><p class="muted">Services, spécialités et certifications, si possible avec un lien.</p><a class="btn" href="#contribute" data-art="3">Signaler un hôpital</a></div>
+  </div>
+</div></section>
+
+<section class="band" id="contribute"><div class="wrap join">
+  <div><h2>Participez</h2><p>Il manque quelque chose ou une donnée est fausse ? Écrivez-nous.</p><ul><li>Remplissez le formulaire et touchez le bouton.</li><li>Nous vérifions votre message, puis l’ajoutons au site.</li><li>N’envoyez pas d’informations sur votre propre santé.</li></ul></div>
+  <form id="form" novalidate>
+    <div class="two"><label class="f">De quoi s’agit-il ?<select id="fArt"><option>Article de recherche</option><option>Cabinet médical</option><option>Cabinet vétérinaire</option><option>Hôpital</option><option>Correction</option></select></label><label class="f">Titre ou nom<input id="fTitel" maxlength="140"></label></div>
+    <div class="two"><label class="f">Ville et État<input id="fOrt" maxlength="80"></label><label class="f">Lien (facultatif)<input id="fLink" type="url" placeholder="https://" maxlength="300"></label></div>
+    <label class="f">Description<textarea id="fText" maxlength="3000"></textarea></label>
+    <label class="f">Votre nom<input id="fName" autocomplete="name" maxlength="80"></label>
+    <label class="ck"><input type="checkbox" id="fOk"><span>Ces informations sont exactes et peuvent paraître sur ce site.</span></label>
+    <div class="acts"><button class="btn rot" type="submit" id="fS" hidden>Préparer l’e-mail</button><button class="btn" type="button" id="fC">Copier le texte</button></div><p id="fMsg" role="status"></p>
+  </form>
+</div></section>
+
+<section class="band alt" id="sources"><div class="wrap">
+  <div class="head"><h2>D’où viennent les informations</h2></div>
+  <div class="steps"><div class="step"><h3>Recherche</h3><p>Universités, instituts et presse spécialisée. Chaque article renvoie à sa source.</p></div><div class="step"><h3>Hôpitaux</h3><p>Liste officielle de Medicare et carte fédérale des hôpitaux.</p></div><div class="step"><h3>Grippe</h3><p>Données des CDC, chaque semaine.</p></div><div class="step"><h3>Pas un médecin</h3><p>Ce site informe. Il ne pose pas de diagnostic et ne remplace pas l’avis d’un médecin ou d’un pharmacien.</p></div></div>
+</div></section>
+</main>
+<dialog id="dlg" aria-labelledby="dT"><button class="x" id="dX" aria-label="Fermer">×</button><div id="dIn"></div></dialog>
+<footer class="band"><div class="wrap">
+  <div><span class="dm">us-<b>ai</b>med</span><br>Recherche en IA et hôpitaux<br>Un projet friesh-stack<br><a href="legal.html#legal">Mentions légales</a> · <a href="legal.html#privacy">Confidentialité</a> · <a href="legal.html#sources">Sources</a></div>
+  <nav aria-label="friesh-stack"><a href="https://de-med.de">de-med : hôpitaux en Allemagne</a><a href="https://d-end.de">Eat and Drink</a><a href="https://myburano.com">Vacances à Burano</a></nav>
+</div></footer>
+<script>window.T={"loc": "fr-FR", "usa": "États-Unis", "hIn": "Hôpitaux : {o}", "hAll": "Hôpitaux des États-Unis", "all": "Tous", "ranked": "Les mieux classés", "tr1": "Centre de traumatologie niveau I", "st5": "5 étoiles", "kids": "Pour enfants", "va": "Anciens combattants et armée", "psy": "Psychiatriques", "saved": "♥ Enregistrés", "g1": "Très grands hôpitaux", "g2": "Grands hôpitaux", "g3": "Hôpitaux moyens", "g4": "Petits hôpitaux", "g5": "Nombre de lits inconnu", "u1": "800 lits et plus", "u2": "500 à 799 lits", "u3": "200 à 499 lits", "u4": "moins de 200 lits", "beds": "lits", "nh": "{n} hôpitaux", "nh1": "1 hôpital", "more": "Afficher les {n}", "det": "Détails ›", "none": "Aucun résultat. Modifiez la recherche ou choisissez « États-Unis ».", "none2": "Rien d’enregistré. Ouvrez un hôpital et touchez « Enregistrer ».", "allSt": "Tous les États", "allC": "Toutes les villes", "pages": "Pages par ville : ", "ty": {"a": "Hôpital général", "c": "Hôpital rural de proximité", "p": "Hôpital psychiatrique", "v": "Hôpital des anciens combattants ou militaire", "k": "Hôpital pour enfants", "r": "Hôpital rural d’urgence", "o": "Hôpital de cancérologie", "l": "Hôpital de long séjour"}, "city": "Ville", "kind": "Type", "size": "Taille", "stars": "Note Medicare", "starsT": "{n} étoiles sur 5", "norate": "pas de note", "emer": "Urgences", "yes": "oui", "noinfo": "non indiqué", "trauma": "Niveau de traumatologie", "birth": "Maternité reconnue (Medicare)", "route": "Itinéraire", "onmap": "Sur la carte", "web": "Site web", "cmp": "Fiche Medicare", "save": "♡ Enregistrer", "saved1": "♥ Enregistré", "approx": "La position sur la carte est approximative.", "rank": "N° {n} du pays", "honor": "Honor Roll", "nci": "Membre d’un centre de cancérologie NCI", "known": "Reconnu pour", "allF": "Toutes les spécialités", "info": "Tous les détails ›", "sites": "Hôpitaux", "sp": {"ca": "Cancer", "cd": "Cœur", "en": "Diabète et hormones", "gi": "Estomac et intestin", "ge": "Gériatrie", "ne": "Cerveau et nerfs", "ob": "Obstétrique et gynécologie", "op": "Yeux", "or": "Orthopédie", "ps": "Psychiatrie", "pu": "Poumons", "re": "Rééducation", "rh": "Rhumatologie", "ur": "Urologie"}, "mOther": "Autres hôpitaux", "mPrev": "Aperçu avec carte simplifiée. Rues et médecins apparaissent sur le site en ligne.", "mZoom": "Zoomez d’abord sur une ville.", "mBusy": "Recherche : {n} …", "mHit": "{z} résultats : {n}", "mNone": "Rien d’inscrit dans cette zone : {n}", "mErr": "OpenStreetMap ne répond pas pour l’instant. Réessayez dans une minute.", "mNoGeo": "Votre position n’est pas partagée ici. Choisissez une ville ci-dessus.", "pharm": "Pharmacies", "aed": "Défibrillateurs", "doc": {"any": ["Tous les médecins et cliniques", "Tout ce qui est inscrit dans votre ville"], "general": ["Médecin de famille", "Premier recours, bilans, orientation"], "urgent": ["Soins urgents", "Aide le jour même sans danger de mort"], "paediatrics": ["Pédiatre", "Bébés, enfants et adolescents"], "dentist": ["Dentiste", "Dents et gencives"], "veterinary": ["Vétérinaire", "Chiens, chats et autres animaux"], "vetclinic": ["Hôpital vétérinaire", "Urgences et opérations lourdes"]}, "spec": {"internal": ["Interniste", "Organes internes, tension"], "cardiology": ["Cardiologue", "Cœur et circulation"], "gynaecology": ["Gynécologue", "Santé des femmes, grossesse"], "orthopaedics": ["Orthopédiste", "Os, articulations, dos"], "dermatology": ["Dermatologue", "Peau, grains de beauté, allergies"], "ophthalmology": ["Ophtalmologue", "Vue, cataracte, glaucome"], "otolaryngology": ["ORL", "Oreilles, nez et gorge"], "neurology": ["Neurologue", "Cerveau, nerfs, maux de tête"], "urology": ["Urologue", "Reins, vessie, prostate"], "gastroenterology": ["Gastro-entérologue", "Estomac, intestin, foie"], "oncology": ["Oncologue", "Traitement et suivi du cancer"], "psychiatry": ["Psychiatre", "Santé mentale"]}, "dPick": "Choisi : {n}. Indiquez maintenant la ville.", "dNo": "« {o} » n’est pas dans la liste. Choisissez une suggestion, par exemple Boston, MA, ou cherchez sur la carte.", "dEmpty": "Indiquez une ville.", "dHit": "{z} résultats, {o} : {n}", "dArea": "zone de la carte", "dZero": "Rien d’inscrit pour {n}, {o}. Essayez « {a} » ou une plus grande ville proche.", "dErr": "Les données ne se chargent pas pour l’instant. Réessayez dans une minute.", "zip": "Code postal {z}", "noadr": "Sans adresse", "adrX": "Adresse non indiquée", "k1": "personnes hospitalisées pour grippe, semaine au {d}", "k2": "par rapport à la semaine précédente", "k3": "a le taux le plus élevé : {v} pour 100 000", "wk": "Semaine au {d} : {n} hospitalisations dans le pays. Taux le plus élevé : {s} ({v}).", "play": "Lancer", "pause": "Arrêter", "under": "moins de {v}", "over": "plus de {v}", "solid": "Trait plein : {s}", "dotted": "Pointillé : {s}", "fluErr": "Les données n’ont pas pu être chargées. Rechargez la page.", "tp": {"cancer": "Cancer", "protein": "Protéines et cellules", "diag": "Diagnostic", "drug": "Nouveaux médicaments", "safe": "Sécurité"}, "stt": {"study": "Testé : étude de chatbots", "data": "Testé sur d’anciennes données de patients", "basic": "Outil pour chercheurs", "lab": "Laboratoire, pas encore de traitement", "money": "Financement, pas encore de résultat", "trial": "En essai chez des patients"}, "stand": "État", "src": "Voir la source ›", "fld": {"rad": "Imagerie (radiologie)", "car": "Cœur", "neu": "Cerveau et nerfs", "ane": "Anesthésie", "gas": "Digestion et urologie", "oth": "Autres"}, "nk": {"ai": "Recherche en IA", "flu": "Grippe", "hosp": "Hôpitaux", "drug": "Médicaments", "care": "Santé"}, "nNone": "Pas d’actualités pour l’instant.", "nCity": "Pas d’actualités pour {o} ; voici toutes les autres.", "stop": "Arrêter l’animation", "start": "Lancer l’animation", "copied": "Copié", "nocopy": "Copie impossible", "e1": "Indiquez un titre ou un nom.", "e2": "Écrivez une courte description.", "e3": "Cochez la case.", "e4": "Votre messagerie devrait s’ouvrir. Sinon, copiez le texte et envoyez-le à l’adresse des mentions légales.", "loadErr": "La liste des hôpitaux n’a pas pu être chargée. Rechargez la page.", "lang": "fr", "cities": ["New York, NY", "Los Angeles, CA", "Chicago, IL", "Houston, TX", "Boston, MA", "Philadelphia, PA", "San Francisco, CA", "Miami, FL", "Atlanta, GA", "Dallas, TX", "Baltimore, MD", "Cleveland, OH", "Rochester, MN", "Seattle, WA", "San Diego, CA", "Washington, DC"], "pre": "hospitals-"}</script>
+<script src="vendor/leaflet.js"></script>
+<script src="anim.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

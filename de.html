@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>us-aimed: KI-Forschung und Kliniken in den USA</title>
+<link rel="canonical" href="https://us-aimed.com/de.html">
+<link rel="alternate" hreflang="en" href="https://us-aimed.com/">
+<link rel="alternate" hreflang="es" href="https://us-aimed.com/es.html">
+<link rel="alternate" hreflang="fr" href="https://us-aimed.com/fr.html">
+<link rel="alternate" hreflang="de" href="https://us-aimed.com/de.html">
+<link rel="alternate" hreflang="zh" href="https://us-aimed.com/zh.html">
+<link rel="alternate" hreflang="x-default" href="https://us-aimed.com/">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<meta name="claude:search" content="US medical portal us-aimed in five languages with a focus on AI research: reports from US labs on a map, FDA devices with AI, drug pipeline, best hospitals by specialty, 5,370 hospitals by state and city, doctor search, OpenStreetMap map and animated flu season. Visitors choose a city, filter hospitals and play the flu weeks. Navy and signal red with a rotating neural network. Also: hospital finder, health portal.">
+<meta name="description" content="KI-Forschung aus US-Laboren, die besten Kliniken nach Fachgebiet, 5.370 Krankenhäuser nach Staat und Stadt, Ärzte auf der Karte und die aktuelle Grippesaison.">
+<link rel="stylesheet" href="fonts/fonts.css">
+<link rel="stylesheet" href="vendor/leaflet.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-city="">
+<header class="top">
+  <div class="not"><span>Notruf: <a href="tel:911">911</a></span><span>Krisentelefon: <a href="tel:988">988</a></span><span>Giftnotruf: <a href="tel:18002221222">1-800-222-1222</a></span></div>
+  <nav class="nav" aria-label="Hauptmenü">
+    <a class="logo" href="de.html"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M24 6h16v18h18v16H40v18H24V40H6V24h18z" fill="#d31f3a"/></svg><span><span class="dm">us-<b>ai</b>med</span><small>KI-Forschung und Kliniken</small></span></a>
+    <div class="scroll menu"><a href="#research">KI-Forschung</a><a href="#numbers">KI in Zahlen</a><a href="#best">Beste Kliniken</a><a href="#hospitals">Krankenhäuser</a><a href="#map-section">Karte</a><a href="#doctors">Ärzte</a><a href="#flu">Grippe</a><a href="#news">Heute</a><a href="#providers">Für Praxen</a></div>
+    <select id="lang" aria-label="Sprache wählen"><option value="index.html">English</option><option value="es.html">Español</option><option value="fr.html">Français</option><option value="de.html" selected>Deutsch</option><option value="zh.html">中文</option></select>
+  </nav>
+  <div class="hwrap">
+    <canvas id="net" aria-hidden="true"></canvas>
+    <div class="hero"><div>
+      <h1>Was KI in der US-Medizin gerade verändert</h1>
+      <p>Neues aus US-Laboren in einfacher Sprache, jeweils mit dem Hinweis, wie weit die Sache wirklich ist. Dazu die besten Kliniken nach Fachgebiet, Krankenhäuser jeder Stadt, Ärzte, Tierärzte und die Grippesaison.</p>
+      <div class="acts"><a class="btn rot" href="#research">Zur Forschung</a><a class="btn" href="#hospitals">Krankenhaus finden</a><button class="btn" id="ruhe" type="button" aria-pressed="false">Bewegung anhalten</button></div>
+      <div class="stats"><div><b>1.709</b><span>Medizingeräte mit KI auf der Liste der FDA</span></div><div><b>0</b><span>von KI entworfene Medikamente bisher zugelassen</span></div><div><b>5.370</b><span>Krankenhäuser zum Suchen</span></div></div>
+    </div></div>
+  </div>
+</header>
+<main>
+<section class="band" id="research"><div class="wrap">
+  <div class="head"><div><h2>KI-Forschung von Küste zu Küste</h2><p class="muted">Tippen Sie auf einen Ort oder wählen Sie ein Thema. Bei jedem Bericht steht, ob er Patienten schon hilft oder noch im Labor steckt.</p></div></div>
+  <div class="usa" id="usa" aria-label="Karte der Forschungsorte in den USA"></div>
+  <div class="kats scroll" id="kBar" role="toolbar"></div>
+  <div class="grid" id="kGrid"></div>
+  <div class="film">
+    <figure><canvas id="cFalt" role="img" aria-label="Ein Protein faltet sich"></canvas><figcaption><h3>Ein Protein faltet sich</h3>Aus einer langen Kette wird eine feste Form, und die Form entscheidet, was das Eiweiß kann. KI sagt sie voraus und entwirft neue.</figcaption></figure>
+    <figure><canvas id="cKrebs" role="img" aria-label="Abwehrzellen gegen Krebs"></canvas><figcaption><h3>Abwehrzellen gegen Krebs</h3>Maßgeschneiderte Eiweiße markieren die Krebszelle. Danach erkennen die Abwehrzellen ihr Ziel und greifen an.</figcaption></figure>
+    <figure><canvas id="cScan" role="img" aria-label="KI liest eine Gewebeprobe"></canvas><figcaption><h3>KI liest eine Gewebeprobe</h3>Das Programm prüft Zelle für Zelle und zeigt auffällige Stellen. Die Diagnose stellt der Arzt.</figcaption></figure>
+  </div>
+  <p class="note">Die drei Animationen sind vereinfacht. Die Berichte wurden am 31. Dezember 2026 ausgewählt und zusammengefasst.</p>
+</div></section>
+
+<section class="band alt" id="numbers"><div class="wrap">
+  <div class="head"><div><h2>Wo KI schon arbeitet und wo noch nicht</h2><p class="muted">In der Bildgebung ist KI weit verbreitet. Bei Medikamenten fehlt der große Beweis noch.</p></div></div>
+  <div class="zwei">
+    <div><h3>Neue KI-Geräte auf der FDA-Liste pro Jahr</h3><p class="muted small">2026 zählt nur Entscheidungen bis 30. September.</p><div class="hb" id="fJahr"></div></div>
+    <div><h3>Fachgebiete von 1.614 Geräten</h3><p class="muted small">Stand Juni 2026</p><div class="hb" id="fFeld"></div></div>
+  </div>
+  <h3 style="margin:32px 0 12px">Wie weit sind Medikamente aus der KI?</h3>
+  <ol class="pipe"><li><b>Phase 1: Verträglichkeit</b><span>ABS-101 von Absci, gegen entzündliche Darmerkrankungen</span></li><li><b>Phase 3: großer Test</b><span>Rentosertib von Insilico gegen Lungenfibrose, GB-0895 von Generate:Biomedicines gegen schweres Asthma und Bexobrutideg</span></li><li class="leer"><b>Zugelassen</b><span>Bisher keines</span></li></ol>
+  <p class="note">Geräte: Liste der FDA mit 1.709 Einträgen, nach Berichten von <a href="https://medicalfuturist.com/fda">The Medical Futurist</a>, <a href="https://elzhen.com/blog/news/fda-authorized-ai-devices/">Elzhen</a> und Arca. Die FDA nennt ihre Liste selbst unvollständig. Medikamente: Junctura Research, Stand 17. November 2026, und State of AI Report 2026. Gezeigt sind Beispiele, nicht alle Wirkstoffe.</p>
+</div></section>
+
+<section class="band" id="best"><div class="wrap">
+  <div class="head"><div><h2>Die besten Kliniken nach Fachgebiet</h2><p class="muted">Wählen Sie ein Fachgebiet und sehen Sie, wer landesweit vorn liegt.</p></div></div>
+  <div class="kats scroll" id="uBar" role="toolbar"></div>
+  <div class="grid" id="uGrid"></div><p class="more" id="uMehr"></p>
+  <p class="note">Ränge: U.S. News & World Report, Best Hospitals 2026–2027, nach Berichten von MedCentral und Advisory Board. Gezeigt sind nur die dort gefundenen Ränge 1 bis 5. Fehlt ein Rang, heißt das nicht, dass ein Haus in dem Fach schwach ist. Honor Roll: 20 Häuser ohne Reihenfolge. Krebszentren: National Cancer Institute. Ranglisten sagen nichts über den Erfolg einer einzelnen Behandlung.</p>
+</div></section>
+
+<section class="band alt" id="hospitals"><div class="wrap">
+  <div class="head"><div><h2 id="rH">Krankenhäuser</h2><p class="muted">Sortiert nach Größe. Wählen Sie eine Stadt oder filtern Sie nach Staat, Art und Bewertung.</p></div></div>
+  <div class="kats scroll" id="cityBar" role="toolbar" aria-label="Stadt wählen"></div>
+  <div class="kats scroll" id="aBar" role="toolbar"></div>
+  <div class="filter"><input id="rq" type="search" placeholder="Name oder Ort suchen" aria-label="Name oder Ort suchen"><select id="rl" aria-label="Staat"></select><select id="ro" aria-label="Ort"></select><select id="rs" aria-label="Sortierung"><option value="g">Nach Größe</option><option value="r">Nach Medicare-Sternen</option><option value="o">Nach Ort, A bis Z</option><option value="l">Nach Staat</option></select></div>
+  <div id="rOut"><ul><li><b>Mayo Clinic Hospital Rochester</b>, Rochester, MN: 2.059 Betten</li><li><b>M Health Fairview University of Minnesota Med Ctr</b>, Minneapolis, MN: 1.700 Betten</li><li><b>Methodist Hospitals of Memphis</b>, Memphis, TN: 1.593 Betten</li><li><b>Jackson Health System</b>, Miami, FL: 1.547 Betten</li><li><b>Yale-New Haven Hospital</b>, New Haven, CT: 1.541 Betten</li><li><b>UPMC Presbyterian Shadyside</b>, Pittsburgh, PA: 1.504 Betten</li><li><b>Ms State Hospital-Whitfield</b>, Whitfield, MS: 1.479 Betten</li><li><b>Ascension Via Christi Hospitals Wichita</b>, Wichita, KS: 1.433 Betten</li><li><b>Barnes Jewish Hospital</b>, Saint Louis, MO: 1.431 Betten</li><li><b>Adventhealth Orlando</b>, Orlando, FL: 1.400 Betten</li><li><b>Houston Methodist Hospital</b>, Houston, TX: 1.398 Betten</li><li><b>Cleveland Clinic</b>, Cleveland, OH: 1.294 Betten</li><li><b>Indiana University Health</b>, Indianapolis, IN: 1.244 Betten</li><li><b>Ascension Saint Thomas Hospital</b>, Nashville, TN: 1.224 Betten</li><li><b>Memorial Hermann - Texas Medical Center</b>, Houston, TX: 1.220 Betten</li><li><b>Vanderbilt University Medical Center</b>, Nashville, TN: 1.175 Betten</li><li><b>Riverside Methodist Hospital</b>, Columbus, OH: 1.173 Betten</li><li><b>University of Alabama Hospital</b>, Birmingham, AL: 1.157 Betten</li><li><b>Ohio State University State Health System</b>, Columbus, OH: 1.142 Betten</li><li><b>Mount Sinai Hospital</b>, New York, NY: 1.139 Betten</li><li><b>Northeast Florida State Hospital</b>, Macclenny, FL: 1.138 Betten</li><li><b>The Johns Hopkins Hospital</b>, Baltimore, MD: 1.113 Betten</li><li><b>Uh Cleveland Medical Center</b>, Cleveland, OH: 1.113 Betten</li><li><b>University of Iowa Hospital &amp; Clinics</b>, Iowa City, IA: 1.103 Betten</li><li><b>Beaumont Hospital Royal Oak</b>, Royal Oak, MI: 1.101 Betten</li><li><b>Saint Francis Hospital</b>, Tulsa, OK: 1.088 Betten</li><li><b>University of Kansas Hospital</b>, Kansas City, KS: 1.045 Betten</li><li><b>Massachusetts General Hospital</b>, Boston, MA: 1.043 Betten</li><li><b>Inova Fairfax Hospital</b>, Falls Church, VA: 1.043 Betten</li><li><b>Tampa General Hospital</b>, Tampa, FL: 1.041 Betten</li><li><b>University Health System</b>, San Antonio, TX: 1.034 Betten</li><li><b>Carolinas Medical Center/Behav Health</b>, Charlotte, NC: 1.023 Betten</li><li><b>Long Island Jewish Medical Center</b>, New Hyde Park, NY: 1.015 Betten</li><li><b>UF Health Shands Hospital</b>, Gainesville, FL: 1.014 Betten</li><li><b>Dept of State Hospitals - Metropolitan - Psy</b>, Norwalk, CA: 1.004 Betten</li><li><b>University of Michigan Health</b>, Ann Arbor, MI: 1.000 Betten</li><li><b>Methodist Hospital</b>, San Antonio, TX: 996 Betten</li><li><b>Fmol Health | Our Lady of the Lake</b>, Baton Rouge, LA: 988 Betten</li><li><b>Our Lady of the Lake Surgical Hospital</b>, Slidell, LA: 988 Betten</li><li><b>Mary Washington Hospital</b>, Fredericksburg, VA: 981 Betten</li></ul></div>
+  <p class="note">Liste und Sterne: Centers for Medicare & Medicaid Services, Oktober 2026. Betten, Trauma-Stufen und Koordinaten: Bundeskarte HIFLD von 2022, also teils veraltet. Die Sterne fassen unter anderem Sicherheit, Wiederaufnahmen und Patientenumfragen zusammen. Eine Liste der Abteilungen wird für US-Kliniken nicht veröffentlicht. Die Außengebiete fehlen.</p>
+  <p class="note" id="cityLinks"></p>
+</div></section>
+
+<section class="band" id="map-section"><div class="wrap">
+  <div class="head"><div><h2>Die Klinikkarte</h2><p class="muted">Häuser mit Spitzenplatz leuchten. Je größer der Punkt, desto größer das Haus.</p></div><button class="btn" id="meBtn" type="button">Mein Standort</button></div>
+  <div class="mbar" id="mBar" role="toolbar"></div>
+  <div class="mapwrap"><div id="map" role="region" aria-label="Die Klinikkarte"></div><div class="mst" id="mSt" role="status"></div></div>
+  <div class="near"><b>Im Kartenausschnitt suchen:</b><span id="nBar" style="display:contents"></span></div>
+  <p class="note">Kartendaten © OpenStreetMap-Mitwirkende (ODbL). Praxen und Apotheken erscheinen, sobald Sie nah genug an einem Ort sind.</p>
+</div></section>
+
+<section class="band alt" id="doctors"><div class="wrap">
+  <div class="head"><div><h2>Ärzte, Zahnärzte und Tierärzte finden</h2><p class="muted">Erst die Fachrichtung wählen, dann den Ort. Die Praxen erscheinen nach Postleitzahl geordnet und auf der Karte.</p></div></div>
+  <h3 style="margin-bottom:10px">Die erste Anlaufstelle</h3><div class="fach" id="fH"></div>
+  <h3 style="margin-bottom:10px">Fachärzte</h3><div class="fach" id="fF"></div>
+  <h3 style="margin-bottom:10px">Für Tiere</h3><div class="fach" id="fT"></div>
+  <form id="aForm" class="filter"><input id="aOrt" list="orte" placeholder="Ort, zum Beispiel Boston, MA" aria-label="Ort, zum Beispiel Boston, MA"><datalist id="orte"></datalist><button class="btn rot" type="submit">Praxen suchen</button><button class="btn" type="button" id="aKarte">Im Kartenausschnitt suchen</button></form>
+  <p role="status" id="aMsg" class="muted" style="margin:14px 0"></p><div id="aOut"></div>
+  <p class="note">Die Praxen stammen aus OpenStreetMap, das Freiwillige pflegen. Die Liste ist nicht vollständig und keine Empfehlung. Fragen Sie Ihre Versicherung, welche Ärzte zu ihrem Netz gehören. Amtliche Suche: <a href="https://www.medicare.gov/care-compare/" target="_blank" rel="noopener">Medicare Care Compare</a> und für günstige Gesundheitszentren <a href="https://findahealthcenter.hrsa.gov/" target="_blank" rel="noopener">HRSA</a>. Rufen Sie bei einem Notfall mit Ihrem Tier vor der Fahrt in der Praxis an.</p>
+</div></section>
+
+<section class="band deep" id="flu"><div class="wrap">
+  <div class="head"><div><h2>Die Grippesaison</h2><p class="muted">Karte und Kurve zeigen Menschen, die mit Grippe ins Krankenhaus kamen. Sie werden jede Woche neu.</p></div></div>
+  <div class="kpi" id="gKpi"></div>
+  <div class="gr">
+    <div><h3>Dieser Winter im Vergleich mit den zwei davor</h3><p class="muted small" style="margin:4px 0 8px">Einweisungen mit Grippe je 100.000 Einwohner und Woche</p><svg id="kurve" role="img" aria-label="Dieser Winter im Vergleich mit den zwei davor"></svg>
+      <p style="margin:18px 0 0">Schätzung der CDC für diese Saison bis 19. Dezember 2026: mindestens 12 Millionen Erkrankte, 170.000 Krankenhausaufenthalte und 9.700 Todesfälle.</p>
+      <h3 style="margin-top:26px">Zurzeit am stärksten betroffen</h3><div class="alt5" id="top"></div></div>
+    <div><h3>So breitet sich die Grippe aus</h3><p class="muted small" style="margin:4px 0 8px">Einweisungen mit Grippe je 100.000 Einwohner und Woche</p>
+      <svg id="gKarte" role="img" aria-label="So breitet sich die Grippe aus"></svg>
+      <div class="play"><button class="btn rot" id="gPlay" type="button">Abspielen</button><input type="range" id="gW" min="0" max="0" value="0" aria-label="Woche"></div>
+      <p style="margin:0 0 10px;min-height:3.2em" id="gWt" role="status"></p><div class="leg" id="gLeg"></div><div class="legt" id="gLegT"></div></div>
+  </div>
+  <p class="note">Daten: CDC, National Healthcare Safety Network, über den FluSight Forecast Hub (MIT-Lizenz). Die jüngste Woche ändert sich oft noch. Rat zu Impfung und Schutz: <a href="https://www.cdc.gov/flu/" target="_blank" rel="noopener">CDC</a>. Bei Atemnot, Brustschmerzen oder Verwirrtheit rufen Sie in den USA die 911.</p>
+</div></section>
+
+<section class="band" id="news"><div class="wrap">
+  <div class="head"><div><h2>Neues aus der Medizin</h2><p class="muted">Überschrift, Quelle und Link. Den ganzen Artikel lesen Sie beim Original. Die Überschriften sind auf Englisch.</p></div></div>
+  <div class="kats scroll" id="nKat" role="toolbar"></div>
+  <div class="grid" id="nGrid"></div><p class="note" id="nNote"></p>
+</div></section>
+
+<section class="band alt" id="providers"><div class="wrap">
+  <div class="head"><div><h2>Für Praxen, Kliniken und Forscher</h2><p class="muted">Werden Sie hier gefunden.</p></div></div>
+  <div class="plans">
+    <div class="plan"><h3>Forschung vorstellen</h3><p class="muted">Ihr Institut hat etwas Neues veröffentlicht? Schicken Sie uns den Link und zwei Sätze in einfacher Sprache.</p><a class="btn" href="#contribute" data-art="0">Bericht senden</a></div>
+    <div class="plan"><h3>Praxis eintragen</h3><p class="muted">Name, Fachrichtung, Adresse und Sprechzeiten. Wir prüfen die Angaben und nehmen Sie dann auf.</p><a class="btn" href="#contribute" data-art="1">Praxis melden</a></div>
+    <div class="plan"><h3>Klinik ergänzen</h3><p class="muted">Abteilungen, Schwerpunkte und Zertifikate, am besten mit einem Link zum Nachweis.</p><a class="btn" href="#contribute" data-art="3">Klinik melden</a></div>
+  </div>
+</div></section>
+
+<section class="band" id="contribute"><div class="wrap join">
+  <div><h2>Machen Sie mit</h2><p>Etwas fehlt oder stimmt nicht mehr? Schreiben Sie uns.</p><ul><li>Füllen Sie das Formular aus und tippen Sie auf den Knopf.</li><li>Wir prüfen den Beitrag und stellen ihn dann auf die Seite.</li><li>Bitte schicken Sie keine Angaben zu Ihrer eigenen Gesundheit.</li></ul></div>
+  <form id="form" novalidate>
+    <div class="two"><label class="f">Worum geht es?<select id="fArt"><option>Forschungsbericht</option><option>Arztpraxis</option><option>Tierarztpraxis</option><option>Krankenhaus</option><option>Korrektur</option></select></label><label class="f">Titel oder Name<input id="fTitel" maxlength="140"></label></div>
+    <div class="two"><label class="f">Ort und Staat<input id="fOrt" maxlength="80"></label><label class="f">Link (freiwillig)<input id="fLink" type="url" placeholder="https://" maxlength="300"></label></div>
+    <label class="f">Beschreibung<textarea id="fText" maxlength="3000"></textarea></label>
+    <label class="f">Ihr Name<input id="fName" autocomplete="name" maxlength="80"></label>
+    <label class="ck"><input type="checkbox" id="fOk"><span>Die Angaben stimmen, und sie dürfen auf dieser Seite erscheinen.</span></label>
+    <div class="acts"><button class="btn rot" type="submit" id="fS" hidden>E-Mail vorbereiten</button><button class="btn" type="button" id="fC">Text kopieren</button></div><p id="fMsg" role="status"></p>
+  </form>
+</div></section>
+
+<section class="band alt" id="sources"><div class="wrap">
+  <div class="head"><h2>Woher die Angaben kommen</h2></div>
+  <div class="steps"><div class="step"><h3>Forschung</h3><p>Von Universitäten, Instituten und Fachmedien. Die Quelle ist in jedem Bericht verlinkt.</p></div><div class="step"><h3>Krankenhäuser</h3><p>Aus der amtlichen Medicare-Liste und der Bundeskarte der Krankenhäuser.</p></div><div class="step"><h3>Grippe</h3><p>Von der Gesundheitsbehörde CDC, jede Woche neu.</p></div><div class="step"><h3>Kein Arztersatz</h3><p>Diese Seite informiert. Sie stellt keine Diagnosen und ersetzt keine Beratung durch Ärzte oder Apotheker.</p></div></div>
+</div></section>
+</main>
+<dialog id="dlg" aria-labelledby="dT"><button class="x" id="dX" aria-label="Schließen">×</button><div id="dIn"></div></dialog>
+<footer class="band"><div class="wrap">
+  <div><span class="dm">us-<b>ai</b>med</span><br>KI-Forschung und Kliniken<br>Ein friesh-stack Projekt<br><a href="legal.html#legal">Impressum</a> · <a href="legal.html#privacy">Datenschutz</a> · <a href="legal.html#sources">Quellen</a></div>
+  <nav aria-label="friesh-stack"><a href="https://de-med.de">de-med: Kliniken in Deutschland</a><a href="https://d-end.de">Eat and Drink</a><a href="https://myburano.com">Ferien auf Burano</a></nav>
+</div></footer>
+<script>window.T={"loc": "de-DE", "usa": "USA", "hIn": "Krankenhäuser in {o}", "hAll": "Krankenhäuser in den USA", "all": "Alle", "ranked": "Spitzenplätze", "tr1": "Trauma-Zentrum Stufe I", "st5": "5 Sterne", "kids": "Kinderkliniken", "va": "Veteranen und Militär", "psy": "Psychiatrien", "saved": "♥ Merkliste", "g1": "Sehr große Häuser", "g2": "Große Häuser", "g3": "Mittlere Häuser", "g4": "Kleine Häuser", "g5": "Bettenzahl unbekannt", "u1": "800 Betten und mehr", "u2": "500 bis 799 Betten", "u3": "200 bis 499 Betten", "u4": "unter 200 Betten", "beds": "Betten", "nh": "{n} Häuser", "nh1": "1 Haus", "more": "Alle {n} zeigen", "det": "Details ›", "none": "Nichts gefunden. Ändern Sie die Suche oder wählen Sie „USA“.", "none2": "Noch nichts gemerkt. Öffnen Sie ein Krankenhaus und tippen Sie auf „Merken“.", "allSt": "Alle Staaten", "allC": "Alle Orte", "pages": "Eigene Seiten: ", "ty": {"a": "Allgemeines Krankenhaus", "c": "Landkrankenhaus (Critical Access)", "p": "Psychiatrisches Krankenhaus", "v": "Veteranen- oder Militärkrankenhaus", "k": "Kinderkrankenhaus", "r": "Ländliche Notfallklinik", "o": "Krebsklinik", "l": "Langzeitklinik"}, "city": "Ort", "kind": "Art", "size": "Größe", "stars": "Medicare-Bewertung", "starsT": "{n} von 5 Sternen", "norate": "keine Bewertung", "emer": "Notaufnahme", "yes": "ja", "noinfo": "nicht angegeben", "trauma": "Trauma-Stufe", "birth": "Geburtsfreundlich (Medicare)", "route": "Route", "onmap": "Auf der Karte", "web": "Webseite", "cmp": "Medicare-Details", "save": "♡ Merken", "saved1": "♥ Gemerkt", "approx": "Die Lage auf der Karte ist ungefähr.", "rank": "Platz {n} landesweit", "honor": "Honor Roll", "nci": "Teil eines NCI-Krebszentrums", "known": "Stark in", "allF": "Alle Fächer", "info": "Alle Angaben ›", "sites": "Standorte", "sp": {"ca": "Krebs", "cd": "Herz", "en": "Diabetes und Hormone", "gi": "Magen und Darm", "ge": "Altersmedizin", "ne": "Gehirn und Nerven", "ob": "Geburtshilfe und Gynäkologie", "op": "Augen", "or": "Orthopädie", "ps": "Psychiatrie", "pu": "Lunge", "re": "Rehabilitation", "rh": "Rheuma", "ur": "Urologie"}, "mOther": "Weitere Häuser", "mPrev": "Vorschau mit vereinfachter Karte. Straßen und Praxen erscheinen auf der veröffentlichten Seite.", "mZoom": "Bitte erst näher an einen Ort heranzoomen.", "mBusy": "{n}: Suche läuft …", "mHit": "{z} Treffer: {n}", "mNone": "In diesem Ausschnitt nicht eingetragen: {n}", "mErr": "OpenStreetMap antwortet gerade nicht. Bitte in einer Minute noch einmal versuchen.", "mNoGeo": "Der Standort ist hier nicht freigegeben. Wählen Sie oben eine Stadt.", "pharm": "Apotheken", "aed": "Defibrillatoren", "doc": {"any": ["Alle Praxen", "Alles, was in Ihrer Stadt eingetragen ist"], "general": ["Hausarzt", "Erste Hilfe bei fast allem, Vorsorge, Überweisung"], "urgent": ["Urgent Care", "Hilfe am selben Tag, wenn es nicht lebensgefährlich ist"], "paediatrics": ["Kinderarzt", "Babys, Kinder und Jugendliche"], "dentist": ["Zahnarzt", "Zähne und Zahnfleisch"], "veterinary": ["Tierarzt", "Hunde, Katzen und andere Tiere"], "vetclinic": ["Tierklinik", "Notfälle und größere Operationen"]}, "spec": {"internal": ["Internist", "Innere Organe, Blutdruck"], "cardiology": ["Kardiologe", "Herz und Kreislauf"], "gynaecology": ["Frauenarzt", "Vorsorge, Schwangerschaft"], "orthopaedics": ["Orthopäde", "Knochen, Gelenke, Rücken"], "dermatology": ["Hautarzt", "Haut, Muttermale, Allergien"], "ophthalmology": ["Augenarzt", "Sehkraft, Grauer und Grüner Star"], "otolaryngology": ["HNO-Arzt", "Hals, Nase, Ohren"], "neurology": ["Neurologe", "Gehirn, Nerven, Kopfschmerzen"], "urology": ["Urologe", "Niere, Blase, Prostata"], "gastroenterology": ["Gastroenterologe", "Magen, Darm, Leber"], "oncology": ["Onkologe", "Krebsbehandlung und Nachsorge"], "psychiatry": ["Psychiater", "Seelische Gesundheit"]}, "dPick": "Gewählt: {n}. Jetzt den Ort eingeben.", "dNo": "„{o}“ steht nicht in der Ortsliste. Wählen Sie einen Vorschlag, zum Beispiel Boston, MA, oder suchen Sie im Kartenausschnitt.", "dEmpty": "Bitte geben Sie einen Ort ein.", "dHit": "{z} Treffer in {o}: {n}", "dArea": "diesem Kartenausschnitt", "dZero": "Für {n} ist in {o} nichts eingetragen. Versuchen Sie „{a}“ oder eine größere Stadt in der Nähe.", "dErr": "Die Praxen lassen sich gerade nicht laden. Bitte versuchen Sie es in einer Minute noch einmal.", "zip": "Postleitzahl {z}", "noadr": "Ohne Adresse", "adrX": "Adresse nicht eingetragen", "k1": "Menschen mit Grippe eingewiesen in der Woche bis {d}", "k2": "gegenüber der Woche davor", "k3": "hat den höchsten Wert: {v} je 100.000", "wk": "Woche bis {d}: {n} Einweisungen landesweit. Höchster Wert: {s} ({v}).", "play": "Abspielen", "pause": "Anhalten", "under": "unter {v}", "over": "über {v}", "solid": "Durchgezogen: {s}", "dotted": "Gepunktet: {s}", "fluErr": "Die Grippedaten konnten nicht geladen werden. Bitte laden Sie die Seite neu.", "tp": {"cancer": "Krebs", "protein": "Proteine und Zellen", "diag": "Diagnose", "drug": "Neue Medikamente", "safe": "Sicherheit"}, "stt": {"study": "Geprüft: Studie an Chatbots", "data": "An früheren Patientendaten geprüft", "basic": "Werkzeug für Forscher", "lab": "Nur Labor, noch keine Behandlung", "money": "Förderung, noch kein Ergebnis", "trial": "Wird an Patienten geprüft"}, "stand": "Stand", "src": "Zur Quelle ›", "fld": {"rad": "Bildgebung (Radiologie)", "car": "Herz", "neu": "Gehirn und Nerven", "ane": "Narkose", "gas": "Verdauung und Urologie", "oth": "Andere"}, "nk": {"ai": "KI-Forschung", "flu": "Grippe", "hosp": "Kliniken", "drug": "Medikamente", "care": "Versorgung"}, "nNone": "Gerade keine Meldungen.", "nCity": "Für {o} gibt es gerade keine eigene Meldung, deshalb sehen Sie alle.", "stop": "Bewegung anhalten", "start": "Bewegung starten", "copied": "Kopiert", "nocopy": "Kopieren nicht möglich", "e1": "Bitte einen Titel oder Namen eintragen.", "e2": "Bitte eine kurze Beschreibung schreiben.", "e3": "Bitte das Häkchen setzen.", "e4": "Ihr E-Mail-Programm sollte sich öffnen. Falls nicht: Text kopieren und an die Adresse im Impressum schicken.", "loadErr": "Die Klinikliste konnte nicht geladen werden. Bitte laden Sie die Seite neu.", "lang": "de", "cities": ["New York, NY", "Los Angeles, CA", "Chicago, IL", "Houston, TX", "Boston, MA", "Philadelphia, PA", "San Francisco, CA", "Miami, FL", "Atlanta, GA", "Dallas, TX", "Baltimore, MD", "Cleveland, OH", "Rochester, MN", "Seattle, WA", "San Diego, CA", "Washington, DC"], "pre": "hospitals-"}</script>
+<script src="vendor/leaflet.js"></script>
+<script src="anim.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

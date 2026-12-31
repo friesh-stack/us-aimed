@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>us-aimed：美国AI医学研究与医院</title>
+<link rel="canonical" href="https://us-aimed.com/zh.html">
+<link rel="alternate" hreflang="en" href="https://us-aimed.com/">
+<link rel="alternate" hreflang="es" href="https://us-aimed.com/es.html">
+<link rel="alternate" hreflang="fr" href="https://us-aimed.com/fr.html">
+<link rel="alternate" hreflang="de" href="https://us-aimed.com/de.html">
+<link rel="alternate" hreflang="zh" href="https://us-aimed.com/zh.html">
+<link rel="alternate" hreflang="x-default" href="https://us-aimed.com/">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<meta name="claude:search" content="US medical portal us-aimed in five languages with a focus on AI research: reports from US labs on a map, FDA devices with AI, drug pipeline, best hospitals by specialty, 5,370 hospitals by state and city, doctor search, OpenStreetMap map and animated flu season. Visitors choose a city, filter hospitals and play the flu weeks. Navy and signal red with a rotating neural network. Also: hospital finder, health portal.">
+<meta name="description" content="美国实验室的AI研究、各专科最佳医院、按州和城市查找的5,370家医院、地图上的医生以及当前流感季。">
+<link rel="stylesheet" href="fonts/fonts.css">
+<link rel="stylesheet" href="vendor/leaflet.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-city="">
+<header class="top">
+  <div class="not"><span>紧急求助: <a href="tel:911">911</a></span><span>心理危机热线: <a href="tel:988">988</a></span><span>中毒求助: <a href="tel:18002221222">1-800-222-1222</a></span></div>
+  <nav class="nav" aria-label="主菜单">
+    <a class="logo" href="zh.html"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M24 6h16v18h18v16H40v18H24V40H6V24h18z" fill="#d31f3a"/></svg><span><span class="dm">us-<b>ai</b>med</span><small>AI研究与医院</small></span></a>
+    <div class="scroll menu"><a href="#research">AI研究</a><a href="#numbers">AI数据</a><a href="#best">最佳医院</a><a href="#hospitals">医院</a><a href="#map-section">地图</a><a href="#doctors">医生</a><a href="#flu">流感</a><a href="#news">新闻</a><a href="#providers">诊所入驻</a></div>
+    <select id="lang" aria-label="选择语言"><option value="index.html">English</option><option value="es.html">Español</option><option value="fr.html">Français</option><option value="de.html">Deutsch</option><option value="zh.html" selected>中文</option></select>
+  </nav>
+  <div class="hwrap">
+    <canvas id="net" aria-hidden="true"></canvas>
+    <div class="hero"><div>
+      <h1>AI正在怎样改变美国医学</h1>
+      <p>用通俗语言介绍美国实验室的新发现，并注明各项研究的真实进展。另有各专科最佳医院、各城市医院、医生、兽医和流感信息。</p>
+      <div class="acts"><a class="btn rot" href="#research">查看研究</a><a class="btn" href="#hospitals">查找医院</a><button class="btn" id="ruhe" type="button" aria-pressed="false">停止动画</button></div>
+      <div class="stats"><div><b>1,709</b><span>FDA名单上的AI医疗器械</span></div><div><b>0</b><span>迄今获批的AI设计药物</span></div><div><b>5,370</b><span>可查询的医院</span></div></div>
+    </div></div>
+  </div>
+</header>
+<main>
+<section class="band" id="research"><div class="wrap">
+  <div class="head"><div><h2>从东岸到西岸的AI研究</h2><p class="muted">点击地图上的地点或选择主题。每篇报告都注明是否已惠及患者，还是仍在实验室阶段。</p></div></div>
+  <div class="usa" id="usa" aria-label="美国研究地点地图"></div>
+  <div class="kats scroll" id="kBar" role="toolbar"></div>
+  <div class="grid" id="kGrid"></div>
+  <div class="film">
+    <figure><canvas id="cFalt" role="img" aria-label="蛋白质折叠"></canvas><figcaption><h3>蛋白质折叠</h3>长链形成固定形状，形状决定蛋白质的功能。AI可以预测形状并设计新的蛋白质。</figcaption></figure>
+    <figure><canvas id="cKrebs" role="img" aria-label="免疫细胞对抗癌症"></canvas><figcaption><h3>免疫细胞对抗癌症</h3>定制蛋白质标记癌细胞，免疫细胞随后识别目标并发起攻击。</figcaption></figure>
+    <figure><canvas id="cScan" role="img" aria-label="AI读取组织样本"></canvas><figcaption><h3>AI读取组织样本</h3>程序逐个检查细胞并标出可疑之处，诊断仍由医生作出。</figcaption></figure>
+  </div>
+  <p class="note">三个动画均经过简化。报告于2026年12月31日选编。</p>
+</div></section>
+
+<section class="band alt" id="numbers"><div class="wrap">
+  <div class="head"><div><h2>AI已在哪些领域发挥作用，哪些尚未</h2><p class="muted">AI在影像领域已很常见，但在药物方面仍缺少决定性证据。</p></div></div>
+  <div class="zwei">
+    <div><h3>FDA名单每年新增的AI器械</h3><p class="muted small">2026年仅统计至9月30日的决定。</p><div class="hb" id="fJahr"></div></div>
+    <div><h3>1,614种器械所属专科</h3><p class="muted small">截至2026年6月</p><div class="hb" id="fFeld"></div></div>
+  </div>
+  <h3 style="margin:32px 0 12px">AI设计的药物走到哪一步？</h3>
+  <ol class="pipe"><li><b>一期：安全性</b><span>Absci公司的ABS-101，用于炎症性肠病</span></li><li><b>三期：大规模试验</b><span>Insilico的rentosertib（肺纤维化）、Generate:Biomedicines的GB-0895（重度哮喘）以及bexobrutideg</span></li><li class="leer"><b>已获批</b><span>目前没有</span></li></ol>
+  <p class="note">器械：FDA名单共1,709项，数据据<a href="https://medicalfuturist.com/fda">The Medical Futurist</a>、<a href="https://elzhen.com/blog/news/fda-authorized-ai-devices/">Elzhen</a>和Arca报道。FDA表示名单并不完整。药物：Junctura Research（截至2026年11月17日）及State of AI Report 2026。此处为示例，并非全部药物。</p>
+</div></section>
+
+<section class="band" id="best"><div class="wrap">
+  <div class="head"><div><h2>各专科最佳医院</h2><p class="muted">选择专科，查看全美排名领先的医院。</p></div></div>
+  <div class="kats scroll" id="uBar" role="toolbar"></div>
+  <div class="grid" id="uGrid"></div><p class="more" id="uMehr"></p>
+  <p class="note">排名：U.S. News & World Report《2026–2027最佳医院》，据MedCentral和Advisory Board报道。仅显示查到的第1至5名，未显示不代表该院该专科较弱。荣誉榜：20家医院，不分先后。癌症中心：美国国家癌症研究所。排名不能预测单次治疗的结果。</p>
+</div></section>
+
+<section class="band alt" id="hospitals"><div class="wrap">
+  <div class="head"><div><h2 id="rH">医院</h2><p class="muted">按规模排序。可选择城市，或按州、类型和评级筛选。</p></div></div>
+  <div class="kats scroll" id="cityBar" role="toolbar" aria-label="选择城市"></div>
+  <div class="kats scroll" id="aBar" role="toolbar"></div>
+  <div class="filter"><input id="rq" type="search" placeholder="搜索名称或城市" aria-label="搜索名称或城市"><select id="rl" aria-label="州"></select><select id="ro" aria-label="城市"></select><select id="rs" aria-label="排序"><option value="g">按规模</option><option value="r">按Medicare星级</option><option value="o">按城市A–Z</option><option value="l">按州</option></select></div>
+  <div id="rOut"><ul><li><b>Mayo Clinic Hospital Rochester</b>, Rochester, MN: 2,059 床位</li><li><b>M Health Fairview University of Minnesota Med Ctr</b>, Minneapolis, MN: 1,700 床位</li><li><b>Methodist Hospitals of Memphis</b>, Memphis, TN: 1,593 床位</li><li><b>Jackson Health System</b>, Miami, FL: 1,547 床位</li><li><b>Yale-New Haven Hospital</b>, New Haven, CT: 1,541 床位</li><li><b>UPMC Presbyterian Shadyside</b>, Pittsburgh, PA: 1,504 床位</li><li><b>Ms State Hospital-Whitfield</b>, Whitfield, MS: 1,479 床位</li><li><b>Ascension Via Christi Hospitals Wichita</b>, Wichita, KS: 1,433 床位</li><li><b>Barnes Jewish Hospital</b>, Saint Louis, MO: 1,431 床位</li><li><b>Adventhealth Orlando</b>, Orlando, FL: 1,400 床位</li><li><b>Houston Methodist Hospital</b>, Houston, TX: 1,398 床位</li><li><b>Cleveland Clinic</b>, Cleveland, OH: 1,294 床位</li><li><b>Indiana University Health</b>, Indianapolis, IN: 1,244 床位</li><li><b>Ascension Saint Thomas Hospital</b>, Nashville, TN: 1,224 床位</li><li><b>Memorial Hermann - Texas Medical Center</b>, Houston, TX: 1,220 床位</li><li><b>Vanderbilt University Medical Center</b>, Nashville, TN: 1,175 床位</li><li><b>Riverside Methodist Hospital</b>, Columbus, OH: 1,173 床位</li><li><b>University of Alabama Hospital</b>, Birmingham, AL: 1,157 床位</li><li><b>Ohio State University State Health System</b>, Columbus, OH: 1,142 床位</li><li><b>Mount Sinai Hospital</b>, New York, NY: 1,139 床位</li><li><b>Northeast Florida State Hospital</b>, Macclenny, FL: 1,138 床位</li><li><b>The Johns Hopkins Hospital</b>, Baltimore, MD: 1,113 床位</li><li><b>Uh Cleveland Medical Center</b>, Cleveland, OH: 1,113 床位</li><li><b>University of Iowa Hospital &amp; Clinics</b>, Iowa City, IA: 1,103 床位</li><li><b>Beaumont Hospital Royal Oak</b>, Royal Oak, MI: 1,101 床位</li><li><b>Saint Francis Hospital</b>, Tulsa, OK: 1,088 床位</li><li><b>University of Kansas Hospital</b>, Kansas City, KS: 1,045 床位</li><li><b>Massachusetts General Hospital</b>, Boston, MA: 1,043 床位</li><li><b>Inova Fairfax Hospital</b>, Falls Church, VA: 1,043 床位</li><li><b>Tampa General Hospital</b>, Tampa, FL: 1,041 床位</li><li><b>University Health System</b>, San Antonio, TX: 1,034 床位</li><li><b>Carolinas Medical Center/Behav Health</b>, Charlotte, NC: 1,023 床位</li><li><b>Long Island Jewish Medical Center</b>, New Hyde Park, NY: 1,015 床位</li><li><b>UF Health Shands Hospital</b>, Gainesville, FL: 1,014 床位</li><li><b>Dept of State Hospitals - Metropolitan - Psy</b>, Norwalk, CA: 1,004 床位</li><li><b>University of Michigan Health</b>, Ann Arbor, MI: 1,000 床位</li><li><b>Methodist Hospital</b>, San Antonio, TX: 996 床位</li><li><b>Fmol Health | Our Lady of the Lake</b>, Baton Rouge, LA: 988 床位</li><li><b>Our Lady of the Lake Surgical Hospital</b>, Slidell, LA: 988 床位</li><li><b>Mary Washington Hospital</b>, Fredericksburg, VA: 981 床位</li></ul></div>
+  <p class="note">医院名单和星级：美国联邦医疗保险和医疗补助服务中心，2026年10月。床位、创伤等级和坐标：联邦HIFLD地图（2022年），可能已过时。星级综合了安全、再入院和患者调查等指标。美国没有公开的医院科室名单。不含海外属地。</p>
+  <p class="note" id="cityLinks"></p>
+</div></section>
+
+<section class="band" id="map-section"><div class="wrap">
+  <div class="head"><div><h2>医院地图</h2><p class="muted">上榜医院会发光。圆点越大，医院越大。</p></div><button class="btn" id="meBtn" type="button">我的位置</button></div>
+  <div class="mbar" id="mBar" role="toolbar"></div>
+  <div class="mapwrap"><div id="map" role="region" aria-label="医院地图"></div><div class="mst" id="mSt" role="status"></div></div>
+  <div class="near"><b>在当前地图区域搜索：</b><span id="nBar" style="display:contents"></span></div>
+  <p class="note">地图数据 © OpenStreetMap贡献者（ODbL）。放大到足够近时会显示诊所和药房。</p>
+</div></section>
+
+<section class="band alt" id="doctors"><div class="wrap">
+  <div class="head"><div><h2>查找医生、牙医和兽医</h2><p class="muted">先选择医生类型，再选择城市。结果按邮政编码排序并显示在地图上。</p></div></div>
+  <h3 style="margin-bottom:10px">首诊</h3><div class="fach" id="fH"></div>
+  <h3 style="margin-bottom:10px">专科医生</h3><div class="fach" id="fF"></div>
+  <h3 style="margin-bottom:10px">动物诊疗</h3><div class="fach" id="fT"></div>
+  <form id="aForm" class="filter"><input id="aOrt" list="orte" placeholder="城市，例如 Boston, MA" aria-label="城市，例如 Boston, MA"><datalist id="orte"></datalist><button class="btn rot" type="submit">搜索</button><button class="btn" type="button" id="aKarte">在地图区域搜索</button></form>
+  <p role="status" id="aMsg" class="muted" style="margin:14px 0"></p><div id="aOut"></div>
+  <p class="note">数据来自志愿者维护的OpenStreetMap，并不完整，也不构成推荐。请向保险公司确认哪些医生在其网络内。官方查询：<a href="https://www.medicare.gov/care-compare/" target="_blank" rel="noopener">Medicare Care Compare</a>；低收费健康中心：<a href="https://findahealthcenter.hrsa.gov/" target="_blank" rel="noopener">HRSA</a>。宠物急症请先致电诊所再出发。</p>
+</div></section>
+
+<section class="band deep" id="flu"><div class="wrap">
+  <div class="head"><div><h2>流感季</h2><p class="muted">地图和曲线显示因流感住院的人数，每周更新。</p></div></div>
+  <div class="kpi" id="gKpi"></div>
+  <div class="gr">
+    <div><h3>今冬与前两个冬季对比</h3><p class="muted small" style="margin:4px 0 8px">每10万人每周流感住院人数</p><svg id="kurve" role="img" aria-label="今冬与前两个冬季对比"></svg>
+      <p style="margin:18px 0 0">美国疾控中心对本流感季截至2026年12月19日的估计：至少1,200万人患病、17万人住院、9,700人死亡。</p>
+      <h3 style="margin-top:26px">目前最严重的州</h3><div class="alt5" id="top"></div></div>
+    <div><h3>流感如何蔓延</h3><p class="muted small" style="margin:4px 0 8px">每10万人每周流感住院人数</p>
+      <svg id="gKarte" role="img" aria-label="流感如何蔓延"></svg>
+      <div class="play"><button class="btn rot" id="gPlay" type="button">播放</button><input type="range" id="gW" min="0" max="0" value="0" aria-label="周"></div>
+      <p style="margin:0 0 10px;min-height:3.2em" id="gWt" role="status"></p><div class="leg" id="gLeg"></div><div class="legt" id="gLegT"></div></div>
+  </div>
+  <p class="note">数据：CDC国家医疗安全网络，经FluSight Forecast Hub（MIT许可）。最新一周的数据常会变动。疫苗和防护建议：<a href="https://www.cdc.gov/flu/" target="_blank" rel="noopener">CDC</a>。如呼吸困难、胸痛或神志不清，请拨打911。</p>
+</div></section>
+
+<section class="band" id="news"><div class="wrap">
+  <div class="head"><div><h2>医学新闻</h2><p class="muted">标题、来源和链接，全文请见原网站。标题为英文。</p></div></div>
+  <div class="kats scroll" id="nKat" role="toolbar"></div>
+  <div class="grid" id="nGrid"></div><p class="note" id="nNote"></p>
+</div></section>
+
+<section class="band alt" id="providers"><div class="wrap">
+  <div class="head"><div><h2>面向诊所、医院和研究人员</h2><p class="muted">让更多人找到您。</p></div></div>
+  <div class="plans">
+    <div class="plan"><h3>介绍您的研究</h3><p class="muted">贵机构有新成果？请发来链接和两句通俗介绍。</p><a class="btn" href="#contribute" data-art="0">提交报告</a></div>
+    <div class="plan"><h3>添加诊所</h3><p class="muted">名称、专科、地址和营业时间。我们核实后再添加。</p><a class="btn" href="#contribute" data-art="1">提交诊所</a></div>
+    <div class="plan"><h3>完善医院信息</h3><p class="muted">科室、特色和认证，最好附上证明链接。</p><a class="btn" href="#contribute" data-art="3">提交医院</a></div>
+  </div>
+</div></section>
+
+<section class="band" id="contribute"><div class="wrap join">
+  <div><h2>参与贡献</h2><p>有遗漏或错误？请告诉我们。</p><ul><li>填写表格并点击按钮。</li><li>我们核实后会添加到网站。</li><li>请勿发送您本人的健康信息。</li></ul></div>
+  <form id="form" novalidate>
+    <div class="two"><label class="f">内容类型<select id="fArt"><option>研究报告</option><option>诊所</option><option>兽医诊所</option><option>医院</option><option>更正</option></select></label><label class="f">标题或名称<input id="fTitel" maxlength="140"></label></div>
+    <div class="two"><label class="f">城市和州<input id="fOrt" maxlength="80"></label><label class="f">链接（可选）<input id="fLink" type="url" placeholder="https://" maxlength="300"></label></div>
+    <label class="f">说明<textarea id="fText" maxlength="3000"></textarea></label>
+    <label class="f">您的姓名<input id="fName" autocomplete="name" maxlength="80"></label>
+    <label class="ck"><input type="checkbox" id="fOk"><span>信息准确，并同意在本站发布。</span></label>
+    <div class="acts"><button class="btn rot" type="submit" id="fS" hidden>生成邮件</button><button class="btn" type="button" id="fC">复制文本</button></div><p id="fMsg" role="status"></p>
+  </form>
+</div></section>
+
+<section class="band alt" id="sources"><div class="wrap">
+  <div class="head"><h2>信息来源</h2></div>
+  <div class="steps"><div class="step"><h3>研究</h3><p>来自大学、研究机构和专业媒体，每篇报告都附有来源链接。</p></div><div class="step"><h3>医院</h3><p>来自Medicare官方名单和联邦医院地图。</p></div><div class="step"><h3>流感</h3><p>来自CDC，每周更新。</p></div><div class="step"><h3>不能代替医生</h3><p>本站仅提供信息，不作诊断，也不能代替医生或药剂师的建议。</p></div></div>
+</div></section>
+</main>
+<dialog id="dlg" aria-labelledby="dT"><button class="x" id="dX" aria-label="关闭">×</button><div id="dIn"></div></dialog>
+<footer class="band"><div class="wrap">
+  <div><span class="dm">us-<b>ai</b>med</span><br>AI研究与医院<br>friesh-stack 项目<br><a href="legal.html#legal">法律声明</a> · <a href="legal.html#privacy">隐私</a> · <a href="legal.html#sources">来源</a></div>
+  <nav aria-label="friesh-stack"><a href="https://de-med.de">de-med：德国医院</a><a href="https://d-end.de">Eat and Drink</a><a href="https://myburano.com">布拉诺岛度假</a></nav>
+</div></footer>
+<script>window.T={"loc": "zh-CN", "usa": "全美", "hIn": "{o}的医院", "hAll": "美国医院", "all": "全部", "ranked": "上榜医院", "tr1": "一级创伤中心", "st5": "五星", "kids": "儿童医院", "va": "退伍军人及军队", "psy": "精神专科", "saved": "♥ 收藏", "g1": "特大型医院", "g2": "大型医院", "g3": "中型医院", "g4": "小型医院", "g5": "床位数未知", "u1": "800张床位以上", "u2": "500至799张", "u3": "200至499张", "u4": "少于200张", "beds": "床位", "nh": "{n}家医院", "nh1": "1家医院", "more": "显示全部{n}项", "det": "详情 ›", "none": "没有结果。请更改搜索或选择“全美”。", "none2": "尚无收藏。打开医院后点击“收藏”。", "allSt": "所有州", "allC": "所有城市", "pages": "城市页面：", "ty": {"a": "综合医院", "c": "乡村基层医院", "p": "精神病医院", "v": "退伍军人或军队医院", "k": "儿童医院", "r": "乡村急救医院", "o": "癌症医院", "l": "长期护理医院"}, "city": "城市", "kind": "类型", "size": "规模", "stars": "Medicare评级", "starsT": "{n}/5星", "norate": "未评级", "emer": "急诊室", "yes": "有", "noinfo": "未报告", "trauma": "创伤等级", "birth": "友好分娩医院（Medicare）", "route": "路线", "onmap": "在地图上", "web": "网站", "cmp": "Medicare详情", "save": "♡ 收藏", "saved1": "♥ 已收藏", "approx": "地图位置为大致位置。", "rank": "全美第{n}名", "honor": "荣誉榜", "nci": "隶属NCI癌症中心", "known": "优势专科", "allF": "全部专科", "info": "全部信息 ›", "sites": "院区", "sp": {"ca": "癌症", "cd": "心脏", "en": "糖尿病与内分泌", "gi": "胃肠", "ge": "老年医学", "ne": "脑与神经", "ob": "妇产科", "op": "眼科", "or": "骨科", "ps": "精神科", "pu": "肺部", "re": "康复", "rh": "风湿病", "ur": "泌尿科"}, "mOther": "其他医院", "mPrev": "预览使用简化地图，正式网站会显示街道和诊所。", "mZoom": "请先放大到某个城市。", "mBusy": "正在搜索：{n}…", "mHit": "{n}：{z}个结果", "mNone": "此区域暂无：{n}", "mErr": "OpenStreetMap暂无响应，请稍后再试。", "mNoGeo": "未共享您的位置，请在上方选择城市。", "pharm": "药房", "aed": "除颤器", "doc": {"any": ["所有医生和诊所", "您所在城市已登记的全部"], "general": ["家庭医生", "常见问题首诊、体检、转诊"], "urgent": ["紧急护理", "无生命危险时的当日就诊"], "paediatrics": ["儿科医生", "婴儿、儿童和青少年"], "dentist": ["牙医", "牙齿和牙龈"], "veterinary": ["兽医", "狗、猫和其他动物"], "vetclinic": ["动物医院", "急诊和大型手术"]}, "spec": {"internal": ["内科医生", "内脏器官、血压"], "cardiology": ["心脏科医生", "心脏与循环"], "gynaecology": ["妇科医生", "女性健康、怀孕"], "orthopaedics": ["骨科医生", "骨骼、关节、背部"], "dermatology": ["皮肤科医生", "皮肤、痣、过敏"], "ophthalmology": ["眼科医生", "视力、白内障、青光眼"], "otolaryngology": ["耳鼻喉科医生", "耳、鼻、喉"], "neurology": ["神经科医生", "大脑、神经、头痛"], "urology": ["泌尿科医生", "肾、膀胱、前列腺"], "gastroenterology": ["消化科医生", "胃、肠、肝"], "oncology": ["肿瘤科医生", "癌症治疗与随访"], "psychiatry": ["精神科医生", "心理健康"]}, "dPick": "已选择：{n}。请输入城市。", "dNo": "城市列表中没有“{o}”。请选择建议项，例如 Boston, MA，或在地图区域搜索。", "dEmpty": "请输入城市。", "dHit": "{o}：{n}，{z}个结果", "dArea": "地图区域", "dZero": "{o}暂无{n}的记录。请试试“{a}”或附近较大的城市。", "dErr": "暂时无法加载，请稍后再试。", "zip": "邮编 {z}", "noadr": "无地址", "adrX": "未登记地址", "k1": "截至{d}一周流感住院人数", "k2": "与前一周相比", "k3": "住院率最高：每10万人{v}", "wk": "截至{d}一周：全国住院{n}人。最高：{s}（{v}）。", "play": "播放", "pause": "停止", "under": "低于{v}", "over": "高于{v}", "solid": "实线：{s}", "dotted": "虚线：{s}", "fluErr": "无法加载流感数据，请刷新页面。", "tp": {"cancer": "癌症", "protein": "蛋白质与细胞", "diag": "诊断", "drug": "新药", "safe": "安全"}, "stt": {"study": "已测试：聊天机器人研究", "data": "用既往患者数据测试", "basic": "研究人员工具", "lab": "仅限实验室，尚无疗法", "money": "资助，尚无成果", "trial": "正在患者中试验"}, "stand": "进展", "src": "查看来源 ›", "fld": {"rad": "影像（放射）", "car": "心脏", "neu": "脑与神经", "ane": "麻醉", "gas": "消化与泌尿", "oth": "其他"}, "nk": {"ai": "AI研究", "flu": "流感", "hosp": "医院", "drug": "药物", "care": "医疗"}, "nNone": "暂无新闻。", "nCity": "{o}暂无新闻，因此显示全部。", "stop": "停止动画", "start": "开启动画", "copied": "已复制", "nocopy": "无法复制", "e1": "请填写标题或名称。", "e2": "请填写简短说明。", "e3": "请勾选确认框。", "e4": "邮件程序应会打开。如未打开，请复制文本并发送至法律声明中的地址。", "loadErr": "无法加载医院名单，请刷新页面。", "lang": "zh", "cities": ["New York, NY", "Los Angeles, CA", "Chicago, IL", "Houston, TX", "Boston, MA", "Philadelphia, PA", "San Francisco, CA", "Miami, FL", "Atlanta, GA", "Dallas, TX", "Baltimore, MD", "Cleveland, OH", "Rochester, MN", "Seattle, WA", "San Diego, CA", "Washington, DC"], "pre": "hospitals-"}</script>
+<script src="vendor/leaflet.js"></script>
+<script src="anim.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
