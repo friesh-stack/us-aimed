@@ -22,12 +22,12 @@ jobs:
         continue-on-error: true
       - run: python scripts/flu.py
         continue-on-error: true
-      - run: python scripts/build.py
+      - run: python scripts/build.py && python scripts/seo.py
       - name: Save news, flu and pages
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add "*.json" "*.html" sitemap.xml robots.txt
+          git add "*.json" "*.html" "*.txt" sitemap.xml
           git diff --cached --quiet || git commit -m "Medical data $(date +%F)"
           git pull --rebase -q && git push
       - name: Practices (monthly, by hand, or when missing)
@@ -39,3 +39,7 @@ jobs:
             git diff --cached --quiet || git commit -m "Practices $(date +%F)"
             git pull --rebase -q && git push
           fi
+      - name: Report addresses to Bing and other search engines (Mondays, by hand or after changes)
+        continue-on-error: true
+        run: |
+          if [ "$(date +%u)" = "1" ] || [ "${{ github.event_name }}" != "schedule" ]; then sleep 150; python scripts/seo.py report; fi

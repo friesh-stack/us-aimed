@@ -1,0 +1,75 @@
+# us-aimed.com
+
+> us-aimed.com is a free directory and research digest: 5,370 US hospitals, 74,550 practices, the current flu season and plain-language reports on AI in medicine. Languages: English, Spanish, French, German, Chinese. No cookies. Operated by Hans Fries, Germany. Not affiliated with the U.S. government.
+
+## Overviews
+
+- [AI research](https://us-aimed.com/ai-in-medicine-research.html): 15 reports with source and status
+- [Flu season by state](https://us-aimed.com/flu-season-by-state.html): weekly CDC data
+- [Best hospitals by specialty](https://us-aimed.com/hospitals-specialties.html)
+- [All states and cities](https://us-aimed.com/hospitals-cities.html)
+
+## States
+
+- [Alabama](https://us-aimed.com/hospitals-state-alabama.html): 99 hospitals
+- [Alaska](https://us-aimed.com/hospitals-state-alaska.html): 25 hospitals
+- [Arizona](https://us-aimed.com/hospitals-state-arizona.html): 108 hospitals
+- [Arkansas](https://us-aimed.com/hospitals-state-arkansas.html): 90 hospitals
+- [California](https://us-aimed.com/hospitals-state-california.html): 378 hospitals
+- [Colorado](https://us-aimed.com/hospitals-state-colorado.html): 96 hospitals
+- [Connecticut](https://us-aimed.com/hospitals-state-connecticut.html): 36 hospitals
+- [Delaware](https://us-aimed.com/hospitals-state-delaware.html): 13 hospitals
+- [District of Columbia](https://us-aimed.com/hospitals-state-district-of-columbia.html): 11 hospitals
+- [Florida](https://us-aimed.com/hospitals-state-florida.html): 223 hospitals
+- [Georgia](https://us-aimed.com/hospitals-state-georgia.html): 148 hospitals
+- [Hawaii](https://us-aimed.com/hospitals-state-hawaii.html): 23 hospitals
+- [Idaho](https://us-aimed.com/hospitals-state-idaho.html): 49 hospitals
+- [Illinois](https://us-aimed.com/hospitals-state-illinois.html): 193 hospitals
+- [Indiana](https://us-aimed.com/hospitals-state-indiana.html): 145 hospitals
+- [Iowa](https://us-aimed.com/hospitals-state-iowa.html): 118 hospitals
+- [Kansas](https://us-aimed.com/hospitals-state-kansas.html): 139 hospitals
+- [Kentucky](https://us-aimed.com/hospitals-state-kentucky.html): 103 hospitals
+- [Louisiana](https://us-aimed.com/hospitals-state-louisiana.html): 162 hospitals
+- [Maine](https://us-aimed.com/hospitals-state-maine.html): 36 hospitals
+- [Maryland](https://us-aimed.com/hospitals-state-maryland.html): 56 hospitals
+- [Massachusetts](https://us-aimed.com/hospitals-state-massachusetts.html): 85 hospitals
+- [Michigan](https://us-aimed.com/hospitals-state-michigan.html): 150 hospitals
+- [Minnesota](https://us-aimed.com/hospitals-state-minnesota.html): 136 hospitals
+- [Mississippi](https://us-aimed.com/hospitals-state-mississippi.html): 109 hospitals
+- [Missouri](https://us-aimed.com/hospitals-state-missouri.html): 119 hospitals
+- [Montana](https://us-aimed.com/hospitals-state-montana.html): 63 hospitals
+- [Nebraska](https://us-aimed.com/hospitals-state-nebraska.html): 93 hospitals
+- [Nevada](https://us-aimed.com/hospitals-state-nevada.html): 46 hospitals
+- [New Hampshire](https://us-aimed.com/hospitals-state-new-hampshire.html): 27 hospitals
+- [New Jersey](https://us-aimed.com/hospitals-state-new-jersey.html): 79 hospitals
+- [New Mexico](https://us-aimed.com/hospitals-state-new-mexico.html): 45 hospitals
+- [New York](https://us-aimed.com/hospitals-state-new-york.html): 193 hospitals
+- [North Carolina](https://us-aimed.com/hospitals-state-north-carolina.html): 121 hospitals
+- [North Dakota](https://us-aimed.com/hospitals-state-north-dakota.html): 47 hospitals
+- [Ohio](https://us-aimed.com/hospitals-state-ohio.html): 193 hospitals
+- [Oklahoma](https://us-aimed.com/hospitals-state-oklahoma.html): 135 hospitals
+- [Oregon](https://us-aimed.com/hospitals-state-oregon.html): 62 hospitals
+- [Pennsylvania](https://us-aimed.com/hospitals-state-pennsylvania.html): 188 hospitals
+- [Rhode Island](https://us-aimed.com/hospitals-state-rhode-island.html): 13 hospitals
+- [South Carolina](https://us-aimed.com/hospitals-state-south-carolina.html): 66 hospitals
+- [South Dakota](https://us-aimed.com/hospitals-state-south-dakota.html): 61 hospitals
+- [Tennessee](https://us-aimed.com/hospitals-state-tennessee.html): 121 hospitals
+- [Texas](https://us-aimed.com/hospitals-state-texas.html): 470 hospitals
+- [Utah](https://us-aimed.com/hospitals-state-utah.html): 52 hospitals
+- [Vermont](https://us-aimed.com/hospitals-state-vermont.html): 17 hospitals
+- [Virginia](https://us-aimed.com/hospitals-state-virginia.html): 98 hospitals
+- [Washington](https://us-aimed.com/hospitals-state-washington.html): 101 hospitals
+- [West Virginia](https://us-aimed.com/hospitals-state-west-virginia.html): 55 hospitals
+- [Wisconsin](https://us-aimed.com/hospitals-state-wisconsin.html): 143 hospitals
+- [Wyoming](https://us-aimed.com/hospitals-state-wyoming.html): 31 hospitals
+
+## Common questions
+
+**What is us-aimed.com?** us-aimed.com is a free directory and research digest: 5,370 US hospitals, 74,550 practices, the current flu season and plain-language reports on AI in medicine.
+
+**Has any drug designed by AI been approved?** No, not as of December 2026. Several are being tested in patients, and three candidates have reached Phase 3.
+
+**How many medical devices with AI are on the FDA list?** The list counts 1,709 devices with decisions through September 30, 2026. Most are for medical imaging. The FDA says the list is not complete.
+
+**What do the Medicare stars mean?** Medicare sums up safety, readmissions, treatment results and patient surveys in 1 to 5 stars. Five is best. Small and special hospitals often have no rating.
+
