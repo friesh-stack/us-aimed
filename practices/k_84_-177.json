@@ -145,6 +145,7 @@
 {"lat":42.25913,"lon":-88.15004,"t":{"name":"Advocate Medical","amenity":"clinic"}},
 {"lat":42.26916,"lon":-88.00443,"t":{"name":"Mundelein Dental Care","amenity":"dentist"}},
 {"lat":42.27021,"lon":-88.19221,"t":{"name":"Advocate Medical Group","amenity":"clinic"}},
+{"lat":42.27251,"lon":-88.19793,"t":{"name":"Lakeland Dental","amenity":"dentist","addr:street":"E State Rd,","addr:housenumber":"106","addr:postcode":"60042","addr:city":"Island Lake"}},
 {"lat":42.27623,"lon":-88.02142,"t":{"name":"Meadows Family Dentistry","amenity":"dentist"}},
 {"lat":42.27976,"lon":-88.20699,"t":{"name":"Lake Immediate Care","amenity":"doctors"}},
 {"lat":42.28344,"lon":-88.04411,"t":{"name":"Dental 360","amenity":"dentist"}},

@@ -58,7 +58,7 @@
 {"lat":48.80172,"lon":-122.49689,"t":{"name":"Sea Mar Bellingham Medical Clinic","amenity":"clinic"}},
 {"lat":48.80253,"lon":-122.49658,"t":{"name":"PeaceHealth Cordata South Clinic","amenity":"clinic","healthcare:speciality":"dermatology;gynaecology;endocrinology"}},
 {"lat":48.80446,"lon":-122.49725,"t":{"name":"PeaceHealth Cordata Main Clinic","amenity":"clinic"}},
-{"lat":48.80701,"lon":-122.49368,"t":{"name":"North Cascade Cancer Center","amenity":"clinic","healthcare:speciality":"oncology"}},
+{"lat":48.80701,"lon":-122.49368,"t":{"name":"North Cascade Cancer Center","amenity":"clinic","healthcare:speciality":"oncology","addr:street":"West Horton Road","addr:housenumber":"381","addr:postcode":"98226","addr:city":"Bellingham","phone":"+1-360-370-2873","website":"https://www.northcascadecancercenter.com/"}},
 {"lat":48.83246,"lon":-122.30463,"t":{"name":"Mountain Veterinary Hospital","amenity":"veterinary","addr:street":"Mount Baker Highway","addr:housenumber":"3413","addr:postcode":"98226","addr:city":"Bellingham"}},
 {"lat":48.84321,"lon":-122.28645,"t":{"name":"Randal Ellis","amenity":"dentist","addr:street":"Mount Baker Highway","addr:housenumber":"3739","addr:city":"Everson"}},
 {"lat":48.84379,"lon":-122.2884,"t":{"name":"Mt.Baker Dental Clinic","amenity":"dentist"}},

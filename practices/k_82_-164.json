@@ -144,6 +144,7 @@
 {"lat":41.40045,"lon":-81.59773,"t":{"name":"Pure Health Dental","amenity":"dentist","healthcare:speciality":"dentist","addr:street":"Rockside Road","addr:housenumber":"12575","addr:postcode":"44125","addr:city":"Garfield Heights","phone":"+1-216-663-2515","website":"https://purehealthdental.com/","opening_hours":"Mo 08:30-17:00; Tu 08:00-17:00; We 08:30-17:00; Th 08:00-17:00; Fr 08:00-14:00; Sa 08:00-14:00; Su closed"}},
 {"lat":41.40209,"lon":-81.71007,"t":{"name":"Myron A. Klos, D.D.S.;Ihor Mahlay, D.D.S.","amenity":"dentist"}},
 {"lat":41.40306,"lon":-81.80361,"t":{"name":"Archwell Health","amenity":"doctors","addr:housenumber":"15149"}},
+{"lat":41.40422,"lon":-81.80934,"t":{"name":"Urgent Care","amenity":"clinic"}},
 {"lat":41.40451,"lon":-81.79492,"t":{"name":"Cleveland Clinic Family Medicine","amenity":"clinic","addr:street":"Snow Road","addr:housenumber":"14401","addr:postcode":"44142","addr:city":"Brook Park"}},
 {"lat":41.40457,"lon":-81.7949,"t":{"name":"Above and Beyond Dental","amenity":"dentist"}},
 {"lat":41.40463,"lon":-81.80219,"t":{"name":"Affordable Dentures & Implants","amenity":"dentist","addr:street":"Smith Road","addr:housenumber":"5859","addr:postcode":"44142","addr:city":"Brook Park"}},

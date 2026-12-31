@@ -149,6 +149,7 @@
 {"lat":39.87799,"lon":-84.30249,"t":{"name":"M. E. Hamilton, M.D.","amenity":"doctors"}},
 {"lat":39.89155,"lon":-84.19309,"t":{"name":"Banfield Pet Hospital","amenity":"veterinary","addr:street":"East National Road","addr:housenumber":"361","addr:postcode":"45377","website":"https://www.banfield.com/"}},
 {"lat":39.93751,"lon":-84.02469,"t":{"name":"New Carlisle Community Health Center","amenity":"clinic"}},
+{"lat":39.94672,"lon":-84.02183,"t":{"name":"Mercy Health - New Carlisle Primary Care","amenity":"doctors","website":"https://www.mercy.com/locations/primary-care-family-medicine/springfield/mercy-health-new-carlisle-primary-care"}},
 {"lat":39.95788,"lon":-84.18393,"t":{"name":"Pure Smiles - Tipp City","amenity":"dentist"}},
 {"lat":39.96583,"lon":-84.17947,"t":{"name":"Hyatt Family Care","amenity":"doctors","addr:street":"North Hyatt Street","addr:housenumber":"450","addr:postcode":"45371","addr:city":"Tipp City"}}
 ]}
