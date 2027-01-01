@@ -1,6 +1,15 @@
 {
- "aktualisiert": "2027-01-01T12:51:02.504276+00:00",
+ "aktualisiert": "2027-01-01T17:43:55.044925+00:00",
  "meldungen": [
+  {
+   "titel": "The hidden cost of health tech disruptions: What hospital leaders need to know",
+   "quelle": "Becker's Hospital Review",
+   "datum": "2027-01-01T14:10:47+00:00",
+   "o": "",
+   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPcFFvQ1I5SWp4YVdWemM4VkhOM3BqLTN2OHJJNWdxRXA0N2ZiZ1BZSUhOSXhkaEg5cnJhckdmTTFzcERhSFJPX0RRMDhuQTFpaFZRYkI2LXBsdW1qaDI5eklDSVp4TzBXUk9rejlUUUJ5OXBrVjEyTFljSEtRMTR1LUgtVUFjMmtxSmtGZVpFQWd5VUMtVW44X25BSDdwNzNsMThTZ3JzVHRWdjVtLUYweENnS1V0UzM5T1p4b2NPX05TSmJ1VWhOUGVFOUl1WnN3Rk9qeHViMDZoR0NyVG1MTlI5WjM1bzZMUVE?oc=5",
+   "k": "hosp",
+   "s": "en"
+  },
   {
    "titel": "El director ejecutivo de un hospital de Nueva York deja su cargo en medio de una investigación por recetar medicamentos a embarazadas sin su consentimiento",
    "quelle": "Univision",
@@ -11,11 +20,47 @@
    "s": "es"
   },
   {
+   "titel": "Expanding Behavioral Health Access Through Continuum-Based Care with Dr. Lew Zeidner",
+   "quelle": "Becker's Hospital Review",
+   "datum": "2027-01-01T06:01:00+00:00",
+   "o": "",
+   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOVDFrNXpISGRJaDRBckFsWFdONUtFUWZ6ZWJCdWg4bHlCbGtzME9lUkRndHJZeUpQYXlpSlNLbHdZNmdjOWlZY0lJZFd3S3lRamVTOHJJa2RmT0wxYzktX0NoSE5OQk1DVGVKQTduMy1fWlpUYUJwQTRnYndIWkhMVW5nLWstNU1nOFFwcFFfb2hRUHFMTDRlbFgxeU1jZ2d6Qm0xVERqN1N6c01FUHFiRDh6TmY0RlhzMnZReFZZQ3pBWlRUMUEtNXpBNmJMblcwejRhSXg5dzRNOXFERWdMVUw5U1FlUFJ3OVNGV29SSjhCQ1ZtZHdr?oc=5",
+   "k": "hosp",
+   "s": "en"
+  },
+  {
+   "titel": "New Test Finds Treatment for Rare Cancers",
+   "quelle": "NBC News",
+   "datum": "2027-01-01T00:24:23+00:00",
+   "o": "",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPZVNXZTZVZzJiSGZXbTVQSnVBeWxFbXBsck15TGpsZ01mVXVRS0JLd2E3SHFKd1d6WFZoY25ZMEQtNEc5UWRnN1FrMmlSN25sRVo1RkNPSHFrdm81bFlIdnZONEZzZk5MeHF4ZmNXU0l4WXVuQ1hLWlZtU1B5QUNaZGRmVUViYWJvOUQwaXFDQjdYS2pJelpuSEdnWGNTUQ?oc=5",
+   "k": "care",
+   "s": "en"
+  },
+  {
+   "titel": "Parkview Health taps new vice president of value based strategy",
+   "quelle": "Becker's Hospital Review",
+   "datum": "2026-12-31T22:12:00+00:00",
+   "o": "",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNdmJUX2dJWVQ4cjFwcVAzbFF0YlRyTW1ZZkpnakRwZkNVQ2lnRl9OQWZyQXZwWlA0ZXhOMXlqMklLTXNjeVp2LXRxLU85SFNral95SkNPeFFGc1FaeTNIdDk1N1NRYlpJcGpzdGZTRTE1djZJWndQb180VExfX183MWQyUDVRR2I2MXN4bHZzNno3WFBfcmlWTGFpdzNXUXhkdlByTTNaWklOWFFBLXhleFA4QmpaSHZGMjNHM2M5X1hTRFJxamc?oc=5",
+   "k": "hosp",
+   "s": "en"
+  },
+  {
    "titel": "5 remote patient monitoring changes health systems face in 2027",
    "quelle": "Becker's Hospital Review",
    "datum": "2026-12-31T22:00:24+00:00",
    "o": "",
    "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOTXdVQ1ZCanU1SFhKblg0S0Z1WVpmRTdhMkFZcF91Q0xDSlllVHEwNUpJQzNpcEt2NXlMT1dPb1Z0bWotQXRLMnRrS0hjTHIwV3ZBVi1lS3NNSnFCeU1LQ0dnaFA5V0tMd29HdWRyNlY4aEZHeTJ3cGREUTg3TkJDT1RmN0lNcDk5c2stY21yU2lPamdTMkJtZ0d5ZU5aQUI2OWJvR2FTVVY0OWcyanJxa2QxdE9Md21TVi14R1pUbndIR28waHp2Y1V5NXgxNGlVaXRRUTZ5cTdOWXNpSmcxOQ?oc=5",
+   "k": "hosp",
+   "s": "en"
+  },
+  {
+   "titel": "MedStar Health promotes leader to chief revenue officer",
+   "quelle": "Becker's Hospital Review",
+   "datum": "2026-12-31T21:00:51+00:00",
+   "o": "",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVnlkV3BMVDMxek5aeEk2WmdKdDBDdTFKYjFTQkowWnEzVjBPRHVVQ2pBeW5IQ0FSbXJxdUw3R2RFQWFta0JhUzQwa2trM1pWWjRGVDdxZnUtZ0pjVUFRaEtaM2dIdzBDaTlZbGVtM09MeDNaeXcyODByZVZ3TFJzWElHZjRselJ4b29mWDNCZW50OHllSm1tVHpKN2UxU2J6VFFheDNzeVlkZ2JGZjVIVUlDSG5nVDB5TjR3?oc=5",
    "k": "hosp",
    "s": "en"
   },
@@ -43,42 +88,6 @@
    "datum": "2026-12-31T19:18:43+00:00",
    "o": "",
    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQWHdER0xQTHJLVnBkVm94QkFudmlSaVh3bm94LVBNNEVWT211RkxiLW9vME94dXFGSWlHV2VYQm5VcXhFRFRldW5FUWlKNlB3elNhWnZhejYxcmgzLWtHVHE5OTk4YkhPSFktbXhmTHA0OVZnelFpYzEzN09wTTlKd2t4NE52bkN1R3dFenZKaW5PcmRUV19JNFg5amN3ZVNHQkNPMDdHYmsxNFpV?oc=5",
-   "k": "hosp",
-   "s": "en"
-  },
-  {
-   "titel": "86 hospitals and health systems with great innovation programs | 2026",
-   "quelle": "Becker's Hospital Review",
-   "datum": "2026-12-31T18:41:26+00:00",
-   "o": "",
-   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNY2Y4OHV3LV9OUEFKTXY2TFBEUG9Ga3dKUUM0cjZvNGJ6NWpkTGpHdXZHTFVxcWFCUWtrakoxZEp6QS0tVDhEbDd0SHh1NkE1N2wtRDMwRWtFNEVpM2JFa1plM2JGOG44Q3NuaUFIRzBpRS16QS1LOWNELWlQdGRaSjhXM1NfZlJFVXFMS0VmSVhLbTNfTDEzSlpsbU1GVjQycVRKQk10bjNxM0RUOWlLeXpGQ0tWSEZDVlhRZjJ4YnMxWXlOaU85eEV5bnBMWFZWNk9tUE1SQmVPVXh0b215RXVRa1pWZw?oc=5",
-   "k": "hosp",
-   "s": "en"
-  },
-  {
-   "titel": "Orlando Health restores Epic systemwide after AI-enabled cyberattack",
-   "quelle": "Becker's Hospital Review",
-   "datum": "2026-12-31T17:25:29+00:00",
-   "o": "",
-   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQVWVuN2hUdE1iSnRHOTNpWFpUWUJkV1BEVENUZ2xNSHZCZGlYNm8zbHViTjhadTh2VEFqb1ZoMXFrTEFyN1AycWRUbk1iRG1rbU9SZF9xakduWWFoLVJ3RlNCZ1BlOG1sbjM0TDd2bk9PbWF2QS1fbE1xQTVNOW8tQmhMSnZMRWFINXlfeWNrZlNsN21rajhqRWFXRWFTVGR2eW94Y3pyMjlfVkgtSy01UzhyUW1MZ1BaRjh5eEhrbVdyM0FDR1JadDJUOExnRmVSdmdnTGxDQS1xUUNfQ1hiVmE5QVVwYkdCeGtB?oc=5",
-   "k": "hosp",
-   "s": "en"
-  },
-  {
-   "titel": "Parkview to take on 20th hospital",
-   "quelle": "Becker's Hospital Review",
-   "datum": "2026-12-31T16:11:44+00:00",
-   "o": "",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZ2k3S2Nfc05VZVhQeUZ1MVRLZEsxTXg0c3hMeWFIckx6bHYySFMyeWt2X0lzR0VMdnlNSmpxMThoQ2VQS2lfUmZCcGxQSU5MY3IxOFBDT2lKQ3djRXpIdlJCejktVWxPbWhkRGdSbktPZnhpeF9KOGpqb3JQcDR6djk0dS1ZV1paVG80QUJGb1JFQnR4azZPZkRmM0hZdFlJbkVhR2RoUTdvVE1m?oc=5",
-   "k": "hosp",
-   "s": "en"
-  },
-  {
-   "titel": "A ‘dashboard full of green’ doesn’t mean hospitals are winning",
-   "quelle": "Becker's Hospital Review",
-   "datum": "2026-12-31T16:00:31+00:00",
-   "o": "",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQeElDcmVmb0ZBVl91THdhLTRNNmp4Q3dLczJmWUhocXRZN240TWY1WmpxN2YwXzlOc3JZNHgxWU9fY2hUc25vNnRBbmt2M1JMckJfY3dIaXRIVjdTMGxzV2JyeU5iLURYZ2dGX1o3aDNNbUFaenQ4NkNXRHo1RkhEa2UwRTEzU3F6ZElqYlk1Unk0WXNuc2NQaE1Sd1hyZ1drZ0ZXdlBuQmg4VTNTTkVVaHJqWkFGVXVyd19td3hLN3NmR0N0Y2lpaTFsQnI3dw?oc=5",
    "k": "hosp",
    "s": "en"
   },
@@ -173,15 +182,6 @@
    "s": "en"
   },
   {
-   "titel": "3 key issues to watch at the FDA in 2027",
-   "quelle": "STAT",
-   "datum": "2026-12-30T09:34:48+00:00",
-   "o": "",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQOWY3ZVNqSUhCb2JXNG5lOUJ3aVBGSjd2Ym9fdGhLU0Z1cE16UWtnQmhmZ29QS3FHMUxyR0hxOURJVVg4cWtqd2E1a2hJUS0wSVZNZThxX2F1VVc5dTR2NnFMQ1JRaml3NWFMQWdaenlBbk8zY29nZm16dEp6cTF6UVgxTDlLSFdZR1VxUDljV1dST2JScXBGVw?oc=5",
-   "k": "drug",
-   "s": "en"
-  },
-  {
    "titel": "How the U.S. medical school association thinks about AI",
    "quelle": "STAT",
    "datum": "2026-12-30T09:34:47+00:00",
@@ -227,15 +227,6 @@
    "s": "en"
   },
   {
-   "titel": "Ebola deaths near 7,100 in DR Congo as healthcare professionals work to stem flood-related cholera outbreak",
-   "quelle": "CIDRAP",
-   "datum": "2026-12-29T20:34:00+00:00",
-   "o": "",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQODJMclA2TFpnWnkxQmxrMFNLVk9faVJ5QmNtLTNsbVVnMExCUzZjRnpxV2Z4dHBSY3RhdWE1VzVHdkhhYmZFU21KMEpEOGl3eEVKN09zc1g1QWVjVENUZ3dEV3pZSnQtNHlrUzFpcEhRamdMRk0tZUJGM0YtZnNpam9GMkR4bTV0a1h1bEI5R2kyVElWLWpxb204SDJBVVFkcTBweHotdUwyS3VjM2dDT0Z0VThyblczeXVTekhn?oc=5",
-   "k": "care",
-   "s": "en"
-  },
-  {
    "titel": "As health AI exploded in 2026, here’s how researchers met the moment with evidence",
    "quelle": "STAT",
    "datum": "2026-12-29T09:32:30+00:00",
@@ -254,13 +245,13 @@
    "s": "en"
   },
   {
-   "titel": "3 major trends to watch in telehealth",
-   "quelle": "STAT",
-   "datum": "2026-12-28T09:32:26+00:00",
+   "titel": "Los chatbots de inteligencia artificial ofrecen consejos médicos potencialmente peligrosos ante la insistencia de los pacientes, según un estudio",
+   "quelle": "Infobae",
+   "datum": "2026-12-28T15:45:00+00:00",
    "o": "",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNbnNUeFZIcEt4TWJzbnRRckQxLW13ZzNPUTZ6VHh2anJwRXFUT08zNnRjTTRsV2RYWlRTckl1RlFuaTdyU2F6UmpXZ3kwalB2QmNoQ3UwaTB0MVhVZERhRmNVM3JwVktIRWo3eFlLWGJMTmg2YndnUk9HdGVLc2hzenBPcTVDUQ?oc=5",
-   "k": "drug",
-   "s": "en"
+   "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNdDdiYnFMbHNhd0w3YzEwRWsxbTVDczBJQmZTOGpqWWlOSzNJNzRGS3Jpdm1fNmpKSURWbWFjcXdjRm9MdThDZDB0TWRTODFKY01iX01wazNaUTQwYVAyUEJhaE01ZDBVVExJM1Y2YTgzZGNyZUpON2V1TGEweTZrZTFvRE5qQmRlcDA2WWw1TVRNUVRsdndwUURaSk50ZnZHVGViRnlPd1h5R214WURVdGpyWVI5UjdYZ2Fzd1d2TUMxdjZoalpUQ3VZZEZralRjdGtVZFMzMUY2c3FGUXJWcnNPWUpiaHVqQVhwVGtaQ2RRMDh6NFV6VTFfOTluWjliRVN1OTVYNFFXbXFnYkZrbXJjU3jSAa8CQVVfeXFMTjZfallaZGkxdjFhY3U1LTYtRTY1bVpFYnowTXU2YXZZVW1pcU1PRzgzU1FFcEpWZlJRb1N1elZYdV9MclFXUVlnZFA3MHJ5VC10aFFrdUxwZnlKVDV3cldzTmFjeDRDZTUtMm5TcG9sR255b2gwcTVBNTF3emIyVlFMYVF1OFV1clZBdV9hRFZzUndfVWp6ZkxtZkU0Zmp2aVdlY0JuM3FXU1JtN2I0SlB4clQ4OFRlT0FoYUg4MklBcnF2NlVkdzkyMzlUcFp6cG9TRTI2YU5ocjVjWm1PVTVuTVVtNXdXOURPYUhxYXMxYXo1cTd0Q3dxdjVIZG55NVZaS19LTXlORi03b2JReEN0eDdzMVl2SktPQzhvYURIX2NHZzZJQ3h2Yzh6S2tF?oc=5",
+   "k": "ai",
+   "s": "es"
   },
   {
    "titel": "Inteligencia artificial, deuda cognitiva y envejecimiento cerebral: un desafío para la salud pública",
@@ -305,33 +296,6 @@
    "o": "",
    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1rRnpBTlBETGFhOC11ZDU1U1hTUmVGUGJNU1JuVVR5ZXlEUWxVYWxsNzdJY3VDWG9MYUlZT3NiNFhvc2ZVR3k5UU12a3NVdUFwWFRQNXN1bXZGZzh2OXRz?oc=5",
    "k": "ai",
-   "s": "en"
-  },
-  {
-   "titel": "CDC releases plan to eliminate measles again — but says it will take years",
-   "quelle": "STAT",
-   "datum": "2026-12-22T17:08:43+00:00",
-   "o": "",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQd0N6dEFvbXYzU3pDOGJpUGJERHAtd05HNDFNeEZsaVB3S3hwN1Z3QTlrWU0wd08wRWVMNVJpMlJQbjlydmd1ejRVaDd4ZGtVRlRMR096SmEtZ21aMlhPLV9kWGRGY1QwLWp4UmtoUVZrR3B2SGREVjF2LWJrUU9QSmQ1a1l3RVhTNFZvOVBUbkQ?oc=5",
-   "k": "drug",
-   "s": "en"
-  },
-  {
-   "titel": "FDA approves 2nd drug in new class of blood pressure meds",
-   "quelle": "Becker's Hospital Review",
-   "datum": "2026-12-22T16:09:13+00:00",
-   "o": "",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNLWtFa2FFRWxYQzFtcWREVnh1eFZ5WFFpcWtBUS1wSU1HTFVheXJSTGdZWklXVF9ZOTFsNFBzQzRzSDZ5NmJwMnNzbERERnNqOW81VVBCM2VIaHl4ellxSFkxNUhvYlowbmxpdFFob2xaWjF5Y3Z0dVgzVTVBVGpDYjg5SDBlOEhlV1EtaDVKQjUwemJLU0FvMnlFejAzbl8zSzFuUDN4Y3U?oc=5",
-   "k": "drug",
-   "s": "en"
-  },
-  {
-   "titel": "FDA approves 1st generic nasal spray to treat depression",
-   "quelle": "Becker's Hospital Review",
-   "datum": "2026-12-22T14:39:33+00:00",
-   "o": "",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPMDJkX3o5MmZ4aktnUWQxZHVxbWxMTTV5VjRkNkd4Zy1WU0czZWE2ZnNvQUlrbHJjMnMtQ3JwdFBHQ3dJTmxYQjVXY3JsZFl5REt6VktvRDU3WWI4U0xwbDN5TDFucS10SzhlZHUxaHFIc1AzQUl6dW52aWNyeWNWbHk2cFBYN0h6dE1vQm50YlZtTEpabS1HS1JLNDlTVTc5VERZRlJOQQ?oc=5",
-   "k": "drug",
    "s": "en"
   }
  ]
