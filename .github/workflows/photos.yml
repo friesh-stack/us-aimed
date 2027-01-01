@@ -1,0 +1,19 @@
+name: Fetch photos
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["photos/list.json", "photos/fetch.py"]
+permissions:
+  contents: write
+jobs:
+  photos:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install pillow && python photos/fetch.py
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add photos && (git diff --cached --quiet || git commit -m "Photos from Wikimedia Commons")
+          git pull --rebase -q && git push
