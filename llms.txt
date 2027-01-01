@@ -1,6 +1,6 @@
 # us-aimed.com
 
-> us-aimed.com is a free directory and research digest: 5,370 US hospitals, 74,561 practices, the current flu season and plain-language reports on AI in medicine. Languages: English, Spanish, French, German, Chinese. No cookies. Operated by Hans Fries, Germany. Not affiliated with the U.S. government.
+> us-aimed.com is a free directory and research digest: 5,370 US hospitals, 74,590 practices, the current flu season and plain-language reports on AI in medicine. Languages: English, Spanish, French, German, Chinese. No cookies. Operated by Hans Fries, Germany. Not affiliated with the U.S. government.
 
 ## Overviews
 
@@ -8,6 +8,16 @@
 - [Flu season by state](https://us-aimed.com/flu-season-by-state.html): weekly CDC data
 - [Best hospitals by specialty](https://us-aimed.com/hospitals-specialties.html)
 - [All states and cities](https://us-aimed.com/hospitals-cities.html)
+- [Largest hospitals in the US: top 100 by beds](https://us-aimed.com/largest-hospitals-in-the-us.html)
+- [Level I trauma centers by state: full list](https://us-aimed.com/level-1-trauma-centers-by-state.html)
+- [5-star hospitals by state: Medicare rating list](https://us-aimed.com/five-star-hospitals-by-state.html)
+- [Children’s hospitals in the US by state](https://us-aimed.com/childrens-hospitals-by-state.html)
+- [Oldest hospitals in the US: 9 historic places](https://us-aimed.com/oldest-hospitals-in-the-us.html)
+- [How us-aimed.com works: sources and limits](https://us-aimed.com/how-we-work.html)
+- [Spanish home page](https://us-aimed.com/es.html)
+- [German home page](https://us-aimed.com/de.html)
+- [French home page](https://us-aimed.com/fr.html)
+- [Chinese home page](https://us-aimed.com/zh.html)
 
 ## States
 
@@ -65,7 +75,7 @@
 
 ## Common questions
 
-**What is us-aimed.com?** us-aimed.com is a free directory and research digest: 5,370 US hospitals, 74,561 practices, the current flu season and plain-language reports on AI in medicine.
+**What is us-aimed.com?** us-aimed.com is a free directory and research digest: 5,370 US hospitals, 74,590 practices, the current flu season and plain-language reports on AI in medicine.
 
 **Has any drug designed by AI been approved?** No, not as of December 2026. Several are being tested in patients, and three candidates have reached Phase 3.
 
