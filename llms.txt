@@ -1,6 +1,6 @@
 # us-aimed.com
 
-> us-aimed.com is a free directory and research digest: 5,370 US hospitals, 74,550 practices, the current flu season and plain-language reports on AI in medicine. Languages: English, Spanish, French, German, Chinese. No cookies. Operated by Hans Fries, Germany. Not affiliated with the U.S. government.
+> us-aimed.com is a free directory and research digest: 5,370 US hospitals, 74,561 practices, the current flu season and plain-language reports on AI in medicine. Languages: English, Spanish, French, German, Chinese. No cookies. Operated by Hans Fries, Germany. Not affiliated with the U.S. government.
 
 ## Overviews
 
@@ -65,7 +65,7 @@
 
 ## Common questions
 
-**What is us-aimed.com?** us-aimed.com is a free directory and research digest: 5,370 US hospitals, 74,550 practices, the current flu season and plain-language reports on AI in medicine.
+**What is us-aimed.com?** us-aimed.com is a free directory and research digest: 5,370 US hospitals, 74,561 practices, the current flu season and plain-language reports on AI in medicine.
 
 **Has any drug designed by AI been approved?** No, not as of December 2026. Several are being tested in patients, and three candidates have reached Phase 3.
 

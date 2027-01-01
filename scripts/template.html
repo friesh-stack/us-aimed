@@ -19,7 +19,7 @@
   <div class="not"><span>{{emerg}}: <a href="tel:911">911</a></span><span>{{crisis}}: <a href="tel:988">988</a></span><span>{{poison}}: <a href="tel:18002221222">1-800-222-1222</a></span></div>
   <nav class="nav" aria-label="{{a_menu}}">
     <a class="logo" href="{{home}}"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M24 6h16v18h18v16H40v18H24V40H6V24h18z" fill="#d31f3a"/></svg><span><span class="dm">us-<b>ai</b>med</span><small>{{tag}}</small></span></a>
-    <div class="scroll menu"><a href="#research">{{n_res}}</a><a href="#numbers">{{n_num}}</a><a href="#best">{{n_best}}</a><a href="#hospitals">{{n_hosp}}</a><a href="#map-section">{{n_map}}</a><a href="#doctors">{{n_doc}}</a><a href="#flu">{{n_flu}}</a><a href="#news">{{n_news}}</a><a href="#providers">{{n_prov}}</a></div>
+    <div class="scroll menu"><a href="#research">{{n_res}}</a><a href="#numbers">{{n_num}}</a><a href="#best">{{n_best}}</a><a href="#heritage">{{n_hist}}</a><a href="#hospitals">{{n_hosp}}</a><a href="#map-section">{{n_map}}</a><a href="#doctors">{{n_doc}}</a><a href="#flu">{{n_flu}}</a><a href="#news">{{n_news}}</a><a href="#providers">{{n_prov}}</a></div>
     <select id="lang" aria-label="{{skip_lang}}">{{langs}}</select>
   </nav>
   <div class="hwrap">
@@ -38,11 +38,17 @@
   <div class="usa" id="usa" aria-label="{{a_map}}"></div>
   <div class="kats scroll" id="kBar" role="toolbar"></div>
   <div class="grid" id="kGrid"></div>
+  <h3 class="zw">{{an_h}}</h3>
   <div class="film">
     <figure><canvas id="cFalt" role="img" aria-label="{{a1}}"></canvas><figcaption><h3>{{a1}}</h3>{{a1p}}</figcaption></figure>
+    <figure><canvas id="cZerleg" role="img" aria-label="{{a4}}"></canvas><figcaption><h3>{{a4}}</h3>{{a4p}}</figcaption></figure>
+    <figure><canvas id="cDock" role="img" aria-label="{{a5}}"></canvas><figcaption><h3>{{a5}}</h3>{{a5p}}</figcaption></figure>
     <figure><canvas id="cKrebs" role="img" aria-label="{{a2}}"></canvas><figcaption><h3>{{a2}}</h3>{{a2p}}</figcaption></figure>
+    <figure><canvas id="cWelle" role="img" aria-label="{{a6}}"></canvas><figcaption><h3>{{a6}}</h3>{{a6p}}</figcaption></figure>
     <figure><canvas id="cScan" role="img" aria-label="{{a3}}"></canvas><figcaption><h3>{{a3}}</h3>{{a3p}}</figcaption></figure>
   </div>
+  <h3 class="zw">{{mi_h}}</h3>
+  <div class="streifen scroll" tabindex="0" aria-label="{{mi_h}}">{{=zellen}}</div>
   <p class="note">{{r_n}}</p>
 </div></section>
 
@@ -62,6 +68,11 @@
   <div class="kats scroll" id="uBar" role="toolbar"></div>
   <div class="grid" id="uGrid"></div><p class="more" id="uMehr"></p>
   <p class="note">{{b_n}}</p>
+</div></section>
+
+<section class="band deep" id="heritage"><div class="wrap">
+  <div class="head"><div><h2>{{hi_h}}</h2><p class="muted">{{hi_p}}</p></div></div>
+  <div class="erbe">{{=erbe}}</div>
 </div></section>
 
 <section class="band alt" id="hospitals"><div class="wrap">
@@ -97,7 +108,7 @@
   <div class="kpi" id="gKpi"></div>
   <div class="gr">
     <div><h3>{{f_c}}</h3><p class="muted small" style="margin:4px 0 8px">{{f_c2}}</p><svg id="kurve" role="img" aria-label="{{f_c}}"></svg>
-      <p style="margin:18px 0 0">{{f_e}}</p>
+      <div class="virus">{{=virus}}<p>{{f_e}}</p></div>
       <h3 style="margin-top:26px">{{f_t}}</h3><div class="alt5" id="top"></div></div>
     <div><h3>{{f_m}}</h3><p class="muted small" style="margin:4px 0 8px">{{f_c2}}</p>
       <svg id="gKarte" role="img" aria-label="{{f_m}}"></svg>

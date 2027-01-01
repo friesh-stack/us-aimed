@@ -2,12 +2,17 @@
 """Baut aus template.html und texts.py die fünf Sprachseiten und je 16 Stadtseiten auf Englisch und Spanisch."""
 import html, json, os, re, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from texts import CITY, FILE, H, J, LANG, NAME
+from texts import CITY, ERBE, FILE, H, J, LANG, NAME, VIRUS, ZELLEN
 B = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CITIES = ["New York, NY", "Los Angeles, CA", "Chicago, IL", "Houston, TX", "Boston, MA", "Philadelphia, PA", "San Francisco, CA", "Miami, FL", "Atlanta, GA", "Dallas, TX", "Baltimore, MD", "Cleveland, OH", "Rochester, MN", "Seattle, WA", "San Diego, CA", "Washington, DC"]
 slug = lambda s: re.sub(r"[^a-z0-9]+", "-", s.lower())
 VOR = {"en": "hospitals-", "es": "hospitales-"}
 def num(n, l): return f"{n:,}".replace(",", {"es": ".", "de": ".", "fr": "\u202f"}.get(l, ","))
+def foto(k, alt, l, CR=json.load(open(f"{B}/photos/credits.json", encoding="utf-8"))):
+    """Bild und Nachweis getrennt: (img, kleine Zeile mit Urheber und Lizenz)"""
+    c = CR[k]; w = {"en": "Photo", "es": "Foto", "fr": "Photo", "de": "Foto", "zh": "图片"}[l]; li = {"Public domain": {"en": "public domain", "es": "dominio público", "fr": "domaine public", "de": "gemeinfrei", "zh": "公有领域"}[l]}.get(c["license"], c["license"])
+    wer = html.escape(c["artist"].split(" from ")[0] or "Wellcome Collection"); wer = "National Cancer Institute" if "Subramaniam" in wer else wer
+    return f'<img src="photos/{k}.jpg" alt="{html.escape(alt)}" width="{c["w"]}" height="{c["h"]}" loading="lazy" decoding="async">', f'<small>{w}: <a href="{html.escape(c["page"])}" target="_blank" rel="noopener">{wer}</a>, ' + (f'<a href="{html.escape(c["license_url"])}" target="_blank" rel="noopener">{li}</a>' if c["license_url"] else li) + "</small>"
 def seite(l, ks, ct=""):
     i = LANG.index(l); t = open(f"{B}/scripts/template.html", encoding="utf-8").read(); W = {k: v[i] for k, v in H.items()}
     datei = VOR[l] + slug(ct) + ".html" if ct else FILE[l]
@@ -20,6 +25,8 @@ def seite(l, ks, ct=""):
         langs="".join(f'<option value="{andere[x]}"{" selected" if x == l else ""}>{NAME[x]}</option>' for x in LANG),
         liste="<ul>" + "".join(f'<li><b>{html.escape(k["n"])}</b>, {html.escape(k["o"])}, {k["l"]}{": " + num(k["b"], l) + " " + J["beds"][i] if k["b"] else ""}</li>' for k in hier) + "</ul>",
         js=json.dumps({**{k: v[i] for k, v in J.items()}, "lang": l, "cities": CITIES, "pre": VOR.get(l, VOR["en"])}, ensure_ascii=False).replace("</", "<\\/"))
+    W["=erbe"] = "".join("<figure>{}<figcaption><b>{}</b><h3>{}</h3><span>{}</span><p>{}</p>{}</figcaption></figure>".format((f := foto(k, f"{n}, {o}", l))[0], j, n, o, t[i], f[1]) for k, (n, o, j, t) in sorted(ERBE.items(), key=lambda x: x[1][2]))
+    W["=zellen"] = "".join("<figure>{}<figcaption><p>{}</p>{}</figcaption></figure>".format((f := foto(k, t[i], l))[0], t[i], f[1]) for k, t in ZELLEN.items()); f = foto("flu", VIRUS[i], l); W["=virus"] = f"<figure>{f[0]}<figcaption>{VIRUS[i]} {f[1]}</figcaption></figure>"
     W["=1709"], W["=hosp"] = num(1709, l), num(len(ks), l)
     aus = re.sub(r"\{\{([^}]+)\}\}", lambda m: W[m[1]], t); open(f"{B}/{datei}", "w", encoding="utf-8").write(aus); return datei
 def main():

@@ -87,17 +87,6 @@
   "w": 1200,
   "h": 670
  },
- "bellevue2": {
-  "file": "New York. Bellevue Hospital.jpg",
-  "artist": "National Library of Medicine",
-  "license": "No restrictions",
-  "license_url": "https://www.flickr.com/commons/usage/",
-  "page": "https://commons.wikimedia.org/wiki/File:New_York._Bellevue_Hospital.jpg",
-  "date": "2024-04-24",
-  "text": "Format: Still image Related Title(s): Is part of: Account of Bellevue Hospital.; See related catalog record: 53220030R Extent: 1 photomechanical reproduction Technique: halftone NLM Unique ID: 101436005 NLM Image ID: A016364 Permanent Link: resource.nlm.nih.gov/101436005",
-  "w": 1200,
-  "h": 536
- },
  "nih": {
   "file": "Aerial view of the Clinical Center (Building 10), NIH Campus, Bethesda, MD (20384488641).jpg",
   "artist": "NIH Image Gallery from Bethesda, Maryland, USA",
@@ -128,17 +117,6 @@
   "page": "https://commons.wikimedia.org/wiki/File:Human_Colon_Cancer_Cells_(42301616611).jpg",
   "date": "2018-05-23 11:05",
   "text": "Human colon cancer cells with the cell nuclei stained red and the protein E-cadherin stained green. E-cadherin is a cell adhesion molecule and its loss signals a process known as the epithelial-mesenchymal transition in which cells acquire the ability to migrate and become invasive. Thanks to improvements in screening technologies and public health outreach, more cancers are being detected early. ",
-  "w": 1200,
-  "h": 1200
- },
- "neurons": {
-  "file": "Mouse Neurons (48905111662).jpg",
-  "artist": "NIH Image Gallery from Bethesda, Maryland, USA",
-  "license": "Public domain",
-  "license_url": "",
-  "page": "https://commons.wikimedia.org/wiki/File:Mouse_Neurons_(48905111662).jpg",
-  "date": "2019-10-09 15:50",
-  "text": "A new study in mice uncovered a previously unknown role that the central amygdala can play in upgrading or downgrading pain signals in the brain’s circuitry. Read more: <a href=\"https://www.nih.gov/news-events/news-releases/nih-study-mice-explains-how-brain-can-turn-pain-signals-or-down\" rel=\"noreferrer nofollow\">www.nih.gov/news-events/news-releases/nih-study-mice-expl...</a> Credit: National Cen",
   "w": 1200,
   "h": 1200
  },
