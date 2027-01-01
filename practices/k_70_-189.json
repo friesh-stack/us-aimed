@@ -13,6 +13,7 @@
 {"lat":35.32294,"lon":-94.34227,"t":{"name":"Baptist Health Family Clinic","amenity":"clinic"}},
 {"lat":35.32499,"lon":-94.38638,"t":{"name":"Mercy","amenity":"clinic"}},
 {"lat":35.33762,"lon":-94.38588,"t":{"name":"Kitties And Kanines","amenity":"veterinary"}},
+{"lat":35.33909,"lon":-94.38209,"t":{"name":"Westrock Orthodontics","amenity":"dentist","healthcare:speciality":"orthodontics"}},
 {"lat":35.3428,"lon":-94.32603,"t":{"name":"River Valley Primary Care","amenity":"clinic"}},
 {"lat":35.34307,"lon":-94.32649,"t":{"name":"Eastside Animal Health Clinic","amenity":"veterinary"}},
 {"lat":35.34381,"lon":-94.39235,"t":{"name":"Mercy Clinic Primary Care - Cliff Drive","amenity":"clinic","healthcare:speciality":"general","addr:street":"Cliff Drive","addr:housenumber":"3700","addr:postcode":"72903","addr:city":"Fort Smith","website":"https://www.mercy.net/practice/mercy-clinic-primary-care-cliff-drive/"}},

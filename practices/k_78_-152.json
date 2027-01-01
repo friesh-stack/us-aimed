@@ -1,4 +1,6 @@
 {"p":[
+{"lat":39.15299,"lon":-75.53858,"t":{"name":"Nemours Children's Health","amenity":"doctors","healthcare:speciality":"paediatrics","addr:street":"Town Center Drive","addr:housenumber":"201","addr:postcode":"19904","addr:city":"Dover"}},
+{"lat":39.15321,"lon":-75.53864,"t":{"name":"VCA Dover Animal Hospital","amenity":"veterinary","addr:street":"Town Center Drive","addr:housenumber":"201","addr:postcode":"19904","addr:city":"Dover"}},
 {"lat":39.16162,"lon":-75.51458,"t":{"name":"Delaware Hospice","amenity":"clinic","addr:street":"East Loockerman Street","addr:housenumber":"555","addr:postcode":"19901","phone":"+1-302-678-4444","website":"https://www.delawarehospice.org/","opening_hours":"Mo-Fr 09:00-17:00"}},
 {"lat":39.1841,"lon":-75.54477,"t":{"name":"Student Health Center","amenity":"clinic"}},
 {"lat":39.18994,"lon":-75.52661,"t":{"name":"Fan Care Center","amenity":"clinic"}},

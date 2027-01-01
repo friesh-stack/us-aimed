@@ -18,5 +18,5 @@
 {"lat":35.96675,"lon":-79.69992,"t":{"name":"Forest Oaks Clinic","amenity":"clinic","addr:street":"Woody Mill Road","addr:housenumber":"4620","addr:postcode":"27406","addr:city":"Forest Oaks","phone":"+13369073907"}},
 {"lat":35.99397,"lon":-79.93689,"t":{"name":"Bethany Medical at Jamestown","amenity":"doctors","addr:street":"West Main Street","addr:housenumber":"108","addr:postcode":"27282","addr:city":"Jamestown","phone":"+1-336-289-2295","website":"https://mybethanymedical.com/locations/bethany-medical-at-jamestown/","opening_hours":"Mo 08:00-18:00; Tu 08:00-17:00; We-Fr 08:00-18:00"}},
 {"lat":35.9967,"lon":-79.99658,"t":{"name":"Urgent Care Family Care","amenity":"clinic"}},
-{"lat":35.99745,"lon":-79.91986,"t":{"name":"Dental Hygiene Clinic","amenity":"dentist","phone":"+1 (336) 334-4822","website":"https://www.gtcc.edu/community-engagement/dental-hygiene-services.php"}}
+{"lat":35.99745,"lon":-79.91986,"t":{"name":"Dental Hygiene Clinic","amenity":"dentist","phone":"+1-336-334-4822","website":"https://www.gtcc.edu/community-engagement/dental-hygiene-services.php"}}
 ]}

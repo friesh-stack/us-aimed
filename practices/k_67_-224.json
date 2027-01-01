@@ -281,7 +281,7 @@
 {"lat":33.64561,"lon":-111.89748,"t":{"name":"Alanté Health","amenity":"clinic"}},
 {"lat":33.64642,"lon":-111.92258,"t":{"name":"The Heart Rhythm Institute of Arizona","amenity":"clinic"}},
 {"lat":33.64647,"lon":-111.92217,"t":{"name":"Pure Smiles: Center for Advanced Dentistry","amenity":"dentist"}},
-{"lat":33.64667,"lon":-111.92204,"t":{"name":"Pure Smiles","amenity":"dentist","addr:street":"7231 E Princess Blvd, #207","addr:postcode":"85255","addr:city":"Scottsdale","phone":"480-585-1612","website":"https://www.puresmilesaz.com/","opening_hours":"Monday-Thursday: 8:00 AM - 5:00 PM, Friday: By appointment only"}},
+{"lat":33.64667,"lon":-111.92204,"t":{"name":"Pure Smiles","amenity":"dentist","addr:street":"7231 E Princess Blvd, #207","addr:postcode":"85255","addr:city":"Scottsdale","phone":"+1-480-585-1612","website":"https://www.puresmilesaz.com/","opening_hours":"Monday-Thursday: 8:00 AM - 5:00 PM, Friday: By appointment only"}},
 {"lat":33.65197,"lon":-111.92972,"t":{"name":"Santucci Orthodontics","amenity":"dentist","healthcare:speciality":"orthodontics"}},
 {"lat":33.65201,"lon":-111.93062,"t":{"name":"Scottsdale Perinatal Associates PLLC","amenity":"clinic"}},
 {"lat":33.65223,"lon":-111.93064,"t":{"name":"Abrazo Orthopedic Specialists - Chauncey Lane","amenity":"doctors","healthcare:speciality":"orthopaedics","addr:street":"East Chauncey Lane","addr:housenumber":"6950","addr:postcode":"85054","addr:city":"Phoenix","website":"https://www.abrazomedicalgroup.com/locations/detail/abrazo-orthopedic-specialists-chauncey-lane"}},

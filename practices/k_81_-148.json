@@ -358,6 +358,7 @@
 {"lat":40.66598,"lon":-73.95658,"t":{"name":"Proxi Medical Urgent Care","amenity":"clinic","phone":"+1-718-756-4000","website":"https://pmuc.nyc","opening_hours":"Mo-Fr 10:00-19:00; Sa 10:00-15:00"}},
 {"lat":40.66646,"lon":-73.98895,"t":{"name":"Diamond Braces","amenity":"dentist","addr:street":"5th Avenue","addr:housenumber":"530","addr:postcode":"11215","phone":"+1-646-893-0300"}},
 {"lat":40.6666,"lon":-73.8526,"t":{"name":"Morton Zinberg","amenity":"doctors","healthcare:speciality":"dermatology","addr:street":"82nd Street","addr:housenumber":"151-30","addr:postcode":"11414","addr:city":"Howard Beach"}},
+{"lat":40.6666,"lon":-73.85168,"t":{"name":"Howard Beach Cardiovascular","amenity":"doctors","healthcare:speciality":"cardiology","addr:street":"153rd Avenue","addr:housenumber":"82-23","addr:postcode":"11414","phone":"+1-718-845-4844","website":"https://www.hbcardiovasc.com/","opening_hours":"Mo-Th 09:00-19:00, Fr 09:00-14:00"}},
 {"lat":40.66668,"lon":-73.97536,"t":{"name":"Prospect Park Animal Clinic","amenity":"veterinary","phone":"+1-718-768-6125","opening_hours":"Mo-Fr 09:00-18:00, Sa 09:00-16:00 \"by appointment\""}},
 {"lat":40.66675,"lon":-73.67195,"t":{"name":"Malverne Podiatry Center","amenity":"doctors","healthcare:speciality":"podiatry","addr:street":"South Franklin Avenue","addr:housenumber":"7","addr:postcode":"11563","addr:city":"Lynbrook"}},
 {"lat":40.6669,"lon":-73.98118,"t":{"name":"Advanced Gentle Dentistry of Park Slope","amenity":"dentist","phone":"+1-718-788-8009","website":"https://www.parkslopefamilydentist.com/"}},

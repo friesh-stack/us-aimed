@@ -23,7 +23,7 @@
 {"lat":38.59845,"lon":-77.29569,"t":{"name":"Top Dental","amenity":"dentist","addr:street":"Navigation Drive","addr:housenumber":"16442","addr:postcode":"22191","addr:city":"Woodbridge"}},
 {"lat":38.59897,"lon":-77.29553,"t":{"name":"Sentara","amenity":"clinic","addr:street":"Navigation Drive","addr:housenumber":"16422","addr:postcode":"22191","addr:city":"Woodbridge"}},
 {"lat":38.59928,"lon":-77.13034,"t":{"name":"Glymont Medical Building","amenity":"doctors"}},
-{"lat":38.60169,"lon":-77.14904,"t":{"name":"Potomac Animal Wellness Services (PAWS)","amenity":"veterinary","addr:street":"Indian Head Highway","addr:housenumber":"4618","addr:postcode":"20640","phone":"301-743-5411","website":"https://mdpawsvet.com/","opening_hours":"Mo-Fr 08:00-19:00"}},
+{"lat":38.60169,"lon":-77.14904,"t":{"name":"Potomac Animal Wellness Services (PAWS)","amenity":"veterinary","addr:street":"Indian Head Highway","addr:housenumber":"4618","addr:postcode":"20640","phone":"+1-301-743-5411","website":"https://mdpawsvet.com/","opening_hours":"Mo-Fr 08:00-19:00"}},
 {"lat":38.60301,"lon":-77.34139,"t":{"name":"Montclair Animal Hospital","amenity":"veterinary"}},
 {"lat":38.60341,"lon":-77.34052,"t":{"name":"Montclair Family Dentistry","amenity":"dentist"}},
 {"lat":38.61034,"lon":-77.35818,"t":{"name":"Gregg L. Kassan","amenity":"dentist"}},

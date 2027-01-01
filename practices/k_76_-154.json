@@ -11,6 +11,6 @@
 {"lat":38.32131,"lon":-76.54613,"t":{"name":"Amit Khanna, DMD","amenity":"dentist","website":"http://www.californiamddentist.com/"}},
 {"lat":38.32207,"lon":-76.67255,"t":{"name":"Shanti Medical Center","amenity":"doctors","addr:street":"Point Lookout Road","addr:housenumber":"26840","addr:postcode":"20650","addr:city":"Leonardtown","phone":"+1 301 475 8885"}},
 {"lat":38.48295,"lon":-76.77413,"t":{"name":"Charlotte Hall VA Clinic","amenity":"clinic","addr:street":"Three Notch Road","addr:housenumber":"29640","addr:postcode":"20622-3244","addr:city":"Charlotte Hall","phone":"+1-301-884-7102","website":"https://www.va.gov/washington-dc-health-care/locations/charlotte-hall-va-clinic/","opening_hours":"Mo-Fr 07:30-16:00"}},
-{"lat":38.4941,"lon":-76.77575,"t":{"name":"Tidewater Veterinary Hospital","amenity":"veterinary","addr:street":"Three Notch Road","addr:housenumber":"30079","addr:postcode":"20622","phone":"301-884-3231","website":"https://tidewatervethosp.com/","opening_hours":"Mo-Fr 09:00-19:00; Sa 08:00-12:00"}},
+{"lat":38.4941,"lon":-76.77575,"t":{"name":"Tidewater Veterinary Hospital","amenity":"veterinary","addr:street":"Three Notch Road","addr:housenumber":"30079","addr:postcode":"20622","phone":"+1-301-884-3231","website":"https://tidewatervethosp.com/","opening_hours":"Mo-Fr 09:00-19:00; Sa 08:00-12:00"}},
 {"lat":38.49422,"lon":-76.77189,"t":{"name":"Saint Mary's Medical Center","amenity":"doctors","addr:street":"Market Drive","addr:housenumber":"37767","addr:postcode":"20622","addr:city":"Charlotte Hall"}}
 ]}

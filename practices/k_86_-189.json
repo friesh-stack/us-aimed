@@ -2,6 +2,7 @@
 {"lat":43.06953,"lon":-94.23355,"t":{"name":"Louscher Family Dentistry","amenity":"dentist","addr:street":"East Call Street","addr:housenumber":"310","addr:postcode":"50511","addr:city":"Algona","phone":"+1-515-295-2334","website":"https://www.louscherdental.com/"}},
 {"lat":43.07058,"lon":-94.23646,"t":{"name":"Algona Eye Clinic","amenity":"doctors","healthcare:speciality":"optometry","addr:street":"North Dodge Street","addr:housenumber":"220","addr:postcode":"50511","addr:city":"Algona","phone":"+1-515-295-3743","website":"https://visionsource-algonaeyeclinic.com/","opening_hours":"Mo-Th 08:00-12:00,13:00-17:00"}},
 {"lat":43.07885,"lon":-94.21746,"t":{"name":"Family Foot Care Center","amenity":"doctors","healthcare:speciality":"podiatry"}},
+{"lat":43.08222,"lon":-94.21043,"t":{"name":"Holmes Animal Clinic","amenity":"veterinary","addr:street":"US Highway 18","addr:housenumber":"2200","addr:city":"Algona"}},
 {"lat":43.29267,"lon":-94.21905,"t":{"name":"Bancroft Clinic","amenity":"doctors","addr:street":"West Ramsey Street","addr:housenumber":"122","addr:postcode":"50517","addr:city":"Bancroft","phone":"+1-515-885-2336","website":"http://www.krhc.com/bancroft","opening_hours":"Mo,Tu,We,Fr 08:30-12:00,13:00-17:00; Th 08:30-12:00"}},
 {"lat":43.29275,"lon":-94.21635,"t":{"name":"Bancroft Dental Clinic","amenity":"dentist","addr:street":"East Ramsey Street","addr:housenumber":"202","addr:city":"Bancroft"}}
 ]}

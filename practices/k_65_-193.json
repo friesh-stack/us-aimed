@@ -15,7 +15,7 @@
 {"lat":32.75522,"lon":-96.46446,"t":{"name":"Forney Family Dentistry & Orthodontics","amenity":"dentist","addr:street":"East US Highway 80","addr:housenumber":"108","addr:postcode":"75126-8618","addr:city":"Forney","phone":"+19725647575","website":"http://www.forneyfamilydentistry.com/"}},
 {"lat":32.75797,"lon":-96.43617,"t":{"name":"Animal Medical Center of Forney","amenity":"veterinary","addr:street":"FM 548","addr:housenumber":"13799","addr:postcode":"75126","addr:city":"Forney"}},
 {"lat":32.83812,"lon":-96.47394,"t":{"name":"Animal Hospital of Heath","amenity":"veterinary"}},
-{"lat":32.83827,"lon":-96.41573,"t":{"name":"Eternal Dentistry","amenity":"dentist","addr:postcode":"75032","addr:city":"McLendon-Chisholm","phone":"469-860-8786","website":"https://eternaldentistry.com/","opening_hours":"Mo,Fr 08:00-18:00, Sa 08:00-14:00; Su \"emergency only\""}},
+{"lat":32.83827,"lon":-96.41573,"t":{"name":"Eternal Dentistry","amenity":"dentist","addr:postcode":"75032","addr:city":"McLendon-Chisholm","phone":"+1-469-860-8786","website":"https://eternaldentistry.com/","opening_hours":"Mo,Fr 08:00-18:00, Sa 08:00-14:00; Su \"emergency only\""}},
 {"lat":32.88382,"lon":-96.46461,"t":{"name":"Lakeside Surgery P.A.","amenity":"clinic","addr:street":"Tubbs Road","addr:housenumber":"4450","addr:postcode":"75032","addr:city":"Rockwall"}},
 {"lat":32.88496,"lon":-96.46726,"t":{"name":"Texas Oncology","amenity":"doctors","healthcare:speciality":"oncology"}},
 {"lat":32.88513,"lon":-96.46706,"t":{"name":"DHAT","amenity":"doctors","healthcare:speciality":"gastroenterology"}},
